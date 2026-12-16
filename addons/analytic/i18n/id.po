@@ -25,25 +25,27 @@ msgstr ""
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_account.py:0
 #, python-format
 msgid "%s (copy)"
 msgstr "%s (salin)"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_plan_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_plan_form_view
 msgid "<span class=\"o_stat_text\">Analytic Accounts</span>"
 msgstr "<span class=\"o_stat_text\">Akun Analitik</span>"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_form
 msgid "<span class=\"o_stat_text\">Gross Margin</span>"
 msgstr "<span class=\"o_stat_text\">Margin Kotor</span>"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_plan.py:0
 #, python-format
 msgid ""
@@ -109,9 +111,9 @@ msgid "All Analytic Accounts Count"
 msgstr "Jumlah Semua Akun Analitik"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_line__amount
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_form
-#. openerp-web
 msgid "Amount"
 msgstr "Jumlah"
 
@@ -130,12 +132,12 @@ msgid "Analytic"
 msgstr "Analitik"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model,name:analytic.model_account_analytic_account
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_account__name
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_line__auto_account_id
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_form
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_search
-#. openerp-web
 msgid "Analytic Account"
 msgstr "Akun Analitik"
 
@@ -146,9 +148,9 @@ msgid "Analytic Accounting"
 msgstr "Akuntansi Analitik"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.actions.act_window,name:analytic.action_account_analytic_account_form
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_list
-#. openerp-web
 msgid "Analytic Accounts"
 msgstr "Akun Analitik"
 
@@ -170,7 +172,6 @@ msgstr "Distribusi Analitik"
 #: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_form_view
 #: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_tree_view
 #, python-format
-#. openerp-web
 msgid "Analytic Distribution Model"
 msgstr "Model Distribusi Analitik"
 
@@ -186,17 +187,17 @@ msgid "Analytic Distribution Search"
 msgstr "Pencarian Analytic Distribution"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_form
 msgid "Analytic Item"
 msgstr "Item Analitik"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.actions.act_window,name:analytic.account_analytic_line_action_entries
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_graph
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_pivot
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_tree
-#. openerp-web
 msgid "Analytic Items"
 msgstr "Analytic Items"
 
@@ -226,11 +227,11 @@ msgid "Analytic Plan's Applicabilities"
 msgstr "Penerapan Rencana Analitik"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.actions.act_window,name:analytic.account_analytic_plan_action
 #: model:ir.model,name:analytic.model_account_analytic_plan
 #: model_terms:ir.ui.view,arch_db:analytic.account_analytic_plan_form_view
 #: model_terms:ir.ui.view,arch_db:analytic.account_analytic_plan_tree_view
-#. openerp-web
 msgid "Analytic Plans"
 msgstr "Rencana Analitik"
 
@@ -242,6 +243,7 @@ msgstr "Ketelitian Analitik"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_plan.py:0
 #, python-format
 msgid "Analytical Accounts"
@@ -249,29 +251,30 @@ msgstr "Akun-Akun Analitik"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_plan.py:0
 #, python-format
 msgid "Analytical Plans"
 msgstr "Rencana Analitik"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_applicability__applicability
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_plan__applicability_ids
 #: model_terms:ir.ui.view,arch_db:analytic.account_analytic_plan_form_view
-#. openerp-web
 msgid "Applicability"
 msgstr "Penerapan"
 
 #. module: analytic
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_form
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_search
 msgid "Associated Partner"
 msgstr "Mitra terkait"
 
@@ -286,15 +289,15 @@ msgid "Attachment Count"
 msgstr "Hitungan Lampiran"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_account__balance
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_list
-#. openerp-web
 msgid "Balance"
 msgstr "Saldo"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_kanban
 msgid "Balance:"
 msgstr "Saldo:"
 
@@ -376,8 +379,8 @@ msgid "Complete Name"
 msgstr "Nama Lengkap"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_form_view
 msgid "Conditions to meet"
 msgstr "Ketentuan untuk dipenuhi"
 
@@ -424,9 +427,9 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_account__credit
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_list
-#. openerp-web
 msgid "Credit"
 msgstr "Kredit"
 
@@ -442,9 +445,9 @@ msgid "Customer"
 msgstr "Pelanggan"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_line__date
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_filter
-#. openerp-web
 msgid "Date"
 msgstr "Tanggal"
 
@@ -454,9 +457,9 @@ msgid "Deactivate the account."
 msgstr "Nonaktifkan akun."
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_account__debit
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_list
-#. openerp-web
 msgid "Debit"
 msgstr "Debit"
 
@@ -509,8 +512,8 @@ msgid "Distribution Analytic Account"
 msgstr "Distribution Analytic Account"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_form_view
 msgid "Distribution to apply"
 msgstr "Distribusi untuk diterapkan"
 
@@ -542,9 +545,9 @@ msgid "Gross Margin"
 msgstr "Margin Kotor"
 
 #. module: analytic
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_search
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_filter
-#. openerp-web
 msgid "Group By..."
 msgstr "Kelompokkan Menurut..."
 
@@ -651,9 +654,9 @@ msgid "Miscellaneous"
 msgstr "Lain-lain"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_plan__name
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_list
-#. openerp-web
 msgid "Name"
 msgstr "Nama"
 
@@ -708,6 +711,7 @@ msgstr "Jumlah pesan dengan kesalahan pengiriman"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_mixin.py:0
 #, python-format
 msgid "One or more lines require a 100% analytic distribution."
@@ -720,6 +724,7 @@ msgstr "Biaya Operasi"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_mixin.py:0
 #, python-format
 msgid "Operation not supported"
@@ -792,9 +797,9 @@ msgid "Projects"
 msgstr "Project"
 
 #. module: analytic
+#. openerp-web
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_line__unit_amount
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_tree
-#. openerp-web
 msgid "Quantity"
 msgstr "Kuantitas"
 
@@ -849,13 +854,14 @@ msgid "Seagate P2"
 msgstr "Seagate P2"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_filter
 msgid "Search Analytic Lines"
 msgstr "Baris Analitik"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_account.py:0
 #, python-format
 msgid "See them"
@@ -905,8 +911,8 @@ msgid "Spark Systems"
 msgstr "Spark Systems"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_plan_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_plan_form_view
 msgid "Subplans"
 msgstr "Subplan"
 
@@ -917,6 +923,7 @@ msgstr "Parameter Sistem"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/ir_config_parameter.py:0
 #, python-format
 msgid ""
@@ -932,8 +939,8 @@ msgid "Time Off"
 msgstr "Cuti"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_line_tree
 msgid "Total"
 msgstr "Total"
 
@@ -959,13 +966,14 @@ msgid "User"
 msgstr "Pengguna"
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_tree_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_tree_view
 msgid "View"
 msgstr "Tampilan"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_account.py:0
 #, python-format
 msgid ""
@@ -977,6 +985,7 @@ msgstr ""
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_account.py:0
 #, python-format
 msgid ""
@@ -988,6 +997,7 @@ msgstr ""
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_plan.py:0
 #, python-format
 msgid "You cannot add a parent to the base plan '%s'"
@@ -995,6 +1005,7 @@ msgstr "Anda tidak dapat menambahkan parent ke paket dasar '%s'"
 
 #. module: analytic
 #. xrp-python
+#. xrp-javascript
 #: code:addons/analytic/models/analytic_distribution_model.py:0
 #, python-format
 msgid ""
@@ -1006,8 +1017,8 @@ msgstr ""
 "perusahaan atau dengan perusahaan yang berbeda "
 
 #. module: analytic
-#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_form
 msgid "e.g. Project XYZ"
 msgstr "misalnya Project XYZ"
 

@@ -25,8 +25,8 @@ msgstr ""
 "X-Generator: Weblate 5.16.2\n"
 
 #. module: uom
-#: model_terms:ir.ui.view,arch_db:uom.product_uom_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:uom.product_uom_form_view
 msgid ""
 "<span class=\"oe_grey oe_inline\">\n"
 "                                    e.g: 1*(reference unit)=ratio*(this "
@@ -39,8 +39,8 @@ msgstr ""
 "                                </span>"
 
 #. module: uom
-#: model_terms:ir.ui.view,arch_db:uom.product_uom_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:uom.product_uom_form_view
 msgid ""
 "<span class=\"oe_grey oe_inline\">\n"
 "                                    e.g: 1*(this unit)=ratio*(reference "
@@ -68,8 +68,8 @@ msgid "Add a new unit of measure category"
 msgstr "Tambahkan kategori satuan ukuran baru"
 
 #. module: uom
-#: model_terms:ir.ui.view,arch_db:uom.uom_uom_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:uom.uom_uom_view_search
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -84,9 +84,9 @@ msgid "Bigger than the reference Unit of Measure"
 msgstr "Lebih besar dari Satuan dasar"
 
 #. module: uom
+#. openerp-web
 #: model:ir.model.fields,field_description:uom.field_uom_uom__category_id
 #: model_terms:ir.ui.view,arch_db:uom.uom_uom_view_search
-#. openerp-web
 msgid "Category"
 msgstr "Kategori"
 
@@ -143,8 +143,8 @@ msgid "Energy"
 msgstr "Energi"
 
 #. module: uom
-#: model_terms:ir.ui.view,arch_db:uom.uom_uom_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:uom.uom_uom_view_search
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -225,9 +225,9 @@ msgid "Product UoM Categories"
 msgstr "Kategori Satuan Produk"
 
 #. module: uom
+#. openerp-web
 #: model:ir.model.fields,field_description:uom.field_uom_uom__factor
 #: model_terms:ir.ui.view,arch_db:uom.product_uom_categ_form_view
-#. openerp-web
 msgid "Ratio"
 msgstr "Rasio"
 
@@ -247,14 +247,14 @@ msgid "Rounding Precision"
 msgstr "Ketepatan Pembulatan"
 
 #. module: uom
-#: model_terms:ir.ui.view,arch_db:uom.uom_uom_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:uom.uom_uom_view_search
 msgid "Search UOM"
 msgstr "Cari Satuan Ukuran"
 
 #. module: uom
-#: model_terms:ir.ui.view,arch_db:uom.uom_categ_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:uom.uom_categ_view_search
 msgid "Search UoM Category"
 msgstr "Cari Kategori Satuan Ukuran"
 
@@ -265,6 +265,7 @@ msgstr "Lebih kecil dari Satuan Dasar"
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid ""
@@ -310,6 +311,7 @@ msgstr "Rasio dari konversi untuk satuan tidak boleh 0!"
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid ""
@@ -332,6 +334,7 @@ msgstr "Ketepatan pembulatan harus selalu positif."
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid ""
@@ -347,6 +350,7 @@ msgstr ""
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid "The value of ratio could not be Zero"
@@ -386,11 +390,11 @@ msgid "Units"
 msgstr "Unit"
 
 #. module: uom
+#. openerp-web
 #: model:ir.actions.act_window,name:uom.product_uom_form_action
 #: model_terms:ir.ui.view,arch_db:uom.product_uom_categ_form_view
 #: model_terms:ir.ui.view,arch_db:uom.product_uom_form_view
 #: model_terms:ir.ui.view,arch_db:uom.product_uom_tree_view
-#. openerp-web
 msgid "Units of Measure"
 msgstr "Satuan Ukuran"
 
@@ -400,9 +404,9 @@ msgid "Units of Measure Categories"
 msgstr "Kategori Satuan Ukuran"
 
 #. module: uom
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:uom.product_uom_categ_form_view
 #: model_terms:ir.ui.view,arch_db:uom.product_uom_categ_tree_view
-#. openerp-web
 msgid "Units of Measure categories"
 msgstr "Kategori Satuan"
 
@@ -421,6 +425,7 @@ msgstr ""
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid "UoM category %s must have at least one reference unit of measure."
@@ -430,6 +435,7 @@ msgstr ""
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid "UoM category %s should have a reference unit of measure."
@@ -437,6 +443,7 @@ msgstr "Kategori Satuan Ukuran %s harus memiliki satuan ukuran referensi."
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid "UoM category %s should only have one reference unit of measure."
@@ -455,6 +462,7 @@ msgstr "Volume"
 
 #. module: uom
 #. xrp-python
+#. xrp-javascript
 #: code:addons/uom/models/uom_uom.py:0
 #, python-format
 msgid "Warning for %s"

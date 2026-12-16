@@ -132,10 +132,10 @@ msgid "(current)"
 msgstr "(current)"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "(document name)"
 msgstr "(nama dokumen)"
 
@@ -226,20 +226,20 @@ msgid "4x4"
 msgstr "4x4"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 msgid "<i class=\"fa fa-repeat\"/> Reset"
 msgstr "<i class=\"fa fa-repeat\"/> Reset"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span class=\"text-nowrap\">$ 2,887.50</span>"
 msgstr "<span class=\"text-nowrap\">$ 2,887.50</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid ""
 "<span class=\"text-nowrap\">$ <span class=\"oe_currency_value\">\n"
 "                                                       22,137.50</span></"
@@ -250,8 +250,8 @@ msgstr ""
 "span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid ""
 "<span class=\"text-nowrap\">$ <span class=\"oe_currency_value\">11,750.00</"
 "span></span>"
@@ -260,8 +260,8 @@ msgstr ""
 "span></span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid ""
 "<span class=\"text-nowrap\">$ <span class=\"oe_currency_value\">7,500.00</"
 "span></span>"
@@ -270,26 +270,26 @@ msgstr ""
 "span></span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span class=\"text-nowrap\">1,500.00</span>"
 msgstr "<span class=\"text-nowrap\">1,500.00</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span class=\"text-nowrap\">2,350.00</span>"
 msgstr "<span class=\"text-nowrap\">2,350.00</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span class=\"text-nowrap\">Tax 15%</span>"
 msgstr "<span class=\"text-nowrap\">Pajak 15%</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid ""
 "<span class=\"w-100 o_force_ltr\" itemprop=\"streetAddress\">77 Santa "
 "Barbara\n"
@@ -302,44 +302,44 @@ msgstr ""
 ">United States</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span id=\"line_tax_ids\">Tax 15%</span>"
 msgstr "<span id=\"line_tax_ids\">Pajak 15%</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span itemprop=\"name\">Acme Corporation</span>"
 msgstr "<span itemprop=\"name\">Acme Corporation</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>$ <span class=\"oe_currency_value\">19,250.00</span></span>"
 msgstr "<span>$ <span class=\"oe_currency_value\">19,250.00</span></span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>5.00</span>"
 msgstr "<span>5.00</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>Amount</span>"
 msgstr "<span>Nominal</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>Description</span>"
 msgstr "<span>Deskripsi</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid ""
 "<span>Invoice</span>\n"
 "                           <span>INV/2023/00003</span>"
@@ -348,32 +348,32 @@ msgstr ""
 "                           <span>INV/2023/00003</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>Payment terms: 30 Days</span>"
 msgstr "<span>Termin pembayaran: 30 Hari</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>Quantity</span>"
 msgstr "<span>Jumlah</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>Taxes</span>"
 msgstr "<span>Pajak</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<span>Unit Price</span>"
 msgstr "<span>Harga Satuan</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid ""
 "<span>[FURN_8220] Four Person Desk<br/>\n"
 "                                       Four person modern office "
@@ -384,8 +384,8 @@ msgstr ""
 "span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid ""
 "<span>[FURN_8999] Three-Seat Sofa<br/>\n"
 "                                       Three Seater Sofa with Lounger in "
@@ -396,56 +396,56 @@ msgstr ""
 "abu-baja</span>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.address_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.address_layout
 msgid "<strong>Address block</strong>"
 msgstr "<strong>Blok Alamat</strong>"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "<strong>Company address block</strong>"
 msgstr "<strong>Blok alamat perusahaan</strong>"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "<strong>Company details block</strong>"
 msgstr "<strong>Blok detail perusahaan</strong>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<strong>Due Date:</strong>"
 msgstr "<strong>Jatuh Tempo:</strong>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.address_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.address_layout
 msgid "<strong>Information block</strong>"
 msgstr "<strong>Blok informasi</strong>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<strong>Invoice Date:</strong>"
 msgstr "<strong>Tanggal Faktur:</strong>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<strong>Total</strong>"
 msgstr "<strong>Total</strong>"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "<strong>Untaxed Amount</strong>"
 msgstr "<strong>Jumlah Sebelum Pajak</strong>"
 
@@ -1180,6 +1180,7 @@ msgstr "Ubah Menjadi Akun Superuser"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/export.py:0
 #, python-format
 msgid ""
@@ -1403,7 +1404,6 @@ msgstr "Dapat mengedit value"
 #: code:addons/web/static/src/webclient/settings_form_view/fields/upgrade_dialog.xml:0
 #: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #, python-format
-#. openerp-web
 msgid "Cancel"
 msgstr "Batal"
 
@@ -1443,14 +1443,14 @@ msgid "Change graph"
 msgstr "Ganti grafik"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 msgid "Check again"
 msgstr "Periksa lagi"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 msgid ""
 "Check your network connection and come back here. XRP will load as soon as "
 "you're back online."
@@ -1585,8 +1585,8 @@ msgid "Color field"
 msgstr "Warna field"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 msgid "Colors"
 msgstr "Warna"
 
@@ -1619,9 +1619,9 @@ msgid "Company"
 msgstr "Perusahaan"
 
 #. module: web
+#. openerp-web
 #: model:ir.model.fields,field_description:web.field_base_document_layout__company_details
 #: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
-#. openerp-web
 msgid "Company Details"
 msgstr "Detail Perusahaan"
 
@@ -1641,8 +1641,8 @@ msgid "Company Name"
 msgstr "Nama Perusahaan"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 msgid "Company Report Footer"
 msgstr "Footer Laporan Perusahaan"
 
@@ -1652,16 +1652,16 @@ msgid "Company Tagline"
 msgstr "Motto Perusahaan"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.frontend_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.frontend_layout
 msgid "Company name"
 msgstr "Nama Perusahaan"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "Company tagline"
 msgstr "Tagline perusahaan"
 
@@ -1736,20 +1736,20 @@ msgid "Contact"
 msgstr "Kontak"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "Contains the company address."
 msgstr "Memiliki alamat perusahaan."
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "Contains the company details."
 msgstr "Memiliki detail perusahaan."
 
@@ -1829,8 +1829,8 @@ msgid "Copy to Clipboard"
 msgstr "Salin ke Clipboard"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.frontend_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.frontend_layout
 msgid "Copyright &amp;copy;"
 msgstr "Hak Cipta &amp;copy;"
 
@@ -1991,6 +1991,7 @@ msgstr "Warna Kustom"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/view.py:0
 #, python-format
 msgid "Custom view %s does not belong to user %s"
@@ -2018,14 +2019,14 @@ msgid "DVD"
 msgstr "DVD"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login
 msgid "Database"
 msgstr "Basis Data"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.neutralize_banner
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.neutralize_banner
 msgid "Database neutralized for testing: no emails sent, etc."
 msgstr "Database disterilkan untuk testing: tidak ada email yang dikirim, dsb."
 
@@ -2440,8 +2441,8 @@ msgid "Download (vCard)"
 msgstr "Unduh (vCard)"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 msgid "Download PDF Preview"
 msgstr "Unduh Pratinjau PDF"
 
@@ -2563,7 +2564,6 @@ msgstr "Edit: %s"
 #: model:ir.model.fields,field_description:web.field_base_document_layout__email
 #: model_terms:ir.ui.view,arch_db:web.login
 #, python-format
-#. openerp-web
 msgid "Email"
 msgstr "Surel"
 
@@ -2712,6 +2712,7 @@ msgstr "Format Ekspor:"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/export.py:0
 #, python-format
 msgid "Exporting grouped data to csv is not supported."
@@ -2963,8 +2964,8 @@ msgid "Food & Drink"
 msgstr "Makanan & Minuman"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 msgid "Footer"
 msgstr "Catatan Kaki"
 
@@ -3221,6 +3222,7 @@ msgstr "Tekan ENTER untuk"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/database.py:0
 #, python-format
 msgid ""
@@ -3486,6 +3488,7 @@ msgstr "Kolom-kolom invalid:"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/domain.py:0
 #, python-format
 msgid "Invalid model: %s"
@@ -3828,6 +3831,7 @@ msgstr "Label:"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/session.py:0
 #, python-format
 msgid "Languages"
@@ -3888,8 +3892,8 @@ msgid "Latin cross"
 msgstr "Latin cross"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 msgid "Layout"
 msgstr "Layout"
 
@@ -3982,14 +3986,14 @@ msgid "Loading..."
 msgstr "Memuat..."
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login
 msgid "Log in"
 msgstr "Log masuk"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login
 msgid "Log in as superuser"
 msgstr "Masuk sebagai superuser"
 
@@ -3998,18 +4002,17 @@ msgstr "Masuk sebagai superuser"
 #: code:addons/web/static/src/webclient/user_menu/user_menu_items.js:0
 #: model_terms:ir.ui.view,arch_db:web.login_successful
 #, python-format
-#. openerp-web
 msgid "Log out"
 msgstr "Log keluar"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
 #: model_terms:ir.ui.view,arch_db:web.frontend_layout
 #: model_terms:ir.ui.view,arch_db:web.login_layout
-#. openerp-web
 msgid "Logo"
 msgstr "Logo"
 
@@ -4077,8 +4080,8 @@ msgid "Manage Attachments"
 msgstr "Kelola Lampiran"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login_layout
 msgid "Manage Databases"
 msgstr "Mengelola Database"
 
@@ -4750,6 +4753,7 @@ msgstr "Tidak Ada"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/models/models.py:0
 #, python-format
 msgid "Not Set"
@@ -4866,7 +4870,6 @@ msgstr "Object"
 #: code:addons/web/static/src/webclient/settings_form_view/widgets/res_config_edition.xml:0
 #: model_terms:ir.ui.view,arch_db:web.brand_promotion_message
 #, python-format
-#. openerp-web
 msgid "XRP"
 msgstr "XRP"
 
@@ -4932,8 +4935,8 @@ msgid "XRP Warning"
 msgstr "Peringatan XRP"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 msgid "XRP logo"
 msgstr "Logo XRP"
 
@@ -4955,8 +4958,8 @@ msgstr ""
 "dibatalkan arsipnya."
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 msgid "Offline"
 msgstr "Offline"
 
@@ -4981,6 +4984,7 @@ msgstr "Ok"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/home.py:0
 #, python-format
 msgid ""
@@ -5003,6 +5007,7 @@ msgstr "Hanya %s record pertama yang telah dihapus (dari %s yang dipilih)"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/models/models.py:0
 #, python-format
 msgid ""
@@ -5014,6 +5019,7 @@ msgstr ""
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/models/models.py:0
 #, python-format
 msgid ""
@@ -5159,8 +5165,8 @@ msgid "PDF file"
 msgstr "File PDF"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.external_layout_striped
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.external_layout_striped
 msgid ""
 "Page:\n"
 "                    <span class=\"page\"/>\n"
@@ -5173,9 +5179,9 @@ msgstr ""
 "                    <span class=\"topage\"/>"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
-#. openerp-web
 msgid "Page: <span class=\"page\"/> / <span class=\"topage\"/>"
 msgstr "Halaman: <span class=\"page\"/> / <span class=\"topage\"/>"
 
@@ -5197,14 +5203,14 @@ msgid "Partner"
 msgstr "Rekanan"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login
 msgid "Password"
 msgstr "Kata Sandi"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.report_invoice_wizard_preview
 msgid "Payment Communication: <b><span>INV/2023/00003</span></b>"
 msgstr "Komunikasi Pembayaran: <b><span>INV/2023/00003</span></b>"
 
@@ -5278,6 +5284,7 @@ msgstr "Poros"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/pivot.py:0
 #, python-format
 msgid "Pivot %(title)s (%(model_name)s)"
@@ -5341,14 +5348,14 @@ msgid "Please, scan again!"
 msgstr "Silakan scan lagi!"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.brand_promotion_message
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.brand_promotion_message
 msgid "Powered by %s%s"
 msgstr "Dipersembahkan oleh %s%s"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login_layout
 msgid "Powered by <span>XRP</span>"
 msgstr "Disajikan oleh <span>XRP</span>"
 
@@ -5879,8 +5886,8 @@ msgid "Reset expression"
 msgstr "Reset expression"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 msgid "Reset to logo colors"
 msgstr "Setel ulang ke warna logo"
 
@@ -6001,7 +6008,6 @@ msgstr "Sab"
 #: code:addons/web/static/src/webclient/settings_form_view/settings_confirmation_dialog.xml:0
 #: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #, python-format
-#. openerp-web
 msgid "Save"
 msgstr "Simpan"
 
@@ -6186,8 +6192,8 @@ msgid "Select \"Add to home screen\""
 msgstr "Pilih \"Tambahkan ke layar depan\""
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login
 msgid ""
 "Select <i class=\"fa fa-database\" role=\"img\" aria-label=\"Database\" "
 "title=\"Database\"/>"
@@ -6466,6 +6472,7 @@ msgstr "Beberapa record tidak dapat diduplikat"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/binary.py:0
 #, python-format
 msgid "Something horrible happened"
@@ -6729,12 +6736,12 @@ msgid "Taurus"
 msgstr "Taurus"
 
 #. module: web
+#. openerp-web
 #: model:ir.model.fields,field_description:web.field_base_document_layout__vat
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "Tax ID"
 msgstr "ID Pajak"
 
@@ -6780,6 +6787,7 @@ msgstr ""
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/action.py:0
 #, python-format
 msgid "The action %r does not exist."
@@ -6787,6 +6795,7 @@ msgstr "Action %r tidak tersedia."
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/export.py:0
 #, python-format
 msgid ""
@@ -6874,6 +6883,7 @@ msgstr ""
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/export.py:0
 #, python-format
 msgid ""
@@ -6898,8 +6908,8 @@ msgid "There was a problem while uploading your file."
 msgstr "Terjadi masalah saat mengunggah file Anda."
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.address_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.address_layout
 msgid "This block is not always present depending on the printed document."
 msgstr "Blok ini tidak selalu ada, tergantung pada dokumen yang dicetak."
 
@@ -6955,14 +6965,14 @@ msgid "This filter is global and will be removed for everyone."
 msgstr "Filter ini global dan dapat dihapus untuk semua orang."
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.preview_externalreport
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.preview_externalreport
 msgid "This is a sample of an external report."
 msgstr "Ini adalah contoh laporan eksternal."
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.preview_internalreport
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.preview_internalreport
 msgid "This is a sample of an internal report."
 msgstr "Ini adalah contoh laporan internal."
 
@@ -7112,6 +7122,7 @@ msgstr "Besok"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/models/models.py:0
 #, python-format
 msgid "Too many items to display."
@@ -7259,11 +7270,11 @@ msgid "URL"
 msgstr "URL"
 
 #. module: web
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.external_layout_bold
 #: model_terms:ir.ui.view,arch_db:web.external_layout_boxed
 #: model_terms:ir.ui.view,arch_db:web.external_layout_standard
 #: model_terms:ir.ui.view,arch_db:web.external_layout_striped
-#. openerp-web
 msgid "US12345671"
 msgstr "US12345671"
 
@@ -7388,7 +7399,6 @@ msgstr "Unggah dan tetapkan"
 #: code:addons/web/static/src/views/fields/pdf_viewer/pdf_viewer_field.xml:0
 #: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #, python-format
-#. openerp-web
 msgid "Upload your file"
 msgstr "Unggah file Anda"
 
@@ -7489,14 +7499,14 @@ msgid "User-friendly format"
 msgstr "Format ramah-pengguna"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.address_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.address_layout
 msgid "Usually contains a source address or a complementary address."
 msgstr "Biasanya memiliki alamat sumber atau alamat pelengkap."
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.address_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.address_layout
 msgid "Usually contains the address of the document's recipient."
 msgstr "Biasanya memiliki alamat dari penerima dokumen."
 
@@ -7674,6 +7684,7 @@ msgstr "Peringatan untuk tanggal-tanggal masa depan"
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/models/models.py:0
 #, python-format
 msgid "Warnings"
@@ -7692,14 +7703,14 @@ msgid "Web App Name"
 msgstr "Nama App Web"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.qunit_mobile_suite
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.qunit_mobile_suite
 msgid "Web Mobile Tests"
 msgstr "Tes Web Seluler"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.qunit_suite
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.qunit_suite
 msgid "Web Tests"
 msgstr "Tes Web"
 
@@ -7779,6 +7790,7 @@ msgstr "Tulis domain untuk mengizinkan pembuatan record dengan kondisi."
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/home.py:0
 #, python-format
 msgid "Wrong login/password"
@@ -7825,21 +7837,22 @@ msgid "Yesterday"
 msgstr "Kemarin"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.login_successful
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.login_successful
 msgid "You are logged in."
 msgstr "Anda sekarang logged in."
 
 #. module: web
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web/controllers/binary.py:0
 #, python-format
 msgid "You are not allowed to upload an attachment here."
 msgstr "Anda tidak diizinkan untuk mengunggah lampiran di sini."
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.webclient_offline
 msgid "You are offline"
 msgstr "Anda offline"
 
@@ -13255,8 +13268,8 @@ msgid "e-mail"
 msgstr "e-mail"
 
 #. module: web
-#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
 msgid "e.g. Global Business Solutions"
 msgstr "misalnya: Global Business Solutions"
 

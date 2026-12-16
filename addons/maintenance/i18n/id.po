@@ -24,68 +24,68 @@ msgstr ""
 "X-Generator: Weblate 5.17\n"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 msgid "<b>Category:</b>"
 msgstr "<b>Kategori:</b>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
 msgid "<b>Model Number:</b>"
 msgstr "<b>Nomor Model:</b>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 msgid "<b>Request to:</b>"
 msgstr "<b>Meminta kepada:</b>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
 msgid "<b>Serial Number:</b>"
 msgstr "<b>Nomor Seri:</b>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "<span class=\"badge text-bg-warning float-end\">Canceled</span>"
 msgstr "<span class=\"badge text-bg-warning float-end\">Dibatalkan</span>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 msgid "<span class=\"badge text-bg-warning float-end\">Cancelled</span>"
 msgstr "<span class=\"badge text-bg-warning float-end\">Dibatalkan</span>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "<span class=\"ml8\">hours</span>"
 msgstr "<span class=\"ml8\">jam</span>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 msgid "<span>Reporting</span>"
 msgstr "Laporan"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 msgid "<span>Requests</span>"
 msgstr "<span>Permintaan</span>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.view_maintenance_equipment_category_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.view_maintenance_equipment_category_kanban
 msgid "<strong>Equipment:</strong>"
 msgstr "<strong>Peralatan:</strong>"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.view_maintenance_equipment_category_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.view_maintenance_equipment_category_kanban
 msgid "<strong>Maintenance:</strong>"
 msgstr "<strong>Maintenance:</strong>"
 
@@ -112,10 +112,10 @@ msgid "Action Needed"
 msgstr "Tindakan Diperluka"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment__active
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_team__active
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
-#. openerp-web
 msgid "Active"
 msgstr "Aktif"
 
@@ -227,8 +227,8 @@ msgid "Aliased Model"
 msgstr "Model Alias"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 msgid "All"
 msgstr "Semua"
 
@@ -243,24 +243,24 @@ msgid "Archive"
 msgstr "Arsip"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_tree
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_tree
-#. openerp-web
 msgid "Assign To User"
 msgstr "Ditugaskan Untuk Pengguna"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 msgid "Assigned"
 msgstr "Ditugaskan"
 
@@ -270,8 +270,8 @@ msgid "Assigned Date"
 msgstr "Tanggal Ditugaskan"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 msgid "Assigned to"
 msgstr "Ditugaskan untuk"
 
@@ -283,38 +283,38 @@ msgid "Attachment Count"
 msgstr "Hitungan Lampiran"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields.selection,name:maintenance.selection__maintenance_request__kanban_state__blocked
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
-#. openerp-web
 msgid "Blocked"
 msgstr "Diblokir"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Cancel"
 msgstr "Batal"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 msgid "Cancelled"
 msgstr "Dibatalkan"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_request__category_id
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Category"
 msgstr "Kategori"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment_category__name
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_search
-#. openerp-web
 msgid "Category Name"
 msgstr "Nama Kategori"
 
@@ -362,9 +362,9 @@ msgid "Config Settings"
 msgstr "Pengaturan Konfig"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.ui.menu,name:maintenance.menu_maintenance_configuration
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
-#. openerp-web
 msgid "Configuration"
 msgstr "Konfigurasi"
 
@@ -379,14 +379,14 @@ msgid "Cost"
 msgstr "Modal"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.res_config_settings_view_form
 msgid "Create custom worksheet templates"
 msgstr "Buat templat worksheet kustom"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 msgid "Created By"
 msgstr "Dibuat Oleh"
 
@@ -431,8 +431,8 @@ msgid "Custom Maintenance Worksheets"
 msgstr "Worksheet Maintenance Kustom"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.res_config_settings_view_form
 msgid "Custom Worksheets"
 msgstr "Worksheet Kustom"
 
@@ -471,16 +471,16 @@ msgid "Default Values"
 msgstr "Nilai Baku"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
-#. openerp-web
 msgid "Delete"
 msgstr "Hapus"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_request__description
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
-#. openerp-web
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -494,9 +494,9 @@ msgid "Display Name"
 msgstr "Nama Tampilan"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
-#. openerp-web
 msgid "Done"
 msgstr "Selesai"
 
@@ -511,9 +511,9 @@ msgid "Duration in hours."
 msgstr "Durasi dalam jam."
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
-#. openerp-web
 msgid "Edit..."
 msgstr "Edit..."
 
@@ -524,9 +524,9 @@ msgid "Effective Date"
 msgstr "Tanggal Efektif"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment_category__alias_email
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
-#. openerp-web
 msgid "Email Alias"
 msgstr "Email Alias"
 
@@ -540,9 +540,9 @@ msgstr ""
 "membuat peralatan baru di bawah kategori ini."
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_request__email_cc
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
-#. openerp-web
 msgid "Email cc"
 msgstr "Email cc"
 
@@ -557,6 +557,7 @@ msgid "End Date"
 msgstr "Tanggal Berakhir"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.actions.act_window,name:maintenance.hr_equipment_action
 #: model:ir.actions.act_window,name:maintenance.hr_equipment_action_from_category_form
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment_category__equipment_ids
@@ -566,7 +567,6 @@ msgstr "Tanggal Berakhir"
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Equipment"
 msgstr "Peralatan"
 
@@ -578,10 +578,10 @@ msgid "Equipment Assigned"
 msgstr "Penugasan Peralatan"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.actions.act_window,name:maintenance.hr_equipment_category_action
 #: model:ir.ui.menu,name:maintenance.menu_maintenance_cat
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
-#. openerp-web
 msgid "Equipment Categories"
 msgstr "Kategori Peralatan"
 
@@ -606,8 +606,8 @@ msgid "Equipment Name"
 msgstr "Nama Peralatan"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 msgid "Estimated Next Failure"
 msgstr "Estimasi Kegagalan Berikutnya"
 
@@ -624,10 +624,10 @@ msgid "Expected MTBF"
 msgstr "MTBF yang diharapkan"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,help:maintenance.field_maintenance_equipment__expected_mtbf
 #: model:ir.model.fields,help:maintenance.field_maintenance_mixin__expected_mtbf
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
-#. openerp-web
 msgid "Expected Mean Time Between Failure"
 msgstr "Mean Time Between Failure yang diharapkan"
 
@@ -674,9 +674,9 @@ msgid "Forever"
 msgstr "Selamanya"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Future Activities"
 msgstr "Kegiatan - Kegiatan Mendatang"
 
@@ -687,16 +687,16 @@ msgid "Google Slide"
 msgstr "Google Slide"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Google Slide Link"
 msgstr "Link Google Slide"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Group by..."
 msgstr "Kelompokkan menurut...."
 
@@ -724,8 +724,8 @@ msgid "High"
 msgstr "Tinggi"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 msgid "High-priority"
 msgstr "Prioritas Tinggi"
 
@@ -783,10 +783,10 @@ msgstr ""
 "tanpa wewenang daripada pesan default."
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields.selection,name:maintenance.selection__maintenance_request__kanban_state__normal
 #: model:maintenance.stage,name:maintenance.stage_1
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
-#. openerp-web
 msgid "In Progress"
 msgstr "Dalam Proses"
 
@@ -796,8 +796,8 @@ msgid "Instruction"
 msgstr "Instruksi"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Instructions"
 msgstr "Instruksi"
 
@@ -807,8 +807,8 @@ msgid "Internal Maintenance"
 msgstr "Maintenance Internal"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Internal Notes"
 msgstr "Catatan Internal"
 
@@ -843,15 +843,15 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 msgid "Latest Failure"
 msgstr "Kegagalan terbaru"
 
@@ -894,6 +894,7 @@ msgid "MTTR"
 msgstr "MTTR"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment__maintenance_ids
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment_category__maintenance_ids
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_mixin__maintenance_ids
@@ -902,7 +903,6 @@ msgstr "MTTR"
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.res_config_settings_view_form
-#. openerp-web
 msgid "Maintenance"
 msgstr "Maintenance"
 
@@ -934,11 +934,11 @@ msgid "Maintenance Maintained Item"
 msgstr "Maintenance Memelihara Item"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model,name:maintenance.model_maintenance_request
 #: model:mail.activity.type,name:maintenance.mail_act_maintenance_request
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_request_view_activity
-#. openerp-web
 msgid "Maintenance Request"
 msgstr "Permintaan Maintenance"
 
@@ -948,20 +948,20 @@ msgid "Maintenance Request Created"
 msgstr "Permintaan Maintenance Dibuat"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 msgid "Maintenance Request Search"
 msgstr "Pencarian Permintaan Maintenance"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_stage_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_stage_view_tree
 msgid "Maintenance Request Stage"
 msgstr "Tahapan Permintaan Maintenance"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_stage_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_stage_view_search
 msgid "Maintenance Request Stages"
 msgstr "Tahapan Permintaan Maintenance"
 
@@ -971,6 +971,7 @@ msgid "Maintenance Request created"
 msgstr "Permintaan Maintenance Dibuat"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.actions.act_window,name:maintenance.hr_equipment_request_action
 #: model:ir.actions.act_window,name:maintenance.hr_equipment_request_action_cal
 #: model:ir.actions.act_window,name:maintenance.hr_equipment_request_action_from_equipment
@@ -980,7 +981,6 @@ msgstr "Permintaan Maintenance Dibuat"
 #: model:ir.ui.menu,name:maintenance.maintenance_request_reporting
 #: model:ir.ui.menu,name:maintenance.menu_m_request_form
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
-#. openerp-web
 msgid "Maintenance Requests"
 msgstr "Permintaan Maintenance"
 
@@ -995,11 +995,11 @@ msgid "Maintenance Stages"
 msgstr "Tahapan Maintenance"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment__maintenance_team_id
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_mixin__maintenance_team_id
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_tree
-#. openerp-web
 msgid "Maintenance Team"
 msgstr "Tim Maintenance"
 
@@ -1016,8 +1016,8 @@ msgid "Maintenance Type"
 msgstr "Tipe Maintenance"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 msgid "Mean Time Between Failure"
 msgstr "Mean Time Between Failure"
 
@@ -1031,10 +1031,10 @@ msgstr ""
 "dilakukan."
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,help:maintenance.field_maintenance_equipment__mttr
 #: model:ir.model.fields,help:maintenance.field_maintenance_mixin__mttr
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
-#. openerp-web
 msgid "Mean Time To Repair"
 msgstr "Mean Time To Repair"
 
@@ -1079,22 +1079,22 @@ msgid "My Activity Deadline"
 msgstr "Deadline Kegiatan Saya"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 msgid "My Equipment"
 msgstr "Peralatan Saya"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 msgid "My Maintenances"
 msgstr "Maintenance Saya"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_stage__name
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_tree
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
-#. openerp-web
 msgid "Name"
 msgstr "Nama"
 
@@ -1138,8 +1138,8 @@ msgid "Note"
 msgstr "Catatan"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Notes"
 msgstr "Catatan"
 
@@ -1213,11 +1213,11 @@ msgid "Overall Equipment Effectiveness (OEE)"
 msgstr "Efektivitas Peralatan Keseluruhan (OEE)"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment__owner_user_id
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_tree
-#. openerp-web
 msgid "Owner"
 msgstr "Pemilik"
 
@@ -1290,14 +1290,14 @@ msgid "Priority"
 msgstr "Prioritas"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 msgid "Product Information"
 msgstr "Informasi Produk"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 msgid "Ready"
 msgstr "Siap"
 
@@ -1307,8 +1307,8 @@ msgid "Ready for next stage"
 msgstr "Siap untuk tahap berikutnya"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
 msgid "Record Colour"
 msgstr "Warna Data"
 
@@ -1323,8 +1323,8 @@ msgid "Recurrent"
 msgstr "Berulang"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Reopen Request"
 msgstr "Membuka Kembali Permintaan"
 
@@ -1350,11 +1350,11 @@ msgid "Reporting"
 msgstr "Laporan"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_team__request_ids
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_kanban
-#. openerp-web
 msgid "Request"
 msgstr "Permintaan"
 
@@ -1376,20 +1376,21 @@ msgstr "Permintaan Selesai"
 
 #. module: maintenance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/maintenance/models/maintenance.py:0
 #, python-format
 msgid "Request planned for %s"
 msgstr "Permintaan direncanakan untuk %s"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Requested By"
 msgstr "Diminta oleh"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_kanban
 msgid "Requested by:"
 msgstr "Diminta oleh:"
 
@@ -1399,10 +1400,10 @@ msgid "Requests"
 msgstr "Permintaan"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment_category__technician_user_id
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
-#. openerp-web
 msgid "Responsible"
 msgstr "Penanggung Jawab"
 
@@ -1420,8 +1421,8 @@ msgid "Samsung Monitor 15\""
 msgstr "Samsung Monitor 15\""
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 msgid "Scheduled"
 msgstr "Dijadwalkan"
 
@@ -1441,10 +1442,10 @@ msgid "Scrap Date"
 msgstr "Tanggal Pembuangan"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_search
-#. openerp-web
 msgid "Search"
 msgstr "Pencarian"
 
@@ -1473,9 +1474,9 @@ msgid "Settings"
 msgstr "Pengaturan"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Show all records which has next action date is before today"
 msgstr "Tampilkan semua dokumen dengan aksi berikut sebelum hari ini"
 
@@ -1485,9 +1486,9 @@ msgid "Software"
 msgstr "Perangkat Lunak"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_request__stage_id
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
-#. openerp-web
 msgid "Stage"
 msgstr "Tahapan"
 
@@ -1531,9 +1532,9 @@ msgid "Subjects"
 msgstr "Judul"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_request__maintenance_team_id
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_search
-#. openerp-web
 msgid "Team"
 msgstr "Tim"
 
@@ -1543,9 +1544,9 @@ msgid "Team Members"
 msgstr "Anggota tim"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_team__name
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_form
-#. openerp-web
 msgid "Team Name"
 msgstr "Nama Tim"
 
@@ -1555,11 +1556,11 @@ msgid "Teams"
 msgstr "Tim"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment__technician_user_id
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_mixin__technician_user_id
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_request__user_id
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Technician"
 msgstr "Teknisi"
 
@@ -1601,22 +1602,22 @@ msgid "This date will be used to compute the Mean Time Between Failure."
 msgstr "Tanggal ini akan digunakan untuk menghitung Mean Time Between Failure."
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
-#. openerp-web
 msgid "To Do"
 msgstr "Todo"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
 msgid "Top Priorities"
 msgstr "Prioritas Utama"
 
@@ -1639,28 +1640,28 @@ msgid "Type of the exception activity on record."
 msgstr "Jenis dari aktivitas pengecualian pada rekaman data."
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 msgid "Unassigned"
 msgstr "Tak diserah-tugaskan"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
 msgid "Under Maintenance"
 msgstr "Sedang Dalam Maintenance"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Unread Messages"
 msgstr "Pesan Belum Dibaca"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_search
 #: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_kanban
-#. openerp-web
 msgid "Unscheduled"
 msgstr "Tidak Dijadwalkan"
 
@@ -1671,21 +1672,21 @@ msgid "Until"
 msgstr "Hingga"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Upload your PDF file."
 msgstr "Unggah file PDF Anda."
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 msgid "Used in location"
 msgstr "Gunakan di lokasi"
 
 #. module: maintenance
+#. openerp-web
 #: model:ir.model.fields,field_description:maintenance.field_maintenance_equipment__partner_id
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_search
-#. openerp-web
 msgid "Vendor"
 msgstr "Pemasok"
 
@@ -1716,6 +1717,7 @@ msgstr "Tahun"
 
 #. module: maintenance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/maintenance/models/maintenance.py:0
 #, python-format
 msgid ""
@@ -1726,51 +1728,51 @@ msgstr ""
 "peralatan atau maintenance."
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "Your instructions"
 msgstr "Instruksi Anda"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 msgid "days"
 msgstr "hari"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.maintenance_team_view_form
 msgid "e.g. Internal Maintenance"
 msgstr "contoh Maintenance Internal"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_view_form
 msgid "e.g. LED Monitor"
 msgstr "contoh LED Monitor"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
 msgid "e.g. Monitors"
 msgstr "Monitor"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_form
 msgid "e.g. Screen not working"
 msgstr "Layar tidak bekerja"
 
 #. module: maintenance
-#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_category_view_form
 msgid "e.g. domain.com"
 msgstr "contoh domain.com"
 
 #. module: maintenance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_graph
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_pivot
 #: model_terms:ir.ui.view,arch_db:maintenance.hr_equipment_request_view_tree
-#. openerp-web
 msgid "maintenance Request"
 msgstr "Permintaan Maintenance"

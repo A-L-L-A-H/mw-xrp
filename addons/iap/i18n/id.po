@@ -26,8 +26,8 @@ msgid "Account Info"
 msgstr "Info Akun"
 
 #. module: iap
-#: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
 msgid "Account Information"
 msgstr "Informasi Akun"
 
@@ -61,8 +61,8 @@ msgid "Balance"
 msgstr "Saldo"
 
 #. module: iap
-#: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
 msgid "Buy Credit"
 msgstr "Beli Kredit"
 
@@ -111,8 +111,8 @@ msgid "Display Name"
 msgstr "Nama Tampilan"
 
 #. module: iap
-#: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
 msgid "Hide Token"
 msgstr "Sembunyikan Token"
 
@@ -122,11 +122,11 @@ msgid "IAP"
 msgstr "IAP"
 
 #. module: iap
+#. openerp-web
 #: model:ir.actions.act_window,name:iap.iap_account_action
 #: model:ir.model,name:iap.model_iap_account
 #: model:ir.model.fields,field_description:iap.field_iap_account_info__account_id
 #: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
-#. openerp-web
 msgid "IAP Account"
 msgstr "Akun IAP"
 
@@ -136,9 +136,9 @@ msgid "IAP Account Info"
 msgstr "Info Akun IAP"
 
 #. module: iap
+#. openerp-web
 #: model:ir.ui.menu,name:iap.iap_account_menu
 #: model_terms:ir.ui.view,arch_db:iap.iap_account_view_tree
-#. openerp-web
 msgid "IAP Accounts"
 msgstr "Akun-Akun IAP"
 
@@ -178,8 +178,8 @@ msgid "Name"
 msgstr "Nama"
 
 #. module: iap
-#: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "XRP IAP"
 msgstr "XRP IAP"
 
@@ -194,9 +194,9 @@ msgid "Service Name"
 msgstr "Nama Layanan"
 
 #. module: iap
+#. openerp-web
 #: model:ir.model.fields,field_description:iap.field_iap_account__show_token
 #: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
-#. openerp-web
 msgid "Show Token"
 msgstr "Tunjukkan Token"
 
@@ -209,6 +209,7 @@ msgstr "Mulai Trial di XRP"
 
 #. module: iap
 #. xrp-python
+#. xrp-javascript
 #: code:addons/iap/tools/iap_tools.py:0
 #, python-format
 msgid ""
@@ -220,6 +221,7 @@ msgstr ""
 
 #. module: iap
 #. xrp-python
+#. xrp-javascript
 #: code:addons/iap/tools/iap_tools.py:0
 #, python-format
 msgid ""
@@ -245,13 +247,12 @@ msgstr "Nama Unit"
 #: code:addons/iap/static/src/action_buttons_widget/action_buttons_widget.xml:0
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 #, python-format
-#. openerp-web
 msgid "View My Services"
 msgstr "Lihat Layanan Saya"
 
 #. module: iap
-#: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "View your IAP Services and recharge your credits"
 msgstr "Lihat Layanan IAP Anda dan isi ulang kredit Anda"
 

@@ -32,6 +32,11 @@ from xrp.tools import config  # noqa: E402
 DB = "xrplive"
 LANG = "id_ID"
 
+# The company's name on a fresh database. It is the stock placeholder,
+# "My Company", and it is what appears in the settings and on every
+# document.
+COMPANY_NAME = "XRP Indonesia"
+
 # The strings a user meets in normal use, and their Indonesian. The upstream
 # catalogues leave these empty because they are rarer than the rest.
 TRANSLATIONS = {
@@ -306,6 +311,14 @@ def main():
         if indonesia:
             partner.country_id = indonesia
         print("  set the company language, timezone and country")
+
+        # The company's name. A fresh database calls itself "My Company",
+        # which is the stock placeholder, and it is the name that appears
+        # in the settings and on every document.
+        if company.name in ("My Company", "Your Company"):
+            company.name = COMPANY_NAME
+            partner.name = COMPANY_NAME
+            print(f"  named the company {COMPANY_NAME}")
 
         # The company's own logo. The stored one is the upstream wordmark,
         # which is why it is cleared here: the company falls back to the

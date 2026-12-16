@@ -56,6 +56,7 @@ msgstr "Hirarki"
 
 #. module: web_hierarchy
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_hierarchy/models/ir_ui_view.py:0
 #, python-format
 msgid "Hierarchy child can only be field or template, got %s"
@@ -63,6 +64,7 @@ msgstr "Hierarki anak hanya dapat merupakan field atau templat, bukan %s"
 
 #. module: web_hierarchy
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_hierarchy/models/ir_ui_view.py:0
 #, python-format
 msgid "Hierarchy view can contain only one templates tag"
@@ -81,6 +83,7 @@ msgstr ""
 
 #. module: web_hierarchy
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_hierarchy/models/ir_ui_view.py:0
 #, python-format
 msgid "Invalid attributes (%s) in hierarchy view. Attributes must be in (%s)"

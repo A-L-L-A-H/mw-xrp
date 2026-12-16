@@ -20,19 +20,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: auth_oauth
-#: model_terms:ir.ui.view,arch_db:auth_oauth.providers
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_oauth.providers
 msgid "- or -"
 msgstr "- atau -"
 
 #. module: auth_oauth
-#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 msgid "<i class=\"oi oi-fw oi-arrow-right\"/>Tutorial"
 msgstr "<i class=\"oi oi-fw oi-arrow-right\"/>Tutorial"
 
 #. module: auth_oauth
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_oauth/controllers/main.py:0
 #, python-format
 msgid "Access Denied"
@@ -44,8 +45,8 @@ msgid "Allow users to sign in with Google"
 msgstr "Memperbolehkan pengguna untuk masuk dengan akun Google"
 
 #. module: auth_oauth
-#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 msgid "Allow users to sign in with their Google account"
 msgstr "Izinkan user untuk sign in dengan akun Google mereka"
 
@@ -71,8 +72,8 @@ msgid "Client ID"
 msgstr "Client ID"
 
 #. module: auth_oauth
-#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 msgid "Client ID:"
 msgstr "Klien ID:"
 
@@ -102,8 +103,8 @@ msgid "Display Name"
 msgstr "Nama Tampilan"
 
 #. module: auth_oauth
-#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 msgid "Google Authentication"
 msgstr "Autentikasi Google"
 
@@ -158,9 +159,9 @@ msgid "OAuth Provider"
 msgstr "Penyedia OAuth"
 
 #. module: auth_oauth
+#. openerp-web
 #: model:ir.ui.menu,name:auth_oauth.menu_oauth_providers
 #: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
-#. openerp-web
 msgid "OAuth Providers"
 msgstr "Penyedia OAuth"
 
@@ -180,8 +181,8 @@ msgid "OAuth2 provider"
 msgstr "Penyedia OAuth2"
 
 #. module: auth_oauth
-#: model_terms:ir.ui.view,arch_db:auth_oauth.view_users_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_oauth.view_users_form
 msgid "Oauth"
 msgstr "Oauth"
 
@@ -217,6 +218,7 @@ msgstr "Server uri"
 
 #. module: auth_oauth
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_oauth/controllers/main.py:0
 #, python-format
 msgid "Sign up is not allowed on this database."
@@ -239,6 +241,7 @@ msgstr "UserInfo URL"
 
 #. module: auth_oauth
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_oauth/controllers/main.py:0
 #, python-format
 msgid ""
@@ -251,14 +254,14 @@ msgstr ""
 "email undangan."
 
 #. module: auth_oauth
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:auth_oauth.view_oauth_provider_form
 #: model_terms:ir.ui.view,arch_db:auth_oauth.view_oauth_provider_tree
-#. openerp-web
 msgid "arch"
 msgstr "arch"
 
 #. module: auth_oauth
-#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_oauth.res_config_settings_view_form
 msgid "e.g. 1234-xyz.apps.googleusercontent.com"
 msgstr "misal 1234-xyz.apps.googleusercontent.com"

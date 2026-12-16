@@ -24,39 +24,40 @@ msgstr ""
 "X-Generator: Weblate 5.17\n"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 msgid "% On-Time Delivery"
 msgstr "% Pengiriman Tepat Waktu (OTD)"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_rule.py:0
 #, python-format
 msgid "+ %d day(s)"
 msgstr "+ %d hari"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 msgid "<span class=\"o_stat_text\">On-time Rate</span>"
 msgstr "<span class=\"o_stat_text\">Tingkat Tepat Waktu</span>"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.stock_production_lot_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.stock_production_lot_view_form
 msgid "<span class=\"o_stat_text\">Purchases</span>"
 msgstr "<span class=\"o_stat_text\">Purchase</span>"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 msgid "<span class=\"o_stat_value\">%</span>"
 msgstr "<span class=\"o_stat_value\">%</span>"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 msgid ""
 "<span invisible=\"on_time_rate &gt;= 0\">No On-time Delivery Data</span>"
 msgstr ""
@@ -64,28 +65,28 @@ msgstr ""
 "Waktu</span>"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 msgid "<span> days</span>"
 msgstr "<span> hari</span>"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.product_view_kanban_catalog_purchase_only
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.product_view_kanban_catalog_purchase_only
 msgid "<span>Forecasted: </span>"
 msgstr "<span>Di-Forecast: </span>"
 
 #. module: purchase_stock
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase_stock.report_purchaseorder_document
 #: model_terms:ir.ui.view,arch_db:purchase_stock.report_purchasequotation_document
-#. openerp-web
 msgid "<strong>Incoterm:</strong>"
 msgstr "<strong>Incoterm:</strong>"
 
 #. module: purchase_stock
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase_stock.report_purchaseorder_document
 #: model_terms:ir.ui.view,arch_db:purchase_stock.report_purchasequotation_document
-#. openerp-web
 msgid "<strong>Shipping address:</strong>"
 msgstr "<strong>Alamat pengiriman:</strong>"
 
@@ -114,12 +115,12 @@ msgstr "Kedatangan"
 
 #. module: purchase_stock
 #. xrp-python
+#. openerp-web
 #: code:addons/purchase_stock/models/stock.py:0
 #: model:ir.model.fields.selection,name:purchase_stock.selection__stock_rule__action__buy
 #: model:stock.route,name:purchase_stock.route_warehouse0_buy
 #: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_report_stock_rule
 #, python-format
-#. openerp-web
 msgid "Buy"
 msgstr "Beli"
 
@@ -155,6 +156,7 @@ msgstr "Kontak"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order.py:0
 #, python-format
 msgid "Corresponding receipt not found."
@@ -167,6 +169,7 @@ msgstr "Baris SPB yang Dibuat"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_move.py:0
 #, python-format
 msgid "Currency exchange rate difference"
@@ -178,8 +181,8 @@ msgid "Custom Description"
 msgstr "Keterangan Kustom"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 msgid "Days needed to confirm a PO"
 msgstr "Hari yang dibutuhkan untuk mengonfirmasi SPB"
 
@@ -193,6 +196,7 @@ msgstr ""
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_rule.py:0
 #: model:ir.model.fields,field_description:purchase_stock.field_res_company__days_to_purchase
 #: model:ir.model.fields,field_description:purchase_stock.field_res_config_settings__days_to_purchase
@@ -249,25 +253,26 @@ msgid "Effective Date"
 msgstr "Tanggal Efektif"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.vendor_delay_report_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.vendor_delay_report_filter
 msgid "Effective Date Last Year"
 msgstr "Tanggal Efektif Tahun Lalu"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 msgid "Exception(s) occurred on the purchase order(s):"
 msgstr "Pengecualian terjadi pada purchase order:"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 msgid "Exception(s):"
 msgstr "Pengecualian:"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order_line.py:0
 #, python-format
 msgid ""
@@ -280,8 +285,8 @@ msgstr ""
 "batalkan RFQ."
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 msgid "Forecast Report"
 msgstr "Laporan Forecast"
 
@@ -320,8 +325,8 @@ msgid "Incoming Shipment count"
 msgstr "Jumlah Pengiriman Masuk"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 msgid "Incoming Shipments"
 msgstr "Pengiriman Barang Masuk"
 
@@ -356,8 +361,8 @@ msgid "Last Purchase"
 msgstr "Pembelian Terakhir"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_purchase
 msgid "Logistics"
 msgstr "Logistik"
 
@@ -367,14 +372,14 @@ msgid "Lot/Serial"
 msgstr "Seri/Lot"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 msgid "Manual actions may be needed."
 msgstr "Tindakan manual mungkin dibutuhkan."
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 msgid ""
 "Margin of error for vendor lead times. When the system generates Purchase "
 "Orders for reordering products,they will be scheduled that many days earlier "
@@ -391,20 +396,20 @@ msgid "Minimum Inventory Rule"
 msgstr "Aturan Inventaris Minimum"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 msgid "Move forward expected request creation date by"
 msgstr "Majukkan tanggal pembuatan permintaan yang diharapkan sebanyak"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 msgid "Next transfer(s) impacted:"
 msgstr "Transfer berikutnya yang terdampak:"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 msgid "No data yet"
 msgstr "Belum ada data"
 
@@ -415,6 +420,7 @@ msgstr "Tidak diterima"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -424,8 +430,8 @@ msgstr ""
 "XRP tidak dapat membuat entri anglo saxon. Valuasi total %s adalah nol."
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.vendor_delay_report_view_graph
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.vendor_delay_report_view_graph
 msgid "On-Time Delivery"
 msgstr "Pengiriman Tepat Waktu "
 
@@ -443,15 +449,15 @@ msgid "On-Time Quantity"
 msgstr "Kuantitas Tepat Waktu"
 
 #. module: purchase_stock
+#. openerp-web
 #: model:ir.actions.act_window,name:purchase_stock.action_purchase_vendor_delay_report
 #: model_terms:ir.ui.view,arch_db:purchase_stock.vendor_delay_report_filter
-#. openerp-web
 msgid "On-time Delivery"
 msgstr "Pengiriman Tepat Waktu"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_partner_view_purchase_buttons_inherit
 msgid "On-time Rate"
 msgstr "Tingkat Tepat Waktu"
 
@@ -554,10 +560,10 @@ msgid "Purchase Order Line"
 msgstr "Baris Order Pembelian"
 
 #. module: purchase_stock
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase_stock.field_stock_lot__purchase_order_ids
 #: model:ir.model.fields,field_description:purchase_stock.field_stock_picking__purchase_id
 #: model_terms:ir.ui.view,arch_db:purchase_stock.stock_production_lot_view_form
-#. openerp-web
 msgid "Purchase Orders"
 msgstr "Order Pembelian"
 
@@ -568,6 +574,7 @@ msgstr "Laporan Purchasing"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_rule.py:0
 #, python-format
 msgid "Purchase Security Lead Time"
@@ -594,8 +601,8 @@ msgstr ""
 "sendiri."
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 msgid "Receipt"
 msgstr "Penerimaan"
 
@@ -605,8 +612,8 @@ msgid "Receipt Status"
 msgstr "Status Tanda Terima"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_view_form_inherit
 msgid "Receive Products"
 msgstr "Terima Produk"
 
@@ -628,8 +635,8 @@ msgid "Receptions"
 msgstr "Penerimaan"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_purchase
 msgid "Request your vendors to deliver to your customers"
 msgstr "Minta pemasok Anda untuk mengirim langsung ke pelanggan Anda"
 
@@ -657,14 +664,14 @@ msgid "Routes"
 msgstr "Rute"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 msgid "Schedule request for quotations earlier to avoid delays"
 msgstr "Jadwalkan RFQ lebih dulu untuk mencegah penundaan"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.product_supplierinfo_replenishment_tree_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.product_supplierinfo_replenishment_tree_view
 msgid "Set as Supplier"
 msgstr "Tetapkan sebagai Supplier"
 
@@ -689,9 +696,9 @@ msgid "Stock Move"
 msgstr "Pergerakan Stok"
 
 #. module: purchase_stock
+#. openerp-web
 #: model:ir.model.fields.selection,name:purchase_stock.selection__purchase_order_line__qty_received_method__stock_moves
 #: model_terms:ir.ui.view,arch_db:purchase_stock.purchase_order_line_view_form_inherit
-#. openerp-web
 msgid "Stock Moves"
 msgstr "Pergerakan Stock"
 
@@ -742,6 +749,7 @@ msgstr "Kolom teknis yang digunakan untuk menampilkan Alamat Dropship"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock.py:0
 #, python-format
 msgid "The following replenishment order has been generated"
@@ -749,6 +757,7 @@ msgstr "Replenishment order berikut telah dibuat"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order_line.py:0
 #, python-format
 msgid ""
@@ -760,6 +769,7 @@ msgstr ""
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_rule.py:0
 #, python-format
 msgid ""
@@ -793,8 +803,8 @@ msgstr ""
 "dan modal akuntansi."
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_purchase
 msgid ""
 "This adds a dropshipping route to apply on products in order to request your "
 "vendors to deliver to your customers. A product to dropship will generate a "
@@ -815,6 +825,7 @@ msgstr "Ini akan menentukan tipe operasi dari pengiriman barang masuk"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order.py:0
 #, python-format
 msgid ""
@@ -826,6 +837,7 @@ msgstr ""
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order.py:0
 #, python-format
 msgid "Those dates have been updated accordingly on the receipt %s."
@@ -843,6 +855,7 @@ msgstr "Transfer"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order.py:0
 #, python-format
 msgid ""
@@ -859,11 +872,11 @@ msgid "Validate the receipt of all ordered products."
 msgstr "Validasi tanda terima semua produk yang dipesan."
 
 #. module: purchase_stock
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase_stock.field_product_replenish__supplier_id
 #: model:ir.model.fields,field_description:purchase_stock.field_stock_warehouse_orderpoint__vendor_id
 #: model:ir.model.fields,field_description:purchase_stock.field_vendor_delay_report__partner_id
 #: model_terms:ir.ui.view,arch_db:purchase_stock.view_warehouse_orderpoint_tree_editable_inherited_mrp
-#. openerp-web
 msgid "Vendor"
 msgstr "Pemasok"
 
@@ -874,6 +887,7 @@ msgstr "Laporan Penundaan Vendor"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_rule.py:0
 #, python-format
 msgid "Vendor Lead Time"
@@ -885,8 +899,8 @@ msgid "Vendor On-time Delivery analysis"
 msgstr "Analisis Pengiriman Tepat Waktu (OTD) Vendor"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.view_stock_replenishment_info_stock_purchase_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.view_stock_replenishment_info_stock_purchase_inherit
 msgid "Vendors"
 msgstr "Pemasok"
 
@@ -908,6 +922,7 @@ msgstr "Ketika produk dibeli, mereka bisa dikirim ke gudang ini"
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/stock_rule.py:0
 #, python-format
 msgid ""
@@ -921,6 +936,7 @@ msgstr ""
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order_line.py:0
 #, python-format
 msgid ""
@@ -933,25 +949,26 @@ msgstr ""
 
 #. module: purchase_stock
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase_stock/models/purchase_order.py:0
 #, python-format
 msgid "You must set a Vendor Location for this partner %s"
 msgstr "Kamu harus menentukan Lokasi Pemasok untuk rekanan ini %s"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.res_config_settings_view_form_stock
 msgid "days"
 msgstr "hari"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 msgid "of"
 msgstr "dari"
 
 #. module: purchase_stock
-#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase_stock.exception_on_po
 msgid "ordered instead of"
 msgstr "dipesan alih-alih"

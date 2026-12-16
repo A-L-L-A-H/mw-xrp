@@ -22,14 +22,15 @@ msgstr ""
 
 #. module: hr_work_entry
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry/models/hr_employee.py:0
 #, python-format
 msgid "%s work entries"
 msgstr "%s entri kerja"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_employee_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_employee_view_form
 msgid ""
 "<span class=\"o_stat_text\">\n"
 "                            Work Entries\n"
@@ -40,8 +41,8 @@ msgstr ""
 "                            </span>"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 msgid "<span>Hours</span>"
 msgstr "<span>Jam</span>"
 
@@ -53,10 +54,10 @@ msgid "Active"
 msgstr "Aktif"
 
 #. module: hr_work_entry
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_search
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -66,8 +67,8 @@ msgid "Attendance"
 msgstr "Absensi"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_tree
 msgid "Beginning"
 msgstr "Permulaan"
 
@@ -103,8 +104,8 @@ msgid "Conflict"
 msgstr "Konflik"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 msgid "Conflicting"
 msgstr "Memiliki Konflik"
 
@@ -133,27 +134,27 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 msgid "Current Month"
 msgstr "Bulan Saat Ini"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 msgid "Date"
 msgstr "Tanggal"
 
 #. module: hr_work_entry
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_work_entry.field_hr_work_entry__department_id
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
-#. openerp-web
 msgid "Department"
 msgstr "Departemen"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -175,17 +176,17 @@ msgid "Duration"
 msgstr "Durasi"
 
 #. module: hr_work_entry
+#. openerp-web
 #: model:ir.model,name:hr_work_entry.model_hr_employee
 #: model:ir.model.fields,field_description:hr_work_entry.field_hr_user_work_entry_employee__employee_id
 #: model:ir.model.fields,field_description:hr_work_entry.field_hr_work_entry__employee_id
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
-#. openerp-web
 msgid "Employee"
 msgstr "Karyawan"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_tree
 msgid "End"
 msgstr "Akhir"
 
@@ -262,8 +263,8 @@ msgid "No data to display"
 msgstr "Tidak data yang bisa ditampilkan"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 msgid "Note: Validated work entries cannot be modified."
 msgstr "Catatan: Entri kerja yang divalidasi tidak dapat dimodifikasi."
 
@@ -284,14 +285,14 @@ msgid "Resource Time Off Detail"
 msgstr "Detail Sumber Daya Cuti"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 msgid "Search Work Entry"
 msgstr "Cari Entri Kerja"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_search
 msgid "Search Work Entry Type"
 msgstr "Cari Tipe Entri Kerja"
 
@@ -308,8 +309,8 @@ msgid "Solve conflicts first"
 msgstr "Betulkan konflik terlebih dahulu"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 msgid "Start Date"
 msgstr "Tanggal Mulai"
 
@@ -330,8 +331,8 @@ msgstr ""
 "Kode yang sama tidak dapat dikaitkan ke lebih dari satu tipe entri kerja."
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
 msgid "Time Off Options"
 msgstr "Opsi Cuti"
 
@@ -350,13 +351,14 @@ msgstr ""
 "di kolom pencarian."
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_search
 msgid "Type"
 msgstr "Tipe"
 
 #. module: hr_work_entry
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry/models/hr_work_entry.py:0
 #, python-format
 msgid "Undefined"
@@ -364,6 +366,7 @@ msgstr "Belum didefinisikan"
 
 #. module: hr_work_entry
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry/models/hr_work_entry.py:0
 #, python-format
 msgid "Undefined Type"
@@ -391,8 +394,8 @@ msgid "Work Detail"
 msgstr "Detail Pekerjaan"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_pivot
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_pivot
 msgid "Work Entries"
 msgstr "Entri Kerja"
 
@@ -402,33 +405,33 @@ msgid "Work Entries Employees"
 msgstr "Entri Kerja Karyawan"
 
 #. module: hr_work_entry
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_work_entry.hr_work_entry_action
 #: model:ir.actions.act_window,name:hr_work_entry.hr_work_entry_action_conflict
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_calendar
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
-#. openerp-web
 msgid "Work Entry"
 msgstr "Entri Kerja"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_view_form
 msgid "Work Entry Name"
 msgstr "Nama Entri Kerja"
 
 #. module: hr_work_entry
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_work_entry.field_hr_work_entry__work_entry_type_id
 #: model:ir.model.fields,field_description:hr_work_entry.field_resource_calendar_attendance__work_entry_type_id
 #: model:ir.model.fields,field_description:hr_work_entry.field_resource_calendar_leaves__work_entry_type_id
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
 #: model_terms:ir.ui.view,arch_db:hr_work_entry.resource_calendar_leaves_view_search_inherit
-#. openerp-web
 msgid "Work Entry Type"
 msgstr "Tipe Entri Kerja"
 
 #. module: hr_work_entry
-#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry.hr_work_entry_type_view_form
 msgid "Work Entry Type Name"
 msgstr "Nama Tipe Entri Kerja"
 

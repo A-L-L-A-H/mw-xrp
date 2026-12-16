@@ -58,15 +58,16 @@ msgid "Expense Split"
 msgstr "Pemecahan Pengeluaran"
 
 #. module: sale_expense
+#. openerp-web
 #: model:ir.actions.act_window,name:sale_expense.hr_expense_action_from_sale_order
 #: model:ir.model.fields,field_description:sale_expense.field_sale_order__expense_ids
 #: model_terms:ir.ui.view,arch_db:sale_expense.sale_order_form_view_inherit
-#. openerp-web
 msgid "Expenses"
 msgstr "Pengeluaran"
 
 #. module: sale_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale_expense/models/product_template.py:0
 #, python-format
 msgid "Expenses of this category may not be added to a Sales Order."
@@ -74,6 +75,7 @@ msgstr "Pengeluaran pada kategori ini tidak bisa ditambahkan ke Sales Order."
 
 #. module: sale_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale_expense/models/product_template.py:0
 #, python-format
 msgid ""
@@ -84,6 +86,7 @@ msgstr ""
 
 #. module: sale_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale_expense/models/product_template.py:0
 #, python-format
 msgid ""
@@ -103,8 +106,8 @@ msgstr ""
 "order ini"
 
 #. module: sale_expense
-#: model_terms:ir.ui.view,arch_db:sale_expense.product_product_view_form_inherit_sale_expense
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale_expense.product_product_view_form_inherit_sale_expense
 msgid "Invoicing"
 msgstr "Penagihan"
 
@@ -125,6 +128,7 @@ msgstr "Produk"
 
 #. module: sale_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "Reinvoiced Sales Orders"
@@ -141,7 +145,7 @@ msgid "Sales Order"
 msgstr "Order Penjualan"
 
 #. module: sale_expense
-#: model_terms:ir.ui.view,arch_db:sale_expense.hr_expense_sheet_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale_expense.hr_expense_sheet_view_form
 msgid "Sales Orders"
 msgstr "Order Penjualan"

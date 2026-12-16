@@ -33,13 +33,14 @@ msgid "Code"
 msgstr "Kode"
 
 #. module: payment_stripe
-#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 msgid "Connect Stripe"
 msgstr "Hubungkan Stripe"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Could not establish the connection to the API."
@@ -53,8 +54,8 @@ msgid "Delivery"
 msgstr "Pengiriman"
 
 #. module: payment_stripe
-#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 msgid "Enable Apple Pay"
 msgstr "Aktifkan Apple Pay"
 
@@ -66,14 +67,14 @@ msgid "Free Shipping"
 msgstr "Bebas Biaya Kirim"
 
 #. module: payment_stripe
-#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 msgid "Generate your webhook"
 msgstr "Buat webhook Anda"
 
 #. module: payment_stripe
-#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_stripe.payment_provider_form
 msgid "Get your Secret and Publishable keys"
 msgstr "Dapatkan Secret dan Publishable key"
 
@@ -95,6 +96,7 @@ msgstr "Detail pembayaran tidak tepat"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
 msgid "No transaction found matching reference %s."
@@ -102,6 +104,7 @@ msgstr "Tidak ada transaksi dengan referensi %s yang cocok."
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Other Payment Providers"
@@ -136,6 +139,7 @@ msgstr "Pemrosesan pembayaran gagal"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Please use live credentials to enable Apple Pay."
@@ -148,6 +152,7 @@ msgstr "Publishable Key"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with invalid intent status: %s"
@@ -155,6 +160,7 @@ msgstr "Menerima data dengan status niat yang tidak valid: %s"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing intent status."
@@ -162,6 +168,7 @@ msgstr "Menerima data tanpa status niat."
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing merchant reference"
@@ -179,6 +186,7 @@ msgstr "Stripe"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -200,6 +208,7 @@ msgstr "ID Metode Pembayaran Stripe"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Stripe Proxy error: %(error)s"
@@ -207,6 +216,7 @@ msgstr "Error Proxy Stripe: %(error)s"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Stripe Proxy: An error occurred when communicating with the proxy."
@@ -214,6 +224,7 @@ msgstr "Proxy Stripe: Error terjadi saat berkomunikasi dengan proxy."
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Stripe Proxy: Could not establish the connection."
@@ -221,6 +232,7 @@ msgstr "Proxy Stripe: Tidak dapat membuat hubungan."
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
@@ -235,6 +247,7 @@ msgstr ""
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
 msgid "The customer left the payment page."
@@ -247,6 +260,7 @@ msgstr "Key yang hanya digunakan untuk mengidentifikasi akun dengan Stripe"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -264,6 +278,7 @@ msgstr "Kode teknis penyedia pembayaran ini."
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_transaction.py:0
 #, python-format
 msgid "The transaction is not linked to a token."
@@ -271,6 +286,7 @@ msgstr "Transaksi ini tidak terhubung ke token."
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_token.py:0
 #, python-format
 msgid "Unable to convert payment token to new API."
@@ -283,6 +299,7 @@ msgstr "Webhook Signing Secret"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "You Stripe Webhook was successfully set up!"
@@ -290,6 +307,7 @@ msgstr "Stripe Webhook Anda berhasil di setup!"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -300,6 +318,7 @@ msgstr ""
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -311,6 +330,7 @@ msgstr ""
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -322,6 +342,7 @@ msgstr ""
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Your Stripe Webhook is already set up."
@@ -336,6 +357,7 @@ msgstr "Order Anda"
 
 #. module: payment_stripe
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_stripe/models/payment_provider.py:0
 #, python-format
 msgid "Your web domain was successfully verified."

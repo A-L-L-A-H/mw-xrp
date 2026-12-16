@@ -21,8 +21,8 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 msgid ""
 "<select id=\"simulated_payment_state\" class=\"form-select\">\n"
 "                    <option value=\"done\" title=\"Successful payment\">\n"
@@ -57,68 +57,68 @@ msgstr ""
 "                </select>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 msgid "<small><b>City</b></small>"
 msgstr "<small><b>Kota</b></small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 msgid "<small><b>Country</b></small>"
 msgstr "<small><b>Negara</b></small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 msgid "<small><b>Name</b></small>"
 msgstr "<small><b>Nama</b></small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 msgid "<small><b>Street and Number</b></small>"
 msgstr "<small><b>Jalan dan Nomor</b></small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 msgid "<small><b>Zip Code</b></small>"
 msgstr "<small><b>Kode Pos</b></small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 msgid "<small>Email</small>"
 msgstr "<small>Email</small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 msgid "<small>Payment Details (test data)</small>"
 msgstr "<small>Detail Pembayaran (data tes)</small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 msgid "<small>Payment Status</small>"
 msgstr "<small>Status Pembayaran</small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_inline_form
 msgid "<small>Street 2</small>"
 msgstr "<small>Jalan 2</small>"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 msgid "Authorize"
 msgstr "Otorisasi"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 msgid "Cancel"
 msgstr "Batal"
 
@@ -144,8 +144,8 @@ msgstr ""
 "Anda yakin Anda dapat mengirim barang ke mereka."
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 msgid "Close"
 msgstr "Tutup"
 
@@ -155,8 +155,8 @@ msgid "Code"
 msgstr "Kode"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 msgid "Confirm"
 msgstr "Konfirmasi"
 
@@ -171,13 +171,14 @@ msgid "Demo"
 msgstr "Demo"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 msgid "Demo Express Checkout"
 msgstr "Demo Checkout Express"
 
 #. module: payment_demo
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_demo/models/payment_provider.py:0
 #, python-format
 msgid "Demo providers should never be enabled."
@@ -197,20 +198,21 @@ msgstr "Tidak ada metode pengiriman yang tersedia."
 
 #. module: payment_demo
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_demo/models/payment_transaction.py:0
 #, python-format
 msgid "No transaction found matching reference %s."
 msgstr "Tidak ada transaksi dengan referensi %s yang cocok."
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 msgid "Pay"
 msgstr "Bayar"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 msgid "Pay with Demo"
 msgstr "Bayar dengan Demo"
 
@@ -237,14 +239,14 @@ msgid "Payment processing failed"
 msgstr "Pemrosesan pembayaran gagal"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 msgid "Payments made with this payment method will be <b>successful</b>."
 msgstr "Pembayaran dibuat dengan metode pembayaran ini akan <b>berhasil</b>."
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 msgid ""
 "Payments made with this payment method will be automatically <b>canceled</b>."
 msgstr ""
@@ -252,15 +254,15 @@ msgstr ""
 "<b>dibatalkan</b>."
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 msgid "Payments made with this payment method will remain <b>pending</b>."
 msgstr ""
 "Pembayaran dibuat dengan metode pembayaran ini akan tetap <b>pending</b>."
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.token_inline_form
 msgid ""
 "Payments made with this payment method will simulate a processing <b>error</"
 "b>."
@@ -275,14 +277,15 @@ msgstr "Ditunda"
 
 #. module: payment_demo
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_demo/controllers/portal.py:0
 #, python-format
 msgid "Provider %s is not properly configured."
 msgstr ""
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_transaction_form
 msgid "Set to Error"
 msgstr "Tetapkan sebagai Error"
 
@@ -292,8 +295,8 @@ msgid "Simulated State"
 msgstr "Status yang Disimulasikan"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 msgid "Test Mode"
 msgstr "Mode Testing"
 
@@ -310,14 +313,15 @@ msgstr "Kode teknis penyedia pembayaran ini."
 
 #. module: payment_demo
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_demo/models/payment_transaction.py:0
 #, python-format
 msgid "The transaction is not linked to a token."
 msgstr "Transaksi ini tidak terhubung ke token."
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.express_checkout_form
 msgid "Unpublished"
 msgstr "Belum dipublikasikan"
 
@@ -329,13 +333,14 @@ msgid "Validation Error"
 msgstr "Eror Validasi"
 
 #. module: payment_demo
-#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_demo.payment_details
 msgid "XXXX XXXX XXXX XXXX"
 msgstr "XXXX XXXX XXXX XXXX"
 
 #. module: payment_demo
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_demo/models/payment_transaction.py:0
 #, python-format
 msgid "You selected the following demo payment status: %s"

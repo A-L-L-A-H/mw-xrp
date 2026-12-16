@@ -35,20 +35,21 @@ msgstr "# Kontrak yang menggunakan"
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/report/hr_contract_history.py:0
 #, python-format
 msgid "%s's Contracts History"
 msgstr "Sejarah Kontrak %s"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 msgid "/ month"
 msgstr "/ bulan"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_hr_employee_view_form3
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_hr_employee_view_form3
 msgid ""
 "<span class=\"o_stat_text text-danger\" invisible=\"not contract_warning\" "
 "title=\"In Contract Since\">\n"
@@ -61,8 +62,8 @@ msgstr ""
 "                                </span>"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_hr_employee_view_form3
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_hr_employee_view_form3
 msgid ""
 "<span class=\"o_stat_text text-success\" invisible=\"contract_warning\" "
 "title=\"In Contract Since\"> In Contract Since</span>"
@@ -71,8 +72,8 @@ msgstr ""
 "title=\"In Contract Since\"> Di Kontrak Semenjak</span>"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 msgid ""
 "<span class=\"o_stat_text\">\n"
 "                                            To\n"
@@ -83,8 +84,8 @@ msgstr ""
 "                                        </span>"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 msgid ""
 "<span class=\"o_stat_text\">\n"
 "                                        From\n"
@@ -95,8 +96,8 @@ msgstr ""
 "                                    </span>"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_hr_employee_view_form3
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_hr_employee_view_form3
 msgid ""
 "<span invisible=\"contracts_count != 1\" class=\"o_stat_text text-danger\">\n"
 "                                    Contract\n"
@@ -115,8 +116,8 @@ msgstr ""
 "                                </span>"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 msgid ""
 "<span invisible=\"contracts_count == 1\" class=\"o_stat_text\">\n"
 "                                        Contracts\n"
@@ -135,13 +136,14 @@ msgstr ""
 "                                    </span>"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 msgid "<span>Days</span>"
 msgstr "<span>Hari</span>"
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/models/hr_contract.py:0
 #, python-format
 msgid ""
@@ -153,6 +155,7 @@ msgstr ""
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/models/hr_contract.py:0
 #, python-format
 msgid ""
@@ -178,8 +181,8 @@ msgid "Active Employee"
 msgstr "Karyawan Aktif"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 msgid "Active Employees"
 msgstr "Karyawan-Karyawan Aktif"
 
@@ -216,6 +219,7 @@ msgstr "Administrator"
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/models/hr_contract.py:0
 #, python-format
 msgid ""
@@ -230,9 +234,9 @@ msgstr ""
 "Karyawan: %(employee_name)s"
 
 #. module: hr_contract
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -303,16 +307,17 @@ msgid "Config Settings"
 msgstr "Pengaturan Konfig"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__contract_id
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_departure_wizard_view_form
 #: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
-#. openerp-web
 msgid "Contract"
 msgstr "Kontrak"
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/models/hr_contract.py:0
 #, python-format
 msgid ""
@@ -329,21 +334,21 @@ msgid "Contract Count"
 msgstr "Jumlah Kontrak"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 msgid "Contract Details"
 msgstr "Detail Kontrak"
 
 #. module: hr_contract
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_departure_wizard_view_form
-#. openerp-web
 msgid "Contract End Date"
 msgstr "Tanggal Akhir Kontrak"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 msgid "Contract Expiration Notice Period"
 msgstr "Periode Pemberitahuan Kadaluwarsa Kontrak"
 
@@ -354,28 +359,28 @@ msgid "Contract Expiry Notice Period"
 msgstr "Periode Pemberitahuan Kadaluwarsa Kontrak"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 msgid "Contract History"
 msgstr "Sejarah Kontrak"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__name
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
-#. openerp-web
 msgid "Contract Name"
 msgstr "Nama Kontrak"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__name
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
-#. openerp-web
 msgid "Contract Reference"
 msgstr "Referensi Kontrak"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 msgid "Contract Start Date"
 msgstr "Tanggal Mulai Kontrak"
 
@@ -417,6 +422,7 @@ msgid "Contract to Renew"
 msgstr "Kontrak untuk Diperbarui"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_contract.action_hr_contract
 #: model:ir.actions.act_window,name:hr_contract.hr_contract_history_view_form_action
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__contract_ids
@@ -426,20 +432,19 @@ msgstr "Kontrak untuk Diperbarui"
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_activity
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_tree
 #: model_terms:ir.ui.view,arch_db:hr_contract.resource_calendar_view_form
-#. openerp-web
 msgid "Contracts"
 msgstr "Kontrak"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_contract.hr_contract_history_to_review_view_list_action
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
-#. openerp-web
 msgid "Contracts to Review"
 msgstr "Kontrak-Kontrak untuk Ditinjau"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 msgid "Contracts to review"
 msgstr "Kontrak-Kontrak untuk ditinjau"
 
@@ -461,8 +466,8 @@ msgid "Country Code"
 msgstr "Kode Negara"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 msgid "Create"
 msgstr "Buat"
 
@@ -490,15 +495,15 @@ msgid "Currency"
 msgstr "Mata Uang"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_employee__contract_id
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
-#. openerp-web
 msgid "Current Contract"
 msgstr "Kontrak saat ini"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 msgid "Current Contracts"
 msgstr "Kontrak-Kontrak Saat Ini"
 
@@ -508,8 +513,8 @@ msgid "Current contract of the employee"
 msgstr "Kontrak saat ini untuk karyawan"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 msgid "Currently Under Contract"
 msgstr "Saat Ini Terikat Kontrak"
 
@@ -519,16 +524,16 @@ msgid "Default Working Hours"
 msgstr "Jam Kerja Standar"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 msgid "Delete"
 msgstr "Hapus"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__department_id
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__department_id
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Department"
 msgstr "Departemen"
 
@@ -539,6 +544,7 @@ msgstr "Departure Wizard"
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/wizard/hr_departure_wizard.py:0
 #, python-format
 msgid ""
@@ -555,17 +561,17 @@ msgid "Display Name"
 msgstr "Nama Tampilan"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_kanban
 msgid "Edit Contract"
 msgstr "Ubah Kontrak"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model,name:hr_contract.model_hr_employee
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__employee_id
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__employee_id
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Employee"
 msgstr "Karyawan"
 
@@ -580,8 +586,8 @@ msgid "Employee Contracts"
 msgstr "Kontrak Karyawan"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 msgid "Employee Information"
 msgstr "Informasi Karyawan"
 
@@ -607,10 +613,10 @@ msgid "Employees"
 msgstr "Karyawan"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__date_end
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__date_end
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "End Date"
 msgstr "Tanggal Berakhir"
 
@@ -659,8 +665,8 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr "Ikon font awesome, misalnya fa-tasks"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 msgid "Future Activities"
 msgstr "Kegiatan - Kegiatan Mendatang"
 
@@ -675,9 +681,9 @@ msgid "Grey"
 msgstr "Abu-Abu"
 
 #. module: hr_contract
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -741,11 +747,11 @@ msgid "Is Follower"
 msgstr "Adalah Follower"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__job_id
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__job_id
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Job Position"
 msgstr "Jabatan Kerja"
 
@@ -767,8 +773,8 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
@@ -783,8 +789,8 @@ msgid "Messages"
 msgstr "Pesan"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 msgid "Monthly Wage"
 msgstr "Gaji Bulanan"
 
@@ -820,8 +826,8 @@ msgid "Next Activity Type"
 msgstr "Tipe Aktivitas Berikutnya"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 msgid "No Contracts"
 msgstr "Tidak ada Kontrak"
 
@@ -836,9 +842,9 @@ msgid "Not Under Contract"
 msgstr "Tidak Terikat Kontrak"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__notes
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
-#. openerp-web
 msgid "Notes"
 msgstr "Catatan"
 
@@ -848,8 +854,8 @@ msgid "Number of Actions"
 msgstr "Jumlah Action"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 msgid ""
 "Number of days prior to the contract end date that a contract expiration "
 "warning is triggered."
@@ -858,8 +864,8 @@ msgstr ""
 "kadaluwarsa kontrak."
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 msgid ""
 "Number of days prior to the work permit expiration date that a warning is "
 "triggered."
@@ -883,8 +889,8 @@ msgid "Number of messages with delivery error"
 msgstr "Jumlah pesan dengan kesalahan pengiriman"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_form
 msgid "Open Contract"
 msgstr "Kontrak Terbuka"
 
@@ -909,9 +915,9 @@ msgid "Red"
 msgstr "Merah"
 
 #. module: hr_contract
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_list
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
-#. openerp-web
 msgid "Reference Working Time"
 msgstr "Referensi Jam Kerja"
 
@@ -942,9 +948,9 @@ msgid "Running"
 msgstr "Sedang berjalan"
 
 #. module: hr_contract
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Running Contracts"
 msgstr "Menjalankan Kontrak"
 
@@ -954,31 +960,31 @@ msgid "SMS Delivery error"
 msgstr "Error pengiriman SMS"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 msgid "Salary Information"
 msgstr "Informasi Gaji"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model,name:hr_contract.model_hr_payroll_structure_type
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__structure_type_id
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__structure_type_id
 #: model:ir.model.fields,field_description:hr_contract.field_hr_payroll_structure_type__name
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Salary Structure Type"
 msgstr "Tipe Struktur Gaji"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 msgid "Search Contract"
 msgstr "Pencarian Kontrak"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 msgid "Search Reference Contracts"
 msgstr "Cari Referensi Kontrak"
 
@@ -993,27 +999,27 @@ msgid "Set the end date on the current contract."
 msgstr "Tetapkan tanggal akhir kontrak saat ini."
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 msgid "Show all records which have a next action date before today"
 msgstr ""
 "Tunjukkan semua record yang akan memiliki tanggal action berikutnya sebelum "
 "hari ini"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__date_start
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__date_start
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Start Date"
 msgstr "Tanggal Mulai"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__state
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__state
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_history_view_search
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
@@ -1049,6 +1055,7 @@ msgstr ""
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/models/hr_contract.py:0
 #, python-format
 msgid "The contract of %s is about to expire."
@@ -1056,6 +1063,7 @@ msgstr "Kontrak %s sebentar lagi berakhir."
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/models/hr_contract.py:0
 #, python-format
 msgid "The work permit of %s is about to expire."
@@ -1067,14 +1075,14 @@ msgid "To Renew"
 msgstr "Akan Diperbarui"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_form
 msgid "Type in notes about this contract..."
 msgstr "Tulis di catatan mengenai kontrak ini..."
 
@@ -1115,8 +1123,8 @@ msgid "Website communication history"
 msgstr "Sejarah komunikasi website"
 
 #. module: hr_contract
-#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_contract.res_config_settings_view_form
 msgid "Work Permit Expiration Notice Period"
 msgstr "Periode Pemberitahuan Kadaluwarsa Izin Kerja"
 
@@ -1132,15 +1140,16 @@ msgid "Work Permit No"
 msgstr "No. Ijin Kerja"
 
 #. module: hr_contract
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract__resource_calendar_id
 #: model:ir.model.fields,field_description:hr_contract.field_hr_contract_history__resource_calendar_id
 #: model_terms:ir.ui.view,arch_db:hr_contract.hr_contract_view_search
-#. openerp-web
 msgid "Working Schedule"
 msgstr "Jadwal Kerja"
 
 #. module: hr_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_contract/models/hr_employee.py:0
 #, python-format
 msgid "You cannot delete an employee with a running contract."

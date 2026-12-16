@@ -21,6 +21,7 @@ msgstr ""
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
 msgid "%(failure_type)s: %(failure_reason)s"
@@ -28,6 +29,7 @@ msgstr "%(failure_type)s: %(failure_reason)s"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "'To' and 'From' numbers cannot be the same"
@@ -35,14 +37,15 @@ msgstr "Angka 'Ke' dan 'Dari' tidak boleh sama"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "A 'To' phone number is required"
 msgstr "Nomor telepon 'Ke' diperlukan"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "os.environ.get('TWILIO_ACCOUNT_SID', '')"
 msgstr "os.environ.get('TWILIO_ACCOUNT_SID', '')"
 
@@ -54,6 +57,7 @@ msgstr "SID Akun"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
 msgid "An error occurred while fetching the numbers."
@@ -89,8 +93,8 @@ msgid "Config Settings"
 msgstr "Pengaturan Konfigurasi"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.res_config_settings_view_form
 msgid "Configure Twilio Account"
 msgstr "Konfigurasi Akun Twilio"
 
@@ -117,20 +121,20 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Credentials"
 msgstr "Kredensial"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Delete"
 msgstr "Hapus"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Discard"
 msgstr "Buang"
 
@@ -142,6 +146,7 @@ msgstr "Nama Tampilan"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
 msgid "Error: %s"
@@ -177,6 +182,7 @@ msgstr "URL callback tidak benar"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/models/res_company.py:0
 #, python-format
 msgid ""
@@ -188,6 +194,7 @@ msgstr ""
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/models/res_company.py:0
 #, python-format
 msgid ""
@@ -215,6 +222,7 @@ msgstr "Liknk SMS ke model pelacak mailing/sms"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/models/res_company.py:0
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
@@ -233,8 +241,8 @@ msgid "Missing From Number"
 msgstr "Kurang Dari Angka"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid ""
 "Need help ?\n"
 "                            <i class=\"fa fa-external-link\" aria-"
@@ -256,21 +264,22 @@ msgid "Outgoing SMS"
 msgstr "SMS Keluar"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Phone Numbers"
 msgstr "Nomor Telepon"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
 msgid "Please set the number to which you want to send a test SMS."
 msgstr "Silakan tetapkan nomor pada mana Anda ingin mengirim SMS test."
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Reload Numbers from Twilio"
 msgstr ""
 
@@ -292,8 +301,8 @@ msgid "Send SMS Wizard"
 msgstr "Wizard Kirim SMS"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Send test SMS"
 msgstr "Kirim SMS test"
 
@@ -328,6 +337,7 @@ msgstr ""
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
 msgid "The SMS has been sent from %s"
@@ -335,6 +345,7 @@ msgstr "SMS telah dikirim dari %s"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "The number you're trying to reach is not correctly formatted"
@@ -342,6 +353,7 @@ msgstr "Nomor yang Anda coba hubungi tidak diformat dengan benar"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
 msgid "This is a test SMS from XRP"
@@ -349,6 +361,7 @@ msgstr "Ini adalah SMS test dari XRP"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "Trial Account Limitation"
@@ -356,6 +369,7 @@ msgstr "Batasan Akun Trial"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "Twilio Authentication Error"
@@ -369,14 +383,15 @@ msgstr "Nomor Twilio"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 #, python-format
 msgid "Twilio SMS"
 msgstr "SMS Twilio"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Twilio SMS Manage Connection"
 msgstr "Kelola Koneksi SMS Twilio"
 
@@ -388,6 +403,7 @@ msgstr "Twilio SMS SID"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "Twilio StatusCallback URL is incorrect"
@@ -395,6 +411,7 @@ msgstr "URL Twilio StatusCallback tidak tepat"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "Unknown error, please contact XRP support"
@@ -402,6 +419,7 @@ msgstr "Error tidak diketahui, silakan hubungi bantuan XRP"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "Unknown failure at sending, please contact XRP support"
@@ -409,20 +427,21 @@ msgstr "Kegagalan tidak diketahui saat mengirim, silakan hubungi bantuan XRP"
 
 #. module: sms_twilio
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sms_twilio/tools/sms_api.py:0
 #, python-format
 msgid "Unverified recipient on Trial Account"
 msgstr "Penerimaan tidak diverifikasi di Akun Trial"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "Update Account"
 msgstr "Update Akun"
 
 #. module: sms_twilio
-#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "abcde12345abcde12345abcde12345ab"
 msgstr "abcde12345abcde12345abcde12345ab"
 

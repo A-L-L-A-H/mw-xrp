@@ -21,6 +21,7 @@ msgstr ""
 
 #. module: crm_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/crm_livechat/models/chatbot_script_step.py:0
 #, python-format
 msgid "%s's New Lead"
@@ -52,6 +53,7 @@ msgstr "Buat penawaran baru (/judul penawaran)"
 
 #. module: crm_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/crm_livechat/models/discuss_channel.py:0
 #, python-format
 msgid "Created a new lead: %s"
@@ -83,8 +85,8 @@ msgid "Lead Generation Bot"
 msgstr "Bot Pembuat Lead"
 
 #. module: crm_livechat
-#: model_terms:ir.ui.view,arch_db:crm_livechat.chatbot_script_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:crm_livechat.chatbot_script_view_form
 msgid "Leads"
 msgstr "Prospek"
 

@@ -26,6 +26,7 @@ msgstr ""
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/chatbot_script.py:0
 #, python-format
 msgid " (copy)"
@@ -33,14 +34,15 @@ msgstr "(salin)"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/chatbot_script_step.py:0
 #, python-format
 msgid "\"%s\" is not a valid email."
 msgstr "\"%s\" bukan merupakan email yangvalid."
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_tree
 msgid "# Messages"
 msgstr "# Pesan"
 
@@ -60,8 +62,8 @@ msgid "# of speakers"
 msgstr "# pembicara"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "% Happy"
 msgstr "% Senang"
 
@@ -72,6 +74,7 @@ msgstr "% of Kebahagiaan"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/discuss_channel.py:0
 #, python-format
 msgid ""
@@ -83,6 +86,7 @@ msgstr ""
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/chatbot_script_step.py:0
 #, python-format
 msgid "%s has joined"
@@ -90,6 +94,7 @@ msgstr "%s telah bergabung"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/chatbot_script.py:0
 #: code:addons/im_livechat/models/discuss_channel.py:0
 #, python-format
@@ -115,8 +120,8 @@ msgstr ""
 "* 'Sembunyikan' menyembunyikkan tombol chat pada halaman.\n"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid ", on the"
 msgstr ", pada"
 
@@ -126,14 +131,14 @@ msgid "1 is Monday, 7 is Sunday"
 msgstr "1 adalah Senin, 7 adalah Minggu"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 msgid "<i class=\"fa fa-mail-reply me-2\" title=\"Reply\"/>"
 msgstr "<i class=\"fa fa-mail-reply me-2\" title=\"Balas\"/>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 msgid ""
 "<i class=\"fa fa-smile-o text-success\" title=\"Percentage of happy "
 "ratings\" role=\"img\" aria-label=\"Happy face\"/>"
@@ -142,38 +147,38 @@ msgstr ""
 "role=\"img\" aria-label=\"Happy face\"/>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_test_script_page
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_test_script_page
 msgid "<i class=\"oi oi-fw oi-arrow-right\"/>Back to edit mode"
 msgstr "<i class=\"oi oi-fw oi-arrow-right\"/>Kembali ke mode edit"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "<i title=\"Remove operator\" class=\"fa fa-fw fa-lg fa-close\"/>"
 msgstr "<i title=\"Hapus operator\" class=\"fa fa-fw fa-lg fa-close\"/>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid "<span style=\"font-size: 10px;\">Livechat Conversation</span><br/>"
 msgstr "<span style=\"font-size: 10px;\">Percakapan Livechat</span><br/>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid "<span>Best regards,</span><br/><br/>"
 msgstr "<span>Salam hormat,</span><br/><br/>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid "<span>Hello,</span><br/>Here's a copy of your conversation with"
 msgstr "<span>Halo,</span><br/>Berikut adalah salinan percakapan Anda dengan"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_step_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_step_view_form
 msgid ""
 "<span>Reminder: This step will only be played if no operator is available.</"
 "span>"
@@ -182,8 +187,8 @@ msgstr ""
 "yang tersedia.</span>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 msgid ""
 "<span>Tip: At least one interaction (Question, Email, ...) is needed before "
 "the Bot can perform more complex actions (Forward to an Operator, ...). </"
@@ -199,8 +204,8 @@ msgstr ""
 "tersedia.</span>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 msgid ""
 "<span>Tip: At least one interaction (Question, Email, ...) is needed before "
 "the Bot can perform more complex actions (Forward to an Operator, ...).</"
@@ -211,8 +216,8 @@ msgstr ""
 "Operator, ...).</span>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_step_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_step_view_form
 msgid ""
 "<span>Tip: Plan further steps for the Bot in case no operator is available.</"
 "span>"
@@ -221,8 +226,8 @@ msgstr ""
 "dimana tidak ada operator.</span>"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_test_script_page
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_test_script_page
 msgid "<span>You are currently testing</span>"
 msgstr "<span>Anda saat ini sedang mengetes</span>"
 
@@ -270,8 +275,8 @@ msgid "And tadaaaa here you go! 🌟"
 msgstr "Dan tadaaaa, selesai! 🌟"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 msgid "Anonymous"
 msgstr "Anonymous"
 
@@ -291,9 +296,9 @@ msgid "Answers"
 msgstr "Jawaban"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 #: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -313,8 +318,8 @@ msgid "Available Operator"
 msgstr "Operator yang Tersedia"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 msgid "Avatar"
 msgstr "Avatar"
 
@@ -362,8 +367,8 @@ msgid "Average time to give the first answer to the visitor"
 msgstr "Waktu rata-rata untuk memberikan jawaban pertama ke pengunjung"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 msgid "Bad Ratings"
 msgstr "Rating-Rating Buruk"
 
@@ -388,6 +393,7 @@ msgid "Canned Responses"
 msgstr "Tanggapan Otomatis"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_discuss_channel__livechat_channel_id
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_channel_rule__channel_id
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_report_channel__livechat_channel_id
@@ -397,13 +403,12 @@ msgstr "Tanggapan Otomatis"
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
-#. openerp-web
 msgid "Channel"
 msgstr "Saluran"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Channel Header Color"
 msgstr "Warna Header Channel"
 
@@ -419,14 +424,14 @@ msgid "Channel Name"
 msgstr "Channel Nama"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
 msgid "Channel Rule"
 msgstr "Peraturan Channel"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Channel Rules"
 msgstr "Peraturan-Peraturan Channel"
 
@@ -436,9 +441,9 @@ msgid "Channel Type"
 msgstr "Tipe Saluran"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.ui.menu,name:im_livechat.support_channels
 #: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
-#. openerp-web
 msgid "Channels"
 msgstr "Saluran"
 
@@ -458,12 +463,12 @@ msgstr ""
 "konfigurasi)."
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.actions.act_window,name:im_livechat.chatbot_script_action
 #: model:ir.model.fields,field_description:im_livechat.field_chatbot_script_answer__chatbot_script_id
 #: model:ir.model.fields,field_description:im_livechat.field_chatbot_script_step__chatbot_script_id
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_channel_rule__chatbot_script_id
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
-#. openerp-web
 msgid "Chatbot"
 msgstr "Chatbot"
 
@@ -483,8 +488,8 @@ msgid "Chatbot Messages"
 msgstr "Pesan-Pesan Chatbot"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 msgid "Chatbot Name"
 msgstr "Nama Chatbot"
 
@@ -509,15 +514,15 @@ msgid "Chatbot Step"
 msgstr "Langkah Chatbot"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.ui.menu,name:im_livechat.chatbot_config
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
-#. openerp-web
 msgid "Chatbots"
 msgstr "Chatbot-Chatbot"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_test_script_page
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_test_script_page
 msgid "Close"
 msgstr "Tutup"
 
@@ -529,10 +534,10 @@ msgid "Close conversation"
 msgstr "Tutup percakapan"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_report_channel__technical_name
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.rating_rating_view_search_livechat
-#. openerp-web
 msgid "Code"
 msgstr "Kode"
 
@@ -542,8 +547,8 @@ msgid "Configuration"
 msgstr "Konfigurasi"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 msgid "Configure Channel"
 msgstr "Konfigurasi Channel"
 
@@ -560,6 +565,7 @@ msgstr "Percakapan"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/discuss_channel.py:0
 #, python-format
 msgid "Conversation with %s"
@@ -571,8 +577,8 @@ msgid "Conversations handled"
 msgstr "Percakapan yang ditangani"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid ""
 "Copy and paste this code into your website, within the &lt;head&gt; tag:"
 msgstr "Salin dan tempel kode ini ke website Anda, di dalam tag &lt;head&gt;"
@@ -624,15 +630,15 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
-#. openerp-web
 msgid "Creation date"
 msgstr "Tanggal pembuatan"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 msgid "Creation date (hour)"
 msgstr "Tanggal pembuatan (jam)"
 
@@ -683,8 +689,8 @@ msgid "Define a new website live chat channel"
 msgstr "Definisikan channel live chat website baru"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid ""
 "Define rules for your live support channel. You can apply an action for the "
 "given URL, and per country.<br/>To identify the country, GeoIP must be "
@@ -757,9 +763,9 @@ msgid "Duration"
 msgstr "Durasi"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_graph
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_pivot
-#. openerp-web
 msgid "Duration of Session (min)"
 msgstr "Durasi Sesi (menit)"
 
@@ -785,9 +791,9 @@ msgid "Enable the bot only if there is no operator available"
 msgstr "Aktifkan bot hanya bila tidak ada operator yang tersedia"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_channel_rule__chatbot_only_if_no_operator
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
-#. openerp-web
 msgid "Enabled only if no operator"
 msgstr "Diaktifkan hanya bila tidak ada operator"
 
@@ -824,8 +830,8 @@ msgid "Followers (Partners)"
 msgstr "Follower (Mitra)"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid ""
 "For websites built with the XRP CMS, go to Website &gt; Configuration &gt; "
 "Settings and select the Website Live Chat Channel you want to add to your "
@@ -861,16 +867,16 @@ msgstr ""
 "dipindah."
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 msgid "Good Ratings"
 msgstr "Rating Bagu"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
-#. openerp-web
 msgid "Group By..."
 msgstr "Kelompokkan Menurut..."
 
@@ -886,6 +892,7 @@ msgstr "Memiliki akses ke Livechat"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/im_livechat_channel.py:0
 #: model:im_livechat.channel,button_text:im_livechat.im_livechat_channel_data
 #, python-format
@@ -908,10 +915,10 @@ msgid "Hide"
 msgstr "Sembunyikan"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.actions.act_window,name:im_livechat.discuss_channel_action
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_tree
-#. openerp-web
 msgid "History"
 msgstr "Riwayat"
 
@@ -930,14 +937,15 @@ msgstr "Jam dari Tanggal mulai sesi"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/im_livechat_channel.py:0
 #, python-format
 msgid "How may I help you?"
 msgstr "Bagaimana saya dapat membantu Anda?"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "How to use the Website Live Chat widget?"
 msgstr "Bagaimana cara menggunakan widget Live Chat Website?"
 
@@ -1043,14 +1051,14 @@ msgid "Is visitor anonymous"
 msgstr "Apakah pengunjung anonim"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 msgid "Join"
 msgstr "Gabung"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Join Channel"
 msgstr "Bergabung dengan Channel"
 
@@ -1078,9 +1086,9 @@ msgid "Lang"
 msgstr "Bahasa"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
-#. openerp-web
 msgid "Last 24h"
 msgstr "24j Terakhir"
 
@@ -1105,22 +1113,22 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
 msgid "Leave"
 msgstr "Keluar"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Leave Channel"
 msgstr "Keluar dari Channel"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.module.category,name:im_livechat.module_category_im_livechat
 #: model:ir.ui.menu,name:im_livechat.menu_livechat_root
 #: model_terms:ir.ui.view,arch_db:im_livechat.digest_digest_view_form_inherit
-#. openerp-web
 msgid "Live Chat"
 msgstr "Live Chat"
 
@@ -1130,8 +1138,8 @@ msgid "Live Chat Button"
 msgstr "Tombol Live Chat"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_search
 msgid "LiveChat Channel Search"
 msgstr "Cari Channel LiveChat"
 
@@ -1142,26 +1150,25 @@ msgstr "Cari Channel LiveChat"
 #: code:addons/im_livechat/static/src/core/web/thread_icon_patch.xml:0
 #: model_terms:ir.ui.view,arch_db:im_livechat.res_users_form_view
 #, python-format
-#. openerp-web
 msgid "Livechat"
 msgstr "Obrolan langsung"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Livechat Button"
 msgstr "Tombol Livechat"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Livechat Button Color"
 msgstr "Warna Tombol Livechat"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model,name:im_livechat.model_im_livechat_channel
 #: model_terms:ir.ui.view,arch_db:im_livechat.rating_rating_view_search_livechat
-#. openerp-web
 msgid "Livechat Channel"
 msgstr "Channel Livechat"
 
@@ -1181,8 +1188,8 @@ msgid "Livechat Conversation"
 msgstr "Percakapan Aktual"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.qunit_embed_suite
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.qunit_embed_suite
 msgid "Livechat External Tests"
 msgstr "Tes Eksternal Livechat"
 
@@ -1219,11 +1226,11 @@ msgid "Livechat Support Operator Report"
 msgstr "Laporan Operator Bantuan Livechat"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_graph
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_pivot
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_graph
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_pivot
-#. openerp-web
 msgid "Livechat Support Statistics"
 msgstr "Statistik Bantuan Livechat"
 
@@ -1234,8 +1241,8 @@ msgid "Livechat Username"
 msgstr "Username Livechat"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Livechat Window"
 msgstr "Jendela Livechat"
 
@@ -1271,28 +1278,28 @@ msgid "Messages"
 msgstr "Pesan"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_graph
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_pivot
-#. openerp-web
 msgid "Messages per session"
 msgstr "Pesan per sesi"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 msgid "Missed sessions"
 msgstr "Sesi yang terlupakan"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 msgid "My Sessions"
 msgstr "Sesi Saya"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_chatbot_script__name
 #: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_search
-#. openerp-web
 msgid "Name"
 msgstr "Nama"
 
@@ -1315,14 +1322,15 @@ msgstr "Belum ada data!"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/discuss_channel.py:0
 #, python-format
 msgid "No history found"
 msgstr "Tidak ada sejarah yang ditemukan"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Notification text"
 msgstr "Teks notifikasi"
 
@@ -1372,22 +1380,22 @@ msgid "Number of messages with delivery error"
 msgstr "Jumlah pesan dengan kesalahan pengiriman"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid "XRP"
 msgstr "XRP"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.res_users_form_view
 #: model_terms:ir.ui.view,arch_db:im_livechat.res_users_form_view_simple_modif
-#. openerp-web
 msgid "Online Chat Language"
 msgstr "Bahasa Chat Online"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #: model_terms:ir.ui.view,arch_db:im_livechat.res_users_form_view_simple_modif
-#. openerp-web
 msgid "Online Chat Name"
 msgstr "Nama Chat Online"
 
@@ -1407,12 +1415,12 @@ msgid "Open automatically timer"
 msgstr "Timer buka otomatis"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_discuss_channel__livechat_operator_id
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_report_channel__partner_id
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_report_operator__partner_id
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
-#. openerp-web
 msgid "Operator"
 msgstr "Operator"
 
@@ -1423,15 +1431,15 @@ msgid "Operator Analysis"
 msgstr "Analisis Operator"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_channel__user_ids
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
-#. openerp-web
 msgid "Operators"
 msgstr "Operator-Operator"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid ""
 "Operators that do not show any activity In XRP for more than 30 minutes "
 "will be considered as disconnected."
@@ -1440,15 +1448,15 @@ msgstr ""
 "lebih dari 30 menit akan dianggap sebagai putus sambungan."
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_answer_view_tree
 #: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_step_view_form
-#. openerp-web
 msgid "Optional Link"
 msgstr "Link Opsional"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Options"
 msgstr "Opsi"
 
@@ -1465,15 +1473,15 @@ msgid "Parent Body"
 msgstr "Parent Body"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 msgid "Participant"
 msgstr "Peserta"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_tree
-#. openerp-web
 msgid "Participants"
 msgstr "Partisipan"
 
@@ -1489,6 +1497,7 @@ msgstr "Telepon"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/chatbot_script_step.py:0
 #, python-format
 msgid "Please call me on: "
@@ -1496,6 +1505,7 @@ msgstr "Mohon hubungi kami di:"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/chatbot_script_step.py:0
 #, python-format
 msgid "Please contact me on: "
@@ -1509,8 +1519,8 @@ msgstr ""
 "mohon beritahu kami"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid "Powered by"
 msgstr "Disajikan oleh"
 
@@ -1526,12 +1536,12 @@ msgstr "Qweb"
 
 #. module: im_livechat
 #. xrp-python
+#. openerp-web
 #: code:addons/im_livechat/controllers/main.py:0
 #: model:ir.model,name:im_livechat.model_rating_rating
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_report_channel__rating
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_tree
 #, python-format
-#. openerp-web
 msgid "Rating"
 msgstr "Rating"
 
@@ -1572,10 +1582,10 @@ msgid "Rating count"
 msgstr "Jumlah nilai"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_discuss_channel__rating_ids
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_channel__rating_ids
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
-#. openerp-web
 msgid "Ratings"
 msgstr "Rating"
 
@@ -1610,8 +1620,8 @@ msgid "Related Mail Message"
 msgstr "Pesan Email Terkait"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 msgid "Replied to"
 msgstr "Dibalas ke"
 
@@ -1636,15 +1646,16 @@ msgstr "Restart Percakapan"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/discuss_channel.py:0
 #, python-format
 msgid "Restarting conversation..."
 msgstr "Percakapan sedang direstart..."
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_channel__rule_ids
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_tree
-#. openerp-web
 msgid "Rules"
 msgstr "Aturan"
 
@@ -1659,8 +1670,8 @@ msgid "Satisfaction Rate"
 msgstr "Tingkat Kepuasan"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Save your Channel to get your configuration widget."
 msgstr "Simpan Channel Anda untuk mendapatkan widget konfigurasi Anda."
 
@@ -1679,8 +1690,8 @@ msgid "Say something..."
 msgstr "Katakan sesuatu..."
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 msgid "Script"
 msgstr "Script"
 
@@ -1700,15 +1711,15 @@ msgid "Script Steps"
 msgstr "Langkah-Langkah Skrip"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 msgid "Search history"
 msgstr "Sejarah pencarian"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
-#. openerp-web
 msgid "Search report"
 msgstr "Laporan pencaria"
 
@@ -1740,16 +1751,16 @@ msgid "Sequence"
 msgstr "Urutan"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_tree
-#. openerp-web
 msgid "Session Date"
 msgstr "Tanggal Sesi"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_form
 msgid "Session Form"
 msgstr "Formulir Sesi"
 
@@ -1771,11 +1782,11 @@ msgid "Session(s) without answer"
 msgstr "Sesi tanpa jawaban"
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.actions.act_window,name:im_livechat.discuss_channel_action_from_livechat_channel
 #: model:ir.model.fields,field_description:im_livechat.field_im_livechat_channel__channel_ids
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_kanban
-#. openerp-web
 msgid "Sessions"
 msgstr "Sesi"
 
@@ -1844,8 +1855,8 @@ msgid "Text that prompts the user to initiate the chat."
 msgstr "Teks yang mendorong user untuk memulai chat."
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Text to display on the notification"
 msgstr "Teks untuk ditampilkan pada notifikasi"
 
@@ -1916,16 +1927,16 @@ msgstr ""
 "Anda sesi Live Chat."
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
 msgid "This Month"
 msgstr "Bulan Ini"
 
 #. module: im_livechat
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_operator_view_search
 #: model_terms:ir.ui.view,arch_db:im_livechat.rating_rating_view_search_livechat
-#. openerp-web
 msgid "This Week"
 msgstr "Pekan Ini"
 
@@ -1978,8 +1989,8 @@ msgid "Title Color"
 msgstr "Warna Judul"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_report_channel_view_search
 msgid "Treated sessions"
 msgstr "Sesi yang dilalui"
 
@@ -2003,8 +2014,8 @@ msgid "UUID"
 msgstr "UUID"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.discuss_channel_view_search
 msgid "Unrated"
 msgstr "Tanpa rating"
 
@@ -2019,10 +2030,10 @@ msgstr ""
 "dengan ':' dan pilih templat yang tersedia."
 
 #. module: im_livechat
+#. openerp-web
 #: model:ir.model,name:im_livechat.model_res_users
 #: model:res.groups,name:im_livechat.im_livechat_group_user
 #: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
-#. openerp-web
 msgid "User"
 msgstr "Pengguna"
 
@@ -2064,6 +2075,7 @@ msgstr "Pengunjung Bahagia"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/models/discuss_channel.py:0
 #, python-format
 msgid "Visitor left the conversation."
@@ -2110,8 +2122,8 @@ msgid "What are you looking for?"
 msgstr "Apa yang Anda cari?"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "Widget"
 msgstr "Widget"
 
@@ -2124,13 +2136,14 @@ msgstr ""
 "menghubungi Anda  kembali?"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid "You"
 msgstr "Anda"
 
 #. module: im_livechat
 #. xrp-python
+#. xrp-javascript
 #: code:addons/im_livechat/controllers/attachment.py:0
 #, python-format
 msgid "You are not allowed to upload attachments on this channel."
@@ -2171,32 +2184,32 @@ msgid "country"
 msgstr "negara"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_view_form
 msgid "e.g. \"Meeting Scheduler Bot\""
 msgstr "contoh \"Bot Penjadwal Meeting\""
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_step_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_script_step_view_form
 msgid "e.g. 'How can I help you?'"
 msgstr "contoh 'Bagaimana saya dapat membantu Anda?'"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
 msgid "e.g. /contactus"
 msgstr "contoh /contactus"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "e.g. Hello, how may I help you?"
 msgstr "contoh. Halo, bagaimana saya dapat membantu Anda?"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "e.g. YourWebsite.com"
 msgstr "contoh WebsiteAnda.com"
 
@@ -2208,21 +2221,21 @@ msgid "mail@example.com"
 msgstr "email@contoh.com"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
 msgid "or copy this url and send it by email to your customers or suppliers:"
 msgstr ""
 "atau salin url ini dan kirim melalui email ke pelanggan atau pemasok Anda:"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_rule_view_form
 msgid "seconds"
 msgstr "detik"
 
 #. module: im_livechat
-#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:im_livechat.livechat_email_template
 msgid "{{author_name}}"
 msgstr "{{author_name}}"
 

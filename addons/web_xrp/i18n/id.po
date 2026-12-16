@@ -1,0 +1,174 @@
+# Translation of XRP Server.
+# This file contains the translation of the following modules:
+# * web_xrp
+#
+# Translators:
+# A-L-L-A-H, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: XRP Server 3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: A-L-L-A-H\n"
+"Language-Team: Indonesian\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: web_xrp
+#. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_xrp.view_res_config_settings_form
+msgid "Home Menu"
+msgstr "Menu Utama"
+
+#. module: web_xrp
+#. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_xrp.view_res_config_settings_form
+msgid "Home Menu Background Image"
+msgstr "Gambar Latar Menu Utama"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__menu_bg_image
+msgid "Menu Background Image"
+msgstr "Gambar Latar Menu"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__theme_color_brand
+msgid "Theme Color Brand"
+msgstr "Warna Merek Tema"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__theme_background_color
+msgid "Theme Background Color"
+msgstr "Warna Latar Belakang Tema"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__theme_sidebar_color
+msgid "Theme Sidebar Color"
+msgstr "Warna Sidebar Tema"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__theme_menu_style
+msgid "Theme Menu Style"
+msgstr "Gaya Menu Tema"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__theme_font_name
+msgid "Theme Font Name"
+msgstr "Nama Font Tema"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__preloader_option
+msgid "Preloader Option"
+msgstr "Pilihan Preloader"
+
+#. module: web_xrp
+#: model:ir.model.fields,field_description:web_xrp.field_res_company__google_font
+msgid "Google Font"
+msgstr "Google Font"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Dark Mode"
+msgstr "Mode Gelap"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Chatter Position"
+msgstr "Posisi Obrolan"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Menu Style"
+msgstr "Gaya Menu"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Global Settings"
+msgstr "Pengaturan Global"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Theme Customizer"
+msgstr "Penyesuai Tema"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Font Type"
+msgstr "Jenis Font"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Brand Color"
+msgstr "Warna Merek"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Background Color"
+msgstr "Warna Latar Belakang"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Sidebar Color"
+msgstr "Warna Sidebar"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Theme Colors"
+msgstr "Warna Tema"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Sided"
+msgstr "Sisi"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Apps"
+msgstr "Aplikasi"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Bottom"
+msgstr "Bawah"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Reset To Default"
+msgstr "Atur Ulang ke Bawaan"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Font Name"
+msgstr "Nama Font"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Preloader Option"
+msgstr "Pilihan Preloader"
+
+#. module: web_xrp
+#. xrp-javascript
+#: code:addons/web_xrp/static/src/xml/backend_theme_customizer.xml:0
+msgid "Save"
+msgstr "Simpan"

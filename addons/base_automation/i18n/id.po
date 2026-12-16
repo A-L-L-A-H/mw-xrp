@@ -43,6 +43,7 @@ msgstr "Tag \"%s\" ditambahkan"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid ""
@@ -67,14 +68,14 @@ msgid "1 action"
 msgstr "1 action"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "<code>env</code>: environment on which the action is triggered"
 msgstr "<code>env</code>: environment pada mana action dipicu"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<code>model</code>: model of the record on which the action is triggered; is "
 "a void recordset"
@@ -83,8 +84,8 @@ msgstr ""
 "recordset"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<code>payload</code>: the payload of the call (GET parameters, JSON body), "
 "as a dict."
@@ -93,8 +94,8 @@ msgstr ""
 "dict."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<code>time</code>, <code>datetime</code>, <code>dateutil</code>, "
 "<code>timezone</code>: useful Python libraries"
@@ -103,14 +104,14 @@ msgstr ""
 "<code>zonawaktu</code>: Python libraries yang berguna"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
 msgid "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"Actions\"/>"
 msgstr "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"Action\"/>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<i class=\"fa fa-info-circle\"/> The default target record getter will work "
 "out-of-the-box for any webhook coming from another XRP instance."
@@ -119,8 +120,8 @@ msgstr ""
 "siap pakai untuk webhook apapun yang datang dari instance XRP lain."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<i class=\"fa fa-warning\"/> Automation rules triggered by UI changes will "
 "be executed <em>every time</em> the watched fields change, <em>whether you "
@@ -131,14 +132,14 @@ msgstr ""
 "peduli Anda save atau tidak</em>."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "<span class=\"text-muted\"> Available variables: </span>"
 msgstr "<span class=\"text-muted\"> Variabel yang Tersedia: </span>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<span invisible=\"evaluation_type != 'value'\">to</span>\n"
 "                                                                <span "
@@ -149,8 +150,8 @@ msgstr ""
 "invisible=\"evaluation_type != 'equation'\">as</span>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<span invisible=\"trigger != 'on_time_created'\">after creation</span>\n"
 "                                    <span invisible=\"trigger != "
@@ -165,32 +166,32 @@ msgstr ""
 "'on_time'\">setelah</span>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "<span>by adding</span>"
 msgstr "<span>dengan menambahkan</span>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "<span>by clearing it</span>"
 msgstr "<span>dengan membersihkannya</span>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "<span>by removing</span>"
 msgstr "<span>dengan menghapus</span>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "<span>by setting it to</span>"
 msgstr "<span>dengan mengaturnya ke</span>"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "<strong><i class=\"fa fa-lock\"/> Keep it secret, keep it safe.</strong>"
 msgstr "<strong><i class=\"fa fa-lock\"/> Rahasiakan, amankan.</strong>"
@@ -207,8 +208,8 @@ msgid "Actions"
 msgstr "Action"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Actions To Do"
 msgstr "Action Untuk Dilakukan"
 
@@ -218,8 +219,8 @@ msgid "Active"
 msgstr "Aktif"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Add an action"
 msgstr "Tambahkan actio"
 
@@ -232,6 +233,7 @@ msgstr "Tambahkan follower"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Add followers: %(partner_names)s"
@@ -253,10 +255,10 @@ msgid "Apply on"
 msgstr "Terapkan pada"
 
 #. module: base_automation
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
 #: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -266,12 +268,12 @@ msgid "Automate <em>everything</em> with Automation Rules"
 msgstr "Otomatiskan <em>semuanya</em> dengan Peraturan Otomatisasi"
 
 #. module: base_automation
+#. openerp-web
 #: model:ir.model,name:base_automation.model_base_automation
 #: model:ir.model.fields,field_description:base_automation.field_ir_actions_server__base_automation_id
 #: model:ir.model.fields,field_description:base_automation.field_ir_cron__base_automation_id
 #: model:ir.model.fields.selection,name:base_automation.selection__ir_actions_server__usage__base_automation
 #: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
-#. openerp-web
 msgid "Automation Rule"
 msgstr "Peraturan Otomatisasi"
 
@@ -281,11 +283,11 @@ msgid "Automation Rule Name"
 msgstr "Nama Peraturan Otomatisasi"
 
 #. module: base_automation
+#. openerp-web
 #: model:ir.actions.act_window,name:base_automation.base_automation_act
 #: model:ir.ui.menu,name:base_automation.menu_base_automation_form
 #: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
 #: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_tree
-#. openerp-web
 msgid "Automation Rules"
 msgstr "Peraturan-Peraturan Otomatisasi"
 
@@ -312,8 +314,8 @@ msgid "Before Update Domain"
 msgstr "Sebelum Mengupdate Domain"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "Change the URL's secret if you think the URL is no longer secure. You will "
 "have to update any automated system that calls this webhook to the new URL."
@@ -323,6 +325,7 @@ msgstr ""
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Compute"
@@ -330,6 +333,7 @@ msgstr "Hitung"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Create %(model_name)s with name %(value)s"
@@ -344,6 +348,7 @@ msgstr "Buat Record baru"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Create activity: %(activity_name)s"
@@ -374,8 +379,8 @@ msgid "Custom"
 msgstr "Kustom"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Date Field"
 msgstr "Field Tanggal"
 
@@ -388,8 +393,8 @@ msgid "Days"
 msgstr "Hari"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Delay"
 msgstr "Jeda"
 
@@ -415,8 +420,8 @@ msgid "Delay type"
 msgstr "Tipe penunda"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Delete Action"
 msgstr "Hapus Action"
 
@@ -487,6 +492,7 @@ msgstr "Email Acara"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid ""
@@ -519,8 +525,8 @@ msgid "External"
 msgstr "Eksternal"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Extra Conditions"
 msgstr "Kondisi Ekstra"
 
@@ -570,8 +576,8 @@ msgstr ""
 "dilakukan. Tidak diperiksa pada pembuatan record."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Keep track of what this automation does and why it exists..."
 msgstr "Lacak apa yang otomatisasi Anda lakukan dan kenapa mereka ada..."
 
@@ -601,13 +607,14 @@ msgid "Log Calls"
 msgstr "Catat Panggilan"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Logs"
 msgstr "Log"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid ""
@@ -634,6 +641,7 @@ msgstr "Nama Model"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid ""
@@ -658,6 +666,7 @@ msgstr "Bulan"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid "No record to run the automation on was found."
@@ -665,6 +674,7 @@ msgstr "Tidak ada record untuk menjalankan otomatisasi yang ditemukan."
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid ""
@@ -675,8 +685,8 @@ msgstr ""
 "jadwalnya."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Notes"
 msgstr "Catatan"
 
@@ -768,32 +778,33 @@ msgstr "Hapus pengikut"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Remove followers: %(partner_names)s"
 msgstr "Hapus pengikut: %(partner_names)s"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Rotate Secret"
 msgstr "Rotasikan Secret"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Select a date field..."
 msgstr "Pilih field tanggal..."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Select a value..."
 msgstr "Pilih value..."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Select fields..."
 msgstr "Pilih field-field..."
 
@@ -806,6 +817,7 @@ msgstr "Kirim Pesan Teks SMS"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Send SMS: %(template_name)s"
@@ -813,6 +825,7 @@ msgstr "Kirim SMS: %(template_name)s"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Send Webhook Notification"
@@ -840,6 +853,7 @@ msgstr "Kirim email"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Send email: %(template_name)s"
@@ -898,13 +912,14 @@ msgid "Tag is added"
 msgstr "Tag ditambahka"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "Target Record"
 msgstr "Record Tujuan"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid "Target model of actions %(action_names)s are different from rule model."
@@ -912,6 +927,7 @@ msgstr "Model of action tujuan %(action_names)s berbeda dari model peraturan."
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid ""
@@ -993,25 +1009,26 @@ msgid "Trigger Reference Display Name"
 msgstr "Nama Tampilan Referensi Pemicu"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.ir_actions_server_view_form_automation
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.ir_actions_server_view_form_automation
 msgid "Type"
 msgstr "Tipe"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "URL"
 msgstr "URL"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "URL will be created once the rule is saved."
 msgstr "URL akan dibuat setelah peraturan disimpan."
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/ir_actions_server.py:0
 #, python-format
 msgid "Update"
@@ -1054,6 +1071,7 @@ msgstr "Value Diupdate"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid "Warning"
@@ -1061,6 +1079,7 @@ msgstr "Peringatan"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid "Webhook Log"
@@ -1068,6 +1087,7 @@ msgstr "Webhook Log"
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid "Webhook Logs"
@@ -1112,8 +1132,8 @@ msgstr ""
 "Saat tidak dicentang, peraturan akan disembunyikan dan tidak akan dijalankan."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "When updating"
 msgstr "Saat mengupdate"
 
@@ -1147,6 +1167,7 @@ msgstr ""
 
 #. module: base_automation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_automation/models/base_automation.py:0
 #, python-format
 msgid ""
@@ -1157,8 +1178,8 @@ msgstr ""
 "kegiatan untuk record yang dihapus.  Kegiatan tersebut tidak akan berhasil."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid ""
 "Your webhook URL contains a secret. Don't share it online or carelessly."
 msgstr ""
@@ -1166,14 +1187,14 @@ msgstr ""
 "diri Anda sendiri."
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
 msgid "based on"
 msgstr "berdasarkan pada"
 
 #. module: base_automation
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
 msgid "e.g. Support flow"
 msgstr "contoh Support flow"
 

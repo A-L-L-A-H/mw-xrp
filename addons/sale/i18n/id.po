@@ -47,6 +47,7 @@ msgstr "# dari Sale Order"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "%(attribute)s: %(values)s"
@@ -54,6 +55,7 @@ msgstr "%(attribute)s: %(values)s"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "%(line_description)s (Canceled)"
@@ -61,6 +63,7 @@ msgstr "%(line_description)s (Dibatalkan)"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "%(line_description)s (Draft)"
@@ -68,14 +71,15 @@ msgstr "%(line_description)s (Draft)"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "%(line_description)s (ref: %(reference)s on %(date)s)"
 msgstr "%(line_description)s (referensi: %(reference)s pada %(date)s)"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid ""
 "%)\n"
 "                                            for this proposal, I agree to "
@@ -87,14 +91,15 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid "%s has been created"
 msgstr "%s telah dibuat"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 msgid "&amp;nbsp;"
 msgstr "&amp;nbsp;"
 
@@ -918,21 +923,21 @@ msgstr ""
 "            "
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<i class=\"fa fa-comment\"/> Contact us to get a new quotation."
 msgstr ""
 "<i class=\"fa fa-comment\"/> Hubungi kami untuk mendapatkan quotation baru."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<i class=\"fa fa-comment\"/> Feedback"
 msgstr "<i class=\"fa fa-comment\"/> Feedback"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 msgid ""
 "<i class=\"fa fa-fw fa-check\" role=\"img\" aria-label=\"Done\" "
 "title=\"Done\"/>Done"
@@ -941,52 +946,52 @@ msgstr ""
 "title=\"Selesai\"/>Selesai"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "<i class=\"fa fa-fw fa-check\"/> Authorized"
 msgstr "<i class=\"fa fa-fw fa-check\"/> Diotorisasi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "<i class=\"fa fa-fw fa-check\"/> Paid"
 msgstr "<i class=\"fa fa-fw fa-check\"/> Dibayar"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "<i class=\"fa fa-fw fa-check\"/> Reversed"
 msgstr "<i class=\"fa fa-fw fa-check\"/> Reversed"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 msgid "<i class=\"fa fa-fw fa-clock-o\"/> Expired"
 msgstr "<i class=\"fa fa-fw fa-clock-o\"/> Kadaluwarsa"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "<i class=\"fa fa-fw fa-clock-o\"/> Waiting Payment"
 msgstr "<i class=\"fa fa-fw fa-clock-o\"/> Menunggu Pembayaran"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.utm_campaign_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.utm_campaign_view_kanban
 msgid ""
 "<i class=\"fa fa-fw fa-money me-1\" aria-label=\"Quotations\" role=\"img\"/>"
 msgstr ""
 "<i class=\"fa fa-fw fa-money me-1\" aria-label=\"Quotations\" role=\"img\"/>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 msgid "<i class=\"fa fa-fw fa-remove\"/> Cancelled"
 msgstr "<i class=\"fa fa-fw fa-remove\"/> Dibatalkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.crm_lead_partner_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.crm_lead_partner_kanban_view
 msgid ""
 "<i class=\"fa fa-fw fa-usd\" role=\"img\" aria-label=\"Sale orders\" "
 "title=\"Sales orders\"/>"
@@ -995,8 +1000,8 @@ msgstr ""
 "title=\"Sale order\"/>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid ""
 "<i class=\"fa fa-lock\"/>\n"
 "                    Locked"
@@ -1005,32 +1010,32 @@ msgstr ""
 "                    Dikunci"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<i class=\"fa fa-print\"/> View Details"
 msgstr "<i class=\"fa fa-print\"/> Lihat Detail"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<i class=\"fa fa-times\"/> Reject"
 msgstr "<i class=\"fa fa-times\"/> Tolak"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<small class=\"text-muted\">Your contact</small>"
 msgstr "<small class=\"text-muted\">Kontak Anda</small>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<small><b class=\"text-muted\">Your advantage</b></small>"
 msgstr "<small><b class=\"text-muted\">Keuntungan Anda</b></small>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 msgid ""
 "<span class=\"d-none d-md-inline\">Sales Order #</span>\n"
 "                            <span class=\"d-block d-md-none\">Ref.</span>"
@@ -1039,27 +1044,27 @@ msgstr ""
 "                            <span class=\"d-block d-md-none\">Ref.</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_salesteams_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_salesteams_view_form
 msgid "<span class=\"flex-grow-1\">/ Month</span>"
 msgstr "<span class=\"flex-grow-1\">/ Bulan</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "<span class=\"mx-3\" invisible=\"not require_payment\">of</span>"
 msgstr "<span class=\"mx-3\" invisible=\"not require_payment\">of</span>"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.product_form_view_sale_order_button
 #: model_terms:ir.ui.view,arch_db:sale.product_template_form_view_sale_order_button
-#. openerp-web
 msgid "<span class=\"o_stat_text\">Sold</span>"
 msgstr "<span class=\"o_stat_text\">Dijual</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 msgid ""
 "<span invisible=\"advance_payment_method != 'percentage'\" "
 "class=\"oe_inline\">% </span>\n"
@@ -1079,21 +1084,21 @@ msgstr ""
 "                        </span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<span>Accepted on the behalf of:</span>"
 msgstr "<span>Diterima atas nama:</span>"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "<span>Amount</span>"
 msgstr "<span>Nominal</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_cancel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_cancel_view_form
 msgid ""
 "<span>Are you sure you want to cancel this order? <br/></span>\n"
 "                        <span id=\"display_invoice_alert\" invisible=\"not "
@@ -1110,66 +1115,66 @@ msgstr ""
 "                        </span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<span>By signing this proposal, I agree to the following terms:</span>"
 msgstr ""
 "<span>Dengan menandatangani proposal ini, saya menyetujui syarat-syarat "
 "berikut:</span>"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "<span>Disc.%</span>"
 msgstr "<span>Disc.%</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<span>For an amount of:</span>"
 msgstr "<span>Untuk jumlah sebesar:</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "<span>Taxes</span>"
 msgstr "<span>Pajak</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.product_document_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.product_document_kanban
 msgid "<span>Visibility</span>"
 msgstr "<span>Visibilitas</span>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<span>With payment terms:</span>"
 msgstr "<span>Dengan termin pembayaran:</span>"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "<strong class=\"mr16\">Subtotal</strong>"
 msgstr "<strong class=\"mr16\">Subtotal</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "<strong>Expiration:</strong><br/>"
 msgstr "<strong>Kadaluwarsa:</strong><br/>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "<strong>Fiscal Position Remark:</strong>"
 msgstr "<strong>Keterangan Fiscal Position:</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid ""
 "<strong>No suitable payment option could be found.</strong><br/>\n"
 "                                        If you believe that it is an error, "
@@ -1181,56 +1186,56 @@ msgstr ""
 "error, mohon hubungi administrator website."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "<strong>Salesperson:</strong><br/>"
 msgstr "<strong>Salesperson:</strong><br/>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "<strong>Shipping Address:</strong>"
 msgstr "<strong>Alamat pengiriman:</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "<strong>Signature</strong>"
 msgstr "<strong>Tanda Tangan</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "<strong>Tax excl.: </strong>"
 msgstr "<strong>Tidak termasuk pajak: </strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "<strong>Tax incl.: </strong>"
 msgstr "<strong>Termasuk pajak: </strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<strong>Thank You!</strong><br/>"
 msgstr "<strong>Terima Kasih!</strong><br/>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<strong>This offer expired!</strong>"
 msgstr "<strong>Tawaran ini sudah berakhir!</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "<strong>This quotation has been canceled.</strong>"
 msgstr "<strong>Quotation ini sudah dibatalkan.</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "<strong>Your Reference:</strong><br/>"
 msgstr "<strong>Referensi Anda:</strong><br/>"
 
@@ -1240,15 +1245,15 @@ msgid "A confirmed sales order requires a confirmation date."
 msgstr "Sales order yang dikonfirmasi membutuhkan tanggal konfirmasi."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "A note, whose content usually applies to the section or product above."
 msgstr ""
 "Catatan, yang kontennya biasanya diterapkan ke bagian atau produk di atas."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "A section title"
 msgstr "Judul bagian"
 
@@ -1283,8 +1288,8 @@ msgid "A warning can be set on a product or a customer (Sale)"
 msgstr "Dapat menyetel peringatan pada produk atau pelanggan (Penjualan)"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Ability to select a package type in sales orders and to force a quantity "
 "that is a multiple of the number of units per package."
@@ -1294,6 +1299,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Accept & Pay Quotation"
@@ -1301,20 +1307,21 @@ msgstr "Terima & Bayar Quotation"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Accept & Sign Quotation"
 msgstr "Terima & Tanda Tangani Quotation"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Accept &amp; Pay"
 msgstr "Terima &amp; Bayar"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Accept &amp; Sign"
 msgstr "Setuju &amp; Tandatangani"
 
@@ -1401,26 +1408,26 @@ msgid "Add a new plan"
 msgstr "Tambahkan rencana baru"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Add a note"
 msgstr "Tambahkan catatan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Add a product"
 msgstr "Tambahkan produk"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Add a section"
 msgstr "Add a section"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Add several variants to an order from a grid"
 msgstr "Tambahkan beberapa varian untuk pesanan dari grid"
 
@@ -1430,8 +1437,8 @@ msgid "Allowed So Line"
 msgstr "Baris SO yang Diizinkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Allows you to send Pro-Forma Invoice to your customers"
 msgstr "Ijinkan untuk mengirim Faktur Proforma kepada pelanggan"
 
@@ -1551,14 +1558,14 @@ msgid "Analytic lines"
 msgstr "Baris Analitik"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_line_wizard_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_line_wizard_form
 msgid "Apply"
 msgstr "Terapkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Apply manual discounts on sales order lines or display discounts computed "
 "from pricelists (option to activate in the pricelist configuration)."
@@ -1568,20 +1575,20 @@ msgstr ""
 "harga)."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 msgid "Are you sure you want to cancel the"
 msgstr "Apakah Anda yaking ingin membatalkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 msgid "Are you sure you want to cancel the selected quotation?"
 msgstr "Apakah Anda yakin ingin membatalkan quotation yang dipilih?"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid ""
 "Are you sure you want to void the authorized transaction? This action can't "
 "be undone."
@@ -1616,9 +1623,9 @@ msgid "Attribute Value"
 msgstr "Nilai Atribut"
 
 #. module: sale
+#. openerp-web
 #: model:ir.ui.menu,name:sale.menu_product_attribute_action
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "Attributes"
 msgstr "Atribut"
 
@@ -1638,8 +1645,8 @@ msgid "Automatic Invoice"
 msgstr "Faktur Otomatis"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Bacon Burger"
 msgstr "Bacon Burger"
 
@@ -1670,8 +1677,8 @@ msgid "Body content is the same as the template"
 msgstr "Konten badan sama dengan templat"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Boost your sales with multiple kinds of programs: Coupons, Promotions, Gift "
 "Card, Loyalty. Specific conditions can be set (products, customers, minimum "
@@ -1684,14 +1691,14 @@ msgstr ""
 "jumlah) atau produk-produk gratis."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "By paying this <u>down payment</u> of"
 msgstr "Dengan membayar <u>down payment</u> ini yang sejumlah"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "By paying this proposal, I agree to the following terms:"
 msgstr "Dengan membayar proposal ini, saya menyetujui persyaratan berikut:"
 
@@ -1715,16 +1722,17 @@ msgid "Can Edit Product"
 msgstr "Bisa Ubah Produk"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_cancel_view_form
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
-#. openerp-web
 msgid "Cancel"
 msgstr "Batal"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Cancel %s"
@@ -1736,9 +1744,9 @@ msgid "Cancel multiple quotations"
 msgstr "Batalkan lebih dari satu quotation"
 
 #. module: sale
+#. openerp-web
 #: model:ir.actions.act_window,name:sale.action_mass_cancel_orders
 #: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
-#. openerp-web
 msgid "Cancel quotations"
 msgstr "Batalkan quotation"
 
@@ -1750,6 +1758,7 @@ msgstr "Dibatalkan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid ""
@@ -1780,14 +1789,14 @@ msgstr ""
 "'Harga Prabayar/Tetap'.\n"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Capture Transaction"
 msgstr "Cetak Transaksi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Catalog"
 msgstr "Katalog"
 
@@ -1798,6 +1807,7 @@ msgstr "Kategori"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid ""
@@ -1816,6 +1826,7 @@ msgstr "Pilih antara tanda tangan elektronik atau pembayaran online."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/onboarding_onboarding_step.py:0
 #, python-format
 msgid "Choose how to confirm quotations"
@@ -1838,8 +1849,8 @@ msgid "Click to define an invoicing target"
 msgstr "Klik untuk mendefinisikan target faktur"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Close"
 msgstr "Tutup"
 
@@ -1849,8 +1860,8 @@ msgid "Communication"
 msgstr "Komunikasi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Communication history"
 msgstr "Sejarah komunikasi"
 
@@ -1860,6 +1871,7 @@ msgid "Companies"
 msgstr "Perusahaan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_advance_payment_inv__company_id
 #: model:ir.model.fields,field_description:sale.field_sale_order__company_id
 #: model:ir.model.fields,field_description:sale.field_sale_order_discount__company_id
@@ -1867,7 +1879,6 @@ msgstr "Perusahaan"
 #: model:ir.model.fields,field_description:sale.field_sale_report__company_id
 #: model:ir.model.fields,field_description:sale.field_utm_campaign__company_id
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -1879,8 +1890,8 @@ msgid "Complete your company's data"
 msgstr "Selesaikan data perusahaan Anda"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Compute shipping costs and ship with DHL<br/>\n"
 "                                    <strong>(please go to Home&gt;Apps to "
@@ -1891,14 +1902,14 @@ msgstr ""
 "untuk menginstal)</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Compute shipping costs and ship with Easypost"
 msgstr "Hitung ongkos pengiriman dan kirim dengan Easypost"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Compute shipping costs and ship with FedEx<br/>\n"
 "                                    <strong>(please go to Home&gt;Apps to "
@@ -1909,20 +1920,20 @@ msgstr ""
 "untuk menginstal)</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Compute shipping costs and ship with Sendcloud"
 msgstr "Hitung ongkos pengiriman dan kirim dengan Sendcloud"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Compute shipping costs and ship with Shiprocket"
 msgstr "Hitung biaya pengiriman dan kirim dengan Shiprocket"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Compute shipping costs and ship with UPS<br/>\n"
 "                                    <strong>(please go to Home&gt;Apps to "
@@ -1933,8 +1944,8 @@ msgstr ""
 "untuk menginstal)</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Compute shipping costs and ship with USPS<br/>\n"
 "                                    <strong>(please go to Home&gt;Apps to "
@@ -1945,14 +1956,14 @@ msgstr ""
 "untuk menginstal)</strong>"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Compute shipping costs and ship with bpost"
 msgstr "Hitung ongkos pengiriman dan kirim dengan bpost"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Compute shipping costs on orders"
 msgstr "Hitung ongkos pengiriman pada order"
 
@@ -1967,8 +1978,8 @@ msgid "Configuration"
 msgstr "Konfigurasi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Confirm"
 msgstr "Konfirmasi"
 
@@ -1983,8 +1994,8 @@ msgid "Confirmed order"
 msgstr "Order dikonfirmasi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Connectors"
 msgstr "Konektor"
 
@@ -1994,9 +2005,9 @@ msgid "Consolidated Billing"
 msgstr "Biling Dikonsolidasi"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model,name:sale.model_res_partner
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
-#. openerp-web
 msgid "Contact"
 msgstr "Kontak"
 
@@ -2025,27 +2036,27 @@ msgid "Coupons & Loyalty"
 msgstr "Kupon & Loyalitas"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
 msgid "Create Date"
 msgstr "Tanggal dibuat"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 msgid "Create Draft Invoice"
 msgstr "Buat Faktur Draf"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_advance_payment_inv__advance_payment_method
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Create Invoice"
 msgstr "Buat Faktur"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 msgid "Create Invoices"
 msgstr "Buat Faktur"
 
@@ -2114,9 +2125,9 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__create_date
 #: model_terms:ir.ui.view,arch_db:sale.view_quotation_tree
-#. openerp-web
 msgid "Creation Date"
 msgstr "Tanggal Pembuatan"
 
@@ -2165,19 +2176,19 @@ msgid "Custom payment instructions"
 msgstr "Instruksi pembayaran custom"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__partner_id
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__order_partner_id
 #: model:ir.model.fields,field_description:sale.field_sale_report__partner_id
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
-#. openerp-web
 msgid "Customer"
 msgstr "Pelanggan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_report__country_id
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
-#. openerp-web
 msgid "Customer Country"
 msgstr "Negara Pelanggan"
 
@@ -2187,9 +2198,9 @@ msgid "Customer Entity"
 msgstr "Entitas Pelanggan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_report__industry_id
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
-#. openerp-web
 msgid "Customer Industry"
 msgstr "Industri Pelanggan"
 
@@ -2204,8 +2215,8 @@ msgid "Customer Reference"
 msgstr "Referensi Pelanggan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Customer Signature"
 msgstr "Tanda Tangan Pelanggan"
 
@@ -2226,6 +2237,7 @@ msgstr "ZIP Pelanggan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/payment_link_wizard.py:0
 #, python-format
 msgid "Customer needs to pay at least %(amount)s to confirm the order."
@@ -2246,8 +2258,8 @@ msgid "Customize your quotes and orders."
 msgstr "Kustomisasi quote dan order Anda."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "DHL Connector"
 msgstr "DHL Connector"
 
@@ -2257,22 +2269,22 @@ msgid "DHL Express Connector"
 msgstr "DHL Express Connector"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 msgid "Date"
 msgstr "Tanggal"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Date:"
 msgstr "Tanggal:"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,help:sale.field_res_company__quotation_validity_days
 #: model:ir.model.fields,help:sale.field_res_config_settings__quotation_validity_days
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid ""
 "Days between quotation proposal and expiration. 0 days means automatic "
 "expiration is disabled"
@@ -2303,14 +2315,14 @@ msgid "Default product used for down payments"
 msgstr "Produk default digunakan untuk down payment"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Default values"
 msgstr "Default value"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Default values used when creating new quotations. Those can still be changed "
 "on each quotation."
@@ -2319,19 +2331,20 @@ msgstr ""
 "diganti untuk setiap quotation."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Deliver Content by Email"
 msgstr "Kirim Konten melalui Email"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Delivered"
 msgstr "Sudah Terkirim"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "Delivered Quantity: %s"
@@ -2348,9 +2361,9 @@ msgid "Delivery Address"
 msgstr "Alamat Tujuan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__commitment_date
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Delivery Date"
 msgstr "Tanggal Pengiriman"
 
@@ -2390,35 +2403,35 @@ msgid "Deposit Product"
 msgstr "Setor Produk"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__name
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Description"
 msgstr "Deskripsi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Disc.%"
 msgstr "Disc.%"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_cancel_view_form
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_line_wizard_form
-#. openerp-web
 msgid "Discard"
 msgstr "Buang"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/models/sale_order.py:0
 #: code:addons/sale/wizard/sale_order_discount.py:0
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_line_wizard_form
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #, python-format
-#. openerp-web
 msgid "Discount"
 msgstr "Diskon"
 
@@ -2453,13 +2466,14 @@ msgid "Discount Wizard"
 msgstr "Wizard Diskon"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Discount:"
 msgstr "Diskon:"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_order_discount.py:0
 #, python-format
 msgid "Discount: %(percent)s%%"
@@ -2467,6 +2481,7 @@ msgstr "Diskon: %(percent)s%%"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_order_discount.py:0
 #, python-format
 msgid "Discount: %(percent)s%%- On products with the following taxes %(taxes)s"
@@ -2474,8 +2489,8 @@ msgstr ""
 "Diskon: %(percent)s%%- Pada produk dengan pajak-pajak berikut %(taxes)s"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Discounts, Loyalty & Gift Card"
 msgstr "Diskon, Loyalitas & Gift Card"
 
@@ -2512,14 +2527,14 @@ msgid "Distribution Analytic Account"
 msgstr "Distribution Analytic Account"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Documentation"
 msgstr "Dokumentasi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Documents"
 msgstr "Dokumen"
 
@@ -2530,6 +2545,7 @@ msgstr "Ruang Lingkup"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid "Down Payment"
@@ -2552,6 +2568,7 @@ msgstr "Product Down Payment"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid "Down Payment: %(date)s (Draft)"
@@ -2559,16 +2576,17 @@ msgstr "Down Payment: %(date)s (Draft)"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/models/sale_order.py:0
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #, python-format
-#. openerp-web
 msgid "Down Payments"
 msgstr "Down Payment"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid "Down payment"
@@ -2585,13 +2603,14 @@ msgid "Down payment (percentage)"
 msgstr "Down Payment (persentase)"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Down payment <br/>"
 msgstr "Down payment <br/>"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid "Down payment invoice"
@@ -2599,6 +2618,7 @@ msgstr "Down payment faktur"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid "Down payment of %s%%"
@@ -2615,10 +2635,10 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 #, python-format
-#. openerp-web
 msgid "Draft Invoices"
 msgstr "Rancangan Faktur"
 
@@ -2655,8 +2675,8 @@ msgid "Expected Date"
 msgstr "Tanggal Perkiraan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Expected:"
 msgstr "Diharapkan:"
 
@@ -2666,21 +2686,22 @@ msgid "Expiration"
 msgstr "Kadaluwarsa"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Expiration Date:"
 msgstr "Tanggal Kadaluwarsa:"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Expires on %(date)s"
 msgstr "Kadaluwarsa pada %(date)s"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 msgid "Extended Filters"
 msgstr "Penyaring Tambahan"
 
@@ -2691,15 +2712,16 @@ msgstr "Value Ekstra"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "Extra line with %s"
 msgstr "Baris ekstra dengan %s"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_res_config_settings__module_delivery_fedex
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "FedEx Connector"
 msgstr "FedEx Connector"
 
@@ -2724,8 +2746,8 @@ msgid "Fixed Amount"
 msgstr "Jumlah Tetap"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_home_sale
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_home_sale
 msgid "Follow, view or pay your orders"
 msgstr "Ikuti, lihat atau bayar order Anda"
 
@@ -2761,23 +2783,23 @@ msgstr ""
 "faktur sesuai keinginan Anda."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Full amount <br/>"
 msgstr "Jumlah penuh <br/>"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields.selection,name:sale.selection__sale_order__invoice_status__invoiced
 #: model:ir.model.fields.selection,name:sale.selection__sale_order_line__invoice_status__invoiced
 #: model:ir.model.fields.selection,name:sale.selection__sale_report__invoice_status__invoiced
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
-#. openerp-web
 msgid "Fully Invoiced"
 msgstr "Selesai"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 msgid "Future Activities"
 msgstr "Kegiatan - Kegiatan Mendatang"
 
@@ -2792,14 +2814,14 @@ msgid "Generate a Payment Link"
 msgstr "Buat Link Pembayaran"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Generate the invoice automatically when the online payment is confirmed"
 msgstr "Buat faktur secara otomatis saat pembayaran online sudah dikonfirmasi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Get warnings in orders for products or customers"
 msgstr "Terima peringatan pada order untuk produk atau pelanggan"
 
@@ -2816,8 +2838,8 @@ msgid "Good job, let's continue."
 msgstr "Kerja bagus, ayo lanjutkan."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Grant discounts on sales order lines"
 msgstr "Berikan diskon pada baris sale order"
 
@@ -2827,10 +2849,10 @@ msgid "Gross Weight"
 msgstr "Berat kotor"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -2907,8 +2929,8 @@ msgstr ""
 "dengan urutan terendah akan digunakan."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid ""
 "If the sale is locked, you can not modify it anymore. However, you will "
 "still be able to invoice or deliver."
@@ -2929,27 +2951,28 @@ msgstr ""
 "terpengaruh."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Import Amazon orders and sync deliveries"
 msgstr "Import pemesanan Amazon dan selaraskan pengiriman"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/product_template.py:0
 #, python-format
 msgid "Import Template for Products"
 msgstr "Impor Templat untuk Produk"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.product_view_search_catalog
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.product_view_search_catalog
 msgid "In the Order"
 msgstr "Di dalam Order"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Incl. tax)"
 msgstr "termasuk pajak)"
 
@@ -2960,6 +2983,7 @@ msgstr "Akun Laba"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_order_discount.py:0
 #, python-format
 msgid "Invalid discount amount"
@@ -2967,6 +2991,7 @@ msgstr "Jumlah diskon tidak valid"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "Invalid order."
@@ -2974,6 +2999,7 @@ msgstr "Order tidak valid."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "Invalid signature data."
@@ -2981,6 +3007,7 @@ msgstr "Data tanda tangan tidak valid."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/account_move.py:0
 #, python-format
 msgid "Invoice %s paid"
@@ -3022,8 +3049,8 @@ msgid "Invoice Lines"
 msgstr "Baris Faktur"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 msgid "Invoice Sales Order"
 msgstr "Fakturkan Order Penjualan"
 
@@ -3035,8 +3062,8 @@ msgid "Invoice Status"
 msgstr "Status Faktur"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.product_template_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.product_template_form_view
 msgid "Invoice after delivery, based on quantities delivered, not ordered."
 msgstr ""
 "Faktur setelah pengiriman, berdasarkan kuantitas terkirim, bukan yang "
@@ -3064,8 +3091,8 @@ msgid "Invoice what is ordered"
 msgstr "Fakturkan yang dipesan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Invoiced"
 msgstr "Telah Difakturkan"
 
@@ -3076,6 +3103,7 @@ msgstr "Kuantitas Difakturkan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "Invoiced Quantity: %s"
@@ -3087,11 +3115,11 @@ msgid "Invoiced This Month"
 msgstr "Difakturkan Bulan Ini"
 
 #. module: sale
+#. openerp-web
 #: model:ir.actions.act_window,name:sale.action_invoice_salesteams
 #: model:ir.model.fields,field_description:sale.field_sale_order__invoice_ids
 #: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Invoices"
 msgstr "Faktur"
 
@@ -3106,22 +3134,22 @@ msgid "Invoices Statistics"
 msgstr "Statistik Faktur"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Invoicing"
 msgstr "Penagihan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Invoicing Address"
 msgstr "Alamat Faktur"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Invoicing Address:"
 msgstr "Alamat Faktur:"
 
@@ -3143,14 +3171,14 @@ msgid "Invoicing Target"
 msgstr "Target Faktur"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Invoicing and Shipping Address"
 msgstr "Alamat Faktur dan Pengiriman"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Invoicing and Shipping Address:"
 msgstr "Faktur dan Alamat Pengiriman:"
 
@@ -3192,6 +3220,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid ""
@@ -3217,8 +3246,8 @@ msgid "Language"
 msgstr "Bahasa"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Last Invoices"
 msgstr "Faktur-Faktur Terakhir"
 
@@ -3245,8 +3274,8 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
@@ -3256,8 +3285,8 @@ msgid "Lead Time"
 msgstr "Lama Waktu"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Let your customers log in to see their documents"
 msgstr "Ijinkan pelanggan Anda masuk untuk melihat dokumen mereka"
 
@@ -3276,8 +3305,8 @@ msgid "Lets keep electronic signature for now."
 msgstr "Mari simpan tanda tangan elektronik untuk sekarang."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Lock"
 msgstr "Kunci"
 
@@ -3310,8 +3339,8 @@ msgid "Mail Template"
 msgstr "Templat Email"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Make your quote attractive by adding header pages, product descriptions and "
 "footer pages to your quote."
@@ -3320,8 +3349,8 @@ msgstr ""
 "keterangan produk dan footer halaman ke quotation Anda."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Manage Promotions, coupons, loyalty cards, Gift cards & eWallet"
 msgstr "Kelola Promosi, kupon, kartu loyalitas, Gift card & Dompet elektronik"
 
@@ -3369,8 +3398,8 @@ msgid "Mark Quotation as Sent"
 msgstr "Tandai Quotation sebagai Terkirim"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.account_invoice_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.account_invoice_form
 msgid "Marketing"
 msgstr "Pemasaran"
 
@@ -3384,9 +3413,9 @@ msgid "Medium"
 msgstr "Media"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.product_template_form_view_sale_order_button
 #: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#. openerp-web
 msgid "Message"
 msgstr "Pesan"
 
@@ -3428,8 +3457,8 @@ msgid "Missing required fields on accountable sale order line."
 msgstr "Kekurangan field yang diperlukan pada baris accountable sale order."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Mitchell Admin"
 msgstr "Mitchell Admin"
 
@@ -3439,25 +3468,26 @@ msgid "My Activity Deadline"
 msgstr "Deadline Kegiatan Saya"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 msgid "My Orders"
 msgstr "Orderku"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_quotation
 msgid "My Quotations"
 msgstr "Quotation Saya"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
 msgid "My Sales Order Lines"
 msgstr "Detail Order Penjualanku"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "New"
@@ -3500,14 +3530,14 @@ msgid "No Message"
 msgstr "Tidak Ada Pesan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "No further requirements for this payment"
 msgstr "Tidak ada persyaratan lebih lanjut untuk pembayaran ini"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "No longer edit orders once confirmed"
 msgstr "Tidak ijinkan ubah order yang telah dikonfirmasi"
 
@@ -3522,9 +3552,9 @@ msgid "No orders to upsell found."
 msgstr "Tidak ada order untuk upsell yang ditemukan."
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields.selection,name:sale.selection__sale_order_line__display_type__line_note
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Note"
 msgstr "Catatan"
 
@@ -3543,8 +3573,8 @@ msgid "Now, we'll create a sample quote."
 msgstr "Sekarang, mari membual contoh quote."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 msgid "Number"
 msgstr "Nomor"
 
@@ -3612,6 +3642,7 @@ msgstr "Langkah Onboarding"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid ""
@@ -3679,6 +3710,7 @@ msgstr "Hanya down payment yang dikonfirmasi akan diperhitungkan."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Only draft orders can be marked as sent directly."
@@ -3703,6 +3735,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/product_product.py:0
 #, python-format
 msgid "Operation not supported"
@@ -3722,15 +3755,15 @@ msgstr ""
 "misalnya {{ object.partner_id.lang }}."
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
-#. openerp-web
 msgid "Order"
 msgstr "Order"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Order #"
 msgstr "Order #"
 
@@ -3746,6 +3779,7 @@ msgstr "Jumlah Order"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/controllers/portal.py:0
 #: model:ir.model.fields,field_description:sale.field_sale_order__date_order
 #: model:ir.model.fields,field_description:sale.field_sale_report__date
@@ -3755,27 +3789,26 @@ msgstr "Jumlah Order"
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #, python-format
-#. openerp-web
 msgid "Order Date"
 msgstr "Tanggal Order"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "Order Date:"
 msgstr "Tanggal Order:"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 msgid "Order Date: Last 365 Days"
 msgstr "Tanggal Order: 365 Hari Terakhir"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__order_line
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Order Lines"
 msgstr "Detail Order"
 
@@ -3798,19 +3831,21 @@ msgstr "Upsell Order"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "Order signed by %s"
 msgstr "Urutan yang ditandatangani oleh %s"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
 msgid "Order to Invoice"
 msgstr "Order siap Difakturkan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "Ordered Quantity: %(old_qty)s -> %(new_qty)s"
@@ -3838,10 +3873,10 @@ msgid "Orders"
 msgstr "Order"
 
 #. module: sale
+#. openerp-web
 #: model:ir.actions.act_window,name:sale.action_orders_to_invoice
 #: model:ir.ui.menu,name:sale.menu_sale_order_invoice
 #: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#. openerp-web
 msgid "Orders to Invoice"
 msgstr "Order siap Difakturkan"
 
@@ -3852,14 +3887,14 @@ msgid "Orders to Upsell"
 msgstr "Order Penjualan untuk Upsell"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Oscar Morgan"
 msgstr "Oscar Morgan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Other Info"
 msgstr "Info Lainnya"
 
@@ -3869,9 +3904,9 @@ msgid "PDF Quote"
 msgstr "Quotation PDF"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_res_config_settings__module_sale_pdf_quote_builder
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "PDF Quote builder"
 msgstr "Pembuat Quotation PDF"
 
@@ -3901,14 +3936,14 @@ msgid "Partner Credit Warning"
 msgstr "Peringatan Kredit Mitra"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Pay Now"
 msgstr "Bayar sekarang"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Pay with"
 msgstr "Bayar dengan"
 
@@ -3944,9 +3979,9 @@ msgid "Payment Provider"
 msgstr "Penyedia Pembayaran"
 
 #. module: sale
+#. openerp-web
 #: model:ir.ui.menu,name:sale.payment_provider_menu
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "Payment Providers"
 msgstr "Penyedia Pembayaran"
 
@@ -3976,8 +4011,8 @@ msgid "Payment Transactions"
 msgstr "Transaksi Tagihan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Payment terms"
 msgstr "Termin pembayaran"
 
@@ -3992,8 +4027,8 @@ msgid "Portal Access URL"
 msgstr "Portal Access URL"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Prepayment amount"
 msgstr "Jumlah pembayaran di muka"
 
@@ -4006,6 +4041,7 @@ msgstr "Persentase pembayaran di muka"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/res_company.py:0
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
@@ -4013,8 +4049,8 @@ msgid "Prepayment percentage must be a valid percentage."
 msgstr "Persentase pembayaran di muka harus merupakan persentase valid."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Preview"
 msgstr "Pratinjau"
 
@@ -4040,15 +4076,15 @@ msgid "Pricelist Item"
 msgstr "Item Daftar Harga"
 
 #. module: sale
+#. openerp-web
 #: model:ir.ui.menu,name:sale.menu_product_pricelist_main
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "Pricelists"
 msgstr "Daftar Harga"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Pricing"
 msgstr "Harga"
 
@@ -4058,8 +4094,8 @@ msgid "Pro-Forma Invoice"
 msgstr "Faktur Proforma"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Pro-Forma Invoice #"
 msgstr "Faktur Pro-Forma #"
 
@@ -4069,6 +4105,7 @@ msgid "Pro-forma Invoices"
 msgstr "Faktur Proforma"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model,name:sale.model_product_template
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__product_id
 #: model:ir.model.fields,field_description:sale.field_sale_report__product_tmpl_id
@@ -4077,7 +4114,6 @@ msgstr "Faktur Proforma"
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
-#. openerp-web
 msgid "Product"
 msgstr "Produk"
 
@@ -4092,8 +4128,8 @@ msgid "Product Attribute Custom Value"
 msgstr "Atribut Produk Custom Value"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Product Catalog"
 msgstr "Katalog Produk"
 
@@ -4108,9 +4144,9 @@ msgid "Product Categories"
 msgstr "Kategori Produk"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_report__categ_id
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
-#. openerp-web
 msgid "Product Category"
 msgstr "Kategori Produk"
 
@@ -4140,10 +4176,10 @@ msgid "Product Uom Readonly"
 msgstr "Satuan Ukuran Produk Readonly"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model,name:sale.model_product_product
 #: model:ir.model.fields,field_description:sale.field_sale_report__product_id
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
-#. openerp-web
 msgid "Product Variant"
 msgstr "Varian Produk"
 
@@ -4154,6 +4190,7 @@ msgstr "Varian Produk"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Product prices have been recomputed according to pricelist %s."
@@ -4161,6 +4198,7 @@ msgstr "Harga produk hanya dapat dihitung ulang berdasarkan daftar harga %s."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Product prices have been recomputed."
@@ -4168,31 +4206,32 @@ msgstr "Harga produk telah dihitung ulang."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Product taxes have been recomputed according to fiscal position %s."
 msgstr "Pajak produk telah dihitung ulang berdasarkan posisi fiskal %s."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Product used for down payments"
 msgstr "Produk yang digunakan untuk down payment"
 
 #. module: sale
+#. openerp-web
 #: model:ir.actions.act_window,name:sale.product_template_action
 #: model:ir.ui.menu,name:sale.menu_product_template_action
 #: model:ir.ui.menu,name:sale.menu_reporting_product
 #: model:ir.ui.menu,name:sale.prod_config_main
 #: model:ir.ui.menu,name:sale.product_menu_catalog
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "Products"
 msgstr "Produk"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_line_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_line_tree
 msgid "Qty"
 msgstr "Jml"
 
@@ -4222,16 +4261,16 @@ msgid "Qty To Invoice"
 msgstr "Jml siap Difakturkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Quantities to invoice from sales orders"
 msgstr "Jumlah siap difakturkan pada order penjualan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__product_uom_qty
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "Quantity"
 msgstr "Kuantitas"
 
@@ -4241,13 +4280,14 @@ msgid "Quantity To Invoice"
 msgstr "Kuantitas Untuk Difaktur"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Quantity:"
 msgstr "Jumlah:"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/models/sale_order.py:0
 #: model:ir.model.fields.selection,name:sale.selection__product_document__attached_on__quotation
 #: model:ir.model.fields.selection,name:sale.selection__sale_order__state__draft
@@ -4255,14 +4295,13 @@ msgstr "Jumlah:"
 #: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
 #: model_terms:ir.ui.view,arch_db:sale.product_document_search
 #, python-format
-#. openerp-web
 msgid "Quotation"
 msgstr "Penawaran"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-#. openerp-web
 msgid "Quotation #"
 msgstr "Penawaran #"
 
@@ -4272,15 +4311,15 @@ msgid "Quotation Count"
 msgstr "Jumlah Quotation"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Quotation Date"
 msgstr "Tanggal Penawaran"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Quotation Date:"
 msgstr "Tanggal Quotation:"
 
@@ -4292,6 +4331,7 @@ msgstr "Penawaran Terkirim"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/res_config_settings.py:0
 #, python-format
 msgid "Quotation Validity is required and must be greater or equal to 0."
@@ -4312,12 +4352,14 @@ msgstr "Penawaran terkirim"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "Quotation viewed by customer %s"
 msgstr "Quotation yang dilihat oleh pelanggan %s"
 
 #. module: sale
+#. openerp-web
 #: model:ir.actions.act_window,name:sale.action_quotations
 #: model:ir.actions.act_window,name:sale.action_quotations_salesteams
 #: model:ir.actions.act_window,name:sale.action_quotations_with_onboarding
@@ -4330,13 +4372,12 @@ msgstr "Quotation yang dilihat oleh pelanggan %s"
 #: model_terms:ir.ui.view,arch_db:sale.utm_campaign_view_kanban
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_quotation_tree
-#. openerp-web
 msgid "Quotations"
 msgstr "Penawaran"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Quotations & Orders"
 msgstr "Quotation & Pesanan"
 
@@ -4351,8 +4392,8 @@ msgid "Quotations and Sales"
 msgstr "Penawaran dan Penjualan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_home_sale
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_home_sale
 msgid "Quotations to review"
 msgstr "Quotation untuk ditinjau"
 
@@ -4379,19 +4420,20 @@ msgid "Recipients"
 msgstr "Penerima"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Recompute all prices based on this pricelist"
 msgstr "Hitung ulang semua harga berdasarkan daftar harga ini"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Recompute all taxes based on this fiscal position"
 msgstr "Hitung ulang semua pajak berdasarkan posisi fiskal ini"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "Reference"
@@ -4413,8 +4455,8 @@ msgid "Regular invoice"
 msgstr "Faktur reguler"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Reject This Quotation"
 msgstr "Tolak Quotation Ini"
 
@@ -4445,8 +4487,8 @@ msgstr ""
 "Permintaan tanda tangan online dari pelanggan untuk mengonfirmasi order."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Request an online prepayment from your customers to confirm orders. You can "
 "ask them to fully pay the order or partially with a downpayment"
@@ -4456,13 +4498,14 @@ msgstr ""
 "parsial dengan downpayment"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Request an online signature to confirm orders"
 msgstr "Minta tanda tangan online untuk mengonfirmasi pesanan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Requested date is too soon."
@@ -4482,9 +4525,9 @@ msgstr ""
 "terkonfirmasi)"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.utm_campaign_view_form
 #: model_terms:ir.ui.view,arch_db:sale.utm_campaign_view_kanban
-#. openerp-web
 msgid "Revenues"
 msgstr "Pendapatan"
 
@@ -4499,14 +4542,14 @@ msgid "SMS Delivery error"
 msgstr "Kesalahan Pengiriman SMS`"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "SO0000"
 msgstr "SO0000"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Sale Information"
 msgstr "Informasi Sale"
 
@@ -4538,8 +4581,8 @@ msgid "Sale Order Warnings"
 msgstr "Peringatan Sale Order Jumlah Sale Orders"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.account_invoice_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.account_invoice_form
 msgid "Sale Orders"
 msgstr "Sale Orders"
 
@@ -4559,8 +4602,8 @@ msgid "Sale Quotation Onboarding"
 msgstr "Onboarding Sale Quotation"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Sale Warnings"
 msgstr "Peringatan Sale"
 
@@ -4575,6 +4618,7 @@ msgid "Sale orders to cancel"
 msgstr "Sale order untuk dibatalkan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_product_packaging__sales
 #: model:ir.ui.menu,name:sale.menu_reporting_sales
 #: model:ir.ui.menu,name:sale.sale_menu_root
@@ -4583,7 +4627,6 @@ msgstr "Sale order untuk dibatalkan"
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Sales"
 msgstr "Penjualan"
 
@@ -4594,6 +4637,7 @@ msgstr "Faktur Pembayaran Penjualan di Muka"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/models/crm_team.py:0
 #: model:ir.actions.act_window,name:sale.action_order_report_all
 #: model:ir.actions.act_window,name:sale.action_order_report_so_salesteam
@@ -4603,7 +4647,6 @@ msgstr "Faktur Pembayaran Penjualan di Muka"
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_pivot
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #, python-format
-#. openerp-web
 msgid "Sales Analysis"
 msgstr "Analisa Penjualan"
 
@@ -4629,6 +4672,7 @@ msgstr "Analisis Laporan Sales"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/models/sale_order.py:0
 #: model:ir.model,name:sale.model_sale_order
 #: model:ir.model.fields,field_description:sale.field_res_partner__sale_order_ids
@@ -4640,7 +4684,6 @@ msgstr "Analisis Laporan Sales"
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_view_activity
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #, python-format
-#. openerp-web
 msgid "Sales Order"
 msgstr "Order Penjualan"
 
@@ -4656,9 +4699,9 @@ msgid "Sales Order Confirmed"
 msgstr "Order Penjualan Dikonfirmasi"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_account_analytic_line__so_line
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_line_view_form_readonly
-#. openerp-web
 msgid "Sales Order Item"
 msgstr "Item Sales Order"
 
@@ -4671,35 +4714,36 @@ msgid "Sales Order Line"
 msgstr "Baris Pesanan Penjualan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_account_move_line__sale_line_ids
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #: model_terms:ir.ui.view,arch_db:sale.view_order_line_tree
-#. openerp-web
 msgid "Sales Order Lines"
 msgstr "Detail Order Penjualan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
 msgid "Sales Order Lines ready to be invoiced"
 msgstr "Detail Order Penjualan siap difakturkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
 msgid "Sales Order Lines related to a Sales Order of mine"
 msgstr "Baris Order Penjualan yang terkait dengan Order Penjualan saya"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/models/payment_transaction.py:0
 #: model_terms:ir.ui.view,arch_db:sale.transaction_form_inherit_sale
 #, python-format
-#. openerp-web
 msgid "Sales Order(s)"
 msgstr "Sale Order"
 
 #. module: sale
+#. openerp-web
 #: model:ir.actions.act_window,name:sale.action_orders
 #: model:ir.actions.act_window,name:sale.action_orders_salesteams
 #: model:ir.actions.act_window,name:sale.action_orders_to_invoice_salesteams
@@ -4714,11 +4758,11 @@ msgstr "Sale Order"
 #: model_terms:ir.ui.view,arch_db:sale.view_sale_order_calendar
 #: model_terms:ir.ui.view,arch_db:sale.view_sale_order_graph
 #: model_terms:ir.ui.view,arch_db:sale.view_sale_order_pivot
-#. openerp-web
 msgid "Sales Orders"
 msgstr "Order Penjualan"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model,name:sale.model_crm_team
 #: model:ir.model.fields,field_description:sale.field_account_bank_statement_line__team_id
 #: model:ir.model.fields,field_description:sale.field_account_invoice_report__team_id
@@ -4730,7 +4774,6 @@ msgstr "Order Penjualan"
 #: model_terms:ir.ui.view,arch_db:sale.view_account_invoice_report_search_inherit
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
-#. openerp-web
 msgid "Sales Team"
 msgstr "Tim Penjualan"
 
@@ -4784,19 +4827,20 @@ msgstr "Sales: Kirim Quotation"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/crm_team.py:0
 #, python-format
 msgid "Sales: Untaxed Total"
 msgstr "Penjualan: Total Sebelum Pajak"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__user_id
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__salesman_id
 #: model:ir.model.fields,field_description:sale.field_sale_report__user_id
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
-#. openerp-web
 msgid "Salesperson"
 msgstr "Penjual"
 
@@ -4807,6 +4851,7 @@ msgstr "Salesperson"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/onboarding_onboarding_step.py:0
 #, python-format
 msgid "Sample Order Line"
@@ -4814,6 +4859,7 @@ msgstr "Baris Sampel Order"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/onboarding_onboarding_step.py:0
 #, python-format
 msgid "Sample Product"
@@ -4825,9 +4871,9 @@ msgid "Sample Quotation"
 msgstr "Sampel Quotation"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
-#. openerp-web
 msgid "Search Sales Order"
 msgstr "Cari Order Penjualan"
 
@@ -4837,8 +4883,8 @@ msgid "Section"
 msgstr "Bagian"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Section Name (eg. Products, Services)"
 msgstr "Nama Bagian (contoh Produk, Layanan)"
 
@@ -4869,32 +4915,32 @@ msgstr ""
 "alur. Pesan harus ditulis pada kolom berikutnya."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Sell and purchase products in different units of measure"
 msgstr "Jual dan beli produk dalam satuan yang berbeda"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Sell products by multiple of unit # per package"
 msgstr "Jual produk menurut jumlah unit # tiap paket"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Sell variants of a product using attributes (size, color, etc.)"
 msgstr "Jual varian produk menggunakan atribut (ukuran, warna, dsb.)"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Send PRO-FORMA Invoice"
 msgstr "Kirim Faktur Proforma"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Send a product-specific email once the invoice is validated"
 msgstr "Kirim email spesifik ke produk setelah faktur divalidasi"
 
@@ -4904,20 +4950,20 @@ msgid "Send a quotation to test the customer portal."
 msgstr "Kirim quotation untuk menguji portal pelanggan."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_cancel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_cancel_view_form
 msgid "Send and cancel"
 msgstr "Kirim dan batalkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Send by Email"
 msgstr "Kirim sebagai Email"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Send message"
 msgstr "Kirim pesan"
 
@@ -4932,8 +4978,8 @@ msgid "Sendcloud Connector"
 msgstr "Sendcloud Connector"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "Sending an email is useful if you need to share specific information or "
 "content about a product (instructions, rules, links, media, etc.). Create "
@@ -4968,8 +5014,8 @@ msgid "Sequence"
 msgstr "Urutan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Set multiple prices per product, automated discounts, etc."
 msgstr "Stel berbagai macam harga tiap produk, diskon otomatis, dll."
 
@@ -4979,8 +5025,8 @@ msgid "Set payments"
 msgstr "Tetapkan pembayaran"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Set to Quotation"
 msgstr "Tetapkan jadi Penawaran"
 
@@ -4996,15 +5042,15 @@ msgid "Share"
 msgstr "Bagikan"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "Shipping"
 msgstr "Pengiriman"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Shipping Address"
 msgstr "Alamat Pengiriman"
 
@@ -5014,27 +5060,28 @@ msgid "Shiprocket Connector"
 msgstr "Shiprocket Connector"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 msgid "Show all records which has next action date is before today"
 msgstr "Tampilkan semua dokumen dengan aksi berikut sebelum hari ini"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Show margins on orders"
 msgstr "Tampilkan margin pada order penjualan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Sign & Pay Quotation"
 msgstr "Tanda Tangan & Bayar Quotation"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Sign &amp; Pay"
 msgstr "Tanda Tangan &amp; Bayar"
 
@@ -5044,14 +5091,15 @@ msgid "Sign online"
 msgstr "Tanda tangan online"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__signature
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "Signature"
 msgstr "Tanda Tangan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "Signature is missing."
@@ -5074,15 +5122,15 @@ msgid "Sold"
 msgstr "Dijual"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.product_form_view_sale_order_button
 #: model_terms:ir.ui.view,arch_db:sale.product_template_form_view_sale_order_button
-#. openerp-web
 msgid "Sold in the last 365 days"
 msgstr "Dijual pada 365 hari terakhir"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 msgid ""
 "Some confirmed sale orders are selected. Their related documents might be\n"
 "                        affected by the cancellation."
@@ -5112,6 +5160,7 @@ msgstr "Email Spesifik"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "Stage"
@@ -5125,10 +5174,10 @@ msgid "Start by checking your company's data."
 msgstr "Mulai dengan memeriksa data perusahaan Anda."
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__state
 #: model:ir.model.fields,field_description:sale.field_sale_report__state
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
@@ -5157,9 +5206,9 @@ msgid "Stripe"
 msgstr "Stripe"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order_cancel__subject
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_cancel_view_form
-#. openerp-web
 msgid "Subject"
 msgstr "Judul"
 
@@ -5169,14 +5218,14 @@ msgid "Subtotal"
 msgstr "Subtotal"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_report_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_report_view_tree
 msgid "Sum of Total"
 msgstr "Jumlah Total"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_report_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_report_view_tree
 msgid "Sum of Untaxed Total"
 msgstr "Jumlah Total Sebelum Pajak"
 
@@ -5192,8 +5241,8 @@ msgid "Tags"
 msgstr "Label"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Tax 15%"
 msgstr "Pajak 15%"
 
@@ -5209,14 +5258,14 @@ msgid "Tax Country"
 msgstr "Pajak Negara"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "Tax ID"
 msgstr "ID Pajak"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 msgid "Tax Total"
 msgstr "Total Pajak"
 
@@ -5231,22 +5280,22 @@ msgid "Tax calculation rounding method"
 msgstr "Metode pembulatan pada perhitungan pajak"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Tax excl."
 msgstr "Tidak Termasuk pajak"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Tax incl."
 msgstr "Termasuk pajak"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__amount_tax
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__tax_id
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-#. openerp-web
 msgid "Taxes"
 msgstr "Pajak"
 
@@ -5257,6 +5306,7 @@ msgstr "Pajak yang digunakan untuk setoran"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/crm_team.py:0
 #, python-format
 msgid ""
@@ -5267,8 +5317,8 @@ msgstr ""
 "Pertimbangkan untuk membatalkan mereka atau mengarsipkan tim tersebut."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid ""
 "Tell us why you are refusing this quotation, this will help us improve our "
 "services."
@@ -5283,20 +5333,21 @@ msgstr "Format Syarat & Ketentuan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Terms & Conditions: %s"
 msgstr "Syarat & Ketentuan: %s"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Terms &amp; Conditions"
 msgstr "Syarat &amp; Ketentuan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Terms &amp; Conditions:"
 msgstr "Syarat &amp; Ketentuan:"
 
@@ -5306,8 +5357,8 @@ msgid "Terms and conditions"
 msgstr "Syarat dan ketentuan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Terms and conditions..."
 msgstr "Syarat dan ketentuan..."
 
@@ -5322,6 +5373,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/account_move_line.py:0
 #, python-format
 msgid ""
@@ -5333,6 +5385,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/account_move_line.py:0
 #, python-format
 msgid ""
@@ -5346,6 +5399,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/account_move_line.py:0
 #, python-format
 msgid ""
@@ -5357,6 +5411,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "The access token is invalid."
@@ -5370,6 +5425,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid ""
@@ -5386,6 +5442,7 @@ msgstr "Jumlah tetap untuk difaktur dimuka."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "The following orders are not in a state requiring confirmation: %s"
@@ -5393,6 +5450,7 @@ msgstr "Order-order berikut tidak dalam status yang membutuhkan konfirmasi: %s"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/product_template.py:0
 #, python-format
 msgid ""
@@ -5427,8 +5485,8 @@ msgstr ""
 "setelah pengiriman."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "The margin is computed as the sum of product sales prices minus the cost set "
 "in their detail form."
@@ -5437,20 +5495,21 @@ msgstr ""
 "yang distel pada produk."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 msgid "The new invoice will deduct draft invoices linked to this sale order."
 msgstr ""
 "Faktur baru akan mengurangi draft faktur yang di-link ke sale order ini."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "The order is not in a state requiring customer payment."
 msgstr "Order ini tidak dalam status yang membutuhkan pembayaran pelanggan."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "The order is not in a state requiring customer signature."
@@ -5458,6 +5517,7 @@ msgstr "Order ini tidak dalam status yang membutuhkan tanda tangan pelanggan."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "The ordered quantity has been updated."
@@ -5469,8 +5529,8 @@ msgid "The payment communication of this sale order."
 msgstr "Komunikasi pembayaran untuk sale order ini."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "The payment should also be transmitted with love"
 msgstr "Pembayaran harus juga dikirim dengan penuh cinta"
 
@@ -5498,6 +5558,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/product_template.py:0
 #, python-format
 msgid "The product (%s) has incompatible values: %s"
@@ -5505,6 +5566,7 @@ msgstr "Produk (%s) memiliki value yang inkompatibel: %s"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid ""
@@ -5516,6 +5578,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid ""
@@ -5528,6 +5591,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #, python-format
 msgid "The provided parameters are invalid."
@@ -5535,6 +5599,7 @@ msgstr "Parameter yang disediakan tidak valid."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/controllers/portal.py:0
 #: code:addons/sale/wizard/payment_link_wizard.py:0
 #, python-format
@@ -5543,31 +5608,33 @@ msgstr "Pesanan penjualan sudah kadaluwarsa."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_make_invoice_advance.py:0
 #, python-format
 msgid "The value of the down payment amount must be positive."
 msgstr "Nilai down payment harus positif."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 msgid "There are currently no quotations for your account."
 msgstr "Saat ini tidak ada penawaran untuk akun Anda."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 msgid "There are currently no sales orders for your account."
 msgstr "Saat ini tidak ada sale order untuk akun Anda."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 msgid "There are existing"
 msgstr "Terdapat"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/sale_order_discount.py:0
 #, python-format
 msgid ""
@@ -5580,8 +5647,8 @@ msgstr ""
 "untuk memberikan diskon untuk pertama kalinya."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "This default value is applied to any new product created. This can be "
 "changed in the product detail form."
@@ -5634,6 +5701,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/wizard/payment_link_wizard.py:0
 #, python-format
 msgid "This payment will confirm the quotation."
@@ -5641,6 +5709,7 @@ msgstr "Pembayaran ini akan mengonfirmasi quotation."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid ""
@@ -5702,8 +5771,8 @@ msgstr ""
 "Akuntansi."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid ""
 "This will update all taxes based on the currently selected fiscal position."
 msgstr ""
@@ -5711,14 +5780,15 @@ msgstr ""
 "dipilih"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid ""
 "This will update the unit price of all products based on the new pricelist."
 msgstr ""
 "Ini akan mengupdate harga unit semua produk berdasarkan daftar harga baru."
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields.selection,name:sale.selection__sale_order__invoice_status__to_invoice
 #: model:ir.model.fields.selection,name:sale.selection__sale_order_line__invoice_status__to_invoice
 #: model:ir.model.fields.selection,name:sale.selection__sale_report__invoice_status__to_invoice
@@ -5726,19 +5796,18 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
 #: model_terms:ir.ui.view,arch_db:sale.view_order_product_search
 #: model_terms:ir.ui.view,arch_db:sale.view_sales_order_line_filter
-#. openerp-web
 msgid "To Invoice"
 msgstr "Siap Difakturkan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_view_search_inherit_sale
 msgid "To Upsell"
 msgstr "Untuk di-Upsell"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid ""
 "To send invitations in B2B mode, open a contact or select several ones in "
 "list view and click on 'Portal Access Management' option in the dropdown "
@@ -5760,19 +5829,19 @@ msgstr ""
 "pembayaran elektronik."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sales_order_filter
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order__amount_total
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__price_total
 #: model:ir.model.fields,field_description:sale.field_sale_report__price_total
 #: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
 #: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 #: model_terms:ir.ui.view,arch_db:sale.view_order_line_tree
-#. openerp-web
 msgid "Total"
 msgstr "Total"
 
@@ -5782,14 +5851,14 @@ msgid "Total Tax"
 msgstr "Total Pajak"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 msgid "Total Tax Excluded"
 msgstr "Tidak Termasuk Total Pajak"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_tree
 msgid "Total Tax Included"
 msgstr "Total Termasuk Pajak"
 
@@ -5800,8 +5869,8 @@ msgid "Track Service"
 msgstr "Telusuri Layanan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Tracking"
 msgstr "Pelacakan"
 
@@ -5816,10 +5885,10 @@ msgid "Type Name"
 msgstr "Type Name"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.product_form_view_sale_order_button
 #: model_terms:ir.ui.view,arch_db:sale.product_template_form_view_sale_order_button
 #: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#. openerp-web
 msgid "Type a message..."
 msgstr "Ketik pesan..."
 
@@ -5829,28 +5898,28 @@ msgid "Type of the exception activity on record."
 msgstr "Jenis dari aktivitas pengecualian pada rekaman data."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Type to find a customer..."
 msgstr "Ketik untuk mencari pelanggan..."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Type to find a product..."
 msgstr "Ketik untuk mencari produk..."
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_res_config_settings__module_delivery_ups
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "UPS Connector"
 msgstr "UPS Connector"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_res_config_settings__module_delivery_usps
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "USPS Connector"
 msgstr "USPS Connector"
 
@@ -5860,32 +5929,32 @@ msgid "UTM Campaign"
 msgstr "Kampanye UTM"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__price_unit
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
-#. openerp-web
 msgid "Unit Price"
 msgstr "Harga Satuan"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Unit Price:"
 msgstr "Harga Satuan:"
 
 #. module: sale
+#. openerp-web
 #: model:ir.model.fields,field_description:sale.field_sale_order_line__product_uom
 #: model:ir.model.fields,field_description:sale.field_sale_report__product_uom
 #: model_terms:ir.ui.view,arch_db:sale.view_order_line_tree
-#. openerp-web
 msgid "Unit of Measure"
 msgstr "Satuan Ukuran"
 
 #. module: sale
+#. openerp-web
 #: model:ir.ui.menu,name:sale.menu_product_uom_form_action
 #: model:ir.ui.menu,name:sale.next_id_16
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#. openerp-web
 msgid "Units of Measure"
 msgstr "Satuan Ukuran"
 
@@ -5895,8 +5964,8 @@ msgid "Units of Measure Categories"
 msgstr "Kategori Satuan Ukuran"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Unlock"
 msgstr "Buka"
 
@@ -5927,25 +5996,26 @@ msgid "Untaxed Total"
 msgstr "Total Sebelum Pajak"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "UoM"
 msgstr "Satuan Ukuran"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Update Prices"
 msgstr "Update Harga"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Update Taxes"
 msgstr "Update Pajak"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Upsell %(order)s for customer %(customer)s"
@@ -5966,14 +6036,14 @@ msgstr ""
 "ke prospek"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.portal_my_quotations
 msgid "Valid Until"
 msgstr "Berlaku hingga"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Validate Order"
 msgstr "Validasi Orde"
 
@@ -5988,19 +6058,20 @@ msgstr ""
 "pelanggan pada harga biaya atau harga jual."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 msgid "Variant Grid Entry"
 msgstr "Variant Grid Entry"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "View Details"
 msgstr "Lihat Detail"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "View Quotation"
@@ -6012,8 +6083,8 @@ msgid "Visible at"
 msgstr "Tampak pada"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
 msgid "Void Transaction"
 msgstr "Batalkan Transaksi"
 
@@ -6024,6 +6095,7 @@ msgstr "Volume"
 
 #. module: sale
 #. xrp-python
+#. openerp-web
 #: code:addons/sale/models/product_product.py:0
 #: code:addons/sale/models/product_template.py:0
 #: code:addons/sale/models/sale_order_line.py:0
@@ -6032,12 +6104,12 @@ msgstr "Volume"
 #: model:ir.model.fields.selection,name:sale.selection__res_partner__sale_warn__warning
 #: model_terms:ir.ui.view,arch_db:sale.product_template_form_view_sale_order_button
 #, python-format
-#. openerp-web
 msgid "Warning"
 msgstr "Peringatan"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/product_template.py:0
 #: code:addons/sale/models/sale_order.py:0
 #: code:addons/sale/models/sale_order_line.py:0
@@ -6047,21 +6119,22 @@ msgstr "Peringatan untuk %s"
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "Warning for the change of your quotation's company"
 msgstr "Peringatan untuk perubahan dari quotation perusahaan Anda"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
 msgid "Warning on the Sales Order"
 msgstr "Peringatan pada Order penjualan"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.product_form_view_sale_order_button
 #: model_terms:ir.ui.view,arch_db:sale.product_template_form_view_sale_order_button
-#. openerp-web
 msgid "Warning when Selling this Product"
 msgstr "Peringatan ketika menjual produk ini"
 
@@ -6083,13 +6156,14 @@ msgid "Write a company name to create one, or see suggestions."
 msgstr "Tulis nama perusahaan untuk membuat perusahaan, atau lihat saran. "
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.product_template_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.product_template_form_view
 msgid "You can invoice them before they are delivered."
 msgstr "Anda dapat memfaktur mereka sebelum dikirim."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid ""
@@ -6121,6 +6195,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "You cannot cancel a locked order. Please unlock it first."
@@ -6130,6 +6205,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "You cannot change the pricelist of a confirmed order !"
@@ -6138,6 +6214,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/product_product.py:0
 #: code:addons/sale/models/product_template.py:0
 #, python-format
@@ -6148,6 +6225,7 @@ msgstr "And tidak merubah tipe produk karena sudah digunakan di sales orders."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid ""
@@ -6159,6 +6237,7 @@ msgstr ""
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order_line.py:0
 #, python-format
 msgid "You cannot modify the product of this order line."
@@ -6183,52 +6262,53 @@ msgstr ""
 "                baik itu produk storable, produk consumable atau layanan."
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.portal_my_home_sale
 #: model_terms:ir.ui.view,arch_db:sale.portal_my_orders
-#. openerp-web
 msgid "Your Orders"
 msgstr "Order-Order Anda"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_content
 msgid "Your Reference:"
 msgstr "Referensi Anda:"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Your feedback..."
 msgstr "Feedback Anda..."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Your order has been confirmed."
 msgstr "Order Anda telah dikonfirmasi."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Your order has been signed but still needs to be paid to be confirmed."
 msgstr ""
 "Order Anda telah ditandatangani tapi masih harus dibayar sebelum bisa "
 "dikonfirmasi."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Your order has been signed."
 msgstr "Order Anda telah ditandatangani."
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Your order is not in a state to be rejected."
 msgstr "Order Anda tidak dalam status untuk ditolak."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid ""
@@ -6253,34 +6333,35 @@ msgid "bpost Connector"
 msgstr "bpost Connector"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "close"
 msgstr "tutup"
 
 #. module: sale
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#. openerp-web
 msgid "days"
 msgstr "hari"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.view_sale_advance_payment_inv
 msgid "for this Sale Order."
 msgstr "untuk Sale Order ini."
 
 #. module: sale
 #. xrp-python
+#. xrp-javascript
 #: code:addons/sale/models/sale_order.py:0
 #, python-format
 msgid "sale order"
 msgstr "sale order"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.mass_cancel_orders_view_form
 msgid ""
 "selected\n"
 "                    quotations?"
@@ -6289,8 +6370,8 @@ msgstr ""
 "                    quotations?"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "units"
 

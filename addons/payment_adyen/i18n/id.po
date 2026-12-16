@@ -21,8 +21,8 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: payment_adyen
-#: model_terms:ir.ui.view,arch_db:payment_adyen.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_adyen.payment_provider_form
 msgid ""
 "<strong>Warning:</strong> To capture the amount manually, you also need to "
 "set\n"
@@ -35,6 +35,7 @@ msgstr ""
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "A request was sent to void the transaction with reference %s (%s)."
@@ -58,6 +59,7 @@ msgstr "Adyen"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -83,6 +85,7 @@ msgstr "Kode"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_provider.py:0
 #, python-format
 msgid "Could not establish the connection to the API."
@@ -106,8 +109,8 @@ msgid "Incorrect payment details"
 msgstr "Detail pembayaran tidak tepat"
 
 #. module: payment_adyen
-#: model_terms:ir.ui.view,arch_db:payment_adyen.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_adyen.payment_provider_form
 msgid "Learn More"
 msgstr "Pelajari Lebih"
 
@@ -118,6 +121,7 @@ msgstr "Akun Pedagang"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "No transaction found matching reference %s."
@@ -152,6 +156,7 @@ msgstr "Pemrosesan pembayaran gagal"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "Received data for child transaction with missing transaction values"
@@ -159,6 +164,7 @@ msgstr "Menerima data untuk transaksi anak dengan value transaksi yang hilang"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with invalid payment state: %s"
@@ -166,6 +172,7 @@ msgstr "Menerima data dengan status pembayaran tidak valid: %s"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing merchant reference"
@@ -173,6 +180,7 @@ msgstr "Menerima data dengan referensi pedagang yang hilang"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing payment state."
@@ -180,6 +188,7 @@ msgstr "Menerima data dengan status pembayaran yang hilang."
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/controllers/main.py:0
 #, python-format
 msgid "Received tampered payment request data."
@@ -202,6 +211,7 @@ msgstr "HMAC key dari webhook"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -218,14 +228,15 @@ msgstr "URL dasar untuk API endpoint"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "The capture of the transaction with reference %s failed."
 msgstr "Pengambilan transaksi dengan referensi %s gagal."
 
 #. module: payment_adyen
-#: model_terms:ir.ui.view,arch_db:payment_adyen.payment_capture_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_adyen.payment_capture_wizard_view_form
 msgid ""
 "The capture or void of the transaction might take a few minutes to be\n"
 "                    processed by Adyen and reflected in XRP."
@@ -235,6 +246,7 @@ msgstr ""
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -256,6 +268,7 @@ msgstr "Kode akun pedagang untuk digunakan dengan penyedia ini"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_provider.py:0
 #, python-format
 msgid "The communication with the API failed. Details: %s"
@@ -268,6 +281,7 @@ msgstr "Kode teknis penyedia pembayaran ini."
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "The transaction is not linked to a token."
@@ -280,6 +294,7 @@ msgstr "Referensi unik partner yang memiliki token ini"
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "The void of the transaction with reference %s failed."
@@ -287,6 +302,7 @@ msgstr "Void transaksi dengan referensi %s gagal."
 
 #. module: payment_adyen
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_adyen/models/payment_transaction.py:0
 #, python-format
 msgid "Your payment was refused. Please try again."

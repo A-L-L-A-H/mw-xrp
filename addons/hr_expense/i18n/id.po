@@ -25,6 +25,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "%(date_from)s - %(date_to)s"
@@ -32,6 +33,7 @@ msgstr "%(date_from)s - %(date_to)s"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "%(user)s confirms this expense is not a duplicate with similar expense."
@@ -41,6 +43,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "%s: It is not from your department"
@@ -48,6 +51,7 @@ msgstr "%s: Tidak dari departemen Anda"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "%s: It is your own expense"
@@ -55,6 +59,7 @@ msgstr "%s: Adalah pengeluaran Anda sendiri"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "%s: Your are not a Manager or HR Officer"
@@ -71,14 +76,15 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "1 %(exp_cur)s = %(rate)s %(comp_cur)s"
 msgstr "1 %(exp_cur)s = %(rate)s %(comp_cur)s"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 msgid ""
 "<span class=\"d-inline-block\">\n"
 "                                        <i class=\"text-muted\">Use this "
@@ -91,45 +97,45 @@ msgstr ""
 "                                    </span>"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_move_form_inherit_expense
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_payment_form_inherit_expense
-#. openerp-web
 msgid "<span class=\"o_stat_text\">Expense Report</span>"
 msgstr "<span class=\"o_stat_text\">Laporan Pengeluaran</span>"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "<span class=\"o_stat_text\">Journal Entry</span>"
 msgstr "<span class=\"o_stat_text\">Entri Jurnal</span>"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "<span>@</span>"
 msgstr "<span>@</span>"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "<span>Date:</span>"
 msgstr "<span>Tanggal:</span>"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "<span>Employee:</span>"
 msgstr "<span>Karyawan:</span>"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "<span>Manager:</span>"
 msgstr "<span>Manajer:</span>"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "<span>Paid by:</span>"
 msgstr "<span>Dibayar oleh:</span>"
 
@@ -139,9 +145,9 @@ msgid "Account"
 msgstr "Akun"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
-#. openerp-web
 msgid "Accounting"
 msgstr "Akuntansi"
 
@@ -193,8 +199,8 @@ msgid "Administrator"
 msgstr "Administrator"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Alias"
 msgstr "Alias"
 
@@ -215,6 +221,7 @@ msgstr "Semua Laporan"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid ""
@@ -224,8 +231,8 @@ msgstr ""
 "oleh\" yang sama."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "All payment methods allowed"
 msgstr "Semua metode pembayaran diizinkan"
 
@@ -255,6 +262,7 @@ msgstr "Pengeluaran pada kategori, jumlah dan tanggal yang sama sudah ada."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "An expense report must contain only lines from the same company."
@@ -309,7 +317,6 @@ msgstr "Status Persetujuan"
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #, python-format
-#. openerp-web
 msgid "Approve"
 msgstr "Setujui"
 
@@ -339,8 +346,8 @@ msgid "Approved On"
 msgstr "Disetujui Pada"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -349,7 +356,6 @@ msgstr "Diarsipkan"
 #: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 #, python-format
-#. openerp-web
 msgid "Attach Receipt"
 msgstr "Lampirkan Resi"
 
@@ -372,8 +378,8 @@ msgid "Attachment Count"
 msgstr "Hitungan Lampiran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet_img
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet_img
 msgid "Attachment Name"
 msgstr "Nama Lampiran"
 
@@ -402,8 +408,8 @@ msgstr ""
 "pajak untuk pengeluaran."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Business Trip"
 msgstr "Business Trip"
 
@@ -418,18 +424,18 @@ msgid "Can Reset"
 msgstr "Dapat Direset"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_product_product__can_be_expensed
 #: model:ir.model.fields,field_description:hr_expense.field_product_template__can_be_expensed
 #: model_terms:ir.ui.view,arch_db:hr_expense.product_template_search_view_inherit_hr_expense
-#. openerp-web
 msgid "Can be Expensed"
 msgstr "Dapat Dibebankan"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_refuse_wizard_view_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_split
-#. openerp-web
 msgid "Cancel"
 msgstr "Batal"
 
@@ -444,21 +450,21 @@ msgid "Categories"
 msgstr "Kategori"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__product_id
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Category"
 msgstr "Kategori"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid "Category:"
 msgstr "Kategori:"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid "Category: not found"
 msgstr "Kategori: tidak ditemukan"
 
@@ -478,13 +484,13 @@ msgid "Companies"
 msgstr "Perusahaan"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__company_id
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__company_id
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_split__company_id
 #: model:ir.model.fields.selection,name:hr_expense.selection__hr_expense__payment_mode__company_account
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -508,8 +514,8 @@ msgstr ""
 "yang sama. Konversi akan dibuat berdasarkan rasio."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_kanban_view
 msgid "Cost:"
 msgstr "Biaya:"
 
@@ -520,7 +526,6 @@ msgstr "Biaya:"
 #: code:addons/hr_expense/static/src/views/list.xml:0
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 #, python-format
-#. openerp-web
 msgid "Create Report"
 msgstr "Buat Laporan"
 
@@ -539,8 +544,8 @@ msgstr ""
 "Buat laporan untuk menyerahkan satu atau lebih pengeluaran ke manajer Anda."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Create expenses from incoming emails"
 msgstr "Buat pengeluaran dari email masuk"
 
@@ -570,8 +575,8 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Credit Card"
 msgstr "Kartu Kredit"
 
@@ -589,15 +594,15 @@ msgid "Currency Rate"
 msgstr "Kurs Mata Uang"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
-#. openerp-web
 msgid "Date"
 msgstr "Tanggal"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid "Dear"
 msgstr "Kepada"
 
@@ -607,8 +612,8 @@ msgid "Default Alias Name for Expenses"
 msgstr "Nama Alias Standar Untuk Pengeluaran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Default Category"
 msgstr "Kategori Default"
 
@@ -625,22 +630,22 @@ msgid "Default Expense Journal"
 msgstr "Jurnal Pengeluaran Default"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Default accounting journal for expenses paid by employees."
 msgstr "Jurnal akuntansi default untuk pengeluaran yang dibayar oleh karyawan."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Default expense categories for uploaded expenses"
 msgstr "Kategori pengeluaran default untuk pengeluaran yang diunggah"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model,name:hr_expense.model_hr_department
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__department_id
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
-#. openerp-web
 msgid "Department"
 msgstr "Departemen"
 
@@ -656,8 +661,8 @@ msgid "Did you try the mobile app?"
 msgstr "Apakah Anda sudah mencoba mobile app?"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Digitalize your receipts with OCR and Artificial Intelligence"
 msgstr "Digitalisasikan resi Anda dengan OCR dan AI"
 
@@ -689,8 +694,8 @@ msgstr ""
 "data secara otomatis."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_move_form_inherit_expense
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_move_form_inherit_expense
 msgid ""
 "Do you really want to invoice your own company? Remove the \"Company Name\" "
 "from the partner to fix the configuration. Cancel this invoice and start "
@@ -730,6 +735,7 @@ msgstr "Drag & drop file untuk membuat pengeluaran"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/wizard/hr_expense_approve_duplicate.py:0
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__duplicate_expense_ids
 #, python-format
@@ -737,13 +743,13 @@ msgid "Duplicate Expense"
 msgstr "Pengeluaran Duplikat"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model,name:hr_expense.model_hr_employee
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__employee_id
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__employee_id
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_split__employee_id
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Employee"
 msgstr "Karyawan"
 
@@ -753,8 +759,8 @@ msgid "Employee (to reimburse)"
 msgstr "Karyawan (untuk penggantian dana)"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Employee Expense Journal"
 msgstr "Jurnal Pengeluaran Karyawan"
 
@@ -765,8 +771,8 @@ msgid "Employee Expenses"
 msgstr "Pengeluaran Karyawan"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid ""
 "Enable users to choose default category for automatically generated expenses."
 msgstr ""
@@ -783,6 +789,7 @@ msgstr ""
 "Masukkan nama lalu pilih kategori dan konfigurasikan jumlah pengeluaran Anda."
 
 #. module: hr_expense
+#. openerp-web
 #: model:account.journal,name:hr_expense.hr_expense_account_journal
 #: model:ir.model,name:hr_expense.model_hr_expense
 #: model:ir.model.fields,field_description:hr_expense.field_account_move_line__expense_id
@@ -795,7 +802,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
-#. openerp-web
 msgid "Expense"
 msgstr "Pengeluaran"
 
@@ -810,29 +816,29 @@ msgid "Expense Approve Duplicate"
 msgstr "Persetujuan Pengeluaran Duplikat"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_employee_tree_inherit_expense
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_employee_tree_inherit_expense
 msgid "Expense Approver"
 msgstr "Approver Pengeluaran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_expense.hr_expense_product
 #: model:ir.ui.menu,name:hr_expense.menu_hr_product
 #: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
-#. openerp-web
 msgid "Expense Categories"
 msgstr "Kategori-Kategori Pengeluaran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__date
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Expense Date"
 msgstr "Tanggal Pengeluaran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Expense Digitalization (OCR)"
 msgstr "Digitalisasi Pengeluaran (OCR)"
 
@@ -862,11 +868,11 @@ msgid "Expense Refuse Reason Wizard"
 msgstr "Wizard Alasan Penolakan Pengeluaran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model,name:hr_expense.model_hr_expense_sheet
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__sheet_id
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_tree
-#. openerp-web
 msgid "Expense Report"
 msgstr "Laporan Pengeluaran"
 
@@ -881,11 +887,11 @@ msgid "Expense Report Summary"
 msgstr "Rekapan Laporan Pengeluaran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.ui.menu,name:hr_expense.menu_hr_expense_report
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_department_view_kanban
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_tree
-#. openerp-web
 msgid "Expense Reports"
 msgstr "Laporan Pengeluaran"
 
@@ -922,8 +928,8 @@ msgid "Expense Split Wizard"
 msgstr "Wizard Pemecah Pengeluaran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
 msgid "Expense Validate Duplicate"
 msgstr "Validasi Pengeluaran Duplikat"
 
@@ -936,14 +942,15 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/account_move.py:0
 #, python-format
 msgid "Expense entry created from: %s"
 msgstr "Entri pengeluaran dibuat dari: %s"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_refuse_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_refuse_wizard_view_form
 msgid "Expense refuse reason"
 msgstr "Alasan penolakan pengeluaran"
 
@@ -977,6 +984,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "Expense split"
@@ -984,6 +992,7 @@ msgstr "Pemecahan pengeluaran"
 
 #. module: hr_expense
 #. xrp-python
+#. openerp-web
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #: model:ir.ui.menu,name:hr_expense.menu_hr_expense_root
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_department_view_kanban
@@ -994,25 +1003,24 @@ msgstr "Pemecahan pengeluaran"
 #: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #, python-format
-#. openerp-web
 msgid "Expenses"
 msgstr "Pengeluaran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_expense.hr_expense_actions_all
 #: model:ir.ui.menu,name:hr_expense.menu_hr_expense_all_expenses
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_graph
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_pivot
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_graph
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_pivot
-#. openerp-web
 msgid "Expenses Analysis"
 msgstr "Analisis Pengeluaran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.actions.report,name:hr_expense.action_report_hr_expense_sheet
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
-#. openerp-web
 msgid "Expenses Report"
 msgstr "Laporan Pengeluaran"
 
@@ -1022,13 +1030,14 @@ msgid "Expenses Reports to Approve"
 msgstr "Laporan Pengeluaran Akan Disetujui"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 msgid "Expenses by Date"
 msgstr "Pengeluaran berdasarkan Tanggal"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid ""
@@ -1039,14 +1048,15 @@ msgstr ""
 "persetujuan."
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Expenses of Your Team Member"
 msgstr "Pengeluaran Anggota Tim Anda"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "Expenses paid by employee that are approved but not paid yet."
@@ -1056,14 +1066,15 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "Expenses that need to be submitted to the approver."
 msgstr "Pengeluaran yang harus diserahkan ke approver."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.account_journal_dashboard_kanban_view_inherit_hr_expense
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.account_journal_dashboard_kanban_view_inherit_hr_expense
 msgid "Expenses to Process"
 msgstr "Pengeluaran untuk Diproses"
 
@@ -1075,8 +1086,8 @@ msgid "Filter For Expense"
 msgstr "Filter Untuk Pengeluaran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Flight Ticket"
 msgstr "Tiket Pesawat"
 
@@ -1099,27 +1110,28 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr "Ikon font awesome, misalnya fa-tasks"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Former Employees"
 msgstr "Mantan Karyawan"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Future Activities"
 msgstr "Kegiatan - Kegiatan Mendatang"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 msgid "General Information"
 msgstr "Informasi Umum"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "Generate Expenses"
@@ -1141,9 +1153,9 @@ msgid "Google Play Store"
 msgstr "Google Play Store"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -1205,8 +1217,8 @@ msgid "If checked, some messages have a delivery error."
 msgstr "Jika dicentang, beberapa pesan mempunyai kesalahan dalam pengiriman."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "In Payment"
 msgstr "In Payment"
 
@@ -1216,14 +1228,14 @@ msgid "Included taxes"
 msgstr "Termasuk pajak"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Incoming Emails"
 msgstr "Pesan Masuk"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_categories_tree_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_categories_tree_view
 msgid "Internal Note"
 msgstr "Catatan Internal"
 
@@ -1234,6 +1246,7 @@ msgstr "Catatan Internal"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "Invalid attachments!"
@@ -1268,10 +1281,10 @@ msgid "It all begins here - let's go!"
 msgstr "Semuanya dimulai dari sini - let's go!"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model,name:hr_expense.model_account_journal
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__employee_journal_id
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
-#. openerp-web
 msgid "Journal"
 msgstr "Jurnal"
 
@@ -1297,6 +1310,7 @@ msgstr "Item Jurnal"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "Journal entries"
@@ -1333,9 +1347,9 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
@@ -1360,6 +1374,7 @@ msgstr "Ayo kembali ke pengeluaran Anda."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "Lunch with customer $12.32"
@@ -1395,8 +1410,8 @@ msgid "Managers can inspect all expenses from here."
 msgstr "Manajer dapat memeriksa semua pengeluaran dari sini."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Marc Demo"
 msgstr "Marc Demo"
 
@@ -1423,8 +1438,8 @@ msgid "Mileage"
 msgstr "Mileage"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Mitchell Admin"
 msgstr "Mitchell Admin"
 
@@ -1435,37 +1450,38 @@ msgid "My Activity Deadline"
 msgstr "Deadline Kegiatan Saya"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_expense.hr_expense_actions_my_all
 #: model:ir.ui.menu,name:hr_expense.menu_hr_expense_my_expenses
 #: model:ir.ui.menu,name:hr_expense.menu_hr_expense_my_expenses_all
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "My Expenses"
 msgstr "Pengeluaran Saya"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_expense.action_hr_expense_sheet_my_all
 #: model:ir.ui.menu,name:hr_expense.menu_hr_expense_sheet_my_reports
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
-#. openerp-web
 msgid "My Reports"
 msgstr "Laporan Saya"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "My Team"
 msgstr "Kelompok ku"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Name"
 msgstr "Nama"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "New Expense Report, paid by %(paid_by)s"
@@ -1473,6 +1489,7 @@ msgstr "Laporan Pengeluaran Baru, dibayar oleh %(paid_by)s"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "New Expense Reports"
@@ -1504,6 +1521,7 @@ msgstr "Tipe Aktivitas Berikutnya"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "No attachment was provided"
@@ -1532,6 +1550,7 @@ msgstr "Tidak ada laporan-laporan pengeluaran yang ditemukan. Ayo buat baru!"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "No work contact found for the employee %s, please configure one."
@@ -1540,14 +1559,14 @@ msgstr ""
 "satu kontak kerja terlebih dahulu."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 msgid "Not Refused"
 msgstr "Tidak Ditolak"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 msgid "Notes..."
 msgstr "Catatan..."
 
@@ -1598,8 +1617,8 @@ msgid "Numbers computed from your personal expenses."
 msgstr "Angka-angka yang dihitung dari pengeluaran pribadi Anda."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register_no_user
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register_no_user
 msgid "XRP"
 msgstr "XRP"
 
@@ -1626,6 +1645,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "Only HR Officers or the concerned employee can reset to draft."
@@ -1638,14 +1658,15 @@ msgstr "Atau"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "Or send your receipts at"
 msgstr "Atau kirim resi Anda ke"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_split
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_split
 msgid "Original Amount"
 msgstr "Jumlah Awal"
 
@@ -1655,9 +1676,9 @@ msgid "Others"
 msgstr "Lainnya"
 
 #. module: hr_expense
+#. openerp-web
 #: model:mail.message.subtype,name:hr_expense.mt_expense_paid
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
-#. openerp-web
 msgid "Paid"
 msgstr "Lunas"
 
@@ -1668,8 +1689,8 @@ msgid "Paid By"
 msgstr "Dibayar Oleh"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "Partial"
 msgstr "Sebagian"
 
@@ -1685,22 +1706,23 @@ msgstr "Status Pembayaran"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/account_payment.py:0
 #, python-format
 msgid "Payment created for: %s"
 msgstr "Pembayaran dibuat untuk: %s"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Payment method allowed for expenses paid by company."
 msgstr ""
 "Metode pembayaran yang diizinkan untuk pengeluaran yang dibayar oleh "
 "perusahaan."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Payment methods"
 msgstr "Metode pembayaran"
 
@@ -1724,6 +1746,7 @@ msgstr "Tagihan telepon, ongkos kirim, dsb."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid ""
@@ -1738,8 +1761,8 @@ msgid "Post Entries"
 msgstr "Post Entri"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "Post Journal Entries"
 msgstr "Rekam Entri Jurnal"
 
@@ -1749,14 +1772,14 @@ msgid "Posted"
 msgstr "Terekam"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register_no_user
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register_no_user
 msgid "Powered by"
 msgstr "Disajikan oleh"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid "Price:"
 msgstr "Harga:"
 
@@ -1777,8 +1800,8 @@ msgid "Product Has Cost"
 msgstr "Produk Memiliki Biaya"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 msgid "Product Name"
 msgstr "Nama Produk"
 
@@ -1788,8 +1811,8 @@ msgid "Product Variant"
 msgstr "Varian Produk"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_tree_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_tree_view
 msgid "Product Variants"
 msgstr "Varian Produk"
 
@@ -1799,9 +1822,9 @@ msgid "Public Employee"
 msgstr "Karyawan Publik"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__quantity
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
-#. openerp-web
 msgid "Quantity"
 msgstr "Kuantitas"
 
@@ -1830,22 +1853,22 @@ msgid "Reason"
 msgstr "Alasan"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_refuse_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_refuse_wizard_view_form
 msgid "Reason to refuse Expense"
 msgstr "Alasan untuk menolak Pengeluaran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_refuse_reason
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_refuse_reason
 msgid "Reason:"
 msgstr "Alasan"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_refuse_wizard_view_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
-#. openerp-web
 msgid "Refuse"
 msgstr "Tolak"
 
@@ -1855,18 +1878,18 @@ msgid "Refuse Expense"
 msgstr "Tolak Pengeluaran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields.selection,name:hr_expense.selection__hr_expense__state__refused
 #: model:ir.model.fields.selection,name:hr_expense.selection__hr_expense_sheet__approval_state__cancel
 #: model:ir.model.fields.selection,name:hr_expense.selection__hr_expense_sheet__state__cancel
 #: model:mail.message.subtype,name:hr_expense.mt_expense_refused
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Refused"
 msgstr "Ditolak"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
 msgid "Refused Expenses"
 msgstr "Pengeluaran Ditolak"
 
@@ -1876,7 +1899,6 @@ msgstr "Pengeluaran Ditolak"
 #: model:ir.model,name:hr_expense.model_account_payment_register
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #, python-format
-#. openerp-web
 msgid "Register Payment"
 msgstr "Daftarkan Pembayaran"
 
@@ -1886,14 +1908,14 @@ msgid "Reimburse Expenses in Payslip"
 msgstr "Pengembalian Pengeluaran di Payslip"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Reimburse expenses in payslips"
 msgstr "Pengembalian pengeluaran di payslip"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Reimburse in Payslip"
 msgstr "Pengembalian di Payslip"
 
@@ -1914,8 +1936,8 @@ msgid "Reporting"
 msgstr "Laporan"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "Reset to Draft"
 msgstr "Reset ke Rancangan"
 
@@ -1937,8 +1959,8 @@ msgid "SMS Delivery error"
 msgstr "Kesalahan Pengiriman SMS`"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_categories_tree_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_categories_tree_view
 msgid "Sales Price"
 msgstr "Harga Jual"
 
@@ -1976,8 +1998,8 @@ msgid "Selectable Payment Method Line"
 msgstr "Baris Metode Pembayaran Dapat Dipilih"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid ""
 "Send an email to this email alias with the receipt in attachment to create "
 "an expense in one click. If the first word of the mail subject contains the "
@@ -2003,8 +2025,8 @@ msgid "Settings"
 msgstr "Pengaturan"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "Setup your alias domain"
 msgstr "Setup alias domain Anda"
 
@@ -2022,14 +2044,15 @@ msgid "Show Commercial Partner Warning"
 msgstr "Tunjukkan Peringatan Partner Komersil"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Show all records which has next action date is before today"
 msgstr "Tampilkan semua dokumen dengan aksi berikut sebelum hari ini"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "Show missing work email employees"
@@ -2051,14 +2074,15 @@ msgid "Specify whether the product can be selected in an expense."
 msgstr "Tentukan apakah produk dapat dipilih di pengeluaran."
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_split
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
-#. openerp-web
 msgid "Split Expense"
 msgstr "Pecah Pengeluaran"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/wizard/hr_expense_split_wizard.py:0
 #, python-format
 msgid "Split Expenses"
@@ -2075,11 +2099,11 @@ msgid "Standard Price Update Warning"
 msgstr "Peringatan Update Harga Standar"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__state
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__state
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
@@ -2109,7 +2133,6 @@ msgstr "Menyerahkan"
 #: code:addons/hr_expense/static/src/js/tours/hr_expense.js:0
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #, python-format
-#. openerp-web
 msgid "Submit to Manager"
 msgstr "Ajukan ke Manajer"
 
@@ -2121,21 +2144,21 @@ msgid "Submitted"
 msgstr "Diajukan"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
-#. openerp-web
 msgid "Subtotal"
 msgstr "Subtotal"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "Subtotal In Currency"
 msgstr "Subtotal Dalam Mata Uang"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Subtotal in currency"
 msgstr "Subtotal dalam mata uang"
 
@@ -2146,8 +2169,8 @@ msgid "Tax"
 msgstr "Pajak"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 msgid "Tax 15%"
 msgstr "Pajak 15%"
 
@@ -2173,12 +2196,12 @@ msgid "Tax amount in currency"
 msgstr "Jumlah pajak di mata uang"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__total_tax_amount
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_split_wizard__tax_amount_currency
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_split
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
-#. openerp-web
 msgid "Taxes"
 msgstr "Pajak"
 
@@ -2189,6 +2212,7 @@ msgstr "Approver TIm"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/ir_actions_report.py:0
 #, python-format
 msgid ""
@@ -2205,6 +2229,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid ""
@@ -2214,14 +2239,15 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "The current user has no related employee. Please, create one."
 msgstr "User saat ini tidak terkait karyawan. Silakan buat satu."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid ""
 "The first word of the email subject did not correspond to any category code. "
 "You'll have to set the category manually on the expense."
@@ -2230,8 +2256,8 @@ msgstr ""
 "Anda harus menetapkan kategori secara manual pada pengeluaran."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_approve_duplicate_view_form
 msgid ""
 "The following approved expenses have similar employee, amount and category "
 "than some expenses of this report. Please verify this report does not "
@@ -2271,6 +2297,7 @@ msgstr "Jumlah setelah pemecahan tetap sama"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid ""
@@ -2281,6 +2308,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/product_product.py:0
 #, python-format
 msgid ""
@@ -2300,8 +2328,8 @@ msgid "There you go - expense management in a nutshell!"
 msgstr "Demikianlah ringkasan manajemen pengeluaran!"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 msgid "This note will be shown to users when they select this expense product."
 msgstr ""
 "Catatan ini akan ditunjukkan ke user saat mereka memilih produk pengeluaran "
@@ -2314,9 +2342,9 @@ msgid "Tip: Snap pictures of your receipts with the remote app"
 msgstr "Tip: Ambil gambar resi Anda dengan app remote"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields.selection,name:hr_expense.selection__hr_expense__state__draft
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "To Report"
 msgstr "Untuk Dilaporkan"
 
@@ -2327,26 +2355,26 @@ msgid "To Submit"
 msgstr "Akan Diajukan"
 
 #. module: hr_expense
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_sheet_view_search
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
-#. openerp-web
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__total_amount
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__total_amount
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
-#. openerp-web
 msgid "Total"
 msgstr "Total"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_split_wizard__total_amount_currency
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_expenses_analysis_tree
 #: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_tree
-#. openerp-web
 msgid "Total Amount"
 msgstr "Jumlah Total"
 
@@ -2357,8 +2385,8 @@ msgid "Total In Currency"
 msgstr "Total Dalam Mata Uang"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_expenses_analysis_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_expenses_analysis_tree
 msgid "Total Taxes"
 msgstr "Total Pajak"
 
@@ -2389,10 +2417,10 @@ msgid "Type of the exception activity on record."
 msgstr "Jenis dari aktivitas pengecualian pada rekaman data."
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense__price_unit
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_expenses_analysis_tree
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
-#. openerp-web
 msgid "Unit Price"
 msgstr "Harga Satuan"
 
@@ -2402,9 +2430,9 @@ msgid "Unit of Measure"
 msgstr "Satuan Ukuran"
 
 #. module: hr_expense
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_sheet__untaxed_amount
 #: model_terms:ir.ui.view,arch_db:hr_expense.report_expense_sheet
-#. openerp-web
 msgid "Untaxed Amount"
 msgstr "Jumlah Sebelum Pajak"
 
@@ -2439,20 +2467,20 @@ msgid "Validate Duplicate Expenses"
 msgstr "Validasikan Pengeluaran Duplikat"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "View Attachments"
 msgstr "Lihat Lampiran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid "View Expense"
 msgstr "Lihat Pengeluaran"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 msgid "View Report"
 msgstr "Lihat Laporan"
 
@@ -2477,8 +2505,8 @@ msgid "Website communication history"
 msgstr "Sejarah komunikasi situs"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 msgid ""
 "When the cost of an expense product is different than 0, then the "
 "user                                         using this product won't be "
@@ -2509,6 +2537,7 @@ msgstr "Wisaya"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You are not authorized to edit this expense report."
@@ -2516,6 +2545,7 @@ msgstr "Anda tidak memiliki otorisasi untuk mengedit laporan pengeluaran ini."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You are not authorized to edit this expense."
@@ -2523,19 +2553,21 @@ msgstr "Anda tidak memiliki otorisasi untuk mengedit pengeluaran ini."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You can not create report without category."
 msgstr "Anda tidak dapat membuat laporan tanpa kategori."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid "You can now submit it to the manager from the following link."
 msgstr "Anda sekarang dapat menyerahkannya ke manajer dari link berikut."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "You can only generate accounting entry for approved expense(s)."
@@ -2545,6 +2577,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "You cannot add expenses of another employee."
@@ -2552,6 +2585,7 @@ msgstr "Anda tidak dapat menambahkan pengeluaran untuk karyawan lain."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid ""
@@ -2563,6 +2597,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "You cannot cancel an expense sheet linked to a journal entry"
@@ -2570,6 +2605,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You cannot delete a posted or approved expense."
@@ -2577,6 +2613,7 @@ msgstr "Anda tidak dapat menghapus pengeluaran yang diposting atau disetujui."
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid "You cannot delete a posted or paid expense."
@@ -2585,6 +2622,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/analytic.py:0
 #, python-format
 msgid "You cannot delete an analytic account that is used in an expense."
@@ -2593,6 +2631,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/account_move.py:0
 #, python-format
 msgid ""
@@ -2604,6 +2643,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/account_payment.py:0
 #, python-format
 msgid ""
@@ -2615,6 +2655,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/account_payment.py:0
 #, python-format
 msgid ""
@@ -2626,6 +2667,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid ""
@@ -2637,6 +2679,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You cannot report expenses for different companies in the same report."
@@ -2646,6 +2689,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You cannot report expenses for different employees in the same report."
@@ -2655,6 +2699,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You cannot report the expenses without amount!"
@@ -2662,6 +2707,7 @@ msgstr "Anda tidak dapat melaporkan pengeluaran tanpa jumlah!"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You cannot report twice the same line!"
@@ -2669,6 +2715,7 @@ msgstr "Anda tidak boleh melaporkan baris yang sama dua kali!"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense_sheet.py:0
 #, python-format
 msgid ""
@@ -2678,6 +2725,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid ""
@@ -2686,6 +2734,7 @@ msgstr ""
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You have no expense to report"
@@ -2693,6 +2742,7 @@ msgstr "Anda tidak memiliki pengeluaran untuk dilaporkan"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "You need to add a manual payment method on the journal (%s)"
@@ -2700,6 +2750,7 @@ msgstr "Anda harus menambahkan metode pembayaran manual pada jurnal (%s)"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid ""
@@ -2710,49 +2761,50 @@ msgstr ""
 "di database Anda untuk melanjutkan!"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_refuse_reason
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_refuse_reason
 msgid "Your Expense Report"
 msgstr "Laporan Pengeluaran Anda"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register
 msgid "Your expense has been successfully registered."
 msgstr "Pengeluaran Anda telah berhasil didaftarkan."
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.product_product_expense_form_view
 msgid "e.g. Lunch"
 msgstr "mis: Makan siang"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_form
 msgid "e.g. Lunch with Customer"
 msgstr "mis: Makan siang dengan pelanggan"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.view_hr_expense_sheet_form
 msgid "e.g. Trip to NY"
 msgstr "mis: Perjalanan bisnis ke Surabaya"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "e.g. domain.com"
 msgstr "contoh domain.com"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_refuse_reason
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_refuse_reason
 msgid "has been refused"
 msgstr "telah ditolak"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "to be reimbursed"
@@ -2760,6 +2812,7 @@ msgstr "untuk direimburse"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "to submit"
@@ -2767,14 +2820,15 @@ msgstr "untuk diserahka"
 
 #. module: hr_expense
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_expense/models/hr_expense.py:0
 #, python-format
 msgid "under validation"
 msgstr "dalam proses validasi"
 
 #. module: hr_expense
-#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
 msgid "use OCR to fill data from a picture of the bill"
 msgstr "gunakan OCR untuk mengisi data dari gambar tagihan"
 

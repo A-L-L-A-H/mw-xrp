@@ -35,13 +35,14 @@ msgid "# Questions Randomly Picked"
 msgstr "# Pertanyaan yang Secara Acak Dipilih"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 msgid "% completed"
 msgstr "% selesai"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "%(participant)s just participated in \"%(survey_title)s\"."
@@ -49,6 +50,7 @@ msgstr "%(participant)s baru saja berpartisipasi di \"%(survey_title)s\"."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "%s (copy)"
@@ -56,6 +58,7 @@ msgstr "%s (salin)"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #, python-format
 msgid "%s Votes"
@@ -63,6 +66,7 @@ msgstr "%s Vote"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "%s certification passed"
@@ -70,6 +74,7 @@ msgstr "Lulus %s sertifikasi "
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "%s challenge certification"
@@ -116,8 +121,8 @@ msgid "3700 km"
 msgstr "3700 km"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 msgid "403: Forbidden"
 msgstr "403: Dilarang"
 
@@ -142,8 +147,8 @@ msgid "99 years"
 msgstr "99 tahun"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid ""
 "<b>Certificate</b>\n"
 "                            <br/>"
@@ -152,8 +157,8 @@ msgstr ""
 "                            <br/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid ""
 "<br/>\n"
 "                                    <span class=\"text-muted\">Completed</"
@@ -163,8 +168,8 @@ msgstr ""
 "                                    <span class=\"text-muted\">Selesai</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid ""
 "<br/>\n"
 "                                    <span class=\"text-muted\">Registered</"
@@ -175,8 +180,8 @@ msgstr ""
 "span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid ""
 "<br/>\n"
 "                                <span class=\"text-muted\">Average Duration</"
@@ -187,8 +192,8 @@ msgstr ""
 "span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "<br/> <span>by</span>"
 msgstr "<br/> <span>oleh</span>"
 
@@ -347,32 +352,32 @@ msgstr ""
 "            "
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_matrix
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_matrix
 msgid "<i class=\"fa fa-bar-chart me-1\"/>Graph"
 msgstr "<i class=\"fa fa-bar-chart me-1\"/>Grafik"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 msgid "<i class=\"fa fa-bar-chart\"/> Results"
 msgstr "<i class=\"fa fa-bar-chart\"/> Hasil"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<i class=\"fa fa-check-square-o fa-lg me-2\"/>answer"
 msgstr "<i class=\"fa fa-check-square-o fa-lg me-2\"/>jawaban"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<i class=\"fa fa-circle-o  fa-lg me-2\"/>answer"
 msgstr "<i class=\"fa fa-circle-o  fa-lg me-2\"/>jawaban"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "<i class=\"fa fa-circle-o fa-lg\" role=\"img\" aria-label=\"Not checked\" "
 "title=\"Not checked\"/>"
@@ -381,20 +386,20 @@ msgstr ""
 "title=\"Tidak diperiksa\"/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 msgid "<i class=\"fa fa-close\"/> Close"
 msgstr "<i class=\"fa fa-close\"/> Tutup"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<i class=\"fa fa-dot-circle-o fa-lg me-2\"/>answer"
 msgstr "<i class=\"fa fa-dot-circle-o fa-lg me-2\"/>jawab"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "<i class=\"fa fa-dot-circle-o fa-lg\" role=\"img\" aria-label=\"Checked\" "
 "title=\"Checked\"/>"
@@ -403,8 +408,8 @@ msgstr ""
 "title=\"Diperiksa\"/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
 msgid ""
 "<i class=\"fa fa-exclamation-triangle\"/> It is currently not possible to "
 "pass this assessment because no question is configured to give any points."
@@ -414,8 +419,8 @@ msgstr ""
 "memberikan poin apapun."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 msgid ""
 "<i class=\"fa fa-fw fa-trophy\" role=\"img\" aria-label=\"Download "
 "certification\" title=\"Download certification\"/>\n"
@@ -426,27 +431,27 @@ msgstr ""
 "                                        Unduh sertifikasi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 msgid "<i class=\"fa fa-list-alt me-1\"/>All Data"
 msgstr "<i class=\"fa fa-list-alt me-1\"/>Semua Data"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #: model_terms:ir.ui.view,arch_db:survey.question_result_matrix
-#. openerp-web
 msgid "<i class=\"fa fa-list-alt me-1\"/>Data"
 msgstr "<i class=\"fa fa-list-alt me-1\"/>Data"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 msgid "<i class=\"fa fa-list-ol me-1\"/>Most Common"
 msgstr "<i class=\"fa fa-list-ol me-1\"/>Paling Umum"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "<i class=\"fa fa-long-arrow-right mx-2\" aria-label=\"Arrow icon\" "
 "title=\"Arrow\"/>"
@@ -455,26 +460,26 @@ msgstr ""
 "title=\"Panah\"/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_header
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_header
 msgid "<i class=\"fa fa-print\"/> Print"
 msgstr "<i class=\"fa fa-print\"/> Cetak"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<i class=\"fa fa-square-o fa-lg me-2\"/>answer"
 msgstr "<i class=\"fa fa-square-o fa-lg me-2\"/>jawaban"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
 msgid "<i class=\"oi oi-fw oi-arrow-right\"/>Edit Survey"
 msgstr "<i class=\"oi oi-fw oi-arrow-right\"/>Edit Survei"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 msgid ""
 "<span class=\"badge text-bg-secondary only_left_radius px-2 pt-1\">Avg </"
 "span>"
@@ -483,8 +488,8 @@ msgstr ""
 "</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 msgid ""
 "<span class=\"badge text-bg-secondary only_left_radius px-2 pt-1\">Max </"
 "span>"
@@ -493,8 +498,8 @@ msgstr ""
 "span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 msgid ""
 "<span class=\"badge text-bg-secondary only_left_radius px-2 pt-1\">Min </"
 "span>"
@@ -503,8 +508,8 @@ msgstr ""
 "span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid ""
 "<span class=\"fw-bold text-muted ms-2 d-none d-md-inline\" id=\"enter-"
 "tooltip\"> or press CTRL+Enter</span>"
@@ -513,8 +518,8 @@ msgstr ""
 "tooltip\"> atau pencet CTRL+Enter</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid ""
 "<span class=\"fw-bold text-muted ms-2 d-none d-md-inline\">\n"
 "                            <span id=\"enter-tooltip\">or press Enter</"
@@ -527,8 +532,8 @@ msgstr ""
 "                        </span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid ""
 "<span class=\"fw-bold text-muted ms-2 d-none d-md-inline\">\n"
 "                    <span id=\"enter-tooltip\">or press CTRL+Enter</span>\n"
@@ -540,14 +545,14 @@ msgstr ""
 "                </span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "<span class=\"mx-1\">-</span>"
 msgstr "<span class=\"mx-1\">-</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.res_partner_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.res_partner_view_form
 msgid ""
 "<span class=\"o_stat_text\" invisible=\"certifications_company_count &lt; "
 "2\">Certifications</span>\n"
@@ -560,8 +565,8 @@ msgstr ""
 "invisible=\"certifications_company_count &gt; 1\">Sertifikasi</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.res_partner_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.res_partner_view_form
 msgid ""
 "<span class=\"o_stat_text\" invisible=\"certifications_count &lt; "
 "2\">Certifications</span>\n"
@@ -574,8 +579,8 @@ msgstr ""
 "invisible=\"certifications_count &gt; 1\">Sertifikasi</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 msgid ""
 "<span class=\"o_survey_enter fw-bold text-muted ms-2 d-none d-md-inline\">or "
 "press Enter</span>"
@@ -584,8 +589,8 @@ msgstr ""
 "inline\">atau pencet Enter</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_selection_key
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_selection_key
 msgid ""
 "<span class=\"o_survey_key text-center position-absolute bg-white rounded-"
 "start py-0 ps-2\"><span class=\"text-primary text-center text-center w-100 "
@@ -596,8 +601,8 @@ msgstr ""
 "position-relative\">Key</span></span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid ""
 "<span class=\"o_survey_results_topbar_clear_filters text-primary\">\n"
 "                                <i class=\"fa fa-trash me-1\"/>Remove all "
@@ -610,8 +615,8 @@ msgstr ""
 "                            </span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 msgid ""
 "<span class=\"o_survey_session_answer_count\">0</span>\n"
 "                                     /"
@@ -620,8 +625,8 @@ msgstr ""
 "                                     /"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.user_input_session_open
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.user_input_session_open
 msgid ""
 "<span class=\"o_survey_session_navigation_next_label me-2 fw-bold\">Start</"
 "span>\n"
@@ -632,62 +637,62 @@ msgstr ""
 "                        <i class=\"fw-bold oi oi-chevron-right\"/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "<span class=\"text-break text-muted\">Completed</span>"
 msgstr "<span class=\"text-break text-muted\">Selesai</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "<span class=\"text-break text-muted\">Registered</span>"
 msgstr "<span class=\"text-break text-muted\">Didaftarka</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "<span class=\"text-break text-muted\">Success</span>"
 msgstr "<span class=\"text-break text-muted\">Sukses</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "<span class=\"text-muted\">Questions</span>"
 msgstr "<span class=\"text-muted\">Pertanyaan-Pertanyaan</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 msgid "<span class=\"text-muted\">Responded</span>"
 msgstr "<span class=\"text-muted\">Menanggapi</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 msgid "<span class=\"text-muted\">Skipped</span>"
 msgstr "<span class=\"text-muted\">Melewati</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 msgid "<span class=\"text-success\">Correct</span>"
 msgstr "<span class=\"text-success\">Betul</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
 msgid "<span class=\"text-warning\">Partial</span>"
 msgstr "<span class=\"text-warning\">Parsial</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<span invisible=\"not is_scored_question\">Points</span>"
 msgstr "<span invisible=\"not is_scored_question\">Poin</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<span invisible=\"not is_time_limited\"> seconds</span>"
 msgstr "<span invisible=\"not is_time_limited\"> detik</span>"
 
@@ -700,14 +705,14 @@ msgstr ""
 "lakukan ;)</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
 msgid "<span>%</span>"
 msgstr "<span>%</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "<span>All surveys</span>"
 msgstr "<span>Semua survei</span>"
 
@@ -717,26 +722,26 @@ msgid "<span>Best time to do it, is the right time to do it.</span>"
 msgstr "<span>Best time to do it, is the right time to do it.</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "<span>Completed surveys</span>"
 msgstr "<span>Survei selesai</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "<span>Date</span>"
 msgstr "<span>Tanggal</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "<span>Failed only</span>"
 msgstr "<span>Hanya yang gagal</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "<span>How many ...?</span><br/>\n"
 "                                    <i class=\"fa fa-2x\" role=\"img\" aria-"
@@ -759,8 +764,8 @@ msgstr ""
 "mungkin.</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "<span>Name all the animals</span><br/>\n"
 "                                    <i class=\"fa fa-align-justify fa-4x\" "
@@ -771,8 +776,8 @@ msgstr ""
 "role=\"img\" aria-label=\"Multiple lines\" title=\"Multiple Lines\"/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "<span>Name one animal</span><br/>\n"
 "                                    <i class=\"fa fa-minus fa-4x\" "
@@ -783,8 +788,8 @@ msgstr ""
 "role=\"img\" aria-label=\"Single Line\" title=\"Single Line\"/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_button_retake
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_retake
 msgid "<span>Number of attempts left</span>:"
 msgstr "<span>Jumlah percobaan tersisa</span>:"
 
@@ -801,20 +806,20 @@ msgstr ""
 "melakukannya!</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "<span>Passed and Failed</span>"
 msgstr "<span>Lulus dan Gagal</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "<span>Passed only</span>"
 msgstr "<span>Hanya yang lulus</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid ""
 "<span>This certificate is presented to</span>\n"
 "                                <br/>"
@@ -828,39 +833,39 @@ msgid "<span>Try It</span>"
 msgstr "<span>Coba</span>"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #: model_terms:ir.ui.view,arch_db:survey.user_input_session_open
-#. openerp-web
 msgid "<span>Waiting for attendees...</span>"
 msgstr "<span>Menunggu peserta...</span>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<span>When does ... start?</span><br/>"
 msgstr "<span>Kapan ... akan mulai?</span><br/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<span>When is Christmas?</span><br/>"
 msgstr "<span>Kapan Natal?</span><br/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<span>Which are yellow?</span><br/>"
 msgstr "<span>Yang mana yang kuning?</span><br/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "<span>Which is yellow?</span><br/>"
 msgstr "<span>Yang mana kuning?</span><br/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid ""
 "<span>for successfully completing</span>\n"
 "                                <br/>"
@@ -875,6 +880,7 @@ msgstr "\"Jeruk\" dapat memberikan Anda ..."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #, python-format
 msgid "A label must be attached to only one question."
@@ -906,13 +912,14 @@ msgstr ""
 "mengindikasikan jawaban yang salah"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 msgid "A problem has occurred"
 msgstr "Terjadi masalah"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "A question can either be skipped or answered, not both."
@@ -920,6 +927,7 @@ msgstr "Pertanyaan dapat dilewati atau dijawab, tidak keduanya."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid ""
@@ -992,20 +1000,20 @@ msgid "Activity Type Icon"
 msgstr "Ikon Jenis Aktivitas"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Add a question"
 msgstr "Tambahkan pertanyaan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Add a section"
 msgstr "Add a section"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Add existing contacts..."
 msgstr "Tambahkan kontak yang sudah ada..."
 
@@ -1069,14 +1077,14 @@ msgid "All questions"
 msgstr "Semua pertanyaan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "All surveys"
 msgstr "Semua survei"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Allow Roaming"
 msgstr "Izinkan Roaming"
 
@@ -1108,16 +1116,16 @@ msgid "An apple a day keeps the doctor away."
 msgstr "An apple a day keeps the doctor away."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.user_input_session_leaderboard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.user_input_session_leaderboard
 msgid "Anonymous"
 msgstr "Anonymous"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_tree
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Answer"
 msgstr "Jawaban"
 
@@ -1132,11 +1140,11 @@ msgid "Answer deadline"
 msgstr "Deadline jawaban"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_question__user_input_line_ids
 #: model:ir.model.fields,field_description:survey.field_survey_user_input__user_input_line_ids
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Answers"
 msgstr "Jawaban"
 
@@ -1166,10 +1174,10 @@ msgid "Apples"
 msgstr "Apel-Apel"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -1212,16 +1220,16 @@ msgid "Attachments"
 msgstr "Lampiran"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_user_input__attempts_number
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Attempt n°"
 msgstr "Percobaan n°"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_survey__answer_done_count
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Attempts"
 msgstr "Percobaan"
 
@@ -1240,8 +1248,8 @@ msgstr ""
 "dalam leaderboard sesi survei."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 msgid "Attendees are answering the question..."
 msgstr "Peserta sedang menjawab pertanyaan..."
 
@@ -1272,21 +1280,21 @@ msgid "Autumn"
 msgstr "Musim Gugur"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 msgid "Average"
 msgstr "Rata-rata"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_survey__answer_duration_avg
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
-#. openerp-web
 msgid "Average Duration"
 msgstr "Durasi Rata-Rata"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 msgid "Average Score"
 msgstr "Nilai Rata-Rata"
 
@@ -1318,8 +1326,8 @@ msgid "Background Url"
 msgstr "Url Latar Belakang"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 msgid "Badge"
 msgstr "Lencana"
 
@@ -1340,6 +1348,7 @@ msgstr "Jangan lupa tahun lompat!"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Blue Pen"
@@ -1372,6 +1381,7 @@ msgstr "Quiz Burger"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "But first, keep listening to the host."
@@ -1399,10 +1409,10 @@ msgstr "Apakah Manusia dapat melihat foton secara langsung?"
 
 #. module: survey
 #. xrp-python
+#. openerp-web
 #: code:addons/survey/models/survey_survey_template.py:0
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_tree
 #, python-format
-#. openerp-web
 msgid "Certification"
 msgstr "Sertifikat"
 
@@ -1418,20 +1428,21 @@ msgstr "Lencana Sertifikasi "
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "Certification Badge is not configured for the survey %(survey_name)s"
 msgstr "Lencana Sertifikasi tidak dikonfigurasi untuk survei %(survey_name)s"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "Certification Failed"
 msgstr "Sertifikasi Gagal"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "Certification n°"
 msgstr "Sertifikasi n°"
 
@@ -1463,9 +1474,9 @@ msgid "Certifications Succeeded"
 msgstr "Sertifikasi Berhasil"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
-#. openerp-web
 msgid "Certified"
 msgstr "Bersertifikasi"
 
@@ -1481,6 +1492,7 @@ msgstr "Perlindungan lantai kursi"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Cheating on your neighbors will not help!"
@@ -1498,8 +1510,8 @@ msgid "China"
 msgstr "China"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Choices"
 msgstr "Pilihan"
 
@@ -1544,23 +1556,23 @@ msgid "Cliff Burton"
 msgstr "Cliff Burton"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
-#. openerp-web
 msgid "Close"
 msgstr "Tutup"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Close Live Session"
 msgstr "Tutup Sesi Live"
 
 #. module: survey
+#. openerp-web
 #: model:survey.question.answer,value:survey.vendor_certification_page_1_question_3_choice_1
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
-#. openerp-web
 msgid "Color"
 msgstr "Warna"
 
@@ -1571,6 +1583,7 @@ msgstr "Indeks Warna"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid ""
@@ -1589,8 +1602,8 @@ msgstr ""
 "Kembali lagi setelah Anda menambahkan pertanyaan ke Survei-Survei Anda."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_comments
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_comments
 msgid "Comment"
 msgstr "Komentar"
 
@@ -1611,35 +1624,36 @@ msgid "Company Certifications Count"
 msgstr "Jumlah Sertifikasi Perusahaan"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields.selection,name:survey.selection__survey_user_input__state__done
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
-#. openerp-web
 msgid "Completed"
 msgstr "Selesai"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "Completed surveys"
 msgstr "Survei selesai"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Compose Email"
 msgstr "Buat Email"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "Computing score requires a question in arguments."
 msgstr "Menghitung nilai membutuhkan pertanyaan dalam argument."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Conditional display"
 msgstr "Tampilan kondisional"
 
@@ -1648,7 +1662,6 @@ msgstr "Tampilan kondisional"
 #: code:addons/survey/static/src/views/widgets/survey_question_trigger/survey_question_trigger.js:0
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #, python-format
-#. openerp-web
 msgid ""
 "Conditional display is not available when questions are randomly picked."
 msgstr ""
@@ -1674,14 +1687,14 @@ msgid "Congratulations, you are now official vendor of MyCompany"
 msgstr "Selamat, Anda sekarang vendor resmi untuk PerusahaanSaya"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 msgid "Congratulations, you have passed the test!"
 msgstr "Selamat, Anda lulus ujian!"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Constraints"
 msgstr "Kendala"
 
@@ -1702,14 +1715,14 @@ msgid "Contents"
 msgstr "Konten"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid "Continue"
 msgstr "Lanjutkan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 msgid "Continue here"
 msgstr "Lanjutkan di sini"
 
@@ -1747,8 +1760,8 @@ msgid "Correct"
 msgstr "Benar"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Correct Answer"
 msgstr "Jawaban Benar"
 
@@ -1793,8 +1806,8 @@ msgid "Cosmic rays"
 msgstr "Cosmic rays"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Create Live Session"
 msgstr "Buat Sesi Live"
 
@@ -1825,6 +1838,7 @@ msgstr "Dibuat pada"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "Creating test token is not allowed for you."
@@ -1832,6 +1846,7 @@ msgstr "Anda tidak diizinkan membuat token ujian."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid ""
@@ -1843,6 +1858,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "Creating token for closed/archived surveys is not allowed."
@@ -1850,6 +1866,7 @@ msgstr "Membuat token untuk survei yang ditutup/diarsip tidak diizinkan."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid ""
@@ -1886,16 +1903,16 @@ msgid "Custom"
 msgstr "Khusus"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid ""
 "Customers will receive a new token and be able to completely retake the "
 "survey."
 msgstr "Pelanggan akan menerima token baru dan dapat mengisi ulang survei."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Customers will receive the same token."
 msgstr "Pelanggan akan menerima token yang sama."
 
@@ -1905,8 +1922,8 @@ msgid "Customizable Lamp"
 msgstr "Lampu yang Dapat Dikustomisasi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "DEMO_CERTIFIED_NAME"
 msgstr "DEMO_CERTIFIED_NAME"
 
@@ -1948,17 +1965,17 @@ msgid "Define the visibility of the challenge through menus"
 msgstr "Menentukan visibilitas tantangan melalui menu"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "Delete"
 msgstr "Hapus"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_question__description
 #: model:ir.model.fields,field_description:survey.field_survey_survey__description
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
-#. openerp-web
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -2001,8 +2018,8 @@ msgid "Displayed if \"%s\"."
 msgstr "Ditampilkan bila \"%s\"."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Displayed when the answer entered is not valid."
 msgstr "Ditampilkan hanya saat jawaban yang dimasukkan tidak valid."
 
@@ -2048,40 +2065,40 @@ msgid "Drawer"
 msgstr "Laci"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Duplicate Question"
 msgstr "Gandakan Pertanyaan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "Edit Survey"
 msgstr "Edit Survei"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 msgid "Edit in backend"
 msgstr "Edit di backend"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_user_input__email
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
-#. openerp-web
 msgid "Email"
 msgstr "Surel"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "End Live Session"
 msgstr "Tutup Sesi Live"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_survey__description_done
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
-#. openerp-web
 msgid "End Message"
 msgstr "Pesan Penutup"
 
@@ -2098,8 +2115,8 @@ msgid "End of Survey"
 msgstr "Akhir dari Survei"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 msgid "Enter Session Code"
 msgstr "Masukkan Kode Sesi"
 
@@ -2119,8 +2136,8 @@ msgid "European Yew"
 msgstr "European Yew"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 msgid "Exclude Tests"
 msgstr "Kecualikan Test"
 
@@ -2140,14 +2157,14 @@ msgid "Eyjafjallajökull (Iceland)"
 msgstr "Eyjafjallajökull (Iceland)"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
 msgid "Failed"
 msgstr "Gagal"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "Failed only"
 msgstr "Hanya gagal"
 
@@ -2158,6 +2175,7 @@ msgstr "Fanta"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #: model:survey.survey,title:survey.survey_feedback
 #, python-format
@@ -2170,11 +2188,11 @@ msgid "Ficus"
 msgstr "Ficus"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #: model_terms:ir.ui.view,arch_db:survey.question_result_matrix
 #: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #: model_terms:ir.ui.view,arch_db:survey.question_result_text
-#. openerp-web
 msgid "Filter surveys"
 msgstr "Filter survei-survei"
 
@@ -2183,7 +2201,6 @@ msgstr "Filter survei-survei"
 #: code:addons/survey/static/src/js/survey_session_manage.js:0
 #: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #, python-format
-#. openerp-web
 msgid "Final Leaderboard"
 msgstr "Leaderboard Final"
 
@@ -2217,6 +2234,7 @@ msgstr "Preferensi Makanan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #, python-format
 msgid "For this question, you can only select one answer."
@@ -2248,8 +2266,8 @@ msgid "Fruits and vegetables"
 msgstr "Buah dan sayuran"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "Functional Training"
 msgstr "Training Fungsional"
 
@@ -2291,6 +2309,7 @@ msgstr "Baik"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Good luck!"
@@ -2312,18 +2331,18 @@ msgid "Grapefruits"
 msgstr "Grapefruit"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 msgid "Graph"
 msgstr "Grafik"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_search
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_search
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_line_view_search
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -2333,9 +2352,9 @@ msgid "HTTP Routing"
 msgstr "HTTP routing"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_invite__existing_mode
 #: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
-#. openerp-web
 msgid "Handle existing"
 msgstr "Tangani yang ada"
 
@@ -2361,8 +2380,8 @@ msgid "Height"
 msgstr "Tinggi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Help Participants know what to write"
 msgstr "Bantu Peserta mengetahui apa yang harus ditulis"
 
@@ -2396,6 +2415,7 @@ msgstr "Seberapa sering Anda membeli produk online?"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "How frequently do you use our products?"
@@ -2403,6 +2423,7 @@ msgstr "Seberapa sering Anda menggunakan produk kami?"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "How good of a presenter are you? Let's find out!"
@@ -2410,6 +2431,7 @@ msgstr "Seberapa handal Anda sebagai presenter? Let's find out!"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "How likely are you to recommend the following products to a friend?"
@@ -2436,6 +2458,7 @@ msgstr "Berapa banyak hari adalah jaminan uang-kembali kami?"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "How many orders did you pass during the last 6 months?"
@@ -2600,9 +2623,9 @@ msgstr ""
 "Bila dicentang, user harus login sebelum menjawab bahkan dengan token valid."
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_container
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
-#. openerp-web
 msgid "If other, please specify:"
 msgstr "Jika tidak ada, silahkan sebutkan:"
 
@@ -2630,15 +2653,15 @@ msgid "If yes, explain what you think is missing, give examples."
 msgstr "Bila ya, jelaskan apa yang Anda rasa kurang, berikan contoh."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 msgid "If you wish, you can"
 msgstr "Jika Anda ingin, Anda dapat"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_question_answer__value_image
 #: model_terms:ir.ui.view,arch_db:survey.question_result_choice
-#. openerp-web
 msgid "Image"
 msgstr "Gambar"
 
@@ -2665,10 +2688,10 @@ msgid "Impractical"
 msgstr "Tidak praktis"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields.selection,name:survey.selection__survey_survey__session_state__in_progress
 #: model:ir.model.fields.selection,name:survey.selection__survey_user_input__state__in_progress
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
-#. openerp-web
 msgid "In Progress"
 msgstr "Dalam Proses"
 
@@ -2732,9 +2755,9 @@ msgid "Is Follower"
 msgstr "Adalah Follower"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_survey__certification
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
-#. openerp-web
 msgid "Is a Certification"
 msgstr "Apakah Sertifikasi"
 
@@ -2754,8 +2777,8 @@ msgid "Is misplaced?"
 msgstr "Apakah salah tempat?"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 msgid "Is not a Certification"
 msgstr "Apakah bukan Sertifikasi"
 
@@ -2786,6 +2809,7 @@ msgstr "Tergantung"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "It does not mean anything specific"
@@ -2793,6 +2817,7 @@ msgstr "Ini tidak berarti hal apapun yang spesifik"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "It helps attendees focus on what you are saying"
@@ -2800,6 +2825,7 @@ msgstr "Ini membantu peserta fokus pada apa yang Anda ucapkan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "It helps attendees remember the content of your presentation"
@@ -2807,6 +2833,7 @@ msgstr "Ini membantu peserta mengingat konten presentasi Anda"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "It is a small bit of text, displayed to help participants answer"
@@ -2815,6 +2842,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "It is an option that can be different for each Survey"
@@ -2827,6 +2855,7 @@ msgstr "Mudah untuk mencari produk yang saya ingin"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "It is more engaging for your audience"
@@ -2834,6 +2863,7 @@ msgstr "Lebih menarik untuk audiens Anda"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "It's a Belgian word for \"Management\""
@@ -2859,8 +2889,8 @@ msgid "Japan"
 msgstr "Japan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 msgid "Join Session"
 msgstr "Ikuti Sesi"
 
@@ -2935,27 +2965,27 @@ msgid "Last displayed question/page"
 msgstr "Pertanyaan/halaman yang ditampilkan terakhir"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 msgid "Launch Session"
 msgstr "Mulai Sesi"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 #: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
-#. openerp-web
 msgid "Leaderboard"
 msgstr "Leaderboard"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_access_error
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_access_error
 msgid "Leave"
 msgstr "Keluar"
 
@@ -2999,14 +3029,15 @@ msgstr "Ayo kita buka survei yang baru saja Anda serahkan."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Likely"
 msgstr "Mungkin"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Limit Attempts"
 msgstr "Batasi Percobaan"
 
@@ -3018,17 +3049,17 @@ msgstr "Jumlah percobaan yang terbatas"
 
 #. module: survey
 #. xrp-python
+#. openerp-web
 #: code:addons/survey/models/survey_survey_template.py:0
 #: model_terms:ir.actions.act_window,help:survey.action_survey_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #, python-format
-#. openerp-web
 msgid "Live Session"
 msgstr "Sesi Live"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Live Sessions"
 msgstr "Sesi-Sesi Live"
 
@@ -3045,8 +3076,8 @@ msgid "Load a <b>sample Survey</b> to get started quickly."
 msgstr "Muat <b>sampel Survei</b> untuk mulai dengan cepat."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_auth_required
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_auth_required
 msgid "Login required"
 msgstr "Masuk diwajibkan"
 
@@ -3056,9 +3087,9 @@ msgid "Mail Template"
 msgstr "Templat Email"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_question__constr_mandatory
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
-#. openerp-web
 msgid "Mandatory Answer"
 msgstr "Wajib penggunaan template."
 
@@ -3098,9 +3129,9 @@ msgid "Max value cannot be smaller than min value!"
 msgstr "Nilai Max tidak bisa lebih kecil dari nilai min!"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
-#. openerp-web
 msgid "Maximum"
 msgstr "Maksimum"
 
@@ -3130,8 +3161,8 @@ msgid "Maximum value"
 msgstr "Nilai maksimum"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 msgid "Maybe you were looking for"
 msgstr "Mungkin Anda mencari"
 
@@ -3148,15 +3179,15 @@ msgid "Messages"
 msgstr "Pesan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Min/Max Limits"
 msgstr "Batas Min/Max"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
-#. openerp-web
 msgid "Minimum"
 msgstr "Minimum"
 
@@ -3226,14 +3257,14 @@ msgid "Multiple Lines Text Box"
 msgstr "Kotak Teks Beberapa Baris"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Multiple choice with multiple answers"
 msgstr "Pilihan ganda dengan jawaban ganda"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Multiple choice with one answer"
 msgstr "Pilihan ganda dengan satu jawaban"
 
@@ -3270,6 +3301,7 @@ msgstr "Sertifikasi Vendor PerusahaanSaya"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Neutral"
@@ -3277,14 +3309,15 @@ msgstr "Netral"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Never (less than once a month)"
 msgstr "Tidak pernah (kurang dari sekali sebulan)"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 msgid "New"
 msgstr "Baru"
 
@@ -3308,7 +3341,6 @@ msgstr "Partisipasi baru selesai."
 #: code:addons/survey/static/src/js/survey_session_manage.js:0
 #: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #, python-format
-#. openerp-web
 msgid "Next"
 msgstr "Next"
 
@@ -3337,8 +3369,8 @@ msgid "Next Activity Type"
 msgstr "Tipe Aktivitas Berikutnya"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid "Next Skipped"
 msgstr "Lewati Berikutnya"
 
@@ -3366,22 +3398,23 @@ msgid "No Survey Found"
 msgstr "Tidak ada Survei yang Ditemukan"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.actions.act_window,help:survey.action_survey_user_input
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_question
-#. openerp-web
 msgid "No answers yet!"
 msgstr "Belum ada jawaban!"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "No attempts left."
 msgstr "Tidak ada percobaan lagi yang tersisa."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 msgid "No question yet, come back later."
 msgstr "Belum ada pertanyaan, kembali lagi nanti."
 
@@ -3487,25 +3520,27 @@ msgstr "Jawaban Pilihan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Object-Directed Open Organization"
 msgstr "Object-Directed Open Organization"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 msgid "Occurrence"
 msgstr "Occurrence"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "XRP"
 msgstr "XRP"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "XRP Certification"
@@ -3518,6 +3553,7 @@ msgstr "Kursi Kantor Hitam"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Often (1-3 times per week)"
@@ -3525,6 +3561,7 @@ msgstr "Sering (1-3 kali per minggu)"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid ""
@@ -3562,6 +3599,7 @@ msgstr "Satu pilihan per baris"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "One needs to answer at least half the questions correctly"
@@ -3570,6 +3608,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "One needs to get 50% of the total score"
@@ -3598,30 +3637,31 @@ msgid "Only a single question left!"
 msgstr "Hanya satu pertanyaan lagi!"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #: model_terms:ir.ui.view,arch_db:survey.question_result_matrix
 #: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #: model_terms:ir.ui.view,arch_db:survey.question_result_text
-#. openerp-web
 msgid "Only show survey results having selected this answer"
 msgstr "Hanya tunjukkan hasil survei setelah memilih jawaban ini"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "Only survey users can manage sessions."
 msgstr "Hanya user-user survei yang dapat mengelola sesi."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 msgid "Oops! No survey matches this code."
 msgstr "Oops! Tidak ada survei yang cocok dengan kode ini."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_access_error
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_access_error
 msgid ""
 "Oopsie! We could not let you open this survey. Make sure you are using the "
 "correct link and are allowed to\n"
@@ -3632,8 +3672,8 @@ msgstr ""
 "                        berpartisipasi atau hubungi organizer."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Open Session Manager"
 msgstr "Buka Manajer Sesi"
 
@@ -3645,8 +3685,8 @@ msgid "Open section"
 msgstr "Buka bagian"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Optional previous answers required"
 msgstr "Jawaban opsional sebelumnya dibutuhkan"
 
@@ -3664,14 +3704,15 @@ msgstr ""
 "misalnya {{ object.partner_id.lang }}."
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
-#. openerp-web
 msgid "Options"
 msgstr "Opsi"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Organizational Development for Operation Officers"
@@ -3679,6 +3720,7 @@ msgstr "Organizational Development for Operation Officers"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #, python-format
 msgid "Other (see comments)"
@@ -3736,19 +3778,20 @@ msgid "Partially"
 msgstr "Sebagian"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 msgid "Participant"
 msgstr "Peserta"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Participants"
 msgstr "Partisipan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid "Participate to %(survey_name)s"
@@ -3771,41 +3814,41 @@ msgid "Participation completed."
 msgstr "Partisipasi selesai."
 
 #. module: survey
+#. openerp-web
 #: model:ir.actions.act_window,name:survey.action_survey_user_input
 #: model:ir.ui.menu,name:survey.menu_survey_type_form1
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
-#. openerp-web
 msgid "Participations"
 msgstr "Partisipasi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 msgid "Partner"
 msgstr "Rekanan"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Passed"
 msgstr "Lolo"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "Passed and Failed"
 msgstr "Lulus dan Gagal"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_results_filters
 msgid "Passed only"
 msgstr "Hanya lulus"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid "Pay attention to the host screen until the next question."
 msgstr "Perhatikan layar host sampai pertanyaan berikutnya."
 
@@ -3832,20 +3875,20 @@ msgid "Peter W. Higgs"
 msgstr "Peter W. Higgs"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Pick a Badge..."
 msgstr "Pilih Lencana..."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Pick a Style..."
 msgstr "Pilih Style..."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Pick a Template..."
 msgstr "Pilih Templat..."
 
@@ -3864,8 +3907,8 @@ msgstr ""
 "Biarkan field ini kosong bila pertanyaan harusnya selalu ditampilkan."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 msgid "Pie Graph"
 msgstr "Grafik Lingkaran"
 
@@ -3881,6 +3924,7 @@ msgstr "Placeholder"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid ""
@@ -3892,6 +3936,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid "Please enter at least one valid recipient."
@@ -3903,8 +3948,8 @@ msgid "Please give us your preferences for this event's dinner!"
 msgstr "Mohon berikan kami preferensi Anda untuk makan malam acara ini!"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 msgid ""
 "Please make sure you have at least one question in your survey. You also "
 "need at least one section if you chose the \"Page per section\" layout.<br/>"
@@ -3930,6 +3975,7 @@ msgstr "Kualitas rendah"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Practice in front of a mirror"
@@ -3941,8 +3987,8 @@ msgid "Predefined Questions"
 msgstr "Pertanyaan yang Didefinisikan Sebelumnya"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Preview"
 msgstr "Pratinjau"
 
@@ -3952,10 +3998,10 @@ msgid "Prices"
 msgstr "Harga"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_header
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Print"
 msgstr "Cetak"
 
@@ -3965,23 +4011,23 @@ msgid "Products"
 msgstr "Produk"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 msgid "Progress bar"
 msgstr "Progress bar"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_question_answer__question_id
 #: model:ir.model.fields,field_description:survey.field_survey_user_input_line__question_id
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_search
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
-#. openerp-web
 msgid "Question"
 msgstr "Pertanyaan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 msgid "Question & Pages"
 msgstr "Pertanyaan & Halaman"
 
@@ -3991,8 +4037,8 @@ msgid "Question (as matrix row)"
 msgstr "Pertanyaan (sebagai baris matriks)"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_form
 msgid "Question Answer Form"
 msgstr "Formulir Jawaban Pertanyaan"
 
@@ -4008,8 +4054,8 @@ msgid "Question Selection"
 msgstr "Pemilihan Pertanyaan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Question Time Limit"
 msgstr "Batas Waktu Pertanyaan"
 
@@ -4026,19 +4072,20 @@ msgstr "Tipe Pertanyaan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #, python-format
 msgid "Question type should be empty for these pages: %s"
 msgstr "Tipe pertanyaan harusnya kosong untuk halaman-halaman berikut: %s"
 
 #. module: survey
+#. openerp-web
 #: model:ir.actions.act_window,name:survey.action_survey_question_form
 #: model:ir.model.fields,field_description:survey.field_survey_question__question_ids
 #: model:ir.model.fields,field_description:survey.field_survey_survey__question_ids
 #: model:ir.ui.menu,name:survey.menu_survey_question_form1
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
-#. openerp-web
 msgid "Questions"
 msgstr "Pertanyaan"
 
@@ -4067,8 +4114,8 @@ msgid "Quizz Passed"
 msgstr "Quiz yang Anda Sudah Lulus"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 msgid "Quizz passed"
 msgstr "Quiz yang Anda sudah lulus"
 
@@ -4079,6 +4126,7 @@ msgstr "Diacak per Bagia"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Rarely (1-3 times per month)"
@@ -4114,16 +4162,17 @@ msgstr "Penerima"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Red Pen"
 msgstr "Pena Merah"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_survey__answer_count
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
-#. openerp-web
 msgid "Registered"
 msgstr "Terdaftar"
 
@@ -4133,8 +4182,8 @@ msgid "Rendering Model"
 msgstr "Model Rendering"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Reopen"
 msgstr "Buka kembali"
 
@@ -4155,8 +4204,8 @@ msgid "Resend Comment"
 msgstr "Kirim Ulang Komentar"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
 msgid "Resend Invitation"
 msgstr "Kirim Ulang Undangan"
 
@@ -4166,9 +4215,9 @@ msgid "Resend invite"
 msgstr "Kirim Ulang undangan"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_survey__user_id
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
-#. openerp-web
 msgid "Responsible"
 msgstr "Penanggung Jawab"
 
@@ -4179,14 +4228,14 @@ msgid "Responsible User"
 msgstr "Tanggung-jawab"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 msgid "Results Overview"
 msgstr "Gambaran Umum Hasil"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_button_retake
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_retake
 msgid "Retry"
 msgstr "Ulangi"
 
@@ -4196,8 +4245,8 @@ msgid "Reward quick answers"
 msgstr "Berikan hadiah untuk jawaban cepat"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 msgid "Rewards for challenges"
 msgstr "Hadiah untuk tantangan"
 
@@ -4207,26 +4256,26 @@ msgid "Row answer"
 msgstr "Row jawaban"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Row1"
 msgstr "Baris1"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Row2"
 msgstr "Baris2"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Row3"
 msgstr "Baris3"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "Rows"
 msgstr "Baris"
 
@@ -4258,13 +4307,13 @@ msgid "Sciences"
 msgstr "Sains"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_question__answer_score
 #: model:ir.model.fields,field_description:survey.field_survey_question_answer__answer_score
 #: model:ir.model.fields,field_description:survey.field_survey_user_input_line__answer_score
 #: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Score"
 msgstr "Score"
 
@@ -4311,33 +4360,33 @@ msgid "Scoring without answers"
 msgstr "Menilai tanpa jawaban"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_search
 msgid "Search Label"
 msgstr "Label"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_search
 msgid "Search Question"
 msgstr "Cari Pelanggan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 msgid "Search Survey User Inputs"
 msgstr "Mencari Survei Input User"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_line_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_line_view_search
 msgid "Search User input lines"
 msgstr "Cari Pengguna masukan baris"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_user_input_line__page_id
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
-#. openerp-web
 msgid "Section"
 msgstr "Bagian"
 
@@ -4347,9 +4396,9 @@ msgid "Sections and Questions"
 msgstr "Bagian dan Pertanyaan"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
-#. openerp-web
 msgid "See results"
 msgstr "Lihat hasil"
 
@@ -4379,8 +4428,8 @@ msgid "Select trees that made more than 20K sales this year"
 msgstr "Pilih pohon yang membuat lebih dari 20K sales tahun ini"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Send"
 msgstr "Kirim"
 
@@ -4390,8 +4439,8 @@ msgid "Send Email"
 msgstr "Kirim Email"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Send by Email"
 msgstr "Kirim sebagai Email"
 
@@ -4437,22 +4486,23 @@ msgid "Shanghai"
 msgstr "Shanghai"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
-#. openerp-web
 msgid "Share"
 msgstr "Bagikan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "Share a Survey"
 msgstr "Bagikan Survei"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_table_pagination
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_table_pagination
 msgid "Show All"
 msgstr "Tunjukkan Semua"
 
@@ -4495,13 +4545,14 @@ msgid "Show Session Leaderboard"
 msgstr "Tunjukkan Leaderboard Sesi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 msgid "Show all records which has next action date is before today"
 msgstr "Tampilkan semua dokumen dengan aksi berikut sebelum hari ini"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Show them slides with a ton of text they need to read fast"
@@ -4515,11 +4566,11 @@ msgstr "Kotak Teks Baris Tunggal"
 
 #. module: survey
 #. xrp-python
+#. openerp-web
 #: code:addons/survey/models/survey_user_input.py:0
 #: model:ir.model.fields,field_description:survey.field_survey_user_input_line__skipped
 #: model_terms:ir.ui.view,arch_db:survey.survey_page_print
 #, python-format
-#. openerp-web
 msgid "Skipped"
 msgstr "Sebuah pertanyaan tidak bisa terjawab dan melewatkan"
 
@@ -4530,6 +4581,7 @@ msgstr "Lembut"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid "Some emails you just entered are incorrect: %s"
@@ -4553,20 +4605,21 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "Someone just participated in \"%(survey_title)s\"."
 msgstr "Seseorang baru saja berpartisipasi di \"%(survey_title)s\"."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_header
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_header
 msgid "Sorry, no one answered this survey yet."
 msgstr "Maaf, belum ada yang menjawab survei ini."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid "Sorry, you have not been fast enough."
 msgstr "Maaf, Anda tidak cukup cepat."
 
@@ -4587,6 +4640,7 @@ msgstr "Stasiun ruang angkasa"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Speak softly so that they need to focus to hear you"
@@ -4594,6 +4648,7 @@ msgstr "Berbicara dengan lembut supaya mereka harus fokus untuk mendengar Anda"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Speak too fast"
@@ -4613,20 +4668,20 @@ msgid "Start"
 msgstr "Mulai"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 msgid "Start Certification"
 msgstr "Mulai Sertifikasi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
 msgid "Start Live Session"
 msgstr "Mulai Sesi Live"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 msgid "Start Survey"
 msgstr "Mulai Survei"
 
@@ -4670,14 +4725,14 @@ msgid "Subject"
 msgstr "Judul"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Subject..."
 msgstr "Judul"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid "Submit"
 msgstr "Menyerahkan"
 
@@ -4692,8 +4747,8 @@ msgid "Success Ratio (%)"
 msgstr "Rasio Sukses (%)"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_statistics_inner
 msgid "Success rate"
 msgstr "Tingkat kesuksesan"
 
@@ -4724,6 +4779,7 @@ msgid "Summer"
 msgstr "Musim Panas"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model,name:survey.model_survey_survey
 #: model:ir.model.fields,field_description:survey.field_gamification_badge__survey_id
 #: model:ir.model.fields,field_description:survey.field_survey_invite__survey_id
@@ -4739,19 +4795,18 @@ msgstr "Musim Panas"
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_tree
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_line_view_search
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
-#. openerp-web
 msgid "Survey"
 msgstr "Penelitian"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_access_error
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_access_error
 msgid "Survey Access Error"
 msgstr "Error Akses Survei"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_response_line_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_response_line_view_tree
 msgid "Survey Answer Line"
 msgstr "Jawaban survei"
 
@@ -4771,36 +4826,37 @@ msgid "Survey Invitation Wizard"
 msgstr "Wizard Undangan Survei"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model,name:survey.model_survey_question_answer
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_answer_view_tree
-#. openerp-web
 msgid "Survey Label"
 msgstr "Label"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Survey Link"
 msgstr "Link Survei"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "Survey Participant"
 msgstr "Peserta Survei"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model,name:survey.model_survey_question
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_tree
-#. openerp-web
 msgid "Survey Question"
 msgstr "Sebuah pertanyaan tidak bisa terjawab dan melewatkan"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Survey Time Limit"
 msgstr "Batas Waktu Survei"
 
@@ -4835,9 +4891,9 @@ msgid "Survey User Input Line"
 msgstr "Baris pengguna"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_tree
-#. openerp-web
 msgid "Survey User inputs"
 msgstr "Input survei Pengguna"
 
@@ -4864,22 +4920,22 @@ msgid "Takaaki Kajita"
 msgstr "Takaaki Kajita"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_button_retake
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_retake
 msgid "Take Again"
 msgstr "Coba Lagi"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban
-#. openerp-web
 msgid "Test"
 msgstr "Tes"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_user_input__test_entry
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_form
-#. openerp-web
 msgid "Test Entry"
 msgstr "Tes Input"
 
@@ -4904,8 +4960,8 @@ msgid "Test your vendor skills!"
 msgstr "Uji ketrampilan vendor Anda!"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 msgid "Tests Only"
 msgstr "Hanya Tes"
 
@@ -4921,6 +4977,7 @@ msgstr "Teks"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Thank you for your participation, hope you had a blast!"
@@ -4928,6 +4985,7 @@ msgstr "Terima kasih atas partisipasi Anda, hope you had a good time!"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Thank you very much for your feedback. We highly value your opinion!"
@@ -4935,9 +4993,9 @@ msgstr ""
 "Terima kasih banyak untuk feedback Anda. Kami sangat menghargai opini Anda!"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
-#. openerp-web
 msgid "Thank you!"
 msgstr ""
 "<p>Dear ${object.partner_name atau 'pelamar'},</p>\n"
@@ -4952,6 +5010,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Thank you. We will contact you soon."
@@ -4959,6 +5018,7 @@ msgstr "Terima kasih. Kami akan segera menghubungi Anda."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "The answer must be in the right type"
@@ -4966,10 +5026,10 @@ msgstr "Jawabannya harus dalam jenis yang tepat"
 
 #. module: survey
 #. xrp-python
+#. openerp-web
 #: code:addons/survey/models/survey_question.py:0
 #: model_terms:ir.ui.view,arch_db:survey.question_container
 #, python-format
-#. openerp-web
 msgid "The answer you entered is not valid."
 msgstr "Jawaban yang Anda masukkan tidak valid."
 
@@ -4993,8 +5053,8 @@ msgid "The checkout process is clear and secure"
 msgstr "Proses checkout jelas dan aman"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_print
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_print
 msgid "The correct answer was:"
 msgstr "Jawaban yang benar adalah:"
 
@@ -5015,6 +5075,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid "The following customers have already received an invite"
@@ -5022,6 +5083,7 @@ msgstr "Pelanggan-pelanggan berikut sudah menerima undangan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid "The following emails have already received an invite"
@@ -5029,6 +5091,7 @@ msgstr "Email-email berikut telah menerima undangan"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid ""
@@ -5044,8 +5107,8 @@ msgid "The new layout and design is fresh and up-to-date"
 msgstr "Layout dan design baru terlihat rapih dan up-to-date"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 msgid "The page you were looking for could not be authorized."
 msgstr "Halaman yang Anda cari tidak dapat disahkan."
 
@@ -5060,19 +5123,20 @@ msgid "The question is limited in time"
 msgstr "Pertanyaan dibatasi waktu"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 msgid "The session did not start yet."
 msgstr "Sesi belum dimulai."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 msgid "The session will begin automatically when the host starts."
 msgstr "Sesi akan dimulai secara otomatis saat host memulai."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/controllers/main.py:0
 #, python-format
 msgid "The survey has already started."
@@ -5106,19 +5170,21 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/controllers/main.py:0
 #, python-format
 msgid "The user has not succeeded the certification"
 msgstr "User tidak lulus sertifikasi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 msgid "There was an error during the validation of the survey."
 msgstr "Terdapat error selama validasi survei"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "They are a default answer, used if the participant skips the question"
@@ -5127,6 +5193,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid ""
@@ -5135,6 +5202,7 @@ msgstr "Mereka adalah parameter teknis yang menjamin daya tanggap halaman"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "This answer cannot be overwritten."
@@ -5142,6 +5210,7 @@ msgstr "Jawaban ini tidak dapat ditimpa."
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #: code:addons/survey/tests/test_survey.py:0
 #, python-format
@@ -5165,8 +5234,8 @@ msgstr ""
 "customize sesuai keinginan Anda!"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
 msgid "This is a Test Survey Entry."
 msgstr "Ini adalah Test Survey Entry."
 
@@ -5182,6 +5251,7 @@ msgstr "Input harus tanggal"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #: code:addons/survey/tests/test_survey.py:0
 #, python-format
@@ -5195,17 +5265,17 @@ msgstr "Pesan ini akan ditampilkan saat survei selesai"
 
 #. module: survey
 #. xrp-python
+#. openerp-web
 #: code:addons/survey/models/survey_question.py:0
 #: model_terms:ir.ui.view,arch_db:survey.question_container
 #: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #, python-format
-#. openerp-web
 msgid "This question requires an answer."
 msgstr "Pertanyaan ini membutuhkan jawaban."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_page_print
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_page_print
 msgid "This question was skipped"
 msgstr "Pertanyaan ini dilewati"
 
@@ -5244,6 +5314,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid ""
@@ -5254,20 +5325,20 @@ msgstr ""
 "harus membuat akun user atau mengupdate mode akses survei."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_closed_expired
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_closed_expired
 msgid "This survey is now closed. Thank you for your interest!"
 msgstr "Survei ini sekarang ditutup. Terima kasih atas perhatian Anda!"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_auth_required
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_auth_required
 msgid "This survey is open only to registered people. Please"
 msgstr "Survei ini terbuka hanya untuk orang yang terdaftar. mohon untuk"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "Time & Scoring"
 msgstr "Waktu & Nilai"
 
@@ -5282,14 +5353,14 @@ msgid "Time limit (seconds)"
 msgstr "Batas waktu (detik)"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 msgid "Time limit for this certification:"
 msgstr "Batas waktu untuk sertifikasi ini:"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_start
 msgid "Time limit for this survey:"
 msgstr "Batas waktu untuk survei ini:"
 
@@ -5299,15 +5370,15 @@ msgid "Title"
 msgstr "Judul"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.user_input_session_manage_content
 #: model_terms:ir.ui.view,arch_db:survey.user_input_session_open
-#. openerp-web
 msgid "To join:"
 msgstr "Untuk bergabung:"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form
 msgid ""
 "To take this survey, please close all other tabs on <strong class=\"text-"
 "danger\"/>."
@@ -5316,8 +5387,8 @@ msgstr ""
 "class=\"text-danger\"/>."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
@@ -5370,8 +5441,8 @@ msgstr ""
 "\"%s\"."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_search
 msgid "Type"
 msgstr "Jenis"
 
@@ -5393,6 +5464,7 @@ msgstr "Ulmaceae"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/wizard/survey_invite.py:0
 #, python-format
 msgid "Unable to post message, please configure the sender's email address."
@@ -5409,6 +5481,7 @@ msgstr "Belum terjawab"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_user_input.py:0
 #, python-format
 msgid "Uncategorized"
@@ -5420,8 +5493,8 @@ msgid "Underpriced"
 msgstr "Di bawah harga "
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 msgid "Unfortunately, you have failed the test."
 msgstr "Sangat disayangkan, namun Anda tidak lulus ujian."
 
@@ -5432,19 +5505,21 @@ msgstr "Uni"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Unlikely"
 msgstr "Kecil kemungkinan terjadi"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_search
 msgid "Upcoming Activities"
 msgstr "Aktivitas akan datang"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Use a fun visual support, like a live presentation"
@@ -5452,14 +5527,15 @@ msgstr "Gunakan bantuan visual yang menyenangkan, seperti presentasi live"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Use humor and make jokes"
 msgstr "Gunakan humor dan buat lelucon"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid "Use template"
 msgstr "Gunakan templat"
 
@@ -5499,28 +5575,28 @@ msgid "User"
 msgstr "Pengguna"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.question_result_choice
 msgid "User Choice"
 msgstr "Pilihan User"
 
 #. module: survey
+#. openerp-web
 #: model:ir.model.fields,field_description:survey.field_survey_user_input_line__user_input_id
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_line_view_search
-#. openerp-web
 msgid "User Input"
 msgstr "User Input"
 
 #. module: survey
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:survey.question_result_number_or_date_or_datetime
 #: model_terms:ir.ui.view,arch_db:survey.question_result_text
-#. openerp-web
 msgid "User Responses"
 msgstr "Tanggapan pengguna"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_line_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_user_input_line_view_form
 msgid "User input line details"
 msgstr "Pengguna rincian baris masukan"
 
@@ -5579,8 +5655,8 @@ msgid "Vietnam"
 msgstr "Vietnam"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_in_progress
 msgid ""
 "We have registered your answer! Please wait for the host to go to the next "
 "question."
@@ -5616,6 +5692,7 @@ msgstr "Sejarah komunikasi situs"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid ""
@@ -5660,6 +5737,7 @@ msgstr "Apa pemikiran Anda mengenai survei ini?"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "What does \"XRP\" stand for?"
@@ -5667,6 +5745,7 @@ msgstr "Apa kepanjangan dari \"XRP\"?"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "What does one need to get to pass an XRP Survey?"
@@ -5674,6 +5753,7 @@ msgstr "Apa yang harus dilakukan untuk menyelesaikan Survei XRP?"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "What is a frequent mistake public speakers do?"
@@ -5681,6 +5761,7 @@ msgstr "Apa kesalahan yang sering dilakukan public speaker?"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "What is the best way to catch the attention of an audience?"
@@ -5813,6 +5894,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid ""
@@ -5842,8 +5924,8 @@ msgid "Would you prefer a veggie meal if possible?"
 msgstr "Apakah Anda lebih memilih makanan vegetarian?"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "YYYY-MM-DD\n"
 "                                        <i class=\"fa fa-calendar\" "
@@ -5854,8 +5936,8 @@ msgstr ""
 "role=\"img\" aria-label=\"Calendar\" title=\"Calendar\"/>"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "YYYY-MM-DD hh:mm:ss\n"
 "                                        <i class=\"fa fa-calendar\" "
@@ -5867,6 +5949,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid "Yellow Pen"
@@ -5904,6 +5987,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #, python-format
 msgid ""
@@ -5915,6 +5999,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid ""
@@ -5926,6 +6011,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid ""
@@ -5937,6 +6023,7 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "You cannot send an invitation for a survey that has no questions."
@@ -5946,20 +6033,21 @@ msgstr ""
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey.py:0
 #, python-format
 msgid "You cannot send invitations for closed surveys."
 msgstr "Anda tidak dapat mengirim undangan untuk survei tertutup."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 msgid "You received the badge"
 msgstr "Anda menerima lencana"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 msgid "You scored"
 msgstr "Anda mencetak"
 
@@ -5970,6 +6058,7 @@ msgstr "Perasaan Anda"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_survey_template.py:0
 #, python-format
 msgid ""
@@ -6002,26 +6091,27 @@ msgstr "Gambar yang di-Zoom"
 
 #. module: survey
 #. xrp-python
+#. xrp-javascript
 #: code:addons/survey/models/survey_question.py:0
 #, python-format
 msgid "[Question Title]"
 msgstr "[Judul Pertanyaan]"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "ans"
 msgstr "ans"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 msgid "answered"
 msgstr "dijawab"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "attempts"
 msgstr "percobaan"
 
@@ -6033,59 +6123,59 @@ msgid "close"
 msgstr "tutup"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_invite_view_form
 msgid ""
 "e.g.  'Rick Sanchez' <rick_sanchez@example.com>, hictor_vugo@example.com"
 msgstr ""
 "contoh,  'Rick Sanchez' <rick_sanchez@contoh.com>, hictor_vugo@contoh.com"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "e.g. \"Thank you very much for your feedback!\""
 msgstr "contoh, \"Terima kasih banyak untuk feedback Anda!\""
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "e.g. \"The following Survey will help us...\""
 msgstr "contoh, \"Survei berikut akan membantu kami...\""
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "e.g. \"What is the...\""
 msgstr "contoh, \"Apa...\""
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_session_code
 msgid "e.g. 4812"
 msgstr "contoh, 4812"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid "e.g. Guidelines, instructions, picture, ... to help attendees answer"
 msgstr ""
 "contoh, Pedoman, instruksi, gambar, ... untuk membantu peserta menjawab"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 msgid "e.g. No one can solve challenges like you do"
 msgstr "contoh, Tidak ada yang dapat menyelesaikan tantangan seperti Anda."
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.gamification_badge_form_view_simplified
 msgid "e.g. Problem Solver"
 msgstr "contoh Pemecah Masalah"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "e.g. Satisfaction Survey"
 msgstr "contoh, Survei Kepuasan"
 
@@ -6095,26 +6185,26 @@ msgid "ex@mple.com"
 msgstr "ex@mple.com"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_auth_required
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_auth_required
 msgid "log in"
 msgstr "Login Member"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "minutes"
 msgstr "menit"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 msgid "of"
 msgstr "dari"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "of achievement"
 msgstr "dari pencapaian"
 
@@ -6140,44 +6230,44 @@ msgid "or press ⌘+Enter"
 msgstr "atau pencet ⌘+Enter"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_progression
 msgid "pages"
 msgstr "halaman"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_fill_form_done
 msgid "review your answers"
 msgstr "meninjau jawaban Anda"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_closed_expired
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_closed_expired
 msgid "survey expired"
 msgstr "survei kadaluwarsa"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_void_content
 msgid "survey is empty"
 msgstr "survei kosong"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_403_page
 msgid "this page"
 msgstr "halaman ini"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_form
 msgid "to"
 msgstr "kepada"
 
 #. module: survey
-#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
 msgid ""
 "⚠️ This question is positioned before some or all of its triggers and could "
 "be skipped."

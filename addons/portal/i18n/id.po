@@ -21,8 +21,8 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "\" to validate your action."
 msgstr "\" untuk memvalidasi action Anda."
 
@@ -34,14 +34,14 @@ msgid "%s days overdue"
 msgstr "terlambat %s hari"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "1. Enter your password to confirm you own this account"
 msgstr "1. Masukkan password Anda untuk mengonfirmasi Anda pemilik akun ini"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid ""
 "2. Confirm you want to delete your account by\n"
 "                                        copying down your login ("
@@ -50,38 +50,38 @@ msgstr ""
 "                                        menyalin login Anda ("
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.my_account_link
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.my_account_link
 msgid "<i class=\"fa fa-fw fa-id-card-o me-1 small text-primary\"/> My Account"
 msgstr "<i class=\"fa fa-fw fa-id-card-o me-1 small text-primary\"/> Akun Saya"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.user_dropdown
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.user_dropdown
 msgid "<i class=\"fa fa-fw fa-sign-out me-1 small text-primary\"/> Logout"
 msgstr "<i class=\"fa fa-fw fa-sign-out me-1 small text-primary\"/> Logout"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.user_dropdown
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.user_dropdown
 msgid "<i class=\"fa fa-fw fa-th me-1 small text-primary\"/> Apps"
 msgstr "<i class=\"fa fa-fw fa-th me-1 small text-primary\"/> Apps"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.side_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.side_content
 msgid "<i class=\"fa fa-pencil\"/> Edit information"
 msgstr "<i class=\"fa fa-pencil\"/> Edit informasi"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_back_in_edit_mode
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_back_in_edit_mode
 msgid "<i class=\"oi oi-arrow-right me-1\"/>Back to edit mode"
 msgstr "<i class=\"oi oi-arrow-right me-1\"/>Kembali ke mode edit"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.record_pager
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.record_pager
 msgid ""
 "<i class=\"oi oi-chevron-left\" role=\"img\" aria-label=\"Previous\" "
 "title=\"Previous\"/>"
@@ -90,8 +90,8 @@ msgstr ""
 "title=\"Sebelumnya\"/>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.record_pager
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.record_pager
 msgid ""
 "<i class=\"oi oi-chevron-right\" role=\"img\" aria-label=\"Next\" "
 "title=\"Next\"/>"
@@ -100,28 +100,28 @@ msgstr ""
 "title=\"Berikutnya\"/>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid ""
 "<i title=\"Documentation\" class=\"fa fa-fw o_button_icon fa-info-circle\"/>"
 msgstr ""
 "<i title=\"Dokumentasi\" class=\"fa fa-fw o_button_icon fa-info-circle\"/>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "<option value=\"\">Country...</option>"
 msgstr "<option value=\"\">Negara...</option>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "<option value=\"\">select...</option>"
 msgstr "<option value=\"\">pilih...</option>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid ""
 "<small class=\"form-text text-muted\">\n"
 "                Company name, VAT Number and country can not be changed once "
@@ -136,8 +136,8 @@ msgstr ""
 "            </small>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.pager
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.pager
 msgid ""
 "<span class=\"fa fa-chevron-left\" role=\"img\" aria-label=\"Previous\" "
 "title=\"Previous\"/>"
@@ -146,8 +146,8 @@ msgstr ""
 "title=\"Sebelumnya\"/>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.pager
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.pager
 msgid ""
 "<span class=\"fa fa-chevron-right\" role=\"img\" aria-label=\"Next\" "
 "title=\"Next\"/>"
@@ -156,26 +156,26 @@ msgstr ""
 "title=\"Berikutnya\"/>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 msgid "<span class=\"small me-1 navbar-text\">Filter By:</span>"
 msgstr "<span class=\"small me-1 navbar-text\">Filter Berdasarkan:</span>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 msgid "<span class=\"small me-1 navbar-text\">Group By:</span>"
 msgstr "<span class=\"small me-1 navbar-text\">Kelompokkan Berdasarkan:</span>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 msgid "<span class=\"small me-1 navbar-text\">Sort By:</span>"
 msgstr "<span class=\"small me-1 navbar-text\">Sortir Berdasarkan:</span>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_share_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_share_template
 msgid "<strong>Open </strong>"
 msgstr "<strong>Buka </strong>"
 
@@ -444,14 +444,15 @@ msgstr "Peringatan akses"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "Account deleted!"
 msgstr "Akun dihapus!"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_share_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_share_wizard
 msgid "Add a note"
 msgstr "Tambahkan catatan"
 
@@ -463,8 +464,8 @@ msgid "Add attachment"
 msgstr "Tambah lampiran"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_share_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_share_wizard
 msgid "Add contacts to share the document..."
 msgstr "Tambahkan kontak untuk share dokumen..."
 
@@ -474,8 +475,8 @@ msgid "Add extra content to display in the email"
 msgstr "Tambahkan konten ekstra untuk ditampilkan di email"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Added On"
 msgstr "Ditambahkan Pada"
 
@@ -485,8 +486,8 @@ msgid "Already Registered"
 msgstr "Sudah Terdaftar"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Are you sure you want to do this?"
 msgstr "Apakah Anda yakin ingin melakukan ini?"
 
@@ -498,24 +499,24 @@ msgid "Avatar"
 msgstr "Avatar"
 
 #. module: portal
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #: model_terms:ir.ui.view,arch_db:portal.portal_share_wizard
-#. openerp-web
 msgid "Cancel"
 msgstr "Batal"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Change Password"
 msgstr "Ubah Sandi"
 
 #. module: portal
 #. xrp-python
+#. openerp-web
 #: code:addons/portal/controllers/portal.py:0
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #, python-format
-#. openerp-web
 msgid ""
 "Changing VAT number is not allowed once document(s) have been issued for "
 "your account. Please contact us directly for this operation."
@@ -524,8 +525,8 @@ msgstr ""
 "Anda. Mohon hubungi kami langsung untuk melakukan penggantian."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid ""
 "Changing company name is not allowed once document(s) have been issued for "
 "your account. Please contact us directly for this operation."
@@ -534,8 +535,8 @@ msgstr ""
 "akun Anda. Mohon hubungi kami langsung untuk melakukan penggantian."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid ""
 "Changing the country is not allowed once document(s) have been issued for "
 "your account. Please contact us directly for this operation."
@@ -551,8 +552,8 @@ msgid "Check failed"
 msgstr "Pemeriksaan gagal"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "City"
 msgstr "Kota"
 
@@ -570,13 +571,12 @@ msgstr "Klik di sini untuk melihat dokumen Anda."
 #: model_terms:ir.ui.view,arch_db:portal.side_content
 #: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #, python-format
-#. openerp-web
 msgid "Close"
 msgstr "Tutup"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "Company Name"
 msgstr "Nama Perusahaan"
 
@@ -586,8 +586,8 @@ msgid "Config Settings"
 msgstr "Pengaturan Konfigurasi"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_home
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_home
 msgid "Configure your connection parameters"
 msgstr "Konfigurasikan parameter hubungan Anda"
 
@@ -606,30 +606,30 @@ msgid "Confirm Password"
 msgstr "Konfirmasi Password"
 
 #. module: portal
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_home
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_security
-#. openerp-web
 msgid "Connection &amp; Security"
 msgstr "Koneksi &amp; Keamanan"
 
 #. module: portal
+#. openerp-web
 #: model:ir.model,name:portal.model_res_partner
 #: model:ir.model.fields,field_description:portal.field_portal_wizard_user__partner_id
 #: model_terms:ir.ui.view,arch_db:portal.portal_layout
 #: model_terms:ir.ui.view,arch_db:portal.side_content
-#. openerp-web
 msgid "Contact"
 msgstr "Kontak"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details
 msgid "Contact Details"
 msgstr "Informasi  Kontak"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Contacts"
 msgstr "Kontak"
 
@@ -641,8 +641,8 @@ msgid "Could not save file <strong>%s</strong>"
 msgstr "Tidak dapat menyimpan file <strong>%s</strong>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "Country"
 msgstr "Negara"
 
@@ -693,14 +693,14 @@ msgid "Customer Portal URL"
 msgstr "Customer Portal URL"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.res_config_settings_view_form
 msgid "Customers can generate API Keys"
 msgstr "Pelanggan-pelanggan dapat membuat API Key"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_share_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_share_template
 msgid "Dear"
 msgstr "Kepada"
 
@@ -712,32 +712,32 @@ msgid "Delete"
 msgstr "Hapus"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Delete Account"
 msgstr "Hapus Akun"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Description"
 msgstr "Deskripsi"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_breadcrumbs
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_breadcrumbs
 msgid "Details"
 msgstr "Perincian"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Developer API Keys"
 msgstr "API Key Developer"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid ""
 "Disable your account, preventing any further login.<br/>\n"
 "                                        <b>\n"
@@ -755,8 +755,8 @@ msgstr ""
 "                                        </b>"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details
 msgid "Discard"
 msgstr "Buang"
 
@@ -782,15 +782,15 @@ msgid "Due today"
 msgstr "Jatuh tempo hari ini"
 
 #. module: portal
+#. openerp-web
 #: model:ir.model.fields,field_description:portal.field_portal_wizard_user__email
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
-#. openerp-web
 msgid "Email"
 msgstr "Surel"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Email Address already taken by another user"
 msgstr "Alamat Email ini sudah diambil oleh user lain"
 
@@ -814,14 +814,14 @@ msgid "Forgot password?"
 msgstr "Lupa password?"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Go Back"
 msgstr "Kembali"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Grant Access"
 msgstr "Berikan Akses"
 
@@ -854,8 +854,8 @@ msgstr ""
 "                Login Anda masih diperlukan untuk penggunaan interaktif."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_breadcrumbs
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_breadcrumbs
 msgid "Home"
 msgstr "Beranda"
 
@@ -881,8 +881,8 @@ msgid "Internal Note"
 msgstr "Catatan Internal"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Internal User"
 msgstr "Pengguna Internal"
 
@@ -899,13 +899,14 @@ msgid "Invalid"
 msgstr "Tidak valid"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Invalid Email Address"
 msgstr "Alamat Email Tidak Valid"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "Invalid Email! Please enter a valid email address."
@@ -913,6 +914,7 @@ msgstr "Email Tidak Sah! Mohon masukkan alamat email yang sah."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "Invalid report type: %s"
@@ -930,6 +932,7 @@ msgstr "Email undangan ke kontak ke membuat akun user"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/wizard/portal_share.py:0
 #, python-format
 msgid "Invitation to access %s"
@@ -992,7 +995,6 @@ msgstr "Tautan..."
 #: code:addons/portal/static/src/js/portal_security.js:0
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #, python-format
-#. openerp-web
 msgid "Log out from all devices"
 msgstr "Log out dari semua perangkat"
 
@@ -1010,6 +1012,7 @@ msgstr "Pesan"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/models/mail_thread.py:0
 #, python-format
 msgid ""
@@ -1021,20 +1024,21 @@ msgstr ""
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "Multi company reports are not supported."
 msgstr "Laporan multi-company tidak didukung."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_layout
 msgid "My account"
 msgstr "Akun saya"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "Name"
 msgstr "Nama"
 
@@ -1050,13 +1054,12 @@ msgstr "Nama kunci Anda"
 #: code:addons/portal/static/src/js/portal_security.js:0
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #, python-format
-#. openerp-web
 msgid "New API Key"
 msgstr "Kunci API Baru"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "New Password:"
 msgstr "Password Baru:"
 
@@ -1073,13 +1076,14 @@ msgid "Note"
 msgstr "Catatan"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_record_sidebar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_record_sidebar
 msgid "XRP Logo"
 msgstr "Logo XRP"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/models/res_users_apikeys_description.py:0
 #, python-format
 msgid "Only internal and portal users can create API keys"
@@ -1098,26 +1102,26 @@ msgid "Partners"
 msgstr "Rekanan"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Password"
 msgstr "Kata Sandi"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Password Updated!"
 msgstr "Password Diupdate!"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Password:"
 msgstr "Password:"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "Phone"
 msgstr "Telepon"
 
@@ -1130,10 +1134,10 @@ msgstr "Mohon masukkan password Anda untuk mengonfirmasi Anda pemilik akun ini"
 
 #. module: portal
 #. xrp-python
+#. openerp-web
 #: code:addons/portal/wizard/portal_wizard.py:0
 #: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #, python-format
-#. openerp-web
 msgid "Portal Access Management"
 msgstr "Portal akses manajemen"
 
@@ -1163,8 +1167,8 @@ msgid "Portal: User Invite"
 msgstr "Portal: Undang User"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_record_sidebar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_record_sidebar
 msgid "Powered by"
 msgstr "Disajikan oleh"
 
@@ -1190,8 +1194,8 @@ msgid "Published on"
 msgstr "Dipublikasikan pada"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid ""
 "Put my email and phone in a block list to make sure I'm never contacted again"
 msgstr ""
@@ -1204,8 +1208,8 @@ msgid "Qweb"
 msgstr "Qweb"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Re-Invite"
 msgstr "Undang ulang"
 
@@ -1230,38 +1234,38 @@ msgid "Related Document Model"
 msgstr "Model Dokumen Terkait"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Revoke Access"
 msgstr "Cabut Akses"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Revoke All Sessions"
 msgstr "Cabut Semua Sesi"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details
 msgid "Save"
 msgstr "Simpan"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Scope"
 msgstr "Lingkup"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 msgid "Search"
 msgstr "Pencarian"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Security"
 msgstr "Keamanan"
 
@@ -1278,8 +1282,8 @@ msgid "Security Token"
 msgstr "Token Keamanan"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid ""
 "Select which contacts should belong to the portal in the list below.\n"
 "                        The email address of each selected contact must be "
@@ -1298,14 +1302,13 @@ msgstr ""
 #: code:addons/portal/static/src/xml/portal_chatter.xml:0
 #: model_terms:ir.ui.view,arch_db:portal.portal_share_wizard
 #, python-format
-#. openerp-web
 msgid "Send"
 msgstr "Kirim"
 
 #. module: portal
+#. openerp-web
 #: model:ir.actions.act_window,name:portal.portal_share_action
 #: model_terms:ir.ui.view,arch_db:portal.portal_share_wizard
-#. openerp-web
 msgid "Share Document"
 msgstr "Share Dokumen"
 
@@ -1315,8 +1318,8 @@ msgid "Show As Optional Inherit"
 msgstr "Tampilkan Sebagai Opsional Mewarisi"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.user_sign_in
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.user_sign_in
 msgid "Sign in"
 msgstr "Sign in"
 
@@ -1333,14 +1336,15 @@ msgstr ""
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "Some required fields are empty."
 msgstr "Beberapa field wajib masih kosong."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "State / Province"
 msgstr "Provinsi"
 
@@ -1350,8 +1354,8 @@ msgid "Status"
 msgstr "Status"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "Street"
 msgstr "Jalan"
 
@@ -1364,6 +1368,7 @@ msgstr "Terima Kasih!"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "The attachment %s cannot be removed because it is linked to a message."
@@ -1371,6 +1376,7 @@ msgstr "Lampiran %s tidak dapat dihapus karena sudah dihubungkan ke pesan."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid ""
@@ -1379,6 +1385,7 @@ msgstr "Lampiran %s tidak dapat dihapus karena bukan di status pending."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid ""
@@ -1388,6 +1395,7 @@ msgstr ""
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/wizard/portal_wizard.py:0
 #, python-format
 msgid "The contact \"%s\" does not have a valid email."
@@ -1395,6 +1403,7 @@ msgstr "Kontak \"%s\" tidak memiliki email yang valid."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/wizard/portal_wizard.py:0
 #, python-format
 msgid "The contact \"%s\" has the same email as an existing user"
@@ -1402,6 +1411,7 @@ msgstr "Kontak \"%s\" memiliki email yang sama dengan user yang tersedia"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "The document does not exist or you do not have the rights to access it."
@@ -1417,6 +1427,7 @@ msgstr "Key tidak dapat diambil nanti dan menyediakan"
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "The new password and its confirmation must be identical."
@@ -1424,6 +1435,7 @@ msgstr "Password baru dan konfirmasinya harus identik."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid ""
@@ -1433,6 +1445,7 @@ msgstr ""
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/wizard/portal_wizard.py:0
 #, python-format
 msgid "The partner \"%s\" already has the portal access."
@@ -1440,6 +1453,7 @@ msgstr "Partner \"%s\" sudah memiliki akses portal."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/wizard/portal_wizard.py:0
 #, python-format
 msgid "The partner \"%s\" has no portal access or is internal."
@@ -1447,6 +1461,7 @@ msgstr "Partner \"%s\" tidak memiliki akses portal atau internal."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/wizard/portal_wizard.py:0
 #, python-format
 msgid ""
@@ -1465,20 +1480,21 @@ msgstr "Tidak ada komentar saat ini."
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "This document does not exist."
 msgstr "Dokumen ini tidak tersedia."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_back_in_edit_mode
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_back_in_edit_mode
 msgid "This is a preview of the customer portal."
 msgstr "Ini adalah pratinjau dari portal pelanggan."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid ""
 "This partner is linked to an internal User and already has access to the "
 "Portal."
@@ -1486,8 +1502,8 @@ msgstr ""
 "Partner ini terhubung ke User Internal dan sudah memiliki akses ke Portal."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "This text is included at the end of the email sent to new portal users."
 msgstr "Teks ini dimasukkan diakhir email yang dikirim ke user portal baru."
 
@@ -1497,8 +1513,8 @@ msgid "This text is included in the email sent to new users of the portal."
 msgstr "Teks ini terdapat di email yang dikirim kepada pengguna baru portal."
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_searchbar
 msgid "Toggle filters"
 msgstr "Toggle filter"
 
@@ -1520,8 +1536,8 @@ msgid "Users"
 msgstr "Pengguna"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "VAT Number"
 msgstr "NPWP"
 
@@ -1531,14 +1547,14 @@ msgid "Valid"
 msgstr "Valid"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.wizard_view
 msgid "Valid Email Address"
 msgstr "Alamat Email Valid"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Verify New Password:"
 msgstr "Verifikasi Password Baru:"
 
@@ -1644,8 +1660,8 @@ msgid "Write down your key"
 msgstr "Tulis kunci Anda"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "Wrong password."
 msgstr "Password salah."
 
@@ -1662,6 +1678,7 @@ msgstr ""
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/controllers/portal.py:0
 #, python-format
 msgid "You cannot leave any password empty."
@@ -1675,13 +1692,14 @@ msgid "You must be"
 msgstr "Anda haru"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "You should enter \""
 msgstr "Anda harus memasukkan \""
 
 #. module: portal
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal/wizard/portal_wizard.py:0
 #, python-format
 msgid "You should first grant the portal access to the partner \"%s\"."
@@ -1693,14 +1711,14 @@ msgid "Your account at {{ object.user_id.company_id.name }}"
 msgstr "Akun Anda pada {{ object.user_id.company_id.name }}"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_contact
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_contact
 msgid "Your contact"
 msgstr "Kontak Anda"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 msgid "Zip / Postal Code"
 msgstr "Kode Pos"
 
@@ -1733,8 +1751,8 @@ msgid "full access"
 msgstr "akses penuh"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_share_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_share_template
 msgid "has invited you to access the following"
 msgstr "telah mengundang Anda untuk mengakses yang berikut"
 
@@ -1757,14 +1775,14 @@ msgid "logged in"
 msgstr "logged in"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_record_sidebar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_record_sidebar
 msgid "xrp"
 msgstr "xrp"
 
 #. module: portal
-#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "password"
 msgstr "password"
 

@@ -33,6 +33,7 @@ msgstr "Rekening Bank"
 
 #. module: base_iban
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_iban/models/res_partner_bank.py:0
 #, python-format
 msgid "Cannot compute the BBAN because the account number is not an IBAN."
@@ -40,6 +41,7 @@ msgstr "Tidak dapat menghitung BBAN dikarenakan nomor akun bukan sebuah IBAN."
 
 #. module: base_iban
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_iban/models/res_partner_bank.py:0
 #, python-format
 msgid "IBAN"
@@ -47,6 +49,7 @@ msgstr "IBAN"
 
 #. module: base_iban
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_iban/models/res_partner_bank.py:0
 #, python-format
 msgid ""
@@ -62,6 +65,7 @@ msgstr ""
 
 #. module: base_iban
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_iban/models/res_partner_bank.py:0
 #, python-format
 msgid "The IBAN is invalid, it should begin with the country code"
@@ -69,6 +73,7 @@ msgstr "IBAN tidak valid, harus dimulai dengan kode negara"
 
 #. module: base_iban
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_iban/models/res_partner_bank.py:0
 #, python-format
 msgid "There is no IBAN code."
@@ -76,6 +81,7 @@ msgstr "Tidak ada kode IBAN."
 
 #. module: base_iban
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_iban/models/res_partner_bank.py:0
 #, python-format
 msgid "This IBAN does not pass the validation check, please verify it."

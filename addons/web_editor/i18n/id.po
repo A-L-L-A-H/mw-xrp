@@ -51,7 +51,6 @@ msgstr "%spx (Disarankan)"
 #: code:addons/web_editor/static/src/js/wysiwyg/widgets/alt_dialog.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid ""
 "'Alt tag' specifies an alternate text for an image, if the image cannot be "
 "displayed (slow connection, missing image, screen reader ...)."
@@ -64,7 +63,6 @@ msgstr ""
 #: code:addons/web_editor/static/src/js/wysiwyg/widgets/alt_dialog.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "'Title tag' is shown as a tooltip when you hover the picture."
 msgstr ""
 "'Title tag' ditunjukkan sebagai tooltip saat Anda menaruh mouse di atas "
@@ -96,7 +94,6 @@ msgstr "(URL or Embed)"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "1x"
 msgstr "1x"
 
@@ -112,7 +109,6 @@ msgstr "2 kolom"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "2x"
 msgstr "2x"
 
@@ -135,7 +131,6 @@ msgstr "3 kolom"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "3x"
 msgstr "3x"
 
@@ -151,7 +146,6 @@ msgstr "4 kolom"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "4x"
 msgstr "4x"
 
@@ -167,74 +161,73 @@ msgstr "5 Stars"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "5x"
 msgstr "5x"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "<span class=\"flex-grow-0 ms-1 text-white-50\">%</span>"
 msgstr "<span class=\"flex-grow-0 ms-1 text-white-50\">%</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "<span class=\"flex-grow-0 ms-1 text-white-50\">deg</span>"
 msgstr "<span class=\"flex-grow-0 ms-1 text-white-50\">deg</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "<span class=\"me-2 ms-3\">Y</span>"
 msgstr "<span class=\"me-2 ms-3\">Y</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "<span class=\"me-2\">X</span>"
 msgstr "<span class=\"me-2\">X</span>"
 
 #. module: web_editor
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
-#. openerp-web
 msgid "<span class=\"w-100\">Basic</span>"
 msgstr "<span class=\"w-100\">Basic</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "<span class=\"w-100\">Creative</span>"
 msgstr "<span class=\"w-100\">Creative</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "<span class=\"w-100\">Decorative</span>"
 msgstr "<span class=\"w-100\">Decorative</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "<span class=\"w-100\">Devices</span>"
 msgstr "<span class=\"w-100\">Perangkat</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "<span class=\"w-100\">Linear</span>"
 msgstr "<span class=\"w-100\">Linear</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 msgid "<span>Blocks</span>"
 msgstr "<span>Blok</span>"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 msgid "<span>Customize</span>"
 msgstr "<span>Kustomisasi</span>"
 
@@ -332,20 +325,20 @@ msgid "Add an emoji"
 msgstr "Tambahkan sebuah emoji"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Aden"
 msgstr "Aden"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Airy & Zigs"
 msgstr "Airy & Zigs"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Airy &amp; Zigs"
 msgstr "Airy &amp; Zigs"
 
@@ -357,26 +350,26 @@ msgid "Alert"
 msgstr "Peringatan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Align Center"
 msgstr "Rata Tengah"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Align Left"
 msgstr "Rata Kiri"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Align Right"
 msgstr "Rata Kanan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Alignment"
 msgstr "Alignment"
 
@@ -409,8 +402,8 @@ msgid "Allow users to view and edit the field in HTML."
 msgstr "Izinkan user untuk melihat dan mengedit field di HTML."
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Alt tag"
 msgstr "Alt tag"
 
@@ -422,8 +415,8 @@ msgid "An error occurred while fetching the entered URL."
 msgstr "Terjadi error saat mengambil URL yang dimasukkan."
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Angle"
 msgstr "Sudut"
 
@@ -507,8 +500,8 @@ msgid "Back to one column"
 msgstr "Kembali ke satu kolom"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Background"
 msgstr "Latar Belakang"
 
@@ -517,19 +510,18 @@ msgstr "Latar Belakang"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Background Color"
 msgstr "Warna Latar"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Background Position"
 msgstr "Posisi Latar Belakang"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Background Shapes"
 msgstr "Bentuk-Bentuk Latar Belakang"
 
@@ -595,8 +587,8 @@ msgid "Big section heading"
 msgstr "Heading bagian besar"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Blobs"
 msgstr "Blobs"
 
@@ -608,26 +600,26 @@ msgid "Block"
 msgstr "Blokir"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Block &amp; Rainy"
 msgstr "Block &amp; Rainy"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Blocks & Rainy"
 msgstr "Blocks & Rainy"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Blur"
 msgstr "Blur"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Bold"
 msgstr "Bold"
 
@@ -660,20 +652,20 @@ msgid "Border Width"
 msgstr "Lebar Border"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Brannan"
 msgstr "Brannan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Brightness"
 msgstr "Brightness"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Brushed"
 msgstr "Brushed"
 
@@ -710,8 +702,8 @@ msgid "Cancel"
 msgstr "Batal"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Center"
 msgstr "Tengah"
 
@@ -779,20 +771,19 @@ msgstr "Pemicu kolaborati"
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_color_widget
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #, python-format
-#. openerp-web
 msgid "Color"
 msgstr "Warna"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Color filter"
 msgstr "Filter warna"
 
 #. module: web_editor
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
-#. openerp-web
 msgid "Colors"
 msgstr "Warna"
 
@@ -819,14 +810,14 @@ msgid "Comparison"
 msgstr "Perbandingan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Composites"
 msgstr "Composite"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Composition"
 msgstr "Komposisi"
 
@@ -852,8 +843,8 @@ msgid "Content generated"
 msgstr "Konten dibuat"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Contrast"
 msgstr "Kontras"
 
@@ -900,8 +891,8 @@ msgid "Could not load the file \"%s\"."
 msgstr "Tidak dapat memuat file \"%s\"."
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Cover"
 msgstr "Cover"
 
@@ -948,7 +939,6 @@ msgstr "Dibuat pada"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Crop Image"
 msgstr "Crop Gambar"
 
@@ -960,7 +950,6 @@ msgstr "Crop Gambar"
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #, python-format
-#. openerp-web
 msgid "Custom"
 msgstr "Khusus"
 
@@ -998,7 +987,6 @@ msgstr "Putus-Putus"
 #: code:addons/web_editor/static/src/xml/wysiwyg.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Default"
 msgstr "Default"
 
@@ -1010,8 +998,8 @@ msgid "Default + Rounded"
 msgstr "Default + Dibulatkan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Define a custom gradient"
 msgstr "Definisikan gradien custom"
 
@@ -1035,13 +1023,12 @@ msgstr "Hapus %s"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Description"
 msgstr "Deskripsi"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Devices"
 msgstr "Perangkat"
 
@@ -1053,13 +1040,12 @@ msgstr "Perangkat"
 #: code:addons/web_editor/static/src/xml/wysiwyg.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #, python-format
-#. openerp-web
 msgid "Discard"
 msgstr "Buang"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 msgid "Discard record"
 msgstr "Buang record"
 
@@ -1157,8 +1143,8 @@ msgid "Duplicate Container"
 msgstr "Duplikat Kontainer"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Dynamic Colors"
 msgstr "Warna-Warna Dinamis"
 
@@ -1171,20 +1157,21 @@ msgstr "Placeholder Dinamis"
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/controllers/main.py:0
 #, python-format
 msgid "ERROR: couldn't get download urls from media library."
 msgstr "ERROR: tidak dapat mengunduh url dari pustaka media."
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "EarlyBird"
 msgstr "EarlyBird"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Edit image"
 msgstr "Edit gambar"
 
@@ -1245,26 +1232,26 @@ msgid "Error"
 msgstr "Error!"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Extend to the closest corner"
 msgstr "Perpanjang ke sudut terdekat"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Extend to the closest side"
 msgstr "Perpanjang ke sisi terdekat"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Extend to the farthest corner"
 msgstr "Perpanjang ke sudut terjauh"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Extend to the farthest side"
 msgstr "Perpanjang ke sisi terjauh"
 
@@ -1302,14 +1289,14 @@ msgid "Fill Color"
 msgstr "Isi Warna"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Filter"
 msgstr "Saring"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 msgid "First Panel"
 msgstr "Panel Pertama"
 
@@ -1328,8 +1315,8 @@ msgid "Flexible"
 msgstr "Fleksibel"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Flip"
 msgstr "Flip"
 
@@ -1348,8 +1335,8 @@ msgid "Flip Vertical"
 msgstr "Flip Vertical"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Floating shapes"
 msgstr "Floating shapes"
 
@@ -1386,7 +1373,6 @@ msgstr "Untuk alasan teknis, blok ini tidak dapat ditaruh di sini"
 #: code:addons/web_editor/static/src/js/editor/xrp-editor/src/XRPEditor.js:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #, python-format
-#. openerp-web
 msgid "Format"
 msgstr "Format"
 
@@ -1433,20 +1419,20 @@ msgid "Generating an alternative..."
 msgstr "Membuat alternatif..."
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Geometrics"
 msgstr "Geometris"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Geometrics Panels"
 msgstr "Panel Geometris"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Geometrics Rounded"
 msgstr "Geometris Dibulatkan"
 
@@ -1585,7 +1571,6 @@ msgstr "Heading 6"
 #: code:addons/web_editor/static/src/js/backend/html_field.js:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #, python-format
-#. openerp-web
 msgid "Height"
 msgstr "Tinggi"
 
@@ -1621,8 +1606,8 @@ msgid "History metadata"
 msgstr "Metadata sejarah"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Horizontal mirror"
 msgstr "Cermin horisontal"
 
@@ -1718,7 +1703,6 @@ msgstr "Ilustrasi"
 #: code:addons/web_editor/static/src/js/wysiwyg/wysiwyg.js:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #, python-format
-#. openerp-web
 msgid "Image"
 msgstr "Gambar"
 
@@ -1759,8 +1743,8 @@ msgid "Images"
 msgstr "Gambar"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Inkwell"
 msgstr "Inkwell"
 
@@ -1936,6 +1920,7 @@ msgstr "Instal %s"
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/models/ir_ui_view.py:0
 #, python-format
 msgid "Invalid field value for %s: %s"
@@ -1985,7 +1970,6 @@ msgstr "Terakhir Diperbarui pada"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Left"
 msgstr "Kiri"
 
@@ -1997,8 +1981,8 @@ msgid "Light"
 msgstr "Cahaya"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Linear"
 msgstr "Linier"
 
@@ -2076,8 +2060,8 @@ msgid "Loop"
 msgstr "Loop"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Main Color"
 msgstr "Warna Utama"
 
@@ -2089,8 +2073,8 @@ msgid "Marketing Tools"
 msgstr "Marketing Tool"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Maven"
 msgstr "Maven"
 
@@ -2106,7 +2090,6 @@ msgstr "Tinggi maksimal"
 #: code:addons/web_editor/static/src/js/wysiwyg/wysiwyg.js:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Media"
 msgstr "Media"
 
@@ -2250,7 +2233,6 @@ msgstr "Tidak ada pictogram yang ditemukan."
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #, python-format
-#. openerp-web
 msgid "None"
 msgstr "Tidak Ada"
 
@@ -2259,7 +2241,6 @@ msgstr "Tidak Ada"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #, python-format
-#. openerp-web
 msgid "Normal"
 msgstr "Biasa"
 
@@ -2271,13 +2252,14 @@ msgid "Numbered list"
 msgstr "Daftar bernomor"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.tests
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.tests
 msgid "XRP Editor Tests"
 msgstr "Tes XRP Editor"
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/controllers/main.py:0
 #, python-format
 msgid "Oops, it looks like our AI is unreachable!"
@@ -2288,7 +2270,6 @@ msgstr "Oops, sepertinya AI kami tidak dapat dijangkau!"
 #: code:addons/web_editor/static/src/xml/wysiwyg.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Open in new window"
 msgstr "Buka di jendela baru"
 
@@ -2305,8 +2286,8 @@ msgid "Original (unoptimized, unresized) attachment"
 msgstr "Lampiran (tanpa optimalisasi, tanpa perubahan ukuran) Original"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Origins"
 msgstr "Asal"
 
@@ -2332,8 +2313,8 @@ msgid "Overlay"
 msgstr "Overlay"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Padding"
 msgstr "Padding"
 
@@ -2345,8 +2326,8 @@ msgid "Page Options"
 msgstr "Opsi-Opsi Halaman"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Panels"
 msgstr "Panel-Panel"
 
@@ -2365,15 +2346,15 @@ msgid "Paste as URL"
 msgstr "Tempel sebagai URL"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Patterns"
 msgstr "Pola-Pola"
 
 #. module: web_editor
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
-#. openerp-web
 msgid "Position"
 msgstr "Posisi"
 
@@ -2415,8 +2396,8 @@ msgid "Qu'il était supposé arriver à Toronto"
 msgstr "Qu'il était supposé arriver à Toronto"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Quality"
 msgstr "Kualitas"
 
@@ -2516,8 +2497,8 @@ msgid "REPLACE BY NEW VERSION"
 msgstr "GANTI DENGAN VERSI BARU"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Radial"
 msgstr "Radial"
 
@@ -2529,8 +2510,8 @@ msgid "Readonly field"
 msgstr "Field readonly"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Redirect the user elsewhere when he clicks on the media."
 msgstr "Alihkan ulang user ke tempat lain saat mereka mengeklik media."
 
@@ -2556,8 +2537,8 @@ msgid "Remove Current"
 msgstr "Hapus Saat Ini"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 msgid "Remove Selected Color"
 msgstr "Hapus Warna Terpilih"
 
@@ -2590,8 +2571,8 @@ msgid "Rename %s"
 msgstr "Namakan ulang %s"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Repeat pattern"
 msgstr "Ulangi pola"
 
@@ -2601,7 +2582,6 @@ msgstr "Ulangi pola"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Replace"
 msgstr "Ganti"
 
@@ -2617,7 +2597,6 @@ msgstr "Ganti media"
 #: code:addons/web_editor/static/src/xml/snippets.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Reset"
 msgstr "Reset"
 
@@ -2637,14 +2616,14 @@ msgid "Reset Size"
 msgstr "Reset Ukuran"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Reset crop"
 msgstr "Reset crop"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Reset transformation"
 msgstr "Reset transformasi"
 
@@ -2660,7 +2639,6 @@ msgstr "Resizable"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Resize Default"
 msgstr "Resize Default"
 
@@ -2669,7 +2647,6 @@ msgstr "Resize Default"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Resize Full"
 msgstr "Resize Penuh"
 
@@ -2678,7 +2655,6 @@ msgstr "Resize Penuh"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Resize Half"
 msgstr "Resize Setengah"
 
@@ -2687,7 +2663,6 @@ msgstr "Resize Setengah"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Resize Quarter"
 msgstr "Resize Seperempat"
 
@@ -2703,7 +2678,6 @@ msgstr "Pulihkan sejarah"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Right"
 msgstr "Kanan"
 
@@ -2722,14 +2696,14 @@ msgid "Rotate Right"
 msgstr "Putar Kanan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Rotate left"
 msgstr "Rotasikan ke kiri"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Rotate right"
 msgstr "Rotasikan ke kanan"
 
@@ -2748,8 +2722,8 @@ msgid "Sandboxed preview"
 msgstr "Pratinjau sandbox"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Saturation"
 msgstr "Saturation"
 
@@ -2758,7 +2732,6 @@ msgstr "Saturation"
 #: code:addons/web_editor/static/src/js/wysiwyg/widgets/alt_dialog.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #, python-format
-#. openerp-web
 msgid "Save"
 msgstr "Simpan"
 
@@ -2777,8 +2750,8 @@ msgid "Save and Reload"
 msgstr "Simpan dan Muat Ulang"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 msgid "Save record"
 msgstr "Simpan record"
 
@@ -2804,8 +2777,8 @@ msgid "Search an image"
 msgstr "Cari gambar"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippets
 msgid "Search for a block (e.g. numbers, image wall, ...)"
 msgstr "Cari block (contoh angka, dinding gambar, ...)"
 
@@ -2863,13 +2836,12 @@ msgstr "Kirim pesan"
 #: code:addons/web_editor/static/src/js/editor/xrp-editor/src/XRPEditor.js:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippets
 #, python-format
-#. openerp-web
 msgid "Separator"
 msgstr "Pembatas"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Sepia"
 msgstr "Sepia"
 
@@ -2878,7 +2850,6 @@ msgstr "Sepia"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Shadow"
 msgstr "Bayangan"
 
@@ -2888,7 +2859,6 @@ msgstr "Bayangan"
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #, python-format
-#. openerp-web
 msgid "Shape"
 msgstr "Bentuk"
 
@@ -2897,7 +2867,6 @@ msgstr "Bentuk"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Shape: Circle"
 msgstr "Bentuk: Lingkaran"
 
@@ -2906,7 +2875,6 @@ msgstr "Bentuk: Lingkaran"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Shape: Rounded"
 msgstr "Bentuk: Bulat"
 
@@ -2915,13 +2883,12 @@ msgstr "Bentuk: Bulat"
 #: code:addons/web_editor/static/src/xml/editor.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Shape: Thumbnail"
 msgstr "Bentuk: Thumbnail"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Shapes"
 msgstr "Bentuk-Bentuk"
 
@@ -2933,8 +2900,8 @@ msgid "Show optimized images"
 msgstr "Tunjukkan gambar yang dioptimalkan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Show/Hide on Mobile"
 msgstr "Tunjukkan/Sembunyikan pada Mobile"
 
@@ -2952,37 +2919,36 @@ msgstr "Tanda Tangan"
 #: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Size"
 msgstr "Ukuran"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Size 1x"
 msgstr "Ukuran 1x"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Size 2x"
 msgstr "Ukuran 2x"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Size 3x"
 msgstr "Ukuran 3x"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Size 4x"
 msgstr "Ukuran 4x"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Size 5x"
 msgstr "Ukuran 5x"
 
@@ -3017,8 +2983,8 @@ msgid "Solid"
 msgstr "SOlid"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Solids"
 msgstr "Solid"
 
@@ -3035,6 +3001,7 @@ msgstr ""
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/controllers/main.py:0
 #, python-format
 msgid "Sorry, we could not generate a response. Please try again later."
@@ -3042,6 +3009,7 @@ msgstr "Maaf, kami tidak dapat membuat tanggapan. Silakan coba lagi nanti."
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/controllers/main.py:0
 #, python-format
 msgid "Sorry, your prompt is too long. Try to say it in fewer words."
@@ -3049,8 +3017,8 @@ msgstr ""
 "Maaf, prompt Anda terlalu panjang. Coba lagi dengan lebih sedikit kata-kata."
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Specials"
 msgstr "Spesial"
 
@@ -3087,7 +3055,6 @@ msgstr "Struktur"
 #: code:addons/web_editor/static/src/xml/wysiwyg.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Style"
 msgstr "Gaya"
 
@@ -3171,6 +3138,7 @@ msgstr "URL sepertinya valid."
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/models/ir_qweb_fields.py:0
 #, python-format
 msgid "The datetime %s does not match the format %s"
@@ -3178,6 +3146,7 @@ msgstr "Tanggalwaktu %s tidak cocok dengan format %s"
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/tools.py:0
 #, python-format
 msgid ""
@@ -3196,6 +3165,7 @@ msgstr "URL yang disediakan tidak mereferensikan video apapun yang didukung"
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/tools.py:0
 #, python-format
 msgid "The provided url is invalid"
@@ -3311,8 +3281,8 @@ msgid "Title"
 msgstr "Judul"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Title tag"
 msgstr "Tag judul"
 
@@ -3335,8 +3305,8 @@ msgid "To-do"
 msgstr "To-do"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Toaster"
 msgstr "Toaster"
 
@@ -3401,7 +3371,6 @@ msgstr "Toggle daftar tidak bernomor"
 #: code:addons/web_editor/static/src/js/wysiwyg/widgets/alt_dialog.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Tooltip"
 msgstr "Tooltip"
 
@@ -3413,14 +3382,14 @@ msgid "Track tasks with a checklist"
 msgstr "Lacak task dengan checklist"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Transform"
 msgstr "Transformasi"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Transform the picture"
 msgstr "Transformasi gambar"
 
@@ -3457,7 +3426,6 @@ msgstr "Coba mencari dengan kata kunci lainnya."
 #: code:addons/web_editor/static/src/xml/wysiwyg.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.colorpicker
 #, python-format
-#. openerp-web
 msgid "Type"
 msgstr "Jenis"
 
@@ -3476,8 +3444,8 @@ msgid "URL or Email"
 msgstr "URL atau Email"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Unalign"
 msgstr "Hapus penyelarasan"
 
@@ -3504,20 +3472,21 @@ msgstr "Format gambar yang diunggah tidak didukung. Coba dengan:"
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/controllers/main.py:0
 #, python-format
 msgid "Uploaded image's format is not supported. Try with: %s"
 msgstr "Format gambar yang diunggah tidak didukung. Coba dengan: %s"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Valencia"
 msgstr "Valencia"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "Vertical mirror"
 msgstr "Cermin vertikal"
 
@@ -3570,8 +3539,8 @@ msgid "Vimeo"
 msgstr "Vimeo"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Walden"
 msgstr "Walden"
 
@@ -3587,8 +3556,8 @@ msgstr ""
 "dibuang dan tidak tersedia lagi."
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Wavy"
 msgstr "Bergelombang"
 
@@ -3625,8 +3594,8 @@ msgid "Widgets"
 msgstr "Widget"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "Width"
 msgstr "Lebar"
 
@@ -3666,8 +3635,8 @@ msgid "XL"
 msgstr "XL"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "Xpro"
 msgstr "Xpro"
 
@@ -3717,6 +3686,7 @@ msgstr ""
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/controllers/main.py:0
 #, python-format
 msgid ""
@@ -3735,6 +3705,7 @@ msgstr "Anda mungkin tidak dapat mengkustomisasikannya lagi."
 
 #. module: web_editor
 #. xrp-python
+#. xrp-javascript
 #: code:addons/web_editor/controllers/main.py:0
 #, python-format
 msgid "You need to specify either data or url to create an attachment."
@@ -3745,7 +3716,6 @@ msgstr "Anda harus menentukan baik data atau url untuk membuat lampiran."
 #: code:addons/web_editor/static/src/xml/wysiwyg.xml:0
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #, python-format
-#. openerp-web
 msgid "Your URL"
 msgstr "URL Anda"
 
@@ -3778,8 +3748,8 @@ msgid "Zoom Out"
 msgstr "Zoom Out"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "add"
 msgstr "add"
 
@@ -3798,38 +3768,38 @@ msgid "and"
 msgstr "dan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_background_options
 msgid "auto"
 msgstr "auto"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "darken"
 msgstr "gelapkan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "exclusion"
 msgstr "pengecualian"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "lighten"
 msgstr "terangkan"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "multiply"
 msgstr "multiply"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "overlay"
 msgstr "overlay"
 
@@ -3841,8 +3811,8 @@ msgid "px"
 msgstr "px"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options_image_optimization_widgets
 msgid "screen"
 msgstr "layar"
 
@@ -3859,8 +3829,8 @@ msgid "websocket message handling"
 msgstr "penanganan pesan websocket"
 
 #. module: web_editor
-#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_editor.snippet_options
 msgid "www.example.com"
 msgstr "www.example.com"
 

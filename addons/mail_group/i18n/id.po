@@ -21,14 +21,14 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid ") <span invisible=\"not send_email\">and send them an email</span>."
 msgstr ") <span invisible=\"not send_email\">dan kirimkan mereka email</span>."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 msgid "<br/> You'll be notified as soon as some new content is posted."
 msgstr "<br/> Anda akan dinotifikasi saat konten baru dipost."
 
@@ -119,8 +119,8 @@ msgstr ""
 "        "
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.message_footer
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.message_footer
 msgid ""
 "<i class=\"fa fa-calendar\" role=\"img\" aria-label=\"Date\" title=\"Date\"/>"
 msgstr ""
@@ -128,8 +128,8 @@ msgstr ""
 "title=\"Tanggal\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid ""
 "<i class=\"fa fa-envelope-o me-1\" role=\"img\" aria-label=\"Alias\" "
 "title=\"Alias\"/>"
@@ -138,8 +138,8 @@ msgstr ""
 "title=\"Alias\"/>"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.group_name
-#. openerp-web
 msgid ""
 "<i class=\"fa fa-envelope-o\" role=\"img\" aria-label=\"Alias\" "
 "title=\"Alias\"/>"
@@ -148,8 +148,8 @@ msgstr ""
 "title=\"Alias\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid ""
 "<i class=\"fa fa-fw fa-user\" role=\"img\" aria-label=\"Recipients\" "
 "title=\"Recipients\"/>"
@@ -158,8 +158,8 @@ msgstr ""
 "title=\"Penerima\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 msgid ""
 "<i class=\"oi oi-arrow-left\" role=\"img\" aria-label=\"Previous message\" "
 "title=\"Previous message\"/>"
@@ -168,8 +168,8 @@ msgstr ""
 "title=\"Pesan sebelumnya\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 msgid ""
 "<i class=\"oi oi-arrow-right\" role=\"img\" aria-label=\"Next message\" "
 "title=\"Next message\"/>"
@@ -178,8 +178,8 @@ msgstr ""
 "title=\"Pesan berikutnya\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.message_attachments
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.message_attachments
 msgid ""
 "<i class=\"oi oi-chevron-down\" role=\"img\" aria-label=\"Show attachments\" "
 "title=\"Show attachments\"/>"
@@ -188,8 +188,8 @@ msgstr ""
 "title=\"Tunjukkan lampiran\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 msgid ""
 "<i class=\"oi oi-chevron-down\" role=\"img\" aria-label=\"Show replies\" "
 "title=\"Show replies\"/>"
@@ -198,8 +198,8 @@ msgstr ""
 "title=\"Tunjukkan balasan\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.message_attachments
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.message_attachments
 msgid ""
 "<i class=\"oi oi-chevron-right\" role=\"img\" aria-label=\"Hide "
 "attachments\" title=\"Hide attachments\"/>"
@@ -208,8 +208,8 @@ msgstr ""
 "attachments\" title=\"Sembunyikan lampiran\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 msgid ""
 "<i class=\"oi oi-chevron-right\" role=\"img\" aria-label=\"Hide replies\" "
 "title=\"Hide replies\"/>"
@@ -218,14 +218,14 @@ msgstr ""
 "title=\"Sembunyikan balasan\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 msgid "<span class=\"bg-warning\">Pending</span>"
 msgstr "<span class=\"bg-warning\">Pending</span>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 msgid ""
 "<span class=\"ms-2 badge text-bg-success\" invisible=\"author_moderation != "
 "'allow'\">Whitelisted</span>\n"
@@ -238,20 +238,20 @@ msgstr ""
 "invisible=\"author_moderation != 'ban'\">Di-Ban</span>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.message_footer
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.message_footer
 msgid "<span class=\"mx-2\">-</span>"
 msgstr "<span class=\"mx-2\">-</span>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.group_archive_menu
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.group_archive_menu
 msgid "<span>By thread</span>"
 msgstr "<span>Berdasarkan thread</span>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid ""
 "<span>No Mail Group yet.</span>\n"
 "                    <br/>"
@@ -269,16 +269,16 @@ msgstr ""
 "catatan baru untuk alias ini."
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid "Accept"
 msgstr "Terima"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields.selection,name:mail_group.selection__mail_group_message__moderation_status__accepted
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
-#. openerp-web
 msgid "Accepted"
 msgstr "Diterima"
 
@@ -293,9 +293,9 @@ msgid "Active"
 msgstr "Aktif"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid ""
 "Add this email address to white list of people and accept all pending "
 "messages from the same author."
@@ -304,9 +304,9 @@ msgstr ""
 "dari pemilik tersebut."
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__alias_id
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_list
-#. openerp-web
 msgid "Alias"
 msgstr "Alias"
 
@@ -351,20 +351,20 @@ msgid "Aliased Model"
 msgstr "Model Alias"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "All messages of this group"
 msgstr "Semua pesan-pesan kelompok ini"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 msgid "Allowed Emails"
 msgstr "Email yang Diizinkan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid "Alone we can do so little, together we can do so much"
 msgstr ""
 "Kita dapat melakukannya sedikit saja, bersama-sama kita dapat melakukan "
@@ -383,14 +383,14 @@ msgid "An email with instructions has been sent."
 msgstr "Email dengan instruksi telah dikirim."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_search
 msgid "Archived"
 msgstr "Diarsipkan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.group_archive_menu
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.group_archive_menu
 msgid "Archives"
 msgstr "Arsip"
 
@@ -429,24 +429,24 @@ msgid "Automatic notification"
 msgstr "Notifikasi otomatis"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields.selection,name:mail_group.selection__mail_group_message_reject__action__ban
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid "Ban"
 msgstr "Ban"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid "Ban the author of the message ("
 msgstr "Ban pembuat pesan ("
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid ""
 "Ban this email address and reject all pending messages from the same author "
 "and send an email to the author"
@@ -460,14 +460,14 @@ msgid "Banned"
 msgstr "Di-ban"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 msgid "Banned Emails"
 msgstr "Email-Email yang Di-ban"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.group_archive_menu
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.group_archive_menu
 msgid "By date"
 msgstr "Menurut tanggal"
 
@@ -487,8 +487,8 @@ msgid "Children"
 msgstr "Turunan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Choose or configure a custom domain"
 msgstr "Pilih atau konfigurasikan domain kustom"
 
@@ -514,8 +514,8 @@ msgid "Create a Mail Group"
 msgstr "Buat Kelompok Email"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid "Create a new group"
 msgstr "Buat kelompok baru"
 
@@ -557,8 +557,8 @@ msgid "Description"
 msgstr "Deskripsi"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid "Discard"
 msgstr "Buang"
 
@@ -579,15 +579,16 @@ msgstr "Surel"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "Email %s is invalid"
 msgstr "Email %s tidak valid"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__alias_email
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
-#. openerp-web
 msgid "Email Alias"
 msgstr "Email Alias"
 
@@ -611,14 +612,14 @@ msgid "Email domain e.g. 'example.com' in 'xrp@example.com'"
 msgstr "Domain email misal 'contoh.com' di 'xrp@contoh.com'"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Emails"
 msgstr "Surel"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Emails waiting an action for this group"
 msgstr "Email menunggu action untuk kelompok ini"
 
@@ -628,49 +629,50 @@ msgid "Everyone"
 msgstr "Semua Orang"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 msgid "Follow-Ups"
 msgstr "Tindak lanjut"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_message__email_from
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
-#. openerp-web
 msgid "From"
 msgstr "Dari"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_member__mail_group_id
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_message__mail_group_id
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_moderation__mail_group_id
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_kanban
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
-#. openerp-web
 msgid "Group"
 msgstr "Grup"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_search
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_search
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 msgid "Group Message"
 msgstr "Pesan Kelompok"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Group Name"
 msgstr "Nama Kelompok"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group_message.py:0
 #, python-format
 msgid "Group message can only be linked to mail group. Current model is %s."
@@ -679,9 +681,9 @@ msgstr ""
 "%s."
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__moderation_guidelines_msg
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
-#. openerp-web
 msgid "Guidelines"
 msgstr "Pedoman"
 
@@ -691,8 +693,8 @@ msgid "Guidelines of group {{ object.mail_group_id.name }}"
 msgstr "Guideline kelompok {{ object.mail_group_id.name }}"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 msgid "Hello"
 msgstr "Halo"
 
@@ -730,6 +732,7 @@ msgstr "Gambar"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "Invalid action for URL generation (%s)"
@@ -737,26 +740,27 @@ msgstr "Action tidak valid untuk pembuatan URL (%s)"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group_moderation.py:0
 #, python-format
 msgid "Invalid email address %r"
 msgstr "Alamat email tidak valid %r"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.invalid_token_subscription
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.invalid_token_subscription
 msgid "Invalid or expired confirmation link."
 msgstr "Link konfirmasi tidak valid atau kadaluwarsa."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 msgid "Is Allowed"
 msgstr "Apakah Diizinkan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 msgid "Is Banned"
 msgstr "Apakah Di-ban"
 
@@ -771,9 +775,9 @@ msgid "Is Member"
 msgstr "Apakah Anggota"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_kanban
-#. openerp-web
 msgid "Join"
 msgstr "Gabung"
 
@@ -796,9 +800,9 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_kanban
-#. openerp-web
 msgid "Leave"
 msgstr "Keluar"
 
@@ -815,9 +819,9 @@ msgid "Local-part based incoming detection"
 msgstr "Local-part based incoming detection"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model,name:mail_group.model_mail_group
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
-#. openerp-web
 msgid "Mail Group"
 msgstr "Kelompok Email"
 
@@ -842,10 +846,10 @@ msgid "Mail Group: Send Guidelines"
 msgstr "Kelompok Email: Kirim Guidelines"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.actions.act_window,name:mail_group.mail_group_action
 #: model:ir.ui.menu,name:mail_group.mail_group_menu
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_kanban
-#. openerp-web
 msgid "Mail Groups"
 msgstr "Kelompok-Kelompok Email"
 
@@ -875,8 +879,8 @@ msgid "Mailing List black/white list"
 msgstr "Black/Whitelist Mailing List"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.portal_breadcrumbs_group
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.portal_breadcrumbs_group
 msgid "Mailing Lists"
 msgstr "Milis"
 
@@ -890,24 +894,24 @@ msgstr ""
 "bersama-sama."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_footer
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_footer
 msgid "Mailing-List:"
 msgstr "Mailing-List:"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_kanban
 msgid "Member"
 msgstr "Anggota"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.actions.act_window,name:mail_group.mail_group_member_action
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__member_ids
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_kanban
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_list
-#. openerp-web
 msgid "Members"
 msgstr "Anggota"
 
@@ -917,8 +921,8 @@ msgid "Members Count"
 msgstr "Jumlah Anggota"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Members of this group"
 msgstr "Anggota-anggota kelompok ini"
 
@@ -954,6 +958,7 @@ msgstr "Pesan Per Bulan"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "Messages are pending moderation"
@@ -965,8 +970,8 @@ msgid "Messages that need an action"
 msgstr "Pesan yang membutuhkan action"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 msgid "Moderate Messages"
 msgstr "Moderasi Pesan"
 
@@ -976,9 +981,9 @@ msgid "Moderate this group"
 msgstr "Moderasikan kelompok ini"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_list
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_search
-#. openerp-web
 msgid "Moderated"
 msgstr "Dimoderasi"
 
@@ -998,28 +1003,29 @@ msgid "Moderated emails count"
 msgstr "Jumlah email yang dimoderasi"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Moderated emails in this group"
 msgstr "Email yang dimoderasi di kelompok ini"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "Moderated group must have moderators."
 msgstr "Kelompok yang dimoderasi harus memiliki moderator."
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.actions.act_window,name:mail_group.mail_group_moderation_action
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_search
-#. openerp-web
 msgid "Moderation"
 msgstr "Moderasi"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_tree
 msgid "Moderation Lists"
 msgstr "List Moderasi"
 
@@ -1029,8 +1035,8 @@ msgid "Moderation Rules"
 msgstr "Peraturan Moderasi"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Moderations"
 msgstr "Moderasi"
 
@@ -1040,14 +1046,15 @@ msgid "Moderator"
 msgstr "Moderator"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__moderator_ids
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
-#. openerp-web
 msgid "Moderators"
 msgstr "Moderator-Morderator"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "Moderators must have an email address."
@@ -1064,8 +1071,8 @@ msgid "Name"
 msgstr "Nama"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid ""
 "Need to unsubscribe? <br/>It's right here! <span class=\"oi fa-2x oi-arrow-"
 "down float-end\" role=\"img\" aria-label=\"\" title=\"Read this !\"/>"
@@ -1107,8 +1114,8 @@ msgid "Notification message"
 msgstr "Pesan notifikasi"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Notify Members"
 msgstr "Berikan Anggota Notifikasi"
 
@@ -1119,6 +1126,7 @@ msgstr "Jumlah pesan di kelompok ini"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid ""
@@ -1129,6 +1137,7 @@ msgstr ""
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "Only members can send email to the mailing list."
@@ -1136,6 +1145,7 @@ msgstr "Hanya anggota yang dapat mengirimkan email ke mailing list."
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "Only selected groups of users can send email to the mailing list."
@@ -1233,8 +1243,8 @@ msgstr ""
 "- pengikut: hanya pengikut dokumen terkait\n"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_footer
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_footer
 msgid "Post to:"
 msgstr "Post ke:"
 
@@ -1244,9 +1254,9 @@ msgid "Posted"
 msgstr "Terekam"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__access_mode
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
-#. openerp-web
 msgid "Privacy"
 msgstr "Privasi"
 
@@ -1257,6 +1267,7 @@ msgstr "Mailing List Publik"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/wizard/mail_group_message_reject.py:0
 #, python-format
 msgid "Re: %s"
@@ -1268,17 +1279,17 @@ msgid "Record Thread ID"
 msgstr "Rekam ID Thread"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.group_message
 msgid "Reference"
 msgstr "Referensi"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields.selection,name:mail_group.selection__mail_group_message_reject__action__reject
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid "Reject"
 msgstr "Tolak"
 
@@ -1288,58 +1299,58 @@ msgid "Reject Group Message"
 msgstr "Tolak Pesan Kelompok"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid "Reject Silently"
 msgstr "Tolak Diam-Diam"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid "Reject the message"
 msgstr "Tolak pesan"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields.selection,name:mail_group.selection__mail_group_message__moderation_status__rejected
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
-#. openerp-web
 msgid "Rejected"
 msgstr "Ditolak"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid "Remove message with explanation"
 msgstr "Hapus pesan dengan penjelasan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Responsible Users"
 msgstr "User Penanggung Jawab"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_search
 msgid "Search Group Message"
 msgstr "Cari Pesan Kelompok"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_member_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_member_view_search
 msgid "Search Mail Group Member"
 msgstr "Cari Anggota Kelompok Email"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_search
 msgid "Search Mail group"
 msgstr "Cari Kelompok email"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
 msgid "Search Moderation List"
 msgstr "Cari List Moderasi"
 
@@ -1349,21 +1360,21 @@ msgid "Selected group of users"
 msgstr "Kelompok pengguna yang dipilih"
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid "Send"
 msgstr "Kirim"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid "Send & Ban"
 msgstr "Kirim & Ban"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid "Send & Reject"
 msgstr "Kirim & Tolak"
 
@@ -1373,8 +1384,8 @@ msgid "Send Email"
 msgstr "Kirim Email"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "Send Guidelines"
 msgstr "Kirim Guideline"
 
@@ -1400,16 +1411,16 @@ msgid "Sent to people who unsubscribed from a mailing group"
 msgstr "Kirim ke mereka yang membatalkan langganan kelompok email"
 
 #. module: mail_group
+#. openerp-web
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_message__moderation_status
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_moderation__status
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_moderation_view_search
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid "Stay in touch with our Community"
 msgstr "Tetap berhubungan dengan komunitas kami"
 
@@ -1424,7 +1435,6 @@ msgstr "Judul"
 #: code:addons/mail_group/static/src/js/mail_group.js:0
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #, python-format
-#. openerp-web
 msgid "Subscribe"
 msgstr "Langganan"
 
@@ -1435,6 +1445,7 @@ msgstr "Konfirmasi langganan ke kelompok email"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid ""
@@ -1446,8 +1457,8 @@ msgstr ""
 "ini."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 msgid "Thank you!"
 msgstr ""
 "<p>Dear ${object.partner_name atau 'pelamar'},</p>\n"
@@ -1462,19 +1473,21 @@ msgstr ""
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "The \"Authorized Group\" is missing."
 msgstr "\"Kelompok yang Diotorisasi\" hilang."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 msgid "The email"
 msgstr "Email"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group_message.py:0
 #, python-format
 msgid "The email \"%s\" is not valid."
@@ -1482,6 +1495,7 @@ msgstr "Email \"%s\" tidak valid."
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "The group of the message do not match."
@@ -1489,6 +1503,7 @@ msgstr "Kelompok pesan tidak cocok."
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "The guidelines description is empty."
@@ -1496,6 +1511,7 @@ msgstr "Keterangan guideline kosong."
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "The guidelines description is missing."
@@ -1523,6 +1539,7 @@ msgstr ""
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "The notification message is missing."
@@ -1530,6 +1547,7 @@ msgstr "Notifikasi pesan hilang."
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group.py:0
 #, python-format
 msgid "The partner can not be found."
@@ -1537,6 +1555,7 @@ msgstr "Partner tidak dapat ditemukan."
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group_message.py:0
 #, python-format
 msgid "The record of the message should be the group."
@@ -1558,6 +1577,7 @@ msgstr "Email ini tidak berlangganan."
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group_message.py:0
 #, python-format
 msgid "This message can not be moderated"
@@ -1570,14 +1590,15 @@ msgstr "Partner ini sudah berlangganan ke kelompok"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group_message.py:0
 #, python-format
 msgid "Those messages can not be moderated: %s."
 msgstr "Pesan-pesan tersebut tidak dapat dimoderasi: %s."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "To Review"
 msgstr "Untuk Ditinjau"
 
@@ -1586,13 +1607,12 @@ msgstr "Untuk Ditinjau"
 #: code:addons/mail_group/static/src/js/mail_group.js:0
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #, python-format
-#. openerp-web
 msgid "Unsubscribe"
 msgstr "Berhenti Subskripsi"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_footer
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_footer
 msgid "Unsubscribe:"
 msgstr "Batalkan Langganan:"
 
@@ -1604,9 +1624,9 @@ msgstr ""
 "Saat orang mengirimkan email ke alias list, mereka akan muncul di sini."
 
 #. module: mail_group
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_list
-#. openerp-web
 msgid "Whitelist"
 msgstr "Whitelist"
 
@@ -1617,6 +1637,7 @@ msgstr "Di-whitelist"
 
 #. module: mail_group
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_group/models/mail_group_message.py:0
 #, python-format
 msgid "Wrong status (%s)"
@@ -1629,56 +1650,56 @@ msgstr ""
 "Anda hanya dapat membuat satu peraturan untuk satu alamat email di kelompok."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_notify_moderation
 msgid "You have messages to moderate, please go for the proceedings."
 msgstr "Anda memiliki pesan untuk dimoderasi, mohon lanjutkan."
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_reject_form
 msgid "and send an email to the author ("
 msgstr "dan kirim email ke pencipta ("
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.message_attachments
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.message_attachments
 msgid "attachments"
 msgstr "Lampiran"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.message_footer
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.message_footer
 msgid "by"
 msgstr "oleh"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "e.g. \"Newsletter\""
 msgstr "contoh \"Buletin\""
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 msgid "e.g. domain.com"
 msgstr "contoh domain.com"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_search
 msgid "group"
 msgstr "kelompok"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 msgid "has been"
 msgstr "telah"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid ""
 "members<br/>\n"
 "                        <i class=\"fa fa-fw fa-envelope-o\" role=\"img\" "
@@ -1689,44 +1710,44 @@ msgstr ""
 "aria-label=\"Traffic\" title=\"Traffic\"/>"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid "messages / month"
 msgstr "pesan / bulan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 msgid "more replies"
 msgstr "lain Balasan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.messages_short
 msgid "replies"
 msgstr "balasan"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 msgid "subscribed to"
 msgstr "berlangganan ke"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 msgid "the list"
 msgstr "list"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.confirmation_subscription
 msgid "unsubscribed from"
 msgstr "berhenti langganan dari"
 
 #. module: mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_groups
 msgid "your email..."
 msgstr "email anda..."
 

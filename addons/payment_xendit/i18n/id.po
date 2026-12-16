@@ -22,6 +22,7 @@ msgstr ""
 
 #. module: payment_xendit
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_xendit/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -37,6 +38,7 @@ msgstr "Kode"
 
 #. module: payment_xendit
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_xendit/models/payment_provider.py:0
 #, python-format
 msgid "Could not establish the connection to the API."
@@ -44,6 +46,7 @@ msgstr "Tidak dapat membuat hubungan ke API."
 
 #. module: payment_xendit
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_xendit/models/payment_transaction.py:0
 #, python-format
 msgid "No transaction found matching reference %s."
@@ -61,19 +64,21 @@ msgstr "Transaksi Tagihan"
 
 #. module: payment_xendit
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_xendit/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing reference."
 msgstr "Menerima data dengan referensi yang kurang lengkap."
 
 #. module: payment_xendit
-#: model_terms:ir.ui.view,arch_db:payment_xendit.payment_provider_form_xendit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_xendit.payment_provider_form_xendit
 msgid "Secret Key"
 msgstr "Secret Key"
 
 #. module: payment_xendit
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_xendit/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -88,8 +93,8 @@ msgid "The technical code of this payment provider."
 msgstr "Kode teknis penyedia pembayaran ini."
 
 #. module: payment_xendit
-#: model_terms:ir.ui.view,arch_db:payment_xendit.payment_provider_form_xendit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_xendit.payment_provider_form_xendit
 msgid "Webhook Token"
 msgstr "Token Webhook"
 

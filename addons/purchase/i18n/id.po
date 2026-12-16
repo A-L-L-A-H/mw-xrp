@@ -44,6 +44,7 @@ msgstr "# Baris"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "%(amount)s due %(date)s"
@@ -51,6 +52,7 @@ msgstr "%(amount)s jatuh tempo %(date)s"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "%(product)s from %(original_receipt_date)s to %(new_receipt_date)s"
@@ -58,6 +60,7 @@ msgstr "%(product)s dari %(original_receipt_date)s ke %(new_receipt_date)s"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "%s confirmed the receipt will take place on %s."
@@ -65,15 +68,16 @@ msgstr "%s mengonfirmasi tanda terima yang akan terjadi pada %s."
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "%s modified receipt dates for the following products:"
 msgstr "%s memodifikasi tanggal tanda terima untuk produk-produk berikut:"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
-#. openerp-web
 msgid "&amp;nbsp;"
 msgstr "&amp;nbsp;"
 
@@ -83,15 +87,15 @@ msgid "'Request for Quotation - %s' % (object.name)"
 msgstr "'Request for Quotation - %s' % (object.name)"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.track_po_line_qty_received_template
 #: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
-#. openerp-web
 msgid "-&gt;"
 msgstr "-&gt;"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "3-way matching"
 msgstr "pencocokan 3 arah"
 
@@ -299,8 +303,8 @@ msgstr ""
 "</div>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 msgid ""
 "<i class=\"fa fa-fw fa-check\" role=\"img\" aria-label=\"Done\" "
 "title=\"Done\"/><span class=\"d-none d-md-inline\"> Done</span>"
@@ -309,26 +313,26 @@ msgstr ""
 "title=\"Done\"/><span class=\"d-none d-md-inline\"> Selesai</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<i class=\"fa fa-fw fa-check\"/>Paid"
 msgstr "<i class=\"fa fa-fw fa-check\"/>Dibayar"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<i class=\"fa fa-fw fa-check\"/>Reversed"
 msgstr "<i class=\"fa fa-fw fa-check\"/>Reversed"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<i class=\"fa fa-fw fa-clock-o\"/>Waiting Payment"
 msgstr "<i class=\"fa fa-fw fa-clock-o\"/>Menunggu Pembayaran"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_partner_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_partner_kanban_view
 msgid ""
 "<i class=\"fa fa-fw fa-credit-card\" role=\"img\" aria-label=\"Purchases\" "
 "title=\"Purchases\"/>"
@@ -337,8 +341,8 @@ msgstr ""
 "title=\"Purchases\"/>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 msgid ""
 "<i class=\"fa fa-fw fa-file-text\" role=\"img\" aria-label=\"Waiting for "
 "Bill\" title=\"Waiting for Bill\"/><span class=\"d-none d-md-inline\"> "
@@ -349,8 +353,8 @@ msgstr ""
 "Menunggu Bill</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 msgid ""
 "<i class=\"fa fa-fw fa-remove\" role=\"img\" aria-label=\"Cancelled\" "
 "title=\"Cancelled\"/><span class=\"d-none d-md-inline\"> Cancelled</span>"
@@ -359,20 +363,20 @@ msgstr ""
 "title=\"Cancelled\"/><span class=\"d-none d-md-inline\"> Dibatalkan</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 msgid "<i class=\"fa fa-print\"/> View Details"
 msgstr "<i class=\"fa fa-print\"/> Lihat Detail"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 msgid "<small class=\"text-muted\">Purchase Representative</small>"
 msgstr "<small class=\"text-muted\">Wakil Pembelian</small>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 msgid ""
 "<span class=\"d-none d-md-inline\">Confirmation Date</span>\n"
 "                          <span class=\"d-block d-md-none\">Confirmation</"
@@ -382,8 +386,8 @@ msgstr ""
 "                          <span class=\"d-block d-md-none\">Konfirmasi</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 msgid ""
 "<span class=\"d-none d-md-inline\">Purchase Order #</span>\n"
 "                          <span class=\"d-block d-md-none\">Ref.</span>"
@@ -392,8 +396,8 @@ msgstr ""
 "                          <span class=\"d-block d-md-none\">Referensi.</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
 msgid ""
 "<span class=\"d-none d-md-inline\">Request for Quotation #</span>\n"
 "                        <span class=\"d-block d-md-none\">Ref.</span>"
@@ -402,8 +406,8 @@ msgstr ""
 "                        <span class=\"d-block d-md-none\">Ref.</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid ""
 "<span class=\"o_form_label\" invisible=\"state not in ('draft', 'sent')"
 "\">Request for Quotation </span>\n"
@@ -416,15 +420,15 @@ msgstr ""
 "('draft', 'sent')\">SPB </span>"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.product_normal_form_view_inherit_purchase
 #: model_terms:ir.ui.view,arch_db:purchase.view_product_template_purchase_buttons_from
-#. openerp-web
 msgid "<span class=\"o_stat_text\">Purchased</span>"
 msgstr "<span class=\"o_stat_text\">Dibeli</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid ""
 "<span class=\"text-muted\" invisible=\"not "
 "mail_reception_confirmed\">(confirmed by vendor)</span>"
@@ -433,8 +437,8 @@ msgstr ""
 "mail_reception_confirmed\">(dikonfirmasi oleh vendor)</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid ""
 "<span class=\"text-muted\" invisible=\"not "
 "mail_reminder_confirmed\">(confirmed by vendor)</span>"
@@ -443,168 +447,169 @@ msgstr ""
 "mail_reminder_confirmed\">(dikonfirmasi oleh vendor)</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_partner_property_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_partner_property_form
 msgid "<span> day(s) before</span>"
 msgstr "<span> hari sebelum</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<span>Amount</span>"
 msgstr "<span>Nominal</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "<span>Ask confirmation</span>"
 msgstr "<span>Minta konfirmasi</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<span>Taxes</span>"
 msgstr "<span>Pajak</span>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<strong class=\"d-block mb-1\">From:</strong>"
 msgstr "<strong class=\"d-block mb-1\">Dari:</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<strong class=\"d-block mb-1\">Invoices</strong>"
 msgstr "<strong class=\"d-block mb-1\">Faktur</strong>"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
-#. openerp-web
 msgid "<strong class=\"mr16\">Subtotal</strong>"
 msgstr "<strong class=\"mr16\">Subtotal</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Amount</strong>"
 msgstr "<strong>Jumlah</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Buyer:</strong>"
 msgstr ""
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<strong>Confirmation Date:</strong>"
 msgstr "<strong>Tanggal Konfirmasi:</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Date Req.</strong>"
 msgstr "<strong>Tanggal Permintaan</strong>"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchasequotation_document
-#. openerp-web
 msgid "<strong>Description</strong>"
 msgstr "<strong>Deskripsi</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Disc.</strong>"
 msgstr "<strong>Disc.</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchasequotation_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchasequotation_document
 msgid "<strong>Expected Date</strong>"
 msgstr "<strong>Tanggal Perkiraan</strong>"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
-#. openerp-web
 msgid "<strong>Order Date:</strong>"
 msgstr "<strong>Tanggal Pemesanan:</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Order Deadline:</strong>"
 msgstr "<strong>Deadline Order:</strong>"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchasequotation_document
-#. openerp-web
 msgid "<strong>Qty</strong>"
 msgstr "<strong>Jml</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<strong>Receipt Date:</strong>"
 msgstr "<strong>Tanggal Penerimaan:</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "<strong>Request For Quotation Date:</strong>"
 msgstr "<strong>Tanggal Request For Quotation:</strong>"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchasequotation_document
-#. openerp-web
 msgid "<strong>Shipping address:</strong>"
 msgstr "<strong>Alamat pengiriman:</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Taxes</strong>"
 msgstr "<strong>Pajak</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
 msgid "<strong>The ordered quantity has been updated.</strong>"
 msgstr "<strong>Jumlah dipesan telah diperbarui.</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_qty_received_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_qty_received_template
 msgid "<strong>The received quantity has been updated.</strong>"
 msgstr "<strong>Kuantitas yang diterima telah diupdate.</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 msgid "<strong>This purchase has been canceled.</strong>"
 msgstr "<strong>Pembelian ini telah dibatalkan.</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Unit Price</strong>"
 msgstr "<strong>Harga Satuan</strong>"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "<strong>Your Order Reference:</strong>"
 msgstr "<strong>Referensi Order Anda:</strong>"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "A sample email has been sent to %s."
@@ -630,8 +635,8 @@ msgid "A warning can be set on a product or a customer (Purchase)"
 msgstr "Peringatan dapat diterapkan pada produk atau pelanggan (Pembelian)"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid ""
 "Ability to select a package type in purchase orders and to force a quantity "
 "that is a multiple of the number of units per package."
@@ -641,6 +646,7 @@ msgstr ""
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "Accept"
@@ -695,26 +701,26 @@ msgid "Activity Type Icon"
 msgstr "Ikon Jenis Aktivitas"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Add a note"
 msgstr "Tambahkan catatan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Add a product"
 msgstr "Tambahkan produk"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Add a section"
 msgstr "Add a section"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Add several variants to the purchase order from a grid"
 msgstr "Tambahkan beberapa varian ke SPB dari grid"
 
@@ -732,6 +738,7 @@ msgstr "Administrator"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/controllers/portal.py:0
 #, python-format
 msgid "All"
@@ -823,8 +830,8 @@ msgid "Analytic Precision"
 msgstr "Ketelitian Analitik"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Approve Order"
 msgstr "Setujui Order"
 
@@ -834,14 +841,14 @@ msgid "Attachment Count"
 msgstr "Hitungan Lampiran"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Attributes"
 msgstr "Atribut"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_move_form_inherit_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_move_form_inherit_purchase
 msgid "Auto-Complete"
 msgstr "Auto-Complete"
 
@@ -867,22 +874,22 @@ msgid "Auto-complete from a past purchase order."
 msgstr "Auto-complete dari SPB masa lalu."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Automatically lock confirmed orders to prevent editing"
 msgstr "Secara otomatis kunci order yang dikonfirmasi untuk mencegah editing."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Automatically remind the receipt date to your vendors"
 msgstr "Secara otomatis ingatkan tanggal tanda terima ke vendor-vendor Anda"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,help:purchase.field_res_partner__receipt_reminder_email
 #: model:ir.model.fields,help:purchase.field_res_users__receipt_reminder_email
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
-#. openerp-web
 msgid ""
 "Automatically send a confirmation email to the vendor X days before the "
 "expected receipt date, asking him to confirm the exact date."
@@ -918,8 +925,8 @@ msgid "Bill Lines"
 msgstr "Baris Tagihan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Billed"
 msgstr "Ditagih"
 
@@ -929,14 +936,14 @@ msgid "Billed Qty"
 msgstr "Kuantitas Tertagih"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Billed Quantity"
 msgstr "Jumlah ditagih"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
 msgid "Billed Quantity:"
 msgstr "Kuantitas Tertagih:"
 
@@ -951,8 +958,8 @@ msgid "Bills"
 msgstr "Tagihan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 msgid "Bills Received"
 msgstr "Tagihan Diterima"
 
@@ -963,6 +970,7 @@ msgid "Blocking Message"
 msgstr "Blokir Pesan"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__user_id
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__user_id
 #: model:ir.model.fields,field_description:purchase.field_res_partner__buyer_id
@@ -970,19 +978,18 @@ msgstr "Blokir Pesan"
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Buyer"
 msgstr "Pembeli"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_calendar
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_calendar
 msgid "Calendar View"
 msgstr "Tampilan Kalender"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid ""
 "Calls for tenders are when you want to generate requests for quotations with "
 "several vendors for a given set of products to compare offers."
@@ -992,13 +999,14 @@ msgstr ""
 "tawaran."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Cancel"
 msgstr "Batal"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/controllers/portal.py:0
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_order__state__cancel
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_report__state__cancel
@@ -1007,21 +1015,22 @@ msgid "Cancelled"
 msgstr "Dibatalkan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "Cancelled Purchase Order #"
 msgstr "SPB yang Dibatalkan #"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order_line.py:0
 #, python-format
 msgid "Cannot delete a purchase order line which is in state %r."
 msgstr "Tidak dapat menghapus baris order pembelian yang dalam status %r."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Catalog"
 msgstr "Katalog"
 
@@ -1036,8 +1045,8 @@ msgid "Commercial Entity"
 msgstr "Entitas Komersial"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 msgid "Communication history"
 msgstr "Sejarah komunikasi"
 
@@ -1047,12 +1056,12 @@ msgid "Companies"
 msgstr "Perusahaan"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_bill_union__company_id
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__company_id
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__company_id
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__company_id
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -1063,6 +1072,7 @@ msgstr "Mata Uang Perusahaan"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "Compose Email"
@@ -1080,20 +1090,21 @@ msgstr "Konfigurasi"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "Confirm"
 msgstr "Konfirmasi"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Confirm Order"
 msgstr "Konfirmasi Order"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Confirm Receipt Date"
 msgstr "Konfirmasi Tanggal Terima"
 
@@ -1110,17 +1121,17 @@ msgid "Confirm your purchase."
 msgstr "Konfirmasi purchase Anda."
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__date_approve
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__date_approve
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__date_approve
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Confirmation Date"
 msgstr "Tanggal Konfirmasi"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 msgid "Confirmation Date Last Year"
 msgstr "Tanggal Konfirmasi Tahun Lalu"
 
@@ -1130,9 +1141,9 @@ msgid "Confirmed purchase orders are not editable"
 msgstr "order pembelian yang telah dikonfirmasi tidak dapat diubah"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model,name:purchase.model_res_partner
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
-#. openerp-web
 msgid "Contact"
 msgstr "Kontak"
 
@@ -1157,15 +1168,15 @@ msgid "Country code"
 msgstr "Kode negara"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Create Bill"
 msgstr "Buat Tagihan"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_kpis_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_tree
-#. openerp-web
 msgid "Create Bills"
 msgstr "Buat Tagihan"
 
@@ -1221,14 +1232,15 @@ msgstr "Tanggal Mulai Kalender"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "Date Updated"
 msgstr "Tanggal Diupdate"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "Date:"
 msgstr "Tanggal:"
 
@@ -1257,8 +1269,8 @@ msgid "Days to Receive"
 msgstr "Hari untuk Menerima"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Define your terms and conditions ..."
 msgstr "Tentukan syarat dan ketentuan Anda ..."
 
@@ -1296,8 +1308,8 @@ msgid "Description"
 msgstr "Deskripsi"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Disc.%"
 msgstr "Disc.%"
 
@@ -1307,8 +1319,8 @@ msgid "Discount (%)"
 msgstr "Diskon (%)"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Discount:"
 msgstr "Diskon:"
 
@@ -1351,8 +1363,8 @@ msgid "Draft RFQ"
 msgstr "Rancangan PPw"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 msgid "Draft RFQs"
 msgstr "Draft RFQ"
 
@@ -1368,13 +1380,14 @@ msgid "Expected Arrival"
 msgstr "Kedatangan yang Diharapkan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 msgid "Extended Filters"
 msgstr "Penyaring Tambahan"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order_line.py:0
 #, python-format
 msgid "Extra line with %s "
@@ -1387,14 +1400,14 @@ msgid "Fiscal Position"
 msgstr "Fiscal Position"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_purchase
 msgid "Follow orders you have to fulfill"
 msgstr "Ikuti order yang harus Anda penuhi"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_purchase
 msgid "Follow your Requests for Quotation"
 msgstr "Ikuti RFQ Anda"
 
@@ -1420,6 +1433,7 @@ msgstr "Forbidden values pada baris SPB non-accountable"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/account_invoice.py:0
 #, python-format
 msgid "From %s"
@@ -1427,6 +1441,7 @@ msgstr "Dari %s"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/account_invoice.py:0
 #, python-format
 msgid "From Electronic Document"
@@ -1438,9 +1453,9 @@ msgid "Fully Billed"
 msgstr "Sepenuhnya Ditagih"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Future Activities"
 msgstr "Kegiatan - Kegiatan Mendatang"
 
@@ -1450,8 +1465,8 @@ msgid "Get 2 levels of approvals to confirm a purchase order"
 msgstr "2 level penyetujuan untuk mengkonfirmasi order pembelian"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Get warnings in orders for products or vendors"
 msgstr "Terima peringatan pada order untuk produk atau pelanggan"
 
@@ -1461,11 +1476,11 @@ msgid "Gross Weight"
 msgstr "Berat kotor"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_search
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -1475,8 +1490,8 @@ msgid "Has Message"
 msgstr "Memiliki Pesan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_search
 msgid "Hide cancelled lines"
 msgstr "Sembunyikan baris dibatalkan"
 
@@ -1510,8 +1525,8 @@ msgid "If checked, some messages have a delivery error."
 msgstr "Jika dicentang, beberapa pesan mempunyai kesalahan dalam pengiriman."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid ""
 "If enabled, activates 3-way matching on vendor bills : the items must be "
 "received in order to pay the invoice."
@@ -1520,8 +1535,8 @@ msgstr ""
 "barang harus diterima terlebih dahulu sebelum membayar faktur."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid ""
 "If installed, the product variants will be added to purchase orders through "
 "a grid entry."
@@ -1535,6 +1550,7 @@ msgstr "If true, paket akan digunakan untuk SPB"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/product.py:0
 #, python-format
 msgid "Import Template for Products"
@@ -1542,6 +1558,7 @@ msgstr "Impor Templat untuk Produk"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "In order to delete a purchase order, you must cancel it first."
@@ -1570,14 +1587,14 @@ msgstr ""
 "yang digunakan dalam transaksi internasional."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Invoices and Incoming Shipments"
 msgstr "Faktur dan Pengiriman Barang Masuk"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Invoicing"
 msgstr "Penagihan"
 
@@ -1616,15 +1633,15 @@ msgid "Late"
 msgstr "Terlambat"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 msgid "Late RFQs"
 msgstr "RFQ telat"
 
@@ -1664,8 +1681,8 @@ msgid "Levels of Approvals *"
 msgstr "Penyetujuan Bertahap *"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Lock"
 msgstr "Kunci"
 
@@ -1676,6 +1693,7 @@ msgstr "Kunci Order yang telah Dikonfirmasi"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/controllers/portal.py:0
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_order__state__done
 #, python-format
@@ -1683,8 +1701,8 @@ msgid "Locked"
 msgstr "Dikunci"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid ""
 "Make sure you only pay bills for which you received the goods you ordered"
 msgstr ""
@@ -1692,8 +1710,8 @@ msgstr ""
 "pesanan Anda"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Manage your purchase agreements (call for tenders, blanket orders)"
 msgstr "Kelola perjanjian pembelian Anda (permintaan tender, order blanket)"
 
@@ -1703,8 +1721,8 @@ msgid "Manual"
 msgstr "Manual"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_form2
 msgid "Manual Invoices"
 msgstr "Faktur Manual"
 
@@ -1796,14 +1814,14 @@ msgid "My Late RFQs"
 msgstr "RFQ Telat Saya"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 msgid "My Orders"
 msgstr "Orderku"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 msgid "My Purchases"
 msgstr "Purchase Saya"
 
@@ -1823,19 +1841,21 @@ msgstr "RFQ Saya yang Menunggu"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/controllers/portal.py:0
 #, python-format
 msgid "Name"
 msgstr "Nama"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Name, TIN, Email, or Reference"
 msgstr "Nama, TIN, Email, atau Referensi"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/controllers/portal.py:0
 #, python-format
 msgid "Newest"
@@ -1898,21 +1918,21 @@ msgid "Normal"
 msgstr "Biasa"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 msgid "Not Acknowledged"
 msgstr "Tidak Diakui"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_order_line__display_type__line_note
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
-#. openerp-web
 msgid "Note"
 msgstr "Catatan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Notes"
 msgstr "Catatan"
 
@@ -1992,27 +2012,27 @@ msgstr ""
 "ubah menjadi SPB."
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__order_id
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Order"
 msgstr "Order"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__date_order
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__date_order
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Order Date"
 msgstr "Tanggal Order"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__date_order
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
-#. openerp-web
 msgid "Order Deadline"
 msgstr "Deadline Order"
 
@@ -2022,16 +2042,16 @@ msgid "Order Lines"
 msgstr "Detail Order"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__name
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__order_id
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_search
-#. openerp-web
 msgid "Order Reference"
 msgstr "Referensi Order"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
 msgid "Ordered Quantity:"
 msgstr "Kuantitas Dipesan:"
 
@@ -2041,21 +2061,21 @@ msgid "Ordered quantities"
 msgstr "Jumlah dipesan"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.ui.menu,name:purchase.menu_procurement_management
 #: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
-#. openerp-web
 msgid "Orders"
 msgstr "Order"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Other Information"
 msgstr "Informasi Lainnya"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_purchase
 msgid "Our Orders"
 msgstr "Order Kami"
 
@@ -2085,8 +2105,8 @@ msgid "Payment Terms"
 msgstr "Termin Pembayaran"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "Payment terms"
 msgstr "Termin pembayaran"
 
@@ -2096,8 +2116,8 @@ msgid "Portal Access URL"
 msgstr "Portal Access URL"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Preview the reminder email by sending it to yourself."
 msgstr "Pratinjau pengingat email dengan mengirimkannya ke diri Anda."
 
@@ -2109,14 +2129,14 @@ msgid "Price:"
 msgstr "Harga:"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "Pricing"
 msgstr "Harga"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Print RFQ"
 msgstr "Cetak PPw"
 
@@ -2126,6 +2146,7 @@ msgid "Priority"
 msgstr "Prioritas"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model,name:purchase.model_product_template
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__product_id
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__product_id
@@ -2133,7 +2154,6 @@ msgstr "Prioritas"
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_search
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Product"
 msgstr "Produk"
 
@@ -2148,9 +2168,9 @@ msgid "Product Categories"
 msgstr "Kategori Produk"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__category_id
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Product Category"
 msgstr "Kategori Produk"
 
@@ -2181,6 +2201,7 @@ msgid "Product Variants"
 msgstr "Varian Produk"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.actions.act_window,name:purchase.product_normal_action_puchased
 #: model:ir.ui.menu,name:purchase.menu_procurement_partner_contact_form
 #: model:ir.ui.menu,name:purchase.menu_product_in_config_purchase
@@ -2188,7 +2209,6 @@ msgstr "Varian Produk"
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
-#. openerp-web
 msgid "Products"
 msgstr "Produk"
 
@@ -2199,11 +2219,11 @@ msgid "Provide a double validation mechanism for purchases"
 msgstr "Menyediakan mekanisme dua kali validasi untuk pembelian"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_product_packaging__purchase
 #: model:ir.ui.menu,name:purchase.menu_purchase_root
 #: model:ir.ui.menu,name:purchase.purchase_report
 #: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
-#. openerp-web
 msgid "Purchase"
 msgstr "Pembelian"
 
@@ -2213,17 +2233,17 @@ msgid "Purchase Agreements"
 msgstr "Perjanjian Pembelian"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.actions.act_window,name:purchase.action_purchase_order_report_all
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_graph
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_pivot
-#. openerp-web
 msgid "Purchase Analysis"
 msgstr "Analisis Pembelian"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_product_supplier_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_product_supplier_inherit
 msgid "Purchase Description"
 msgstr "Deskripsi Pembelian"
 
@@ -2233,13 +2253,14 @@ msgid "Purchase Grid Entry"
 msgstr "Beli Entri Grid"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Purchase History"
 msgstr "Sejarah Purchasing"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/product.py:0
 #: code:addons/purchase/models/purchase_order_line.py:0
 #, python-format
@@ -2254,6 +2275,7 @@ msgstr "Lama Waktu Pembelian"
 
 #. module: purchase
 #. xrp-python
+#. openerp-web
 #: code:addons/purchase/controllers/portal.py:0
 #: code:addons/purchase/models/purchase_order.py:0
 #: model:ir.actions.report,name:purchase.action_report_purchase_order
@@ -2275,13 +2297,12 @@ msgstr "Lama Waktu Pembelian"
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_activity
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_tree
 #, python-format
-#. openerp-web
 msgid "Purchase Order"
 msgstr "Order Pembelian"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "Purchase Order #"
 msgstr "SPB #"
 
@@ -2301,12 +2322,12 @@ msgid "Purchase Order Count"
 msgstr "Jumlah Order Pembelian"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.actions.act_window,name:purchase.action_purchase_history
 #: model:ir.model,name:purchase.model_purchase_order_line
 #: model:ir.model.fields,field_description:purchase.field_account_move_line__purchase_line_id
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_form2
-#. openerp-web
 msgid "Purchase Order Line"
 msgstr "Baris Order Pembelian"
 
@@ -2317,9 +2338,9 @@ msgid "Purchase Order Line Warning"
 msgstr "Peringatan Baris SPB"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_tree
-#. openerp-web
 msgid "Purchase Order Lines"
 msgstr "Baris Order Pembelian"
 
@@ -2351,6 +2372,7 @@ msgstr "Peringatan SPB"
 
 #. module: purchase
 #. xrp-python
+#. openerp-web
 #: code:addons/purchase/models/analytic_account.py:0
 #: model:ir.actions.act_window,name:purchase.purchase_form_action
 #: model:ir.ui.menu,name:purchase.menu_purchase_form_action
@@ -2361,7 +2383,6 @@ msgstr "Peringatan SPB"
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 #, python-format
-#. openerp-web
 msgid "Purchase Orders"
 msgstr "Order Pembelian"
 
@@ -2376,20 +2397,20 @@ msgid "Purchase Warnings"
 msgstr "Peringatan Purchasing"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 msgid "Purchase orders that have been invoiced."
 msgstr "Order pembelian yang telah difakturkan."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 msgid "Purchase orders that include lines not invoiced."
 msgstr "Order pembelian yang mencakup baris belum difakturkan."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Purchase products by multiple of unit # per package"
 msgstr "Beli produk dengan kelipatan unit # per paket"
 
@@ -2399,8 +2420,8 @@ msgid "Purchase reminder"
 msgstr "Pengingat purchasing"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Purchase variants of a product using attributes (size, color, etc.)"
 msgstr "Beli varian produk menggunakan atribut (ukuran, warna, dsb.)"
 
@@ -2433,16 +2454,16 @@ msgid "Purchased Last 7 Days"
 msgstr "Dibeli Dalam 7 Hari Terakhir"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.product_normal_form_view_inherit_purchase
 #: model_terms:ir.ui.view,arch_db:purchase.view_product_template_purchase_buttons_from
-#. openerp-web
 msgid "Purchased in the last 365 days"
 msgstr "Dibeli Dalam 365 hari terakhir"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.res_partner_view_purchase_buttons
 #: model_terms:ir.ui.view,arch_db:purchase.view_move_form_inherit_purchase
-#. openerp-web
 msgid "Purchases"
 msgstr "Pembelian"
 
@@ -2482,21 +2503,21 @@ msgid "Qty to be Billed"
 msgstr "Kuantitas untuk Ditagih"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Quantities billed by vendors"
 msgstr "Kuantitas yang ditagih oleh pemasok"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__product_qty
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
-#. openerp-web
 msgid "Quantity"
 msgstr "Kuantitas"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Quantity:"
 msgstr "Jumlah:"
 
@@ -2528,8 +2549,8 @@ msgid "RFQ Sent"
 msgstr "PPw Dikirim"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 msgid "RFQs"
 msgstr "RFQ"
 
@@ -2556,8 +2577,8 @@ msgid "Ratio between the purchase order currency and the company currency"
 msgstr "Ratio di antara mata uang SPB dan mata uang perusahaan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Re-Send by Email"
 msgstr "Kirim Ulang melalui Email"
 
@@ -2574,8 +2595,8 @@ msgid "Receipt Reminder Email"
 msgstr "Email Pengingat Tanda Terima"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Received"
 msgstr "Diterima"
 
@@ -2590,15 +2611,15 @@ msgid "Received Qty Method"
 msgstr "Metode Menerima Kuantitas"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Received Quantity"
 msgstr "Kuantitas yang diterima"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.track_po_line_qty_received_template
 #: model_terms:ir.ui.view,arch_db:purchase.track_po_line_template
-#. openerp-web
 msgid "Received Quantity:"
 msgstr "Jumlah Diterima:"
 
@@ -2618,18 +2639,18 @@ msgid "Record a new vendor bill"
 msgstr "Catat tagihan vendor baru"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_bill_union__name
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_kpis_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_tree
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_bill_union_filter
-#. openerp-web
 msgid "Reference"
 msgstr "Referensi"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_bill_union_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_bill_union_tree
 msgid "Reference Document"
 msgstr "Referensikan Dokumen"
 
@@ -2670,41 +2691,41 @@ msgstr "Laporan"
 
 #. module: purchase
 #. xrp-python
+#. openerp-web
 #: code:addons/purchase/models/purchase_order.py:0
 #: model:ir.actions.report,name:purchase.report_purchase_quotation
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchasequotation_document
 #, python-format
-#. openerp-web
 msgid "Request for Quotation"
 msgstr "Permintaan Penawaran"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "Request for Quotation #"
 msgstr "Permintaan Penawaran #"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Request managers to approve orders above a minimum amount"
 msgstr "Minta manajer untuk menyetujui order diatas jumlah minimum"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
 msgid "Requests For Quotation"
 msgstr "Request for Quotation"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.actions.act_window,name:purchase.action_rfq_form
 #: model:ir.actions.act_window,name:purchase.purchase_rfq
 #: model:ir.ui.menu,name:purchase.menu_purchase_rfq
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_menu_purchase
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_home_purchase
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Requests for Quotation"
 msgstr "Permintaan Penawaran"
 
@@ -2732,22 +2753,22 @@ msgid "SMS Delivery error"
 msgstr "Kesalahan Pengiriman SMS`"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "Scheduled Date"
 msgstr "Tanggal Terjadwal"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_search
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Search Purchase Order"
 msgstr "Cari Order Pembelian"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_bill_union_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_bill_union_filter
 msgid "Search Reference Document"
 msgstr "Cari Referensi Dokumen"
 
@@ -2764,8 +2785,8 @@ msgid "Section"
 msgstr "Bagian"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Section Name (eg. Products, Services)"
 msgstr "Nama Bagian (contoh Produk, Layanan)"
 
@@ -2787,8 +2808,8 @@ msgid "Select a product, or create a new one on the fly."
 msgstr "Pilih produk, atau dengan cepat buat produk baru. "
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_move_form_inherit_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_move_form_inherit_purchase
 msgid "Select a purchase order or an old bill"
 msgstr "Pilih SPB atau tagihan lama"
 
@@ -2807,14 +2828,14 @@ msgstr ""
 "alur. Pesan harus ditulis pada kolom berikutnya."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Sell and purchase products in different units of measure"
 msgstr "Jual dan beli produk dalam satuan yang berbeda"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Send PO by Email"
 msgstr "Kirim melalui email"
 
@@ -2829,14 +2850,14 @@ msgid "Send an automatic reminder email to confirm delivery"
 msgstr "Kirim email pengingat otomatis untuk mengonfirmasi pengiriman "
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Send by Email"
 msgstr "Kirim sebagai Email"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 msgid "Send message"
 msgstr "Kirim pesan"
 
@@ -2871,8 +2892,8 @@ msgid "Sequence"
 msgstr "Urutan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Set to Draft"
 msgstr "Set ke Rancangan"
 
@@ -2888,9 +2909,9 @@ msgid "Share"
 msgstr "Bagikan"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Show all records which has next action date is before today"
 msgstr "Tampilkan semua dokumen dengan aksi berikut sebelum hari ini"
 
@@ -2905,19 +2926,19 @@ msgid "Source Document"
 msgstr "Dokumen Sumber"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Starred"
 msgstr "Membintangi"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__state
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__state
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__state
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_line_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
@@ -2940,32 +2961,32 @@ msgid "Subtotal"
 msgstr "Subtotal"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 msgid "Sum of Qty Billed"
 msgstr "Jumlah Kuantitas yang Ditagih"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 msgid "Sum of Qty Ordered"
 msgstr "Jumlah Kuantitas yang Dipesan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 msgid "Sum of Qty Received"
 msgstr "Jumlah Kuantitas yang Diterima"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 msgid "Sum of Total"
 msgstr "Jumlah Total"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_report_view_tree
 msgid "Sum of Untaxed Total"
 msgstr "Jumlah Total Sebelum Pajak"
 
@@ -2987,8 +3008,8 @@ msgid "Tax"
 msgstr "Pajak"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
 msgid "Tax 15%"
 msgstr "Pajak 15%"
 
@@ -3009,26 +3030,26 @@ msgid "Tax calculation rounding method"
 msgstr "Metode pembulatan pada perhitungan pajak"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Tax excl."
 msgstr "Tidak termasuk pajak"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Tax excl.:"
 msgstr "Pajak tidak termasuk:"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Tax incl."
 msgstr "Termasuk pajak"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Tax incl.:"
 msgstr "Pajak termasuk:"
 
@@ -3053,8 +3074,8 @@ msgstr ""
 "fiskal dan posisi fiskal."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
 msgid "Terms &amp; Conditions"
 msgstr "Syarat &amp; Ketentuan"
 
@@ -3074,6 +3095,7 @@ msgstr ""
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "The order receipt has been acknowledged by %s."
@@ -3092,19 +3114,20 @@ msgstr ""
 "barang dan tagihan pemasok."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 msgid "There are currently no purchase orders for your account."
 msgstr "Saat ini tidak ada SPB untuk akun Anda."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
 msgid "There are currently no requests for quotation for your account."
 msgstr "Saat ini tidak ada RFQ untuk akun Anda."
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid ""
@@ -3138,9 +3161,9 @@ msgstr ""
 "rekanan ini"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,help:purchase.field_res_config_settings__default_purchase_method
 #: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
-#. openerp-web
 msgid ""
 "This default value is applied to any new product created. This can be "
 "changed in the product detail form."
@@ -3149,13 +3172,14 @@ msgstr ""
 "diubah dari halaman detail produk."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_product_supplier_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_product_supplier_inherit
 msgid "This note is added to purchase orders."
 msgstr "Catatan ini ditambahkan ke SPB."
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order_line.py:0
 #, python-format
 msgid ""
@@ -3167,6 +3191,7 @@ msgstr ""
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/account_invoice.py:0
 #, python-format
 msgid "This vendor bill has been created from: "
@@ -3174,6 +3199,7 @@ msgstr "Tagihan vendor ini telah dibuat dari:"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/account_invoice.py:0
 #, python-format
 msgid "This vendor bill has been modified from: "
@@ -3198,10 +3224,10 @@ msgid "Tip: Never miss a purchase order"
 msgstr "Tip: Jangan pernah kehilangan SPB"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_order__state__to_approve
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_report__state__to_approve
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "To Approve"
 msgstr "Akan Disetujui"
 
@@ -3218,14 +3244,15 @@ msgid "To Send"
 msgstr "Untuk Mengirim"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
 #. module: purchase
 #. xrp-python
+#. openerp-web
 #: code:addons/purchase/controllers/portal.py:0
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__amount_total
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__price_total
@@ -3233,7 +3260,6 @@ msgstr "Aktivitas Hari ini"
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_orders
 #: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_rfqs
 #, python-format
-#. openerp-web
 msgid "Total"
 msgstr "Total"
 
@@ -3243,18 +3269,18 @@ msgid "Total Quantity"
 msgstr "Total Kuantitas"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_kpis_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_tree
-#. openerp-web
 msgid "Total Untaxed amount"
 msgstr "Jumlah Total Sebelum Pajak"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_kpis_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_tree
-#. openerp-web
 msgid "Total amount"
 msgstr "Jumlah total"
 
@@ -3269,9 +3295,9 @@ msgid "True if the reminder email is confirmed by the vendor."
 msgstr "True if email pengingat dikonfirmasi oleh vendor."
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.res_partner_view_purchase_buttons
 #: model_terms:ir.ui.view,arch_db:purchase.view_product_supplier_inherit
-#. openerp-web
 msgid "Type a message..."
 msgstr "Ketik pesan..."
 
@@ -3282,6 +3308,7 @@ msgstr "Jenis dari aktivitas pengecualian pada rekaman data."
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid ""
@@ -3292,9 +3319,9 @@ msgstr ""
 "tagihan vendor terkait."
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_order_line__price_unit
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_portal_content
-#. openerp-web
 msgid "Unit Price"
 msgstr "Harga Satuan"
 
@@ -3304,8 +3331,8 @@ msgid "Unit Price (Discounted)"
 msgstr "Harga Unit (Dengan Diskon)"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Unit Price:"
 msgstr "Harga Satuan:"
 
@@ -3315,8 +3342,8 @@ msgid "Unit of Measure"
 msgstr "Satuan Ukuran"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Units Of Measure"
 msgstr "Satuan Ukuran"
 
@@ -3336,16 +3363,16 @@ msgid "Units of Measures"
 msgstr "Satuan Ukuran"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "Unlock"
 msgstr "Buka"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_kpis_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_tree
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_tree
-#. openerp-web
 msgid "Untaxed"
 msgstr "Sebelum Pajak"
 
@@ -3360,13 +3387,14 @@ msgid "Untaxed Total"
 msgstr "Total Sebelum Pajak"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "UoM"
 msgstr "Satuan Ukuran"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "Update Dates"
@@ -3383,12 +3411,13 @@ msgid "User"
 msgstr "Pengguna"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 msgid "Variant Grid Entry"
 msgstr "Variant Grid Entry"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields,field_description:purchase.field_purchase_bill_union__partner_id
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__partner_id
 #: model:ir.model.fields,field_description:purchase.field_purchase_report__partner_id
@@ -3399,7 +3428,6 @@ msgstr "Variant Grid Entry"
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
-#. openerp-web
 msgid "Vendor"
 msgstr "Pemasok"
 
@@ -3409,16 +3437,16 @@ msgid "Vendor Bill"
 msgstr "Tagihan Vendor"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.actions.act_window,name:purchase.act_res_partner_2_supplier_invoices
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_bill_union_filter
-#. openerp-web
 msgid "Vendor Bills"
 msgstr "Tagihan Vendor"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 msgid "Vendor Country"
 msgstr "Negara Vendor"
 
@@ -3451,14 +3479,15 @@ msgstr ""
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid "View"
 msgstr "Tampilan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 msgid "View Details"
 msgstr "Lihat Detail"
 
@@ -3475,20 +3504,21 @@ msgid "Waiting"
 msgstr "Menunggu"
 
 #. module: purchase
+#. openerp-web
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_order__invoice_status__to_invoice
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
-#. openerp-web
 msgid "Waiting Bills"
 msgstr "Siap Difakturkan"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 msgid "Waiting RFQs"
 msgstr "RFQ Menunggu"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order_line.py:0
 #: model:ir.model.fields.selection,name:purchase.selection__product_template__purchase_line_warn__warning
 #: model:ir.model.fields.selection,name:purchase.selection__res_partner__purchase_warn__warning
@@ -3498,6 +3528,7 @@ msgstr "Peringatan"
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #: code:addons/purchase/models/purchase_order_line.py:0
 #, python-format
@@ -3505,22 +3536,22 @@ msgid "Warning for %s"
 msgstr "Peringatan untuk %s"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.res_partner_view_purchase_buttons
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.res_partner_view_purchase_buttons
 msgid "Warning on the Purchase Order"
 msgstr "Peringatan pada Order Pembelian"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.view_product_supplier_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.view_product_supplier_inherit
 msgid "Warning when Purchasing this Product"
 msgstr "Peringatan ketika membeli produk ini"
 
 #. module: purchase
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
 #: model_terms:ir.ui.view,arch_db:purchase.res_config_settings_view_form_purchase
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
-#. openerp-web
 msgid "Warnings"
 msgstr "Peringatan"
 
@@ -3574,6 +3605,7 @@ msgstr ""
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order_line.py:0
 #, python-format
 msgid ""
@@ -3603,6 +3635,7 @@ msgstr ""
 
 #. module: purchase
 #. xrp-python
+#. xrp-javascript
 #: code:addons/purchase/models/purchase_order.py:0
 #, python-format
 msgid ""
@@ -3617,14 +3650,14 @@ msgstr ""
 "(%(bad_products)s)."
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.portal_my_purchase_order
 msgid "close"
 msgstr "tutup"
 
 #. module: purchase
-#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:purchase.purchase_order_form
 msgid "day(s) before"
 msgstr "hari sebelum"
 

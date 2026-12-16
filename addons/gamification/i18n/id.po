@@ -28,6 +28,7 @@ msgstr "# User"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid "%s has joined the challenge"
@@ -35,6 +36,7 @@ msgstr "%s telah mengikuti tantangan"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid "%s has refused the challenge"
@@ -172,8 +174,8 @@ msgstr ""
 "</div>"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 msgid ""
 "<i role=\"img\" class=\"text-700 fa fa-clock-o fa-3x\" title=\"Goal in "
 "Progress\" aria-label=\"Goal in Progress\"/>"
@@ -182,8 +184,8 @@ msgstr ""
 "Progress\" aria-label=\"Goal in Progress\"/>"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 msgid ""
 "<i role=\"img\" class=\"text-danger fa fa-times fa-3x\" title=\"Goal "
 "Failed\" aria-label=\"Goal Failed\"/>"
@@ -192,8 +194,8 @@ msgstr ""
 "aria-label=\"Goal Failed\"/>"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 msgid ""
 "<i role=\"img\" class=\"text-success fa fa-check fa-3x\" title=\"Goal "
 "Reached\" aria-label=\"Goal Reached\"/>"
@@ -202,14 +204,14 @@ msgstr ""
 "Terpenuhi\" aria-label=\"Goal Reached\"/>"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "<span class=\"o_stat_text\">Related Goals</span>"
 msgstr "<span class=\"o_stat_text\">Goal Terkait</span>"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 msgid "<span class=\"o_stat_text\">Users</span>"
 msgstr "<span class=\"o_stat_text\">User-User</span>"
 
@@ -1172,6 +1174,7 @@ msgstr "Aktif"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_karma_tracking.py:0
 #: code:addons/gamification/models/res_users.py:0
 #: code:addons/gamification/tests/test_karma_tracking.py:0
@@ -1180,8 +1183,8 @@ msgid "Add Manually"
 msgstr "Tambahkan Secara Manual"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Advanced Options"
 msgstr "Opsi Lanjutan"
 
@@ -1196,15 +1199,15 @@ msgid "Appears in"
 msgstr "Tampil di"
 
 #. module: gamification
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_badge_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Assign Challenge to"
 msgstr "Berikan Challenge ke"
 
@@ -1254,17 +1257,17 @@ msgid "Bachelor"
 msgstr "Bachelor"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_badge__name
 #: model:ir.model.fields,field_description:gamification.field_gamification_badge_user__badge_id
 #: model:ir.model.fields,field_description:gamification.field_gamification_badge_user_wizard__badge_id
 #: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
-#. openerp-web
 msgid "Badge"
 msgstr "Lencana"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "Badge Description"
 msgstr "Deskripsi lencana"
 
@@ -1274,8 +1277,8 @@ msgid "Badge Level"
 msgstr "Level Lencana"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_list_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_list_view
 msgid "Badge List"
 msgstr "Daftar lencana"
 
@@ -1292,8 +1295,8 @@ msgid "Badges"
 msgstr "Lencana"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid ""
 "Badges are granted when a challenge is finished. This is either at the end "
 "of a running period (eg: end of the month for a monthly challenge), at the "
@@ -1326,22 +1329,23 @@ msgid "Bronze badges count"
 msgstr "Jumlah lencana Bronze"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 msgid "Can not grant"
 msgstr "Tidak bisa memberikan"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_goal.py:0
 #, python-format
 msgid "Can not modify the configuration of a started goal"
 msgstr "Tidak dapat mengubah konfigurasi dari tujuan dimulai"
 
 #. module: gamification
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:gamification.view_badge_wizard_grant
 #: model_terms:ir.ui.view,arch_db:gamification.view_goal_wizard_update_current
-#. openerp-web
 msgid "Cancel"
 msgstr "Batal"
 
@@ -1351,17 +1355,17 @@ msgid "Canceled"
 msgstr "Dibatalkan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Category"
 msgstr "Kategori"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_badge_user__challenge_id
 #: model:ir.model.fields,field_description:gamification.field_gamification_challenge_line__challenge_id
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal__challenge_id
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
-#. openerp-web
 msgid "Challenge"
 msgstr "Tantangan"
 
@@ -1371,8 +1375,8 @@ msgid "Challenge Line"
 msgstr "Tantangan Line"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_line_list_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_line_list_view
 msgid "Challenge Lines"
 msgstr "Tantangan baris"
 
@@ -1391,11 +1395,11 @@ msgstr ""
 "menghasilkan tujuan dengan nilai dalam bidang ini."
 
 #. module: gamification
+#. openerp-web
 #: model:ir.actions.act_window,name:gamification.challenge_list_action
 #: model:ir.ui.menu,name:gamification.gamification_challenge_menu
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_list_view
 #: model_terms:ir.ui.view,arch_db:gamification.view_challenge_kanban
-#. openerp-web
 msgid "Challenges"
 msgstr "Tantangan"
 
@@ -1405,8 +1409,8 @@ msgid "Check to set a monthly limit per person of sending this badge"
 msgstr "Periksa untuk menetapkan batas bulanan per orang mengirim badge ini"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "Clickable Goals"
 msgstr "Tujuan diklik"
 
@@ -1432,10 +1436,10 @@ msgid "Completeness"
 msgstr "Kelengkapan"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal__computation_mode
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal_definition__computation_mode
 #: model_terms:ir.ui.view,arch_db:gamification.goal_definition_search_view
-#. openerp-web
 msgid "Computation Mode"
 msgstr "Perhitungan Mode"
 
@@ -1445,14 +1449,15 @@ msgid "Condition"
 msgstr "Syarat"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__consolidated
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
-#. openerp-web
 msgid "Consolidated"
 msgstr "Terkonsolidasi"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_karma_tracking.py:0
 #, python-format
 msgid "Consolidation from %s to %s"
@@ -1547,14 +1552,14 @@ msgid "Daily"
 msgstr "Harian"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Data"
 msgstr "Data"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
 msgid "Date"
 msgstr "Tanggal"
 
@@ -1589,32 +1594,32 @@ msgid "Definition Description"
 msgstr "Definisi Deskripsi"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Depending on the Display mode, reports will be individual or shared."
 msgstr "Tergantung pada mode Display, laporan akan individu atau bersama."
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Describe the challenge: what is does, who it targets, why it matters..."
 msgstr ""
 "Jelaskan tantangan: apa yang tidak, yang menargetkan, mengapa hal itu "
 "penting ..."
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.view_badge_wizard_grant
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.view_badge_wizard_grant
 msgid "Describe what they did and why it matters (will be public)"
 msgstr "Jelaskan apa yang mereka lakukan dan mengapa itu penting (akan public)"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_badge__description
 #: model:ir.model.fields,field_description:gamification.field_gamification_challenge__description
 #: model:ir.model.fields,field_description:gamification.field_gamification_karma_rank__description
 #: model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__reason
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
-#. openerp-web
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -1666,17 +1671,17 @@ msgstr ""
 "modus batch."
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields.selection,name:gamification.selection__gamification_challenge__state__done
 #: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
-#. openerp-web
 msgid "Done"
 msgstr "Selesai"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields.selection,name:gamification.selection__gamification_challenge__state__draft
 #: model:ir.model.fields.selection,name:gamification.selection__gamification_goal__state__draft
 #: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
-#. openerp-web
 msgid "Draft"
 msgstr "Draft"
 
@@ -1686,10 +1691,10 @@ msgid "Earn your first points and join the adventure!"
 msgstr "Dapatkan poin pertama Anda dan mulai petualangan Anda!"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_challenge__end_date
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal__end_date
 #: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
-#. openerp-web
 msgid "End Date"
 msgstr "Tanggal Berakhir"
 
@@ -1761,8 +1766,8 @@ msgid "For Every Succeeding User"
 msgstr "Untuk Setiap User Berikutnya yang Berhasil"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "Formatting Options"
 msgstr "Opsi Formatting"
 
@@ -1772,8 +1777,8 @@ msgid "Forum Badge Level"
 msgstr "Forum lencana tingkat"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 msgid "From"
 msgstr "Dari"
 
@@ -1863,26 +1868,26 @@ msgid "Gamification: Reminder For Goal Update"
 msgstr "Gamifikasi: Pengingat Untuk Update Goal"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal_wizard__goal_id
 #: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
-#. openerp-web
 msgid "Goal"
 msgstr "Target"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_challenge_line__definition_id
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal__definition_id
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal_definition__name
 #: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
-#. openerp-web
 msgid "Goal Definition"
 msgstr "Tujuan Definisi"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.actions.act_window,name:gamification.goal_definition_list_action
 #: model:ir.ui.menu,name:gamification.gamification_definition_menu
 #: model_terms:ir.ui.view,arch_db:gamification.goal_definition_list_view
-#. openerp-web
 msgid "Goal Definitions"
 msgstr "Definisi tujuan"
 
@@ -1892,14 +1897,14 @@ msgid "Goal Description"
 msgstr "Tujuan Keterangan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Goal Failed"
 msgstr "Tujuan Gagal"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_list_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_list_view
 msgid "Goal List"
 msgstr "Daftar tujuan"
 
@@ -1909,23 +1914,23 @@ msgid "Goal Performance"
 msgstr "Kinerja tujuan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Goal Reached"
 msgstr "Tujuan Tercapai"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "Goal definitions"
 msgstr "Definisi tujuan"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.actions.act_window,name:gamification.goal_list_action
 #: model:ir.ui.menu,name:gamification.gamification_goal_menu
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #: model_terms:ir.ui.view,arch_db:gamification.view_challenge_kanban
-#. openerp-web
 msgid "Goals"
 msgstr "Tujuan"
 
@@ -1945,55 +1950,55 @@ msgid "Good Job"
 msgstr "Bagus!"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 msgid "Grant"
 msgstr "Hibah"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.actions.act_window,name:gamification.action_grant_wizard
 #: model_terms:ir.ui.view,arch_db:gamification.view_badge_wizard_grant
-#. openerp-web
 msgid "Grant Badge"
 msgstr "Hibah Badge"
 
 #. module: gamification
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:gamification.view_badge_wizard_grant
 #: model_terms:ir.ui.view,arch_db:gamification.view_goal_wizard_update_current
-#. openerp-web
 msgid "Grant Badge To"
 msgstr "Hibah Badge Untuk"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "Grant this Badge"
 msgstr "Hibah Badge ini"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 msgid "Granted By"
 msgstr "Diberikan Oleh"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_user_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_user_kanban_view
 msgid "Granted by"
 msgstr "Diberikan oleh"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "Granting"
 msgstr "Pemberian"
 
 #. module: gamification
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 #: model_terms:ir.ui.view,arch_db:gamification.goal_definition_search_view
 #: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -2003,8 +2008,8 @@ msgid "Group that will receive a copy of the report in addition to the user"
 msgstr "Kelompok yang akan menerima salinan laporan selain pengguna"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 msgid "HR Challenges"
 msgstr "Tantangan HR"
 
@@ -2020,8 +2025,8 @@ msgid "Hidden"
 msgstr "Tersembunyi"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "How is the goal computed?"
 msgstr "Bagaimana goal dihitung?"
 
@@ -2102,8 +2107,8 @@ msgid "In Progress"
 msgstr "Dalam Proses"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid ""
 "In batch mode, the domain is evaluated globally. If enabled, do not use "
 "keyword 'user' in above filter domain."
@@ -2158,9 +2163,9 @@ msgid "Is Follower"
 msgstr "Adalah Follower"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_res_users__karma
 #: model_terms:ir.ui.view,arch_db:gamification.res_users_view_form
-#. openerp-web
 msgid "Karma"
 msgstr "Karma"
 
@@ -2170,10 +2175,10 @@ msgid "Karma Changes"
 msgstr "Perubahan Karma"
 
 #. module: gamification
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_form
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
-#. openerp-web
 msgid "Karma Owner"
 msgstr "Pemilik Karma"
 
@@ -2185,6 +2190,7 @@ msgstr "Penelusuran Karma"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/res_users.py:0
 #, python-format
 msgid "Karma Updates"
@@ -2239,8 +2245,8 @@ msgid "Limitation Number"
 msgstr "Batasan Jumlah"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Line List"
 msgstr "Daftar garis"
 
@@ -2255,8 +2261,8 @@ msgid "List of goals that will be set"
 msgstr "Daftar tujuan yang akan ditetapkan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 msgid "Manual"
 msgstr "Manual"
 
@@ -2278,9 +2284,9 @@ msgid "Messages"
 msgstr "Pesan"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal_definition__model_id
 #: model_terms:ir.ui.view,arch_db:gamification.goal_definition_search_view
-#. openerp-web
 msgid "Model"
 msgstr "Model"
 
@@ -2311,9 +2317,9 @@ msgid "Monthly total"
 msgstr "Total bulanan"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_karma_rank__description_motivational
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
-#. openerp-web
 msgid "Motivational"
 msgstr "Motivasi"
 
@@ -2323,14 +2329,14 @@ msgid "Motivational phrase to reach this rank on your profile page"
 msgstr "Kalimat motivasi untuk meraih peringkat ini pada halaman profil Anda"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
 msgid "My Goals"
 msgstr "Tujuan Saya"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 msgid "My Karma"
 msgstr "Karma Saya"
 
@@ -2405,8 +2411,8 @@ msgid "No goal found"
 msgstr "Tidak ada goal yang ditemukan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "No monthly sending limit"
 msgstr "Tidak ada batas pengiriman bulanan"
 
@@ -2422,6 +2428,7 @@ msgstr "Tidak ada satu, ditugaskan melalui tantangan"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid ""
@@ -2433,6 +2440,7 @@ msgstr ""
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid "Nobody reached the required conditions to receive special badges."
@@ -2451,8 +2459,8 @@ msgid "Non-updated manual goals will be reminded after"
 msgstr "Tujuan non-update pengguna akan diingatkan setelah"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Notification Messages"
 msgstr "Pemberitahuan Pesan"
 
@@ -2507,14 +2515,14 @@ msgid "Only these people can give this badge"
 msgstr "Hanya orang-orang ini dapat memberikan lencana ini"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "Optimisation"
 msgstr "Optimisasi"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 msgid "Owner"
 msgstr "Pemilik"
 
@@ -2524,10 +2532,10 @@ msgid "Owners"
 msgstr "Pemilik"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_challenge__user_ids
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #: model_terms:ir.ui.view,arch_db:gamification.view_challenge_kanban
-#. openerp-web
 msgid "Participants"
 msgstr "Partisipan"
 
@@ -2537,8 +2545,8 @@ msgid "People having some badges"
 msgstr "Orang yang memiliki beberapa lencana"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 msgid "Period"
 msgstr "Periode"
 
@@ -2557,8 +2565,8 @@ msgid "Periodicity"
 msgstr "Periode"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
 msgid "Previous Total"
 msgstr "Total Sebelumnya"
 
@@ -2587,9 +2595,9 @@ msgstr ""
 "nilai saat baru. Dievaluasi pengguna dapat diakses melalui object.user_id."
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_res_users__rank_id
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
-#. openerp-web
 msgid "Rank"
 msgstr "Peringkat"
 
@@ -2610,8 +2618,8 @@ msgid "Ranks"
 msgstr "Peringkat"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_ranks_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_ranks_view_tree
 msgid "Ranks List"
 msgstr "Daftar Peringkat"
 
@@ -2662,8 +2670,8 @@ msgid "Reached"
 msgstr "Mencapai"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Reached when current value is"
 msgstr "Dicapai bila nilai saat ini"
 
@@ -2673,14 +2681,14 @@ msgid "Recorded manually"
 msgstr "Direkam secara manual"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Reference"
 msgstr "Referensi"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Refresh Challenge"
 msgstr "Segarkan Tantangan"
 
@@ -2700,8 +2708,8 @@ msgid "Remind delay"
 msgstr "Ingatkan delay"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Reminders for Manual Goals"
 msgstr "Pengingat untuk Tujuan Pedoman"
 
@@ -2726,8 +2734,8 @@ msgid "Required Karma"
 msgstr "Karma yang Dibutuhkan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Reset Completion"
 msgstr "Atur ulang Penyelesaian"
 
@@ -2738,19 +2746,21 @@ msgstr "Penanggung Jawab"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid "Retrieving progress for personal challenge without user information"
 msgstr "Mengambil kemajuan bagi tantangan pribadi tanpa informasi pengguna"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Reward"
 msgstr "Hadiah"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid ""
@@ -2781,68 +2791,68 @@ msgid "Rewarded by"
 msgstr "Dihargai oleh"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "Rewards for challenges"
 msgstr "Hadiah untuk tantangan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
 msgid "Running"
 msgstr "Sedang berjalan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 msgid "Running Challenges"
 msgstr "Menjalankan Tantangan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Schedule"
 msgstr "Jadwal"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_badge_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_badge_view_search
 msgid "Search Badge"
 msgstr "Cari Lencana"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 msgid "Search Challenges"
 msgstr "Tantangan pencarian"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_search_view
 msgid "Search Goal Definitions"
 msgstr "Definisi pencarian Goal"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
 msgid "Search Goals"
 msgstr "Cari Sasaran"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_ranks_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_ranks_view_search
 msgid "Search Ranks"
 msgstr "Cari Peringkat"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
 msgid "Search Trackings"
 msgstr "Cari Tracking"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid ""
 "Security rules to define who is allowed to manually grant badges. Not "
 "enforced for administrator."
@@ -2851,8 +2861,8 @@ msgstr ""
 "memberikan lencana. Tidak diberlakukan untuk administrator."
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Send Report"
 msgstr "Kirimkan Laporan"
 
@@ -2892,8 +2902,8 @@ msgid "Sequence"
 msgstr "Urutan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.view_goal_wizard_update_current
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.view_goal_wizard_update_current
 msgid "Set the current value you have reached for this goal"
 msgstr "Mengatur nilai saat Anda telah mencapai tujuan ini untuk"
 
@@ -2938,14 +2948,15 @@ msgid "Source"
 msgstr "Sumber"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__origin_ref_model_name
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_search
-#. openerp-web
 msgid "Source Type"
 msgstr "Tipe Sumber"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid ""
@@ -2956,8 +2967,8 @@ msgstr ""
 "challenge ini adalah:"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Start Challenge"
 msgstr "Mulai Tantangan"
 
@@ -2968,23 +2979,23 @@ msgid "Start Date"
 msgstr "Tanggal Mulai"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "Start goal"
 msgstr "Mulai tujuan"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_challenge__state
 #: model:ir.model.fields,field_description:gamification.field_gamification_goal__state
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_search_view
 #: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
-#. openerp-web
 msgid "State"
 msgstr "Status"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "Statistics"
 msgstr "Statistik"
 
@@ -2994,8 +3005,8 @@ msgid "Student"
 msgstr "Siswa"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "Subscriptions"
 msgstr "Langganan"
 
@@ -3012,9 +3023,9 @@ msgid "Suggest to users"
 msgstr "Menyarankan kepada pengguna"
 
 #. module: gamification
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_line_list_view
-#. openerp-web
 msgid "Target"
 msgstr "Target"
 
@@ -3024,13 +3035,14 @@ msgid "Target Value to Reach"
 msgstr "Menargetkan Nilai untuk Mencapai"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 msgid "Target: less than"
 msgstr "Target: kurang dari"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/tests/test_karma_tracking.py:0
 #, python-format
 msgid "Test Reason"
@@ -3043,6 +3055,7 @@ msgstr "Tindakan yang akan dipanggil untuk memperbarui nilai sasaran."
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid "The challenge %s is finished."
@@ -3082,6 +3095,7 @@ msgstr ""
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_goal_definition.py:0
 #, python-format
 msgid ""
@@ -3131,6 +3145,7 @@ msgstr "Jumlah maksimum waktu lencana ini dapat dikirim per bulan per orang."
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_goal_definition.py:0
 #, python-format
 msgid ""
@@ -3146,6 +3161,7 @@ msgstr ""
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_goal_definition.py:0
 #, python-format
 msgid ""
@@ -3247,14 +3263,15 @@ msgstr ""
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_badge.py:0
 #, python-format
 msgid "This badge can not be sent by users."
 msgstr "Lencana ini tidak dapat dikirim oleh pengguna."
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
 msgid "To"
 msgstr "Kepada"
 
@@ -3269,9 +3286,9 @@ msgid "To update"
 msgstr "Untuk memperbaharui"
 
 #. module: gamification
+#. openerp-web
 #: model:ir.model.fields,field_description:gamification.field_gamification_badge__granted_count
 #: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
-#. openerp-web
 msgid "Total"
 msgstr "Total"
 
@@ -3286,8 +3303,8 @@ msgid "Track the sources of the users karma and monitor"
 msgstr "Lacak sumber dari karma user dan pantau"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_form
 msgid "Tracking"
 msgstr "Pelacakan"
 
@@ -3297,8 +3314,8 @@ msgid "Tracking Date"
 msgstr "Tanggal Penelusuran"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_tracking_view_tree
 msgid "Trackings"
 msgstr "Penelusuran"
 
@@ -3313,13 +3330,14 @@ msgid "Unit"
 msgstr "Unit"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.view_goal_wizard_update_current
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.view_goal_wizard_update_current
 msgid "Update"
 msgstr "Perbarui"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_goal.py:0
 #, python-format
 msgid "Update %s"
@@ -3327,6 +3345,7 @@ msgstr "Perbarui %s sekarang"
 
 #. module: gamification
 #. xrp-python
+#. openerp-web
 #: code:addons/gamification/models/gamification_karma_tracking.py:0
 #: model:ir.model,name:gamification.model_res_users
 #: model:ir.model.fields,field_description:gamification.field_gamification_badge_user__user_id
@@ -3335,12 +3354,12 @@ msgstr "Perbarui %s sekarang"
 #: model:ir.model.fields,field_description:gamification.field_gamification_karma_tracking__user_id
 #: model_terms:ir.ui.view,arch_db:gamification.goal_search_view
 #, python-format
-#. openerp-web
 msgid "User"
 msgstr "Pengguna"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/res_users.py:0
 #, python-format
 msgid "User Creation"
@@ -3369,8 +3388,8 @@ msgid "Who can grant this badge"
 msgstr "Siapa yang bisa memberikan lencana ini"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.view_badge_wizard_grant
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.view_badge_wizard_grant
 msgid "Who would you like to reward?"
 msgstr "Siapa yang ingin Anda untuk menghargai?"
 
@@ -3396,6 +3415,7 @@ msgstr "Tahunan"
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_badge.py:0
 #, python-format
 msgid "You are not in the user allowed list."
@@ -3403,6 +3423,7 @@ msgstr "Anda tidak berada dalam pengguna diperbolehkan daftar."
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/wizard/grant_badge.py:0
 #, python-format
 msgid "You can not grant a badge to yourself."
@@ -3410,14 +3431,15 @@ msgstr "Anda tidak dapat memberikan diri Anda lencana."
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_challenge.py:0
 #, python-format
 msgid "You can not reset a challenge with unfinished goals."
 msgstr "Anda tidak dapat reset challenge dengan goal yang belum dipenuhi."
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "You can still grant"
 msgstr "Anda masih dapat memberikan"
 
@@ -3428,6 +3450,7 @@ msgstr "Anda bekerja dengan hebat."
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_badge.py:0
 #, python-format
 msgid "You do not have the required badges."
@@ -3435,6 +3458,7 @@ msgstr "Anda tidak memiliki lencana yang diperlukan."
 
 #. module: gamification
 #. xrp-python
+#. xrp-javascript
 #: code:addons/gamification/models/gamification_badge.py:0
 #, python-format
 msgid "You have already sent this badge too many time this month."
@@ -3472,21 +3496,21 @@ msgid "You're a young padawan now. May the force be with you!"
 msgstr "Anda adalah Padawan muda sekarang. May the force be with you!"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "badges this month"
 msgstr "lencana bulan ini"
 
 #. module: gamification
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
-#. openerp-web
 msgid "days"
 msgstr "hari"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 msgid ""
 "e.g. A Master Chief knows quite everything on the forum! You cannot beat him!"
 msgstr ""
@@ -3494,79 +3518,79 @@ msgstr ""
 "dapat mengalahkan mereka! "
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "e.g. Get started"
 msgstr "contoh Ayo mulai"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 msgid "e.g. Master Chief"
 msgstr "contoh Master Chief"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.challenge_form_view
 msgid "e.g. Monthly Sales Objectives"
 msgstr "Tujuan misalnya Bulanan Penjualan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_form_view
 msgid "e.g. Problem Solver"
 msgstr "contoh Pemecah Masalah"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.gamification_karma_rank_view_form
 msgid "e.g. Reach this rank to gain a free mug!"
 msgstr "contoh Raih peringkat ini untuk mendapatkan cangkir gratis!"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "e.g. Register to the platform"
 msgstr "contoh Mendaftar ke platform"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "e.g. days"
 msgstr "misalnya hari"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_definition_form_view
 msgid "e.g. user.partner_id.id"
 msgstr "misalnya user.partner_id.id"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 msgid "granted,"
 msgstr "diberikan,"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "refresh"
 msgstr "Segarkan"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.goal_form_view
 msgid "than the target."
 msgstr "dibanding target"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_user_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_user_kanban_view
 msgid "the"
 msgstr "-"
 
 #. module: gamification
-#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:gamification.badge_kanban_view
 msgid "this month"
 msgstr "bulan ini"

@@ -48,6 +48,7 @@ msgstr ""
 
 #. module: hr_work_entry_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry_contract/models/hr_work_entry.py:0
 #, python-format
 msgid "%s does not have a contract from %s to %s."
@@ -55,6 +56,7 @@ msgstr "%s tidak memiliki kontrak dari %s sampai %s."
 
 #. module: hr_work_entry_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry_contract/models/hr_work_entry.py:0
 #, python-format
 msgid ""
@@ -65,8 +67,8 @@ msgstr ""
 "dapat memiliki lebih dari satu kontrak."
 
 #. module: hr_work_entry_contract
-#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 msgid ""
 "<i class=\"fa fa-exclamation-triangle me-1\" title=\"Warning\"/>You are not "
 "allowed to regenerate validated work entries"
@@ -75,14 +77,14 @@ msgstr ""
 "diizinkan untuk membuat ulang entri kerja yang divalidasi"
 
 #. module: hr_work_entry_contract
-#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 msgid "<i class=\"fa fa-info-circle me-1\" title=\"Hint\"/>"
 msgstr "<i class=\"fa fa-info-circle me-1\" title=\"Hint\"/>"
 
 #. module: hr_work_entry_contract
-#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 msgid ""
 "<span class=\"text-muted\">Warning: The work entry regeneration will delete "
 "all manual changes on the selected period.</span>"
@@ -96,8 +98,8 @@ msgid "Allow the work entry type to be linked with time off types."
 msgstr "Izinkan tipe entri kerja untuk di-link ke tipe time off."
 
 #. module: hr_work_entry_contract
-#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 msgid "Cancel"
 msgstr "Batal"
 
@@ -211,6 +213,7 @@ msgstr "ID"
 
 #. module: hr_work_entry_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry_contract/wizard/hr_work_entry_regeneration_wizard.py:0
 #, python-format
 msgid ""
@@ -260,9 +263,9 @@ msgid "Paid Time Off"
 msgstr "Cuti Berbayar"
 
 #. module: hr_work_entry_contract
+#. openerp-web
 #: model:ir.model,name:hr_work_entry_contract.model_hr_work_entry_regeneration_wizard
 #: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
-#. openerp-web
 msgid "Regenerate Employee Work Entries"
 msgstr "Buat Ulang Entr-Entri Kerja Karyawan"
 
@@ -271,7 +274,6 @@ msgstr "Buat Ulang Entr-Entri Kerja Karyawan"
 #: code:addons/hr_work_entry_contract/static/src/views/work_entry_calendar/work_entry_calendar.xml:0
 #: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 #, python-format
-#. openerp-web
 msgid "Regenerate Work Entries"
 msgstr "Buat Ulang Entri-Entri Kerja"
 
@@ -292,6 +294,7 @@ msgstr "Cuti Sakit"
 
 #. module: hr_work_entry_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry_contract/models/hr_contract.py:0
 #, python-format
 msgid "Sorry, generating work entries from cancelled contracts is not allowed."
@@ -300,6 +303,7 @@ msgstr ""
 
 #. module: hr_work_entry_contract
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_work_entry_contract/wizard/hr_work_entry_regeneration_wizard.py:0
 #, python-format
 msgid ""
@@ -312,8 +316,8 @@ msgstr ""
 "waktu entri-entri kerja yang dibuat."
 
 #. module: hr_work_entry_contract
-#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_contract_view_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_contract_view_form_inherit
 msgid "This work entry cannot be validated. The work entry type is undefined."
 msgstr ""
 "Entri kerja ini tidak dapat divalidasi. Tipe entri kerja adalah belum "
@@ -340,8 +344,8 @@ msgid "Valid"
 msgstr "Valid"
 
 #. module: hr_work_entry_contract
-#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_work_entry_contract.hr_work_entry_regeneration_wizard
 msgid "Work Entries"
 msgstr "Entri-Entri Kerja"
 

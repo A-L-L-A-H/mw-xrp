@@ -25,6 +25,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid " Product cost updated from %(previous)s to %(new_cost)s."
@@ -32,6 +33,7 @@ msgstr "Harga produk diupdate dari %(previous)s ke %(new_cost)s."
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_quant.py:0
 #, python-format
 msgid " [Accounted on %s]"
@@ -39,6 +41,7 @@ msgstr "[Diperhitungkan pada %s]"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid "%(user)s changed cost from %(previous)s to %(new_price)s - %(product)s"
@@ -47,6 +50,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid ""
@@ -57,8 +61,8 @@ msgstr ""
 "%(product)s"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 msgid ""
 ")\n"
 "                            <small class=\"mx-2 fst-italic\">Use a negative "
@@ -69,32 +73,32 @@ msgstr ""
 "negative added value untuk mencatat pengurangan di nilai produk</small>"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_category_property_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_category_property_form
 msgid "<b>Set other input/output accounts on specific </b>"
 msgstr "<b>Tetapkan akun input/output lainnya pada </b>"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_picking
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_picking
 msgid "<span class=\"o_stat_text\">Valuation</span>"
 msgstr "<span class=\"o_stat_text\">Valuation</span>"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "<span>Product</span>"
 msgstr "<span>Produk</span>"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "<span>Quantity</span>"
 msgstr "<span>Jumlah</span>"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "<span>SN/LN</span>"
 msgstr "<span>Nomor Seri/Lot</span>"
 
@@ -109,8 +113,8 @@ msgid "Account Move"
 msgstr "Account Move"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_category_property_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_category_property_form
 msgid "Account Stock Properties"
 msgstr "Properti Stock akun"
 
@@ -122,34 +126,34 @@ msgid "Accounting Date"
 msgstr "Tanggal Akuntansi"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_move_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_move_form_inherit
 msgid "Accounting Entries"
 msgstr "Entri Jurnal Akuntansi"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_location_form_inherit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_location_form_inherit
 msgid "Accounting Information"
 msgstr "Informasi Akuntansi"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 msgid "Add Manual Valuation"
 msgstr "Tambahkan Manual Valuation"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.res_config_settings_view_form
 msgid ""
 "Add additional cost (transport, customs, ...) in the value of the product."
 msgstr ""
 "Tambahkan biaya tambahan (transportasi, bea cukai, ...) di nilai produk."
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 msgid "Added Value"
 msgstr "Value Tambahan"
 
@@ -159,9 +163,9 @@ msgid "Added value"
 msgstr "Value tambahan"
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.model.fields,help:stock_account.field_res_config_settings__module_stock_landed_costs
 #: model_terms:ir.ui.view,arch_db:stock_account.res_config_settings_view_form
-#. openerp-web
 msgid ""
 "Affect landed costs on reception operations and split them among products to "
 "update their cost price."
@@ -205,25 +209,26 @@ msgid "Average Cost (AVCO)"
 msgstr "Biaya Rata-Rata (AVCO)"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "BC46282798"
 msgstr "BC46282798"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "Bacon"
 msgstr "Baconm"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 msgid "Cancel"
 msgstr "Batal"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -236,6 +241,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -249,6 +255,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -260,8 +267,8 @@ msgstr ""
 "tersebut?"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_stock_quantity_history_inherit_stock_account
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_stock_quantity_history_inherit_stock_account
 msgid "Choose a date to get the valuation at that date"
 msgstr "Pilih tanggal untuk mendapatkan valuation pada tanggal tersebut"
 
@@ -271,10 +278,10 @@ msgid "Cogs Origin"
 msgstr "Origin Cogs"
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.model.fields,field_description:stock_account.field_stock_valuation_layer__company_id
 #: model:ir.model.fields,field_description:stock_account.field_stock_valuation_layer_revaluation__company_id
 #: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -285,6 +292,7 @@ msgstr "Pengaturan Konfigurasi"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -304,6 +312,7 @@ msgstr "Metode penetapan biaya"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid "Costing method change for product category %s: from %s to %s."
@@ -358,17 +367,17 @@ msgid "Current Quantity"
 msgstr "Kuantitas Saat Ini"
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.model.fields,field_description:stock_account.field_stock_valuation_layer_revaluation__current_value_svl
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
-#. openerp-web
 msgid "Current Value"
 msgstr "Nilai sekarang"
 
 #. module: stock_account
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_form
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 #: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
-#. openerp-web
 msgid "Date"
 msgstr "Tanggal"
 
@@ -409,6 +418,7 @@ msgstr "Tampilkan Nomor Seri & Lot pada Faktur"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -424,14 +434,14 @@ msgid "First In First Out (FIFO)"
 msgstr "Pertama Masuk Pertama Keluar (FIFO)"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 msgid "Group by..."
 msgstr "Kelompokkan menurut...."
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 msgid "Has Remaining Qty"
 msgstr "Memiliki Kuantitas Tersisa"
 
@@ -442,8 +452,8 @@ msgid "ID"
 msgstr "ID"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 msgid "Incoming"
 msgstr "Barang Masuk"
 
@@ -460,6 +470,7 @@ msgstr "Lokasi Inventaris"
 
 #. module: stock_account
 #. xrp-python
+#. openerp-web
 #: code:addons/stock_account/models/account_chart_template.py:0
 #: model:ir.model.fields,field_description:stock_account.field_product_category__property_valuation
 #: model:ir.model.fields,field_description:stock_account.field_product_product__valuation
@@ -468,7 +479,6 @@ msgstr "Lokasi Inventaris"
 #: model_terms:ir.ui.view,arch_db:stock_account.view_category_property_form_stock
 #: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 #, python-format
-#. openerp-web
 msgid "Inventory Valuation"
 msgstr "Penilaian Inventaris"
 
@@ -488,10 +498,10 @@ msgid "Journal"
 msgstr "Jurnal"
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.model,name:stock_account.model_account_move
 #: model:ir.model.fields,field_description:stock_account.field_stock_valuation_layer__account_move_id
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
-#. openerp-web
 msgid "Journal Entry"
 msgstr "Entri Jurnal"
 
@@ -523,8 +533,8 @@ msgid "Linked To"
 msgstr "Di-Link Ke"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.res_config_settings_view_form
 msgid "Lots & Serial numbers will appear on the invoice"
 msgstr "Nomor Seri & Lot akan muncul pada faktur"
 
@@ -535,6 +545,7 @@ msgstr "Manual"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid "Manual Stock Valuation: %s."
@@ -542,6 +553,7 @@ msgstr "Stock Valuation Manual: %s"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid "Manual Stock Valuation: No Reason Given."
@@ -566,8 +578,8 @@ msgstr ""
 "        "
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 msgid "Moved Quantity"
 msgstr "Kuantitas yang Digerakkan"
 
@@ -582,30 +594,30 @@ msgid "New value by quantity"
 msgstr "Value baru berdasarkan kuantitas"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_form
 msgid "Other Info"
 msgstr "Info Lainnya"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
 msgid "Outgoing"
 msgstr "Keluar"
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.model,name:stock_account.model_product_template
 #: model:ir.model.fields,field_description:stock_account.field_stock_valuation_layer__product_id
 #: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
-#. openerp-web
 msgid "Product"
 msgstr "Produk"
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.model,name:stock_account.model_product_category
 #: model:ir.model.fields,field_description:stock_account.field_stock_valuation_layer__categ_id
 #: model_terms:ir.ui.view,arch_db:stock_account.view_inventory_valuation_search
-#. openerp-web
 msgid "Product Category"
 msgstr "Kategori Produk"
 
@@ -616,10 +628,10 @@ msgstr "Pergerakan Produk (Baris Pergerakan Stok)"
 
 #. module: stock_account
 #. xrp-python
+#. openerp-web
 #: code:addons/stock_account/models/product.py:0
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 #, python-format
-#. openerp-web
 msgid "Product Revaluation"
 msgstr "Evaluasi Ulang Produk"
 
@@ -635,6 +647,7 @@ msgstr "Varian Produk"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid "Product value manually modified (from %s to %s)"
@@ -702,14 +715,15 @@ msgstr "Baris Pengembalian Picking"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid "Revaluation of %s"
 msgstr "Evaluasi Ulang %s"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 msgid "Revalue"
 msgstr "Revalue"
 
@@ -791,7 +805,6 @@ msgstr "Permintaan Stok untuk Perhitungan Stok Barang"
 #: model:ir.actions.act_window,name:stock_account.stock_valuation_layer_report_action
 #: model_terms:ir.ui.view,arch_db:stock_account.view_stock_quant_tree_editable_inherit
 #, python-format
-#. openerp-web
 msgid "Stock Valuation"
 msgstr "Stock Valuation"
 
@@ -842,6 +855,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -853,6 +867,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -864,6 +879,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid "The added value doesn't have any impact on the stock valuation"
@@ -872,6 +888,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -883,6 +900,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -896,6 +914,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -907,6 +926,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid ""
@@ -928,32 +948,32 @@ msgstr ""
 "produk yang berdampak pada stock valuation."
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 msgid "Total Moved Quantity"
 msgstr "Total Kuantitas yang Dipindahkan"
 
 #. module: stock_account
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_report_tree
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
-#. openerp-web
 msgid "Total Remaining Quantity"
 msgstr "Total Kuantitas Tersisa"
 
 #. module: stock_account
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_report_tree
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
-#. openerp-web
 msgid "Total Remaining Value"
 msgstr "Total Value Tersisa"
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.model.fields,field_description:stock_account.field_product_product__total_value
 #: model:ir.model.fields,field_description:stock_account.field_stock_valuation_layer__value
 #: model_terms:ir.ui.view,arch_db:stock_account.product_product_stock_tree_inherit_stock_account
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 #: model_terms:ir.ui.view,arch_db:stock_account.view_stock_quant_tree_editable_inherit
-#. openerp-web
 msgid "Total Value"
 msgstr "Nilai Total"
 
@@ -973,8 +993,8 @@ msgstr ""
 "terkait"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.product_product_stock_tree_inherit_stock_account
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.product_product_stock_tree_inherit_stock_account
 msgid "Unit Cost"
 msgstr "Unit Cost"
 
@@ -1026,11 +1046,11 @@ msgstr ""
 "lokasi internal."
 
 #. module: stock_account
+#. openerp-web
 #: model:ir.ui.menu,name:stock_account.menu_valuation
 #: model_terms:ir.ui.view,arch_db:stock_account.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_form
 #: model_terms:ir.ui.view,arch_db:stock_account.view_stock_quant_tree_editable_inherit
-#. openerp-web
 msgid "Valuation"
 msgstr "Penilaian"
 
@@ -1040,20 +1060,21 @@ msgid "Valuation Currency"
 msgstr "Valuation Mata Uang"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.product_product_stock_tree_inherit_stock_account
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.product_product_stock_tree_inherit_stock_account
 msgid "Valuation Report"
 msgstr "Laporan Valuation"
 
 #. module: stock_account
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_tree
 #: model_terms:ir.ui.view,arch_db:stock_account.view_stock_quantity_history_inherit_stock_account
-#. openerp-web
 msgid "Valuation at Date"
 msgstr "Valuation pada Tanggal"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid "Valuation method change for product category %s: from %s to %s."
@@ -1079,6 +1100,7 @@ msgstr "Value Svl"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid "Warning"
@@ -1126,6 +1148,7 @@ msgstr "Model wizard untuk evaluasi ulang inventaris stok untuk produk"
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid "You cannot revalue a product with a standard cost method."
@@ -1133,6 +1156,7 @@ msgstr "Anda tidak dapat evaluasi ulang produk dengan metode standard cost."
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/wizard/stock_valuation_layer_revaluation.py:0
 #, python-format
 msgid "You cannot revalue a product with an empty or negative stock."
@@ -1141,6 +1165,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -1154,6 +1179,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -1165,6 +1191,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -1176,6 +1203,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid ""
@@ -1187,6 +1215,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
 msgid ""
@@ -1198,6 +1227,7 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #: code:addons/stock_account/models/stock_move.py:0
 #, python-format
@@ -1210,32 +1240,33 @@ msgstr ""
 
 #. module: stock_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/stock_account/models/product.py:0
 #, python-format
 msgid "You must set a counterpart account on your product category."
 msgstr "Anda harus menetapkan akun counterpart pada kategori produk Anda."
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 msgid "by"
 msgstr "oleh"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_valuation_layer_revaluation_form_view
 msgid "for"
 msgstr "untuk"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.view_category_property_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.view_category_property_form
 msgid "locations"
 msgstr "lokasi-lokasi"
 
 #. module: stock_account
-#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "units"
 msgstr "units"
 

@@ -101,10 +101,10 @@ msgid "Layout"
 msgstr "Layout"
 
 #. module: board
+#. openerp-web
 #: model:ir.actions.act_window,name:board.open_board_my_dash_action
 #: model:ir.ui.menu,name:board.menu_board_my_dash
 #: model_terms:ir.ui.view,arch_db:board.board_my_dash_view
-#. openerp-web
 msgid "My Dashboard"
 msgstr "Dashboard Saya"
 

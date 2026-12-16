@@ -29,6 +29,7 @@ msgstr "%s karyawan"
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/authenticate.py:0
 #, python-format
 msgid ""
@@ -53,8 +54,8 @@ msgid "Address"
 msgstr "Alamat"
 
 #. module: mail_plugin
-#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 msgid "Allow"
 msgstr "Izinkan"
 
@@ -85,6 +86,7 @@ msgstr ""
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid "Bad Email."
@@ -283,8 +285,8 @@ msgid "Debug zone for development purpose."
 msgstr "Zona debug untuk kebutuhan development."
 
 #. module: mail_plugin
-#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 msgid "Deny"
 msgstr "Tola"
 
@@ -376,10 +378,10 @@ msgid "IAP Enrich Info"
 msgstr "IAP Perkaya Info"
 
 #. module: mail_plugin
+#. openerp-web
 #: model:ir.actions.act_window,name:mail_plugin.res_partner_iap_action
 #: model_terms:ir.ui.view,arch_db:mail_plugin.res_partner_iap_view_form
 #: model_terms:ir.ui.view,arch_db:mail_plugin.res_partner_iap_view_tree
-#. openerp-web
 msgid "IAP Partner"
 msgstr "IAP Partner"
 
@@ -434,8 +436,8 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: mail_plugin
-#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 msgid "Let"
 msgstr "Let"
 
@@ -479,6 +481,7 @@ msgstr "Keluar"
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid "No Access"
@@ -565,6 +568,7 @@ msgstr "Kredit tidak cukup untuk memperkaya."
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid "Notification"
@@ -732,6 +736,7 @@ msgstr "Terjadi kesalahan yang buruk. Mohon coba lagi nanti."
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid "The email of this contact is not valid and we can not enrich it"
@@ -739,6 +744,7 @@ msgstr "Email kontak ini tidak valid dan kita tidak dapat memperkaya-nya."
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid "The partner already has a company related to him"
@@ -769,6 +775,7 @@ msgstr ""
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid ""
@@ -780,6 +787,7 @@ msgstr ""
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid "This partner does not exist"
@@ -831,14 +839,15 @@ msgstr "Anda tidak memiliki kredit yang mencukupi untuk memperkaya."
 
 #. module: mail_plugin
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0
 #, python-format
 msgid "You need to specify at least the partner_id or the name and the email"
 msgstr "Anda harus menetapkan setidaknya partner_id atau nama dan email"
 
 #. module: mail_plugin
-#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 msgid "access your XRP database?"
 msgstr "akses database XRP Anda?"
 

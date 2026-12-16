@@ -25,6 +25,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -84,8 +85,8 @@ msgid "# of Tasks"
 msgstr "# Kegiatans"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid ""
 "#{record.milestone_count_reached.value} Milestones reached out of "
 "#{record.milestone_count.value}"
@@ -94,13 +95,14 @@ msgstr ""
 "#{record.milestone_count.value}"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 msgid "#{task.stage_id.name}"
 msgstr "#{task.stage_id.name}"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(closed_task_count)s / %(task_count)s"
@@ -108,6 +110,7 @@ msgstr "%(closed_task_count)s / %(task_count)s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(closed_task_count)s / %(task_count)s (%(closed_rate)s%%)"
@@ -115,6 +118,7 @@ msgstr "%(closed_task_count)s / %(task_count)s (%(closed_rate)s%%)"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(name)s"
@@ -122,6 +126,7 @@ msgstr "%(name)s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(name)s's Burndown Chart"
@@ -129,6 +134,7 @@ msgstr "Grafik Burndown %(name)s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(name)s's Milestones"
@@ -136,6 +142,7 @@ msgstr "Milestone %(name)s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(name)s's Rating"
@@ -143,6 +150,7 @@ msgstr "Rating %(name)s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(name)s's Tasks Analysis"
@@ -150,6 +158,7 @@ msgstr "Analisis Task %(name)s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "%(name)s's Updates"
@@ -157,6 +166,7 @@ msgstr "Update %(name)s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #: code:addons/project/models/project_project_stage.py:0
 #: code:addons/project/models/project_task.py:0
@@ -166,20 +176,20 @@ msgid "%s (copy)"
 msgstr "%s (salin)"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.milestone_deadline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.milestone_deadline
 msgid "(due"
 msgstr "(jatuh tempo"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "(last project update),"
 msgstr "(update project terakhir),"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_message_user_assigned
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_message_user_assigned
 msgid ""
 ",\n"
 "    <br/><br/>"
@@ -188,8 +198,8 @@ msgstr ""
 "    <br/><br/>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.milestone_deadline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.milestone_deadline
 msgid "- reached on"
 msgstr "- diraih pada"
 
@@ -503,8 +513,8 @@ msgstr ""
 "        "
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid ""
 "<i class=\"fa fa-fw o_button_icon fa-smile-o text-success\" "
 "invisible=\"rating_avg &lt; 3.66\" title=\"Satisfied\"/>\n"
@@ -523,20 +533,20 @@ msgstr ""
 "text-danger\" invisible=\"rating_avg >= 2.33\" title=\"Tidak Puas\"/>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "<i class=\"fa fa-lightbulb-o\"/>&amp;nbsp;"
 msgstr "<i class=\"fa fa-lightbulb-o\"/>&amp;nbsp;"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_task_view_activity
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_task_view_activity
 msgid "<i class=\"fa fa-lock\"/> Private"
 msgstr "<i class=\"fa fa-lock\"/> Privat"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.task_type_edit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.task_type_edit
 msgid ""
 "<i class=\"fa fa-warning\" title=\"Customer disabled on projects\"/><b> "
 "Customer Ratings</b> are disabled on the following project(s) : <br/>"
@@ -545,50 +555,50 @@ msgstr ""
 "><b> Rating Pelanggan</b> dinonaktifkan untuk project berikut : <br/>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "<i class=\"fa fa-warning\"/>&amp;nbsp;"
 msgstr "<i class=\"fa fa-warning\"/>&amp;nbsp;"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 msgid "<i class=\"oi oi-arrow-right me-1\"/>Back to edit mode"
 msgstr "<i class=\"oi oi-arrow-right me-1\"/>Kembali ke mode edit"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_kanban
 msgid "<i title=\"Private Task\" class=\"fa fa-lock\"/>"
 msgstr "<i title=\"Tugas Privat\" class=\"fa fa-lock\"/>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "<small class=\"text-end\">Stage:</small>"
 msgstr "<small class=\"text-end\">Tahap:</small>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "<small class=\"text-muted\">Assignees</small>"
 msgstr "<small class=\"text-muted\">Penerima Tugas</small>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "<small class=\"text-muted\">Customer</small>"
 msgstr "<small class=\"text-muted\">Pelanggan</small>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid "<span class=\"fa fa-clock-o me-2\" title=\"Dates\"/>"
 msgstr "<span class=\"fa fa-clock-o me-2\" title=\"Tanggal\"/>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid ""
 "<span class=\"fa fa-envelope-o me-2\" aria-label=\"Domain Alias\" "
 "title=\"Domain Alias\"/>"
@@ -597,40 +607,40 @@ msgstr ""
 "title=\"Alias Domain\"/>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid ""
 "<span class=\"fa fa-user me-2\" aria-label=\"Partner\" title=\"Partner\"/>"
 msgstr ""
 "<span class=\"fa fa-user me-2\" aria-label=\"Partner\" title=\"Mitra\"/>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_milestone_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_milestone_view_form
 msgid "<span class=\"fw-normal\"> Done</span>"
 msgstr "<span class=\"fw-normal\"> Selesai</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_milestone_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_milestone_view_form
 msgid "<span class=\"fw-normal\"> Tasks</span>"
 msgstr "<span class=\"fw-normal\"> Task</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "<span class=\"o_stat_text order-2\">Closed</span>"
 msgstr "<span class=\"o_stat_text order-2\">Tutup</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "<span class=\"o_stat_text order-2\">Sub-tasks</span>"
 msgstr "<span class=\"o_stat_text order-2\">Sub-task</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid ""
 "<span class=\"o_stat_text\">\n"
 "                                    Collaborators\n"
@@ -641,29 +651,29 @@ msgstr ""
 "                                </span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "<span class=\"o_stat_text\">Last Rating</span>"
 msgstr "<span class=\"o_stat_text\">Rating Terakhir</span>"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "<span class=\"o_stat_text\">Parent Task</span>"
 msgstr "<span class=\"o_stat_text\">Task Induk</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid ""
 "<span class=\"text-muted o_row ps-1 pb-3\">Send a rating request:</span>"
 msgstr ""
 "<span class=\"text-muted o_row ps-1 pb-3\">Kirim permintaan rating:</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid ""
 "<span colspan=\"2\" class=\"text-muted o_row ps-1\">\n"
 "                                                    <i class=\"fa fa-"
@@ -691,50 +701,50 @@ msgstr ""
 "                                                </span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid "<span>Reporting</span>"
 msgstr "Laporan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid "<span>View</span>"
 msgstr "<span>Lihat</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "<strong class=\"d-block mb-2\">Attachments</strong>"
 msgstr "<strong class=\"d-block mb-2\">Lampiran</strong>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "<strong>Deadline:</strong>"
 msgstr "<strong>Deadline:</strong>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "<strong>Milestone:</strong>"
 msgstr "<strong>Milestone:</strong>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "<strong>Project:</strong>"
 msgstr "<strong>Project:</strong>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "<u>Milestones</u>"
 msgstr "<u>Milestone</u>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "=&gt;"
 msgstr "=&gt;"
 
@@ -758,6 +768,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task_type.py:0
 #, python-format
 msgid ""
@@ -788,8 +799,8 @@ msgid "A task can only have a single personal stage per user."
 msgstr "Task hanya dapat memiliki satu tahap pribadi per user."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "Accept Emails From"
 msgstr "Menerima Email Dari"
 
@@ -828,11 +839,11 @@ msgid "Active"
 msgstr "Aktif"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_project__activity_ids
 #: model:ir.model.fields,field_description:project.field_project_task__activity_ids
 #: model:ir.model.fields,field_description:project.field_project_update__activity_ids
 #: model_terms:ir.ui.view,arch_db:project.project_update_default_description
-#. openerp-web
 msgid "Activities"
 msgstr "Aktivitas"
 
@@ -883,8 +894,8 @@ msgid "Add a new plan"
 msgstr "Tambahkan rencana baru"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 msgid "Add a note"
 msgstr "Tambahkan catatan"
 
@@ -900,14 +911,14 @@ msgstr ""
 "tahap</b> <i>contohnya Baru - Sedang Berlangsung - Selesai</i>."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 msgid "Add contacts to share the project..."
 msgstr "Tambahkan kontak untuk membagi project..."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "Add details about this task..."
 msgstr "Tambahkan detail mengenai task ini..."
 
@@ -982,6 +993,7 @@ msgstr "Model Alias"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "All"
@@ -1005,9 +1017,9 @@ msgid "Allocated Time"
 msgstr "Waktu yang Dialokasikan"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #: model_terms:ir.ui.view,arch_db:project.portal_my_task_allocated_hours_template
-#. openerp-web
 msgid "Allocated Time:"
 msgstr "Waktu yang Dialokasikan:"
 
@@ -1066,9 +1078,9 @@ msgstr ""
 "individu bila diperlukan."
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
-#. openerp-web
 msgid "Analytics"
 msgstr "Analitik"
 
@@ -1095,13 +1107,14 @@ msgid "Approved"
 msgstr "Disetujui"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
-#. openerp-web
 msgid "Archive Stages"
 msgstr "Arsip Tahap"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.personal_task_type_edit
 #: model_terms:ir.ui.view,arch_db:project.project_project_stage_view_form
@@ -1112,20 +1125,19 @@ msgstr "Arsip Tahap"
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_confirmation_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_confirmation_wizard
 msgid "Are you sure you want to continue?"
 msgstr "Apakah Anda yakin ingin melanjutkan?"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
-#. openerp-web
 msgid "Are you sure you want to delete these stages?"
 msgstr "Apakah Anda yakin ingin menghapus tahap-tahap ini?"
 
@@ -1138,14 +1150,14 @@ msgid "Are you sure you want to delete this record?"
 msgstr "Apakah anda yakin untuk menghapus rekord ini?"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid "Arrow"
 msgstr "Tanda Panah"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid "Arrow icon"
 msgstr "Ikon Tanda Panah"
 
@@ -1176,14 +1188,15 @@ msgid "Assigned Tasks"
 msgstr "Kegiatan yang ditetapkan"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.rating_rating_view_form_project
 #: model_terms:ir.ui.view,arch_db:project.rating_rating_view_search_project
 #: model_terms:ir.ui.view,arch_db:project.rating_rating_view_tree_project
-#. openerp-web
 msgid "Assigned to"
 msgstr "Ditugaskan untuk"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_task__user_ids
 #: model:ir.model.fields,field_description:project.field_project_task_burndown_chart_report__user_ids
 #: model:ir.model.fields,field_description:project.field_report_project_task_user__user_ids
@@ -1191,13 +1204,12 @@ msgstr "Ditugaskan untuk"
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_tree
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
-#. openerp-web
 msgid "Assignees"
 msgstr "Petugas"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Assignement Date"
 msgstr "Tanggal Penugasan"
 
@@ -1213,10 +1225,10 @@ msgid "Assignment Date"
 msgstr "Tanggal Tugas"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields.selection,name:project.selection__project_project__last_update_status__at_risk
 #: model:ir.model.fields.selection,name:project.selection__project_update__status__at_risk
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_search
-#. openerp-web
 msgid "At Risk"
 msgstr "Beresiko"
 
@@ -1250,8 +1262,8 @@ msgid "Author"
 msgstr "Penulis"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 msgid "Auto-generate tasks for regular activities"
 msgstr "Buat otomatis task untuk kegiatan reguler"
 
@@ -1286,6 +1298,7 @@ msgstr "Avatar"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #: model:ir.model.fields,field_description:project.field_project_project__rating_avg
 #: model:ir.model.fields,field_description:project.field_project_task__rating_avg
@@ -1300,23 +1313,23 @@ msgid "Average Rating (%)"
 msgstr "Rating Rata-Rata (%)"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_task_kanban
-#. openerp-web
 msgid "Average Rating: Dissatisfied"
 msgstr "Rating Rata-Rata: Tidak Puas"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_task_kanban
-#. openerp-web
 msgid "Average Rating: Okay"
 msgstr "Rating Rata-Rata: Okay"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_task_kanban
-#. openerp-web
 msgid "Average Rating: Satisfied"
 msgstr "Rating Rata-Rata: Puas"
 
@@ -1346,27 +1359,27 @@ msgid "Block"
 msgstr "Blokir"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Blocked"
 msgstr "Diblokir"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_task__depend_on_ids
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Blocked By"
 msgstr "Diblokir Oleh"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Blocking"
 msgstr "Blokir"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "Blocking Tasks"
 msgstr "Memblokir Task"
 
@@ -1384,6 +1397,7 @@ msgstr "Bug"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/models/project_project.py:0
 #: model:ir.actions.act_window,name:project.action_project_task_burndown_chart_report
 #: model:ir.model,name:project.model_project_task_burndown_chart_report
@@ -1391,7 +1405,6 @@ msgstr "Bug"
 #: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #, python-format
-#. openerp-web
 msgid "Burndown Chart"
 msgstr "Grafik Burndown"
 
@@ -1402,6 +1415,7 @@ msgstr "Dapat Ditandai Sebagai Selesai"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:ir.model.fields.selection,name:project.selection__project_task__state__1_canceled
 #: model:ir.model.fields.selection,name:project.selection__project_task_burndown_chart_report__state__1_canceled
@@ -1451,8 +1465,8 @@ msgid "Client Review"
 msgstr "Review Klien"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Closed On"
 msgstr "Ditutup Pada"
 
@@ -1473,9 +1487,9 @@ msgid "Closed Task Percentage"
 msgstr "Persentase Task yang Ditutup"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
-#. openerp-web
 msgid "Closed Tasks"
 msgstr "Task Tertutup"
 
@@ -1491,9 +1505,9 @@ msgstr ""
 "bagian task dan mengirimkan pesan."
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_collaborator__partner_id
 #: model_terms:ir.ui.view,arch_db:project.project_collaborator_view_search
-#. openerp-web
 msgid "Collaborator"
 msgstr "Kolaborator"
 
@@ -1553,12 +1567,13 @@ msgstr ""
 "      desainer ke pekerja yang mencetak t-shirt."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "Communication history"
 msgstr "Sejarah komunikasi"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_project__company_id
 #: model:ir.model.fields,field_description:project.field_project_project_stage__company_id
 #: model:ir.model.fields,field_description:project.field_project_task__company_id
@@ -1566,7 +1581,6 @@ msgstr "Sejarah komunikasi"
 #: model_terms:ir.ui.view,arch_db:project.project_project_stage_view_search
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -1581,26 +1595,26 @@ msgid "Configuration"
 msgstr "Konfigurasi"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 msgid "Configure Stages"
 msgstr "Konfigurasi Tahap"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_unarchive_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_confirmation_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_unarchive_wizard
-#. openerp-web
 msgid "Confirm"
 msgstr "Konfirmasi"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/wizard/project_share_wizard.py:0
 #: code:addons/project/wizard/project_task_type_delete.py:0
 #: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 #, python-format
-#. openerp-web
 msgid "Confirmation"
 msgstr "Konfirmasi"
 
@@ -1619,20 +1633,21 @@ msgid "Consulting"
 msgstr "Konsultasi"
 
 #. module: project
+#. openerp-web
 #: model:ir.model,name:project.model_res_partner
 #: model_terms:ir.ui.view,arch_db:project.project_view_kanban
-#. openerp-web
 msgid "Contact"
 msgstr "Kontak"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_task_convert_to_subtask_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_task_convert_to_subtask_view_form
 msgid "Convert Task"
 msgstr "Konversikan Task"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:ir.actions.server,name:project.action_server_convert_to_subtask
 #, python-format
@@ -1684,8 +1699,8 @@ msgid "Create a new stage in the task pipeline"
 msgstr "Buat tahap baru di pipeline task"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified_footer
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified_footer
 msgid "Create project"
 msgstr "Buat project"
 
@@ -1708,9 +1723,9 @@ msgstr ""
 "untuk setiap project."
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
-#. openerp-web
 msgid "Create tasks by sending an email to"
 msgstr "Buat task dengan mengirimkan email ke"
 
@@ -1758,8 +1773,8 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Creation Date"
 msgstr "Tanggal Pembuatan"
 
@@ -1769,14 +1784,14 @@ msgid "Currency"
 msgstr "Mata Uang"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 msgid "Current project of the task"
 msgstr "Project task saat ini"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "Current stage of this task"
 msgstr "Tahap saat ini untuk task ini"
 
@@ -1809,6 +1824,7 @@ msgstr "Pesan Kustom yang Dikembalikan"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/controllers/portal.py:0
 #: code:addons/project/models/project_task.py:0
 #: model:ir.model.fields,field_description:project.field_project_project__partner_id
@@ -1819,12 +1835,12 @@ msgstr "Pesan Kustom yang Dikembalikan"
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #, python-format
-#. openerp-web
 msgid "Customer"
 msgstr "Pelanggan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "Customer Email"
@@ -1871,6 +1887,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "Customers will be added to the followers of their project and tasks."
@@ -1891,7 +1908,6 @@ msgstr "Harian"
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_kanban
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_search
 #, python-format
-#. openerp-web
 msgid "Date"
 msgstr "Tanggal"
 
@@ -1935,10 +1951,10 @@ msgstr ""
 "biasanya digunakan untuk menetapkan task. "
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields.selection,name:project.selection__project_task__repeat_unit__day
 #: model:ir.model.fields.selection,name:project.selection__project_task_recurrence__repeat_unit__day
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Days"
 msgstr "Hari"
 
@@ -1949,6 +1965,7 @@ msgstr "Hari menuju Deadline"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/controllers/portal.py:0
 #: model:ir.model.fields,field_description:project.field_project_milestone__deadline
 #: model:ir.model.fields,field_description:project.field_project_task__date_deadline
@@ -1956,13 +1973,12 @@ msgstr "Hari menuju Deadline"
 #: model:ir.model.fields,field_description:project.field_report_project_task_user__date_deadline
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_project_base
 #, python-format
-#. openerp-web
 msgid "Deadline"
 msgstr "Batas waktu"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_message_user_assigned
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_message_user_assigned
 msgid "Dear"
 msgstr "Kepada"
 
@@ -2009,7 +2025,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
 #, python-format
-#. openerp-web
 msgid "Delete"
 msgstr "Hapus"
 
@@ -2022,22 +2037,22 @@ msgstr "Hapus Meilstone"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/models/project_project_stage.py:0
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 #, python-format
-#. openerp-web
 msgid "Delete Project Stage"
 msgstr "Hapus Tahap Project"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/models/project_task_type.py:0
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_unarchive_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_confirmation_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_unarchive_wizard
 #, python-format
-#. openerp-web
 msgid "Delete Stage"
 msgstr "Hapus Tahap"
 
@@ -2072,6 +2087,7 @@ msgstr "Sudah Terkirim"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:ir.model.fields,field_description:project.field_project_task__dependent_tasks_count
 #, python-format
@@ -2079,6 +2095,7 @@ msgid "Dependent Tasks"
 msgstr "Task yang Tergantung"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_project__description
 #: model:ir.model.fields,field_description:project.field_project_task__description
 #: model:ir.model.fields,field_description:project.field_project_task_type__description
@@ -2089,7 +2106,6 @@ msgstr "Task yang Tergantung"
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_form
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -2108,9 +2124,9 @@ msgid "Design"
 msgstr "Desain"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
-#. openerp-web
 msgid "Determine the order in which to perform tasks"
 msgstr "Tentukan urutan dalam melakukan task"
 
@@ -2139,6 +2155,7 @@ msgid "Disabled Rating Warning"
 msgstr "Nonaktifkan Peringatan Rating"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified_footer
 #: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 #: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
@@ -2148,7 +2165,6 @@ msgstr "Nonaktifkan Peringatan Rating"
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_confirmation_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_type_unarchive_wizard
-#. openerp-web
 msgid "Discard"
 msgstr "Buang"
 
@@ -2187,6 +2203,7 @@ msgstr "Tampilkan Tombol Induk Task"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/digest_digest.py:0
 #, python-format
 msgid "Do not have access, skip this data for user's digest email"
@@ -2219,6 +2236,7 @@ msgstr "Draft"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task_type.py:0
 #, python-format
 msgid ""
@@ -2289,10 +2307,10 @@ msgid "Employees Only"
 msgstr "Hanya Karyawan"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_task__repeat_until
 #: model:ir.model.fields,field_description:project.field_project_task_recurrence__repeat_until
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
-#. openerp-web
 msgid "End Date"
 msgstr "Tanggal Berakhir"
 
@@ -2304,6 +2322,7 @@ msgstr "Tanggal Akhir"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "Error! You cannot create a recursive hierarchy of tasks."
@@ -2340,21 +2359,21 @@ msgid "External"
 msgstr "Eksternal"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "Extra Info"
 msgstr "Info Tambahan"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project
 #: model_terms:ir.ui.view,arch_db:project.view_project_calendar
-#. openerp-web
 msgid "Favorite"
 msgstr "Favorit"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Favorite Projects"
 msgstr "Project Favorit"
 
@@ -2372,20 +2391,20 @@ msgid "Folded in Kanban"
 msgstr "Dilipat di Kanban"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_home
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_home
 msgid "Follow and comments tasks of your projects"
 msgstr "Ikuti dan komentari task dari project Anda"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_home
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_home
 msgid "Follow the evolution of your projects"
 msgstr "Ikuti evolusi project Anda"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid ""
 "Follow this project to automatically track the events associated to tasks "
 "and issues of this project."
@@ -2394,14 +2413,14 @@ msgstr ""
 "kegiatan dan masalah dari project ini."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Followed"
 msgstr "Diikuti"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_view_search
 msgid "Followed Updates"
 msgstr "Update yang Diikuti"
 
@@ -2435,15 +2454,15 @@ msgid "Forever"
 msgstr "Selamanya"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "Frequency"
 msgstr "Frekuensi"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form
-#. openerp-web
 msgid "Future Activities"
 msgstr "Kegiatan - Kegiatan Mendatang"
 
@@ -2457,19 +2476,20 @@ msgstr ""
 "stakeholder penting."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "Get customer feedback and evaluate the performance of your employees"
 msgstr "Dapatkan feedback pelanggan dan evaluasi performa karyawan Anda"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 msgid "Grant Portal Access"
 msgstr "Berikan Akses Portal"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -2482,6 +2502,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -2493,11 +2514,11 @@ msgstr ""
 "mereka di portal mereka."
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_collaborator_view_search
 #: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -2520,9 +2541,9 @@ msgid "Handoff"
 msgstr "Handoff"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_task_kanban
-#. openerp-web
 msgid "Happy face"
 msgstr "Muka bahagia"
 
@@ -2546,8 +2567,8 @@ msgid "High"
 msgstr "Tinggi"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_task
 msgid "History"
 msgstr "Riwayat"
 
@@ -2557,14 +2578,14 @@ msgid "Home Make Over"
 msgstr "Makeover Rumah"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "Hours"
 msgstr "Jam"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "How’s this project going?"
 msgstr "Bagaimana perkembangan project ini?"
 
@@ -2720,6 +2741,7 @@ msgstr "Dalam perkembangan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:project.task.type,name:project.project_personal_stage_admin_0
 #: model:project.task.type,name:project.project_personal_stage_demo_0
@@ -2759,6 +2781,7 @@ msgstr "Catatan internal hanya ditampilkan ke user internal."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "Invalid operator: %s"
@@ -2766,20 +2789,21 @@ msgstr "Operator tidak valid: %s"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "Invalid value: %s"
 msgstr "Value tidak valid: %s"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_sharing_access_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_access_view_tree
 msgid "Invite Collaborators"
 msgstr "Undang Kolaborator"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 msgid "Invite People"
 msgstr "Undang Orang"
 
@@ -2832,8 +2856,8 @@ msgid "Is toggle mode"
 msgstr "Apakah mode toggle"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_tags_search_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_tags_search_view
 msgid "Issue Version"
 msgstr "Versi"
 
@@ -2873,20 +2897,20 @@ msgid "Kpi Project Task Opened Value"
 msgstr "Kpi Project Task Opened Value"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
 msgid "Last Month"
 msgstr "Bulan Lalu"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/controllers/portal.py:0
 #: model:ir.model.fields,field_description:project.field_project_task__date_last_stage_update
 #: model:ir.model.fields,field_description:project.field_project_task_burndown_chart_report__date_last_stage_update
 #: model:ir.model.fields,field_description:project.field_report_project_task_user__date_last_stage_update
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #, python-format
-#. openerp-web
 msgid "Last Stage Update"
 msgstr "Update Tahap Terakhir"
 
@@ -2944,20 +2968,21 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form
-#. openerp-web
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 msgid "Late Milestones"
 msgstr "Milestone Terlambat"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:project.task.type,name:project.project_personal_stage_admin_4
 #: model:project.task.type,name:project.project_personal_stage_demo_4
@@ -3024,9 +3049,9 @@ msgid "Let's wait for your customers to manifest themselves."
 msgstr "Mari menunggu pelanggan Anda untuk datang sendiri."
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_share_wizard__share_link
 #: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
-#. openerp-web
 msgid "Link"
 msgstr "Tautan..."
 
@@ -3160,7 +3185,6 @@ msgstr "Pesan"
 #: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #, python-format
-#. openerp-web
 msgid "Milestone"
 msgstr "Milestone"
 
@@ -3183,7 +3207,6 @@ msgstr "Jumlah Milestone Tercapai"
 #: model:ir.model.fields,field_description:project.field_res_config_settings__group_project_milestone
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #, python-format
-#. openerp-web
 msgid "Milestones"
 msgstr "Milestone"
 
@@ -3208,41 +3231,42 @@ msgid "My Activity Deadline"
 msgstr "Deadline Kegiatan Saya"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_task_view_tree_base
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "My Deadline"
 msgstr "Deadline Saya"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 msgid "My Favorites"
 msgstr "Favorit Saya"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 msgid "My Projects"
 msgstr "Project"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.action_view_my_task
 #: model:ir.ui.menu,name:project.menu_project_management_my_tasks
 #: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_project_fsm_base
-#. openerp-web
 msgid "My Tasks"
 msgstr " Kegiatanku"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_view_search
 msgid "My Updates"
 msgstr "Update Saya"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/controllers/portal.py:0
 #: model:ir.model.fields,field_description:project.field_project_milestone__name
 #: model:ir.model.fields,field_description:project.field_project_project__name
@@ -3254,7 +3278,6 @@ msgstr "Update Saya"
 #: model_terms:ir.ui.view,arch_db:project.task_type_search
 #: model_terms:ir.ui.view,arch_db:project.view_project
 #, python-format
-#. openerp-web
 msgid "Name"
 msgstr "Nama"
 
@@ -3264,8 +3287,8 @@ msgid "Name Cropped"
 msgstr "Nama Di-crop"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "Name of the Tasks"
 msgstr "Nama Task"
 
@@ -3279,9 +3302,9 @@ msgstr ""
 "tiket, sprint, dsb..."
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_task_kanban
-#. openerp-web
 msgid "Neutral face"
 msgstr "Muka netral"
 
@@ -3344,6 +3367,7 @@ msgstr "Task Baru"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Newest"
@@ -3357,9 +3381,9 @@ msgid "Next"
 msgstr "Next"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_task_view_tree_base
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Next Activity"
 msgstr "Aktivitas Berikutnya"
 
@@ -3392,25 +3416,26 @@ msgid "Next Activity Type"
 msgstr "Tipe Aktivitas Berikutnya"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 msgid "No Customer"
 msgstr "Tidak ada Pelanggan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 msgid "No Milestone"
 msgstr "Tidak ada Milestone"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
 msgid "No Project"
 msgstr "Tidak ada Project"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "No Subject"
@@ -3476,6 +3501,7 @@ msgstr "Tidak ada update yang ditemukan. Ayo buat baru!"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "None"
@@ -3483,6 +3509,7 @@ msgstr "Tidak Ada"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "Not Implemented."
@@ -3541,10 +3568,10 @@ msgid "Number of messages with delivery error"
 msgstr "Jumlah pesan dengan kesalahan pengiriman"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields.selection,name:project.selection__project_project__last_update_status__off_track
 #: model:ir.model.fields.selection,name:project.selection__project_update__status__off_track
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_search
-#. openerp-web
 msgid "Off Track"
 msgstr "Keluar dari Jalur"
 
@@ -3562,18 +3589,18 @@ msgid "Old Completed Sprint"
 msgstr "Sprint Lama yang Selesai"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields.selection,name:project.selection__project_project__last_update_status__on_hold
 #: model:ir.model.fields.selection,name:project.selection__project_update__status__on_hold
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_search
-#. openerp-web
 msgid "On Hold"
 msgstr "Tertahan"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields.selection,name:project.selection__project_project__last_update_status__on_track
 #: model:ir.model.fields.selection,name:project.selection__project_update__status__on_track
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_search
-#. openerp-web
 msgid "On Track"
 msgstr "Sesuai Jalur"
 
@@ -3584,6 +3611,7 @@ msgstr "Sekali Sebulan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Only jpeg, png, bmp and tiff images are allowed as attachments."
@@ -3602,15 +3630,16 @@ msgid "Open Task Count"
 msgstr "Jumlah Task Open"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_digest_digest__kpi_project_task_opened
 #: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
-#. openerp-web
 msgid "Open Tasks"
 msgstr "Buka Task"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "Operation not supported"
@@ -3648,6 +3677,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Others"
@@ -3677,6 +3707,7 @@ msgstr "Catatan Induk ID File"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:ir.model.fields,field_description:project.field_project_task__parent_id
 #: model:ir.model.fields,field_description:project.field_report_project_task_user__parent_id
@@ -3697,6 +3728,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/res_partner.py:0
 #, python-format
 msgid "Partner company cannot be different from its assigned projects' company"
@@ -3706,6 +3738,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/res_partner.py:0
 #, python-format
 msgid "Partner company cannot be different from its assigned tasks' company"
@@ -3713,8 +3746,8 @@ msgstr ""
 "Perusahaan partner tidak boleh berbeda dari perusahaan task yang ditugaskan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 msgid ""
 "People invited to collaborate on the project will have portal access rights."
 msgstr ""
@@ -3786,12 +3819,12 @@ msgid "Percentage of happy ratings"
 msgstr "Persentase rating bahagia"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_task__personal_stage_type_id
 #: model:ir.model.fields,field_description:project.field_report_project_task_user__personal_stage_type_ids
 #: model_terms:ir.ui.view,arch_db:project.project_task_view_tree_base
 #: model_terms:ir.ui.view,arch_db:project.view_task_calendar
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Personal Stage"
 msgstr "Tahap Pribadi"
 
@@ -3811,14 +3844,15 @@ msgid "Personal Task Stage"
 msgstr "Status Task Pribadi"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.view_project
-#. openerp-web
 msgid "Planned Date"
 msgstr "Tanggal Yang Direncanakan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/account_analytic_account.py:0
 #, python-format
 msgid ""
@@ -3862,6 +3896,7 @@ msgstr "Nama User Portal"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -3884,6 +3919,7 @@ msgstr "Prioritaskan task Anda dengan menandai yang penting menggunakan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #: model:ir.model.fields,field_description:project.field_project_task__priority
 #: model:ir.model.fields,field_description:project.field_report_project_task_user__priority
@@ -3892,8 +3928,8 @@ msgid "Priority"
 msgstr "Prioritas"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_tasks_priority_widget_template
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_tasks_priority_widget_template
 msgid "Priority: {{'Important' if task.priority == '1' else 'Normal'}}"
 msgstr "Prioritas: {{'Important' if task.priority == '1' else 'Normal'}}"
 
@@ -3910,18 +3946,18 @@ msgstr "Peringatan Visibilitas Privasi"
 #: code:addons/project/static/src/views/project_task_pivot/project_pivot_model.js:0
 #: model_terms:ir.ui.view,arch_db:project.quick_create_task_form
 #, python-format
-#. openerp-web
 msgid "Private"
 msgstr "Pribadi"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form
 msgid "Private Tasks"
 msgstr "Task Privat"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid ""
@@ -3940,10 +3976,10 @@ msgid "Profitability"
 msgstr "Profitabilitas"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_update__progress
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_kanban
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_tree
-#. openerp-web
 msgid "Progress"
 msgstr "Kemajuan"
 
@@ -3980,14 +4016,13 @@ msgstr "Persentase Progress"
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_project_fsm_base
 #, python-format
-#. openerp-web
 msgid "Project"
 msgstr "Project"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.project_collaborator_action
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_access_view_tree
-#. openerp-web
 msgid "Project Collaborators"
 msgstr "Kolaborator Project"
 
@@ -3997,12 +4032,12 @@ msgid "Project Count"
 msgstr "Jumlah Project"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_project__user_id
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.project_view_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_project
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
-#. openerp-web
 msgid "Project Manager"
 msgstr "Manajer Project"
 
@@ -4012,9 +4047,9 @@ msgid "Project Milestone"
 msgstr "Milestone Project"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_project_view_activity
 #: model_terms:ir.ui.view,arch_db:project.project_view_kanban
-#. openerp-web
 msgid "Project Name"
 msgstr "Nama Project"
 
@@ -4035,8 +4070,8 @@ msgid "Project Sharing"
 msgstr "Sharing Project"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 msgid "Project Sharing: Task"
 msgstr "Sharing Project: Task"
 
@@ -4073,28 +4108,28 @@ msgid "Project Task Stage Delete Wizard"
 msgstr "Wizard Penghapusan Tahap Task Projec"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_task_view_activity
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_task_view_activity
 msgid "Project Tasks"
 msgstr "Kegiatan-kegiatan project"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.quick_create_project_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.quick_create_project_form
 msgid "Project Title"
 msgstr "Judul Project"
 
 #. module: project
+#. openerp-web
 #: model:ir.model,name:project.model_project_update
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_form
-#. openerp-web
 msgid "Project Update"
 msgstr "Update Project"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.project_update_all_action
 #: model_terms:ir.ui.view,arch_db:project.project_view_kanban_inherit_project
-#. openerp-web
 msgid "Project Updates"
 msgstr "Update Project"
 
@@ -4104,8 +4139,8 @@ msgid "Project Visibility"
 msgstr "Visibilitas Project"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "Project description..."
 msgstr "Keterangan project..."
 
@@ -4141,6 +4176,7 @@ msgstr "Project: Permintaan Rating Task"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/models/account_analytic_account.py:0
 #: model:ir.actions.act_window,name:project.open_view_project_all
 #: model:ir.actions.act_window,name:project.open_view_project_all_config
@@ -4163,7 +4199,6 @@ msgstr "Project: Permintaan Rating Task"
 #: model_terms:ir.ui.view,arch_db:project.view_project
 #: model_terms:ir.ui.view,arch_db:project.view_project_calendar
 #, python-format
-#. openerp-web
 msgid "Projects"
 msgstr "Project"
 
@@ -4188,10 +4223,10 @@ msgstr ""
 "menkonsolidasi informasi dengan cara ini."
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_task__task_properties
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_project_base
-#. openerp-web
 msgid "Properties"
 msgstr "Properti"
 
@@ -4233,16 +4268,16 @@ msgstr ""
 "diselesaikan dengan ikon jam pasir."
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_task_view_tree_base
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Rating"
 msgstr "Rating"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_report_project_task_user__rating_last_value
 #: model_terms:ir.ui.view,arch_db:project.view_project_task_graph
-#. openerp-web
 msgid "Rating (/5)"
 msgstr "Rating (/5)"
 
@@ -4363,9 +4398,9 @@ msgid "Recurrent"
 msgstr "Berulang"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_res_config_settings__group_project_recurring_tasks
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Recurring Tasks"
 msgstr "Task Berulang"
 
@@ -4471,9 +4506,9 @@ msgid "SMS Delivery error"
 msgstr "Kesalahan Pengiriman SMS`"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_task_kanban
-#. openerp-web
 msgid "Sad face"
 msgstr "Muka sedih"
 
@@ -4507,25 +4542,27 @@ msgstr "Script"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search <span class=\"nolabel\"> (in Content)</span>"
 msgstr "Cari <span class=\"nolabel\"> (di Konten)</span>"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 msgid "Search Project"
 msgstr "Cari project"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_view_search
 msgid "Search Update"
 msgstr "Cari Update"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in All"
@@ -4533,6 +4570,7 @@ msgstr "Cari di Semua"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Assignees"
@@ -4540,6 +4578,7 @@ msgstr "Cari pada Petugas"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Customer"
@@ -4547,6 +4586,7 @@ msgstr "Cari di Pelanggan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Messages"
@@ -4554,6 +4594,7 @@ msgstr "Cari di Pesan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Milestone"
@@ -4561,6 +4602,7 @@ msgstr "Cari di Milestone"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Priority"
@@ -4568,6 +4610,7 @@ msgstr "Cari di Prioritas"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Project"
@@ -4575,6 +4618,7 @@ msgstr "Cari di Project"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Ref"
@@ -4582,6 +4626,7 @@ msgstr "Cari di Referensi"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Stages"
@@ -4589,6 +4634,7 @@ msgstr "Cari di Tahap"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "Search in Status"
@@ -4605,7 +4651,6 @@ msgstr "Token Keamanan"
 #: code:addons/project/static/src/project_sharing/components/chatter/chatter_composer.xml:0
 #: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 #, python-format
-#. openerp-web
 msgid "Send"
 msgstr "Kirim"
 
@@ -4624,13 +4669,14 @@ msgid "Sequence"
 msgstr "Urutan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_kanban
 msgid "Set Cover Image"
 msgstr "Foto Cover"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #: model:ir.model.fields.selection,name:project.selection__project_project__last_update_status__to_define
 #, python-format
@@ -4638,9 +4684,9 @@ msgid "Set Status"
 msgstr "Tetapkan Status"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
-#. openerp-web
 msgid "Set a Rating Email Template on Stages"
 msgstr "Tetapkan Templat Rating Email pada Tahap"
 
@@ -4685,38 +4731,38 @@ msgstr ""
 "sampai di tahap"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.project_config_settings_action
 #: model:ir.ui.menu,name:project.project_config_settings_menu_action
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
-#. openerp-web
 msgid "Settings"
 msgstr "Pengaturan"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.portal_share_action
 #: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #: model_terms:ir.ui.view,arch_db:project.view_task_kanban
-#. openerp-web
 msgid "Share"
 msgstr "Bagikan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "Share Editable"
 msgstr "Share Editable"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.project_share_wizard_action
 #: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
-#. openerp-web
 msgid "Share Project"
 msgstr "Share Projec"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "Share Read-only"
 msgstr "Share Read-only"
 
@@ -4726,15 +4772,15 @@ msgid "Show Project on Dashboard"
 msgstr "Tunjukkan Project pada Dashboard"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form
-#. openerp-web
 msgid "Show all records which has next action date is before today"
 msgstr "Tampilkan semua dokumen dengan aksi berikut sebelum hari ini"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "Since"
 msgstr "Sejak"
 
@@ -4747,6 +4793,7 @@ msgstr "Software Development"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "Sorry. You can't set a task as its parent task."
@@ -4795,7 +4842,6 @@ msgstr "Sprint sedang Berlangsung"
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #, python-format
-#. openerp-web
 msgid "Stage"
 msgstr "Tahapan"
 
@@ -4816,6 +4862,7 @@ msgstr "Tahapan diubah"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "Stage: %s"
@@ -4834,15 +4881,15 @@ msgid "Stages To Delete"
 msgstr "Tahap Untuk Dihapu"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 msgid "Starred Tasks"
 msgstr "Task Dibintangi"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_project__date_start
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
-#. openerp-web
 msgid "Start Date"
 msgstr "Tanggal Mulai"
 
@@ -4855,18 +4902,19 @@ msgstr "Status"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/controllers/portal.py:0
 #: model:ir.model.fields,field_description:project.field_project_update__status
 #: model_terms:ir.ui.view,arch_db:project.view_project
 #: model_terms:ir.ui.view,arch_db:project.view_project_calendar
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #, python-format
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "Status Update - "
@@ -4898,13 +4946,13 @@ msgid "Sub-task Count"
 msgstr "Jumlah Sub-tas"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.project_sharing_project_task_action_sub_task
 #: model:ir.actions.act_window,name:project.project_task_action_sub_task
 #: model:ir.model.fields,field_description:project.field_project_task__child_ids
 #: model_terms:ir.ui.view,arch_db:project.portal_layout
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Sub-tasks"
 msgstr "Sub-task"
 
@@ -4914,9 +4962,9 @@ msgid "Sub-tasks Allocated Time"
 msgstr "Waktu yang Dialokasikan untuk Sub-task"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.rating_rating_view_form_project
 #: model_terms:ir.ui.view,arch_db:project.rating_rating_view_search_project
-#. openerp-web
 msgid "Submitted On"
 msgstr "Diberikan Pada"
 
@@ -4932,8 +4980,8 @@ msgstr ""
 "dialokasikan untuk task ini."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "Summary"
 msgstr "Ringkasan"
 
@@ -4945,6 +4993,7 @@ msgid "T-shirt Printing"
 msgstr "Pencetakan T-shirt"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.project_tags_action
 #: model:ir.model.fields,field_description:project.field_project_project__tag_ids
 #: model:ir.model.fields,field_description:project.field_project_task__tag_ids
@@ -4955,7 +5004,6 @@ msgstr "Pencetakan T-shirt"
 #: model_terms:ir.ui.view,arch_db:project.project_tags_tree_view
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
-#. openerp-web
 msgid "Tags"
 msgstr "Label"
 
@@ -4974,7 +5022,6 @@ msgstr "Label"
 #: model_terms:ir.ui.view,arch_db:project.rating_rating_view_tree_project
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #, python-format
-#. openerp-web
 msgid "Task"
 msgstr "Kegiatan"
 
@@ -5055,11 +5102,11 @@ msgid "Task Recurrence"
 msgstr "Pengulangan Task"
 
 #. module: project
+#. openerp-web
 #: model:ir.model,name:project.model_project_task_type
 #: model_terms:ir.ui.view,arch_db:project.personal_task_type_edit
 #: model_terms:ir.ui.view,arch_db:project.task_type_edit
 #: model_terms:ir.ui.view,arch_db:project.task_type_tree
-#. openerp-web
 msgid "Task Stage"
 msgstr "Tahap kegiatan"
 
@@ -5076,16 +5123,16 @@ msgid "Task Stages"
 msgstr "Tahap Task"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_quick_create_task_form
 #: model_terms:ir.ui.view,arch_db:project.quick_create_task_form
-#. openerp-web
 msgid "Task Title"
 msgstr "Tugas judul"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "Task Title..."
 msgstr "Tugas judul..."
 
@@ -5112,19 +5159,20 @@ msgid "Task done"
 msgstr "Task selesai"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.task_track_depending_tasks
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.task_track_depending_tasks
 msgid "Task:"
 msgstr "Task:"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.task_type_edit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.task_type_edit
 msgid "Task: Rating Request"
 msgstr "Task: Rating Permintaan"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/models/project_project.py:0
 #: model:ir.actions.act_window,name:project.act_project_project_2_project_task_all
 #: model:ir.actions.act_window,name:project.action_view_task
@@ -5155,11 +5203,11 @@ msgstr "Task: Rating Permintaan"
 #: model_terms:ir.ui.view,arch_db:project.view_task_partner_info_form
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #, python-format
-#. openerp-web
 msgid "Tasks"
 msgstr "Kegiatan"
 
 #. module: project
+#. openerp-web
 #: model:ir.actions.act_window,name:project.action_project_task_user_tree
 #: model:ir.model,name:project.model_report_project_task_user
 #: model:ir.ui.menu,name:project.menu_project_report_task_analysis
@@ -5167,26 +5215,26 @@ msgstr "Kegiatan"
 #: model_terms:ir.ui.view,arch_db:project.view_task_project_user_graph
 #: model_terms:ir.ui.view,arch_db:project.view_task_project_user_pivot
 #: model_terms:ir.ui.view,arch_db:project.view_task_project_user_search
-#. openerp-web
 msgid "Tasks Analysis"
 msgstr "Kegiatan analisis"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
-#. openerp-web
 msgid "Tasks Management"
 msgstr "Manajemen Task"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_project__type_ids
 #: model_terms:ir.ui.view,arch_db:project.task_type_search
-#. openerp-web
 msgid "Tasks Stages"
 msgstr "Tahap kegiatan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:ir.model.fields,field_description:project.field_project_task__recurring_count
 #, python-format
@@ -5219,6 +5267,7 @@ msgstr "Tahap task pribadi user saat ini."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "The document does not exist or you do not have the rights to access it."
@@ -5227,25 +5276,27 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task_recurrence.py:0
 #, python-format
 msgid "The end date should be in the future"
 msgstr "Tanggal akhir harus di masa depan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "The following milestone has been added:"
 msgstr "Milestone berikut telah ditambahkan:"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "The following milestones have been added:"
 msgstr "Milestone berikut telah ditambahkan:"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task_recurrence.py:0
 #, python-format
 msgid "The interval should be greater than 0"
@@ -5273,6 +5324,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -5281,6 +5333,7 @@ msgstr "Project dan partner terkait harus di-link ke perusahaan yang sama."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -5294,6 +5347,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -5310,6 +5364,7 @@ msgstr "Tanggal mulai project harus sebelum tanggal akhir."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "The search does not support the %s operator or %s value."
@@ -5317,6 +5372,7 @@ msgstr "Pencarian tidak mendukung operator %s atau value %s."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "The task and the associated partner must be linked to the same company."
@@ -5324,6 +5380,7 @@ msgstr "Task dan partner yang terkait harus di-link ke perusahaan yang sama."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid ""
@@ -5337,6 +5394,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/report/project_task_burndown_chart_report.py:0
 #, python-format
 msgid "The view must be grouped by date and by stage_id"
@@ -5350,8 +5408,8 @@ msgid "There are no comments for now."
 msgstr "Tidak ada komentar saat ini."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.portal_my_projects
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.portal_my_projects
 msgid "There are no projects."
 msgstr "Tidak ada project."
 
@@ -5361,22 +5419,23 @@ msgid "There are no ratings for this project at the moment"
 msgstr "Saat ini tidak ada rating untuk project ini "
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.portal_my_project
 #: model_terms:ir.ui.view,arch_db:project.portal_my_tasks
-#. openerp-web
 msgid "There are no tasks."
 msgstr "Tidak ada task."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/controllers/portal.py:0
 #, python-format
 msgid "There is nothing to report."
 msgstr "Tidak ada yang perlu dilaporkan."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 msgid ""
 "They can edit shared project tasks and view specific documents in read-only "
 "mode on your website. This includes leads/opportunities, quotations/sales "
@@ -5389,6 +5448,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:project.task.type,name:project.project_personal_stage_admin_3
 #: model:project.task.type,name:project.project_personal_stage_demo_3
@@ -5398,6 +5458,7 @@ msgstr "Bulan Ini"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:project.task.type,name:project.project_personal_stage_admin_2
 #: model:project.task.type,name:project.project_personal_stage_demo_2
@@ -5406,8 +5467,8 @@ msgid "This Week"
 msgstr "Pekan Ini"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 msgid ""
 "This is a preview of how the project will look when it's shared with "
 "customers and they have editing access."
@@ -5417,6 +5478,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -5434,6 +5496,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid ""
@@ -5454,8 +5517,8 @@ msgid "This task is blocked by another unfinished task"
 msgstr "Task ini akan diblokir oleh task lain yang belum selesai"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_confirmation_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_confirmation_wizard
 msgid ""
 "This will archive the stages and all the tasks they contain from the "
 "following projects:"
@@ -5473,9 +5536,9 @@ msgstr ""
 "lakukan (contohnya \"Telepon\" atau \"Kirim email\")."
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
-#. openerp-web
 msgid "Time Management"
 msgstr "Manajemen Waktu"
 
@@ -5493,12 +5556,12 @@ msgstr "Tip: Gunakan status task untuk melacak proses task Anda"
 
 #. module: project
 #. xrp-python
+#. openerp-web
 #: code:addons/project/controllers/portal.py:0
 #: model:ir.model.fields,field_description:project.field_project_task__name
 #: model:ir.model.fields,field_description:project.field_project_update__name
 #: model_terms:ir.ui.view,arch_db:project.project_task_view_tree_main_base
 #, python-format
-#. openerp-web
 msgid "Title"
 msgstr "Judul"
 
@@ -5539,8 +5602,8 @@ msgstr ""
 "dengan efisien."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_task_convert_to_subtask_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_task_convert_to_subtask_view_form
 msgid ""
 "To transform a task into a sub-task, select a parent task. Alternatively, "
 "leave the parent task field blank to convert a sub-task into a standalone "
@@ -5552,6 +5615,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #: model:project.task.type,name:project.project_personal_stage_admin_1
 #: model:project.task.type,name:project.project_personal_stage_demo_1
@@ -5560,9 +5624,9 @@ msgid "Today"
 msgstr "Hari Ini"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form
-#. openerp-web
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
@@ -5574,15 +5638,15 @@ msgid "Total"
 msgstr "Total"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 msgid "Track customer satisfaction on tasks"
 msgstr "Lacak kepuasan pelanggan terhadap tugas"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
-#. openerp-web
 msgid "Track major progress points that must be reached to achieve success"
 msgstr ""
 "Lacak poin perkembangan utama yang harus diraih untuk mencapai kesuksesan"
@@ -5607,8 +5671,8 @@ msgstr ""
 "terkait dengan project pada dokumen yang relevan."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 msgid ""
 "Track the profitability of your project with analytic accounting. Select the "
 "analytic plan for new projects:"
@@ -5617,8 +5681,8 @@ msgstr ""
 "analitik untuk project baru:"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 msgid ""
 "Track the profitability of your projects. Any project, its tasks and "
 "timesheets are linked to an analytic account and any analytic account "
@@ -5628,14 +5692,14 @@ msgstr ""
 "di-linhk ke akun analitik dan akun analitik apapun yang dimiliki rencana."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 msgid "Track the progress of your projects"
 msgstr "Lacak kemajuan project Anda"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
 msgid "Track time spent on projects and tasks"
 msgstr "Lacak waktu yang digunakan pada project dan task"
 
@@ -5654,6 +5718,7 @@ msgstr "Dua Kali Sebulan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "Two tasks cannot depend on each other."
@@ -5668,6 +5733,7 @@ msgstr "Jenis dari aktivitas pengecualian pada rekaman data."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project_stage.py:0
 #, python-format
 msgid "Unarchive Projects"
@@ -5675,6 +5741,7 @@ msgstr "Batalkan Arsip Projec"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task_type.py:0
 #, python-format
 msgid "Unarchive Tasks"
@@ -5687,20 +5754,20 @@ msgstr "Batalkan Arsip Task"
 #: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
 #: model_terms:ir.ui.view,arch_db:project.view_task_search_form_base
 #, python-format
-#. openerp-web
 msgid "Unassigned"
 msgstr "Tak diserah-tugaskan"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project.py:0
 #, python-format
 msgid "Unknown Analytic Account"
 msgstr "Akun Analitik Tidak Diketahui"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form
 msgid "Unread Messages"
 msgstr "Pesan Belum Dibaca"
 
@@ -5815,29 +5882,29 @@ msgstr ""
 "Perbarui layar konfigurasi 5h #feature #v16 @Mitchell !"
 
 #. module: project
+#. openerp-web
 #: model:ir.model.fields,field_description:project.field_project_task_stage_personal__user_id
 #: model:res.groups,name:project.group_project_user
 #: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
-#. openerp-web
 msgid "User"
 msgstr "Pengguna"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_kanban
 msgid "View"
 msgstr "Tampilan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 msgid "View Task"
 msgstr "Lihat Task"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_milestone_view_tree
 #: model_terms:ir.ui.view,arch_db:project.view_project
-#. openerp-web
 msgid "View Tasks"
 msgstr "Lihat Task"
 
@@ -5908,8 +5975,8 @@ msgid "Weeks"
 msgstr "Minggu"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 msgid ""
 "When sharing a project in edit mode, you are giving people access to the "
 "kanban and list views of your tasks.\n"
@@ -5922,8 +5989,8 @@ msgstr ""
 "dari informasi task."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_view_form
 msgid ""
 "When sharing a project in read-only mode, you are giving people access to "
 "the tasks in their portal.\n"
@@ -5964,20 +6031,20 @@ msgid "Working Time"
 msgstr "Waktu Kerja"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "Working Time to Assign"
 msgstr "Waktu Kerja untuk Ditugaskan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
 msgid "Working Time to Close"
 msgstr "Waktu Kerja untuk Ditutup"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_unarchive_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_unarchive_wizard
 msgid ""
 "Would you like to unarchive all of the projects contained in these stages as "
 "well?"
@@ -5986,8 +6053,8 @@ msgstr ""
 "tahap ini?"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_unarchive_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_unarchive_wizard
 msgid ""
 "Would you like to unarchive all of the tasks contained in these stages as "
 "well?"
@@ -6022,6 +6089,7 @@ msgstr "Tahun"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_project_stage.py:0
 #, python-format
 msgid ""
@@ -6037,14 +6105,15 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "You can only set a personal stage on a private task."
 msgstr "Anda hanya dapat menetapkan tahap pribadi pada task privat."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 msgid ""
 "You cannot delete stages containing projects. You can either archive them or "
 "first delete all of their projects."
@@ -6053,8 +6122,8 @@ msgstr ""
 "mereka atau terlebih dahulu menghapus semua project mereka."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_stage_delete_wizard
 msgid ""
 "You cannot delete stages containing projects. You should first delete all of "
 "their projects."
@@ -6063,8 +6132,8 @@ msgstr ""
 "dahulu menghapus semua project mereka."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
 msgid ""
 "You cannot delete stages containing tasks. You can either archive them or "
 "first delete all of their tasks."
@@ -6073,8 +6142,8 @@ msgstr ""
 "mereka atau menghapus semua task mereka terlebih dahulu."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_project_task_type_delete_wizard
 msgid ""
 "You cannot delete stages containing tasks. You should first delete all of "
 "their tasks."
@@ -6084,6 +6153,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "You cannot read %s fields in task."
@@ -6091,6 +6161,7 @@ msgstr "Anda tidak dapat membaca field %s di task."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "You cannot write on %s fields in task."
@@ -6098,20 +6169,21 @@ msgstr "Anda tidak dapat menulis pada field %s di task."
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "You have been assigned to %s"
 msgstr "Anda telah ditugaskan ke %s"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_message_user_assigned
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_message_user_assigned
 msgid "You have been assigned to the"
 msgstr "Anda telah ditugaskan ke"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_share_wizard_confirm_form
 msgid ""
 "You have full control and can revoke portal access anytime. Are you ready to "
 "proceed?"
@@ -6121,6 +6193,7 @@ msgstr ""
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "You have not write access of %s field."
@@ -6159,8 +6232,8 @@ msgstr ""
 "      dipindahkan ke kolom \"Ditolak\"."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_kanban
 msgid "assignees"
 msgstr "ditugasi"
 
@@ -6186,66 +6259,66 @@ msgid "comments"
 msgstr "komentar"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_view_form
 msgid "e.g. Monthly review"
 msgstr "contoh Tinjauan bulanan"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
 #: model_terms:ir.ui.view,arch_db:project.quick_create_project_form
-#. openerp-web
 msgid "e.g. Office Party"
 msgstr "contoh Office Party"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
 #: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#. openerp-web
 msgid "e.g. Product Launch"
 msgstr "contoh Peluncuran Produk"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.project_sharing_quick_create_task_form
 #: model_terms:ir.ui.view,arch_db:project.quick_create_task_form
-#. openerp-web
 msgid "e.g. Send Invitations"
 msgstr "contoh Kirim Undangan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid "e.g. Tasks"
 msgstr "contoh Task"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.personal_task_type_edit
 #: model_terms:ir.ui.view,arch_db:project.project_project_stage_view_form
 #: model_terms:ir.ui.view,arch_db:project.project_project_stage_view_form_quick_create
 #: model_terms:ir.ui.view,arch_db:project.project_project_stage_view_tree
 #: model_terms:ir.ui.view,arch_db:project.task_type_edit
 #: model_terms:ir.ui.view,arch_db:project.task_type_tree
-#. openerp-web
 msgid "e.g. To Do"
 msgstr "contoh To Do"
 
 #. module: project
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 #: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
-#. openerp-web
 msgid "e.g. domain.com"
 msgstr "contoh domain.com"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
 msgid "e.g. office-party"
 msgstr "contoh office-party"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_milestone_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_milestone_view_form
 msgid "e.g: Product Launch"
 msgstr "contoh: Peluncuran Produk"
 
@@ -6297,8 +6370,8 @@ msgid "project."
 msgstr "project."
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.milestone_deadline
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.milestone_deadline
 msgid "ready to be marked as reached"
 msgstr "siap untuk ditandai sebagai tercapai"
 
@@ -6345,20 +6418,21 @@ msgstr "sub-task)"
 
 #. module: project
 #. xrp-python
+#. xrp-javascript
 #: code:addons/project/models/project_task.py:0
 #, python-format
 msgid "task"
 msgstr "task"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "the deadline for the following milestone has been updated:"
 msgstr "deadline untuk meilstone berikut telah diupdate:"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.project_update_default_description
 msgid "the deadline for the following milestones has been updated:"
 msgstr "deadline untuk milestone berikut telah diupdate:"
 
@@ -6407,8 +6481,8 @@ msgstr ""
 "Kepuasan"
 
 #. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_task_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:project.view_task_kanban
 msgid ""
 "{{ record.closed_subtask_count.value }} sub-tasks closed out of "
 "{{ record.subtask_count.value }}"

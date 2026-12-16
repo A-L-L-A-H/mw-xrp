@@ -22,6 +22,7 @@ msgstr ""
 
 #. module: utm
 #. xrp-python
+#. xrp-javascript
 #: code:addons/utm/models/utm_source.py:0
 #, python-format
 msgid "%(content)s (%(model_description)s created on %(create_date)s)"
@@ -53,16 +54,16 @@ msgid "Approved"
 msgstr "Disetujui"
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 msgid "Archive"
 msgstr "Arsip"
 
 #. module: utm
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_form
 #: model_terms:ir.ui.view,arch_db:utm.utm_medium_view_search
 #: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -95,10 +96,10 @@ msgid "Campaign Identifier"
 msgstr "Pengidentifikasi Kampanye"
 
 #. module: utm
+#. openerp-web
 #: model:ir.model.fields,field_description:utm.field_utm_campaign__title
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_form
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_form_quick_create
-#. openerp-web
 msgid "Campaign Name"
 msgstr "Nama kampanye"
 
@@ -108,17 +109,17 @@ msgid "Campaign Stage"
 msgstr "Tahap Kampanye"
 
 #. module: utm
+#. openerp-web
 #: model:ir.actions.act_window,name:utm.action_view_utm_tag
 #: model_terms:ir.ui.view,arch_db:utm.utm_tag_view_tree
-#. openerp-web
 msgid "Campaign Tags"
 msgstr "Tag Kampanye"
 
 #. module: utm
+#. openerp-web
 #: model:ir.actions.act_window,name:utm.utm_campaign_action
 #: model:ir.ui.menu,name:utm.menu_utm_campaign_act
 #: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
-#. openerp-web
 msgid "Campaigns"
 msgstr "Kampanye"
 
@@ -132,8 +133,8 @@ msgstr ""
 "hasilnya."
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
 msgid "Campaigns that are assigned to me"
 msgstr "Kampanye yang ditugaskan ke saya"
 
@@ -208,8 +209,8 @@ msgid "Creative Flow"
 msgstr "Creative Flow"
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 msgid "Delete"
 msgstr "Hapus"
 
@@ -252,8 +253,8 @@ msgid "Done"
 msgstr "Selesai"
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 msgid "Edit"
 msgstr "Edit"
 
@@ -293,8 +294,8 @@ msgstr ""
 "Marketing Anda."
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -362,9 +363,9 @@ msgid "Marketing"
 msgstr "Pemasaran"
 
 #. module: utm
+#. openerp-web
 #: model:ir.model.fields,field_description:utm.field_utm_mixin__medium_id
 #: model_terms:ir.ui.view,arch_db:utm.utm_medium_view_form
-#. openerp-web
 msgid "Medium"
 msgstr "Media"
 
@@ -374,25 +375,25 @@ msgid "Medium Name"
 msgstr "Nama Medium"
 
 #. module: utm
+#. openerp-web
 #: model:ir.actions.act_window,name:utm.utm_medium_action
 #: model:ir.ui.menu,name:utm.menu_utm_medium
 #: model_terms:ir.ui.view,arch_db:utm.utm_medium_view_tree
-#. openerp-web
 msgid "Mediums"
 msgstr "Medium-Medium"
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
 msgid "My Campaigns"
 msgstr "Kampanye-Kampanye Saya"
 
 #. module: utm
+#. openerp-web
 #: model:ir.model.fields,field_description:utm.field_utm_source_mixin__name
 #: model:ir.model.fields,field_description:utm.field_utm_stage__name
 #: model:ir.model.fields,field_description:utm.field_utm_tag__name
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_tree
-#. openerp-web
 msgid "Name"
 msgstr "Nama"
 
@@ -441,15 +442,15 @@ msgid "Report"
 msgstr "Laporan"
 
 #. module: utm
+#. openerp-web
 #: model:ir.model.fields,field_description:utm.field_utm_campaign__user_id
 #: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
-#. openerp-web
 msgid "Responsible"
 msgstr "Penanggung Jawab"
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_kanban
 msgid "Restore"
 msgstr "Pulihkan"
 
@@ -478,8 +479,8 @@ msgid "Schedule"
 msgstr "Jadwal"
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_medium_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_medium_view_search
 msgid "Search UTM Medium"
 msgstr "Cari UTM Medium"
 
@@ -518,11 +519,11 @@ msgid "Soft-Launch Flow"
 msgstr "Soft-Launch Flow"
 
 #. module: utm
+#. openerp-web
 #: model:ir.model.fields,field_description:utm.field_utm_mixin__source_id
 #: model:ir.model.fields,field_description:utm.field_utm_source_mixin__source_id
 #: model_terms:ir.ui.view,arch_db:utm.utm_source_view_form
 #: model_terms:ir.ui.view,arch_db:utm.utm_source_view_tree
-#. openerp-web
 msgid "Source"
 msgstr "Sumber"
 
@@ -538,17 +539,17 @@ msgid "Sources"
 msgstr "Sumber-Sumber"
 
 #. module: utm
+#. openerp-web
 #: model:ir.model.fields,field_description:utm.field_utm_campaign__stage_id
 #: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
-#. openerp-web
 msgid "Stage"
 msgstr "Tahapan"
 
 #. module: utm
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:utm.utm_stage_view_form
 #: model_terms:ir.ui.view,arch_db:utm.utm_stage_view_search
 #: model_terms:ir.ui.view,arch_db:utm.utm_stage_view_tree
-#. openerp-web
 msgid "Stages"
 msgstr "Tahap"
 
@@ -576,14 +577,15 @@ msgid "Tag name already exists!"
 msgstr "Nama tag sudah ada!"
 
 #. module: utm
+#. openerp-web
 #: model:ir.model.fields,field_description:utm.field_utm_campaign__tag_ids
 #: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
-#. openerp-web
 msgid "Tags"
 msgstr "Label"
 
 #. module: utm
 #. xrp-python
+#. xrp-javascript
 #: code:addons/utm/models/utm_medium.py:0
 #, python-format
 msgid ""
@@ -657,16 +659,16 @@ msgstr ""
 "secara tepat waktu."
 
 #. module: utm
+#. openerp-web
 #: model:ir.model,name:utm.model_utm_campaign
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_form
-#. openerp-web
 msgid "UTM Campaign"
 msgstr "Kampanye UTM"
 
 #. module: utm
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_tree
 #: model_terms:ir.ui.view,arch_db:utm.view_utm_campaign_view_search
-#. openerp-web
 msgid "UTM Campaigns"
 msgstr "Kampanye UTM"
 
@@ -732,6 +734,7 @@ msgstr "Gunakan Ini Untuk Kampanye Saya"
 
 #. module: utm
 #. xrp-python
+#. xrp-javascript
 #: code:addons/utm/models/utm_source.py:0
 #, python-format
 msgid ""
@@ -742,26 +745,26 @@ msgstr ""
 "Namanya harus unik!"
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_stage_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_stage_view_form
 msgid "e.g. \"Brainstorming\""
 msgstr "contoh \"Brainstorming\""
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_source_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_source_view_tree
 msgid "e.g. \"Christmas Mailing\""
 msgstr "contoh \"Email Natal\""
 
 #. module: utm
-#: model_terms:ir.ui.view,arch_db:utm.utm_medium_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:utm.utm_medium_view_tree
 msgid "e.g. \"Email\""
 msgstr "contoh \"Email\""
 
 #. module: utm
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_form
 #: model_terms:ir.ui.view,arch_db:utm.utm_campaign_view_form_quick_create
-#. openerp-web
 msgid "e.g. Black Friday"
 msgstr "contoh Black Friday"

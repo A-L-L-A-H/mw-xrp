@@ -28,6 +28,7 @@ msgstr "# Pertemuan"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid ""
@@ -39,6 +40,7 @@ msgstr ""
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "%(day)s at (%(start)s To %(end)s) (%(timezone)s)"
@@ -46,6 +48,7 @@ msgstr "%(day)s pada (%(start)s Sampai %(end)s) (%(timezone)s)"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_attendee.py:0
 #, python-format
 msgid "%s has accepted the invitation"
@@ -53,6 +56,7 @@ msgstr "%s telah menerima undangan"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_attendee.py:0
 #, python-format
 msgid "%s has declined the invitation"
@@ -1213,8 +1217,8 @@ msgstr ""
 "            "
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.res_partner_kanban_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.res_partner_kanban_view
 msgid ""
 "<i class=\"fa fa-fw fa-calendar\" aria-label=\"Meetings\" role=\"img\" "
 "title=\"Meetings\"/>"
@@ -1223,27 +1227,27 @@ msgstr ""
 "title=\"Meeting\"/>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 msgid "<span class=\"fa fa-plus\"/> <span>XRP meeting</span>"
 msgstr "<span class=\"fa fa-plus\"/> <span>XRP meeting</span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "<span class=\"fa fa-plus\"/><span> XRP meeting</span>"
 msgstr "<span class=\"fa fa-plus\"/><span> XRP meeting</span>"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
-#. openerp-web
 msgid "<span class=\"fa fa-times\"/><span> Clear meeting</span>"
 msgstr "<span class=\"fa fa-times\"/><span> Hapus meeting</span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid ""
 "<span class=\"fw-bold text-nowrap\" invisible=\"rrule_type_ui not in "
 "['weekly', 'custom'] or (rrule_type_ui == 'custom' and rrule_type != "
@@ -1254,53 +1258,53 @@ msgstr ""
 "'weekly')\">Diulang pada</span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 msgid "<span class=\"me-1 o_form_label\">Google Calendar</span>"
 msgstr "<span class=\"me-1 o_form_label\">Google Calendar</span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 msgid "<span class=\"me-1 o_form_label\">Outlook Calendar</span>"
 msgstr "<span class=\"me-1 o_form_label\">Outlook Calendar</span>"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
-#. openerp-web
 msgid "<span class=\"oi oi-arrow-right\"/><span> Join video call</span>"
 msgstr "<span class=\"oi oi-arrow-right\"/><span> Masuk ke video call</span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "<span invisible=\"allday\" style=\"white-space: pre;\"> or </span>"
 msgstr "<span invisible=\"allday\" style=\"white-space: pre;\"> atau </span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "<span> Attendees</span>"
 msgstr "<span> Peserta</span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "<span> hours</span>"
 msgstr "<span> jam</span>"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 msgid ""
 "<strong>Save</strong> this page and come back here to set up the feature."
 msgstr ""
 "<strong>Simpan</strong> halaman ini dan kembali lagi untuk mengatur hal ini. "
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid ""
 "<strong>The following attendees have invalid email addresses and won't "
 "receive any email notifications:</strong>"
@@ -1314,9 +1318,9 @@ msgid "A user cannot have the same contact twice."
 msgstr "Pengguna tidak dapat memiliki kontak yang sama dua kali"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
-#. openerp-web
 msgid "Accept"
 msgstr "Terima"
 
@@ -1381,20 +1385,20 @@ msgid "Add"
 msgstr "Tambahkan"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 msgid "Add attendees..."
 msgstr "Tambahkan peserta..."
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Add description"
 msgstr "Tambahkan keterangan"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 msgid "Add title"
 msgstr "Tambahkan judul"
 
@@ -1419,6 +1423,7 @@ msgstr "Sepanjang hari"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "All Day, %(day)s"
@@ -1433,9 +1438,9 @@ msgid "All events"
 msgstr "Semua acara"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -1457,9 +1462,9 @@ msgid "Attendee"
 msgstr "Peserta"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__partner_ids
 #: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
-#. openerp-web
 msgid "Attendees"
 msgstr "Peserta"
 
@@ -1496,12 +1501,12 @@ msgstr "Acara Dasar"
 
 #. module: calendar
 #. xrp-python
+#. openerp-web
 #: code:addons/calendar/models/calendar_event.py:0
 #: model:ir.model.fields.selection,name:calendar.selection__calendar_attendee__availability__busy
 #: model:ir.model.fields.selection,name:calendar.selection__calendar_event__show_as__busy
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 #, python-format
-#. openerp-web
 msgid "Busy"
 msgstr "Sibuk"
 
@@ -1512,21 +1517,21 @@ msgid "By day"
 msgstr "Menurut Hari"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.ui.menu,name:calendar.calendar_event_menu
 #: model:ir.ui.menu,name:calendar.mail_menu_calendar
 #: model:ir.ui.menu,name:calendar.menu_calendar_configuration
 #: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:calendar.res_users_view_form
-#. openerp-web
 msgid "Calendar"
 msgstr "Kalender"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.actions.act_window,name:calendar.action_calendar_alarm
 #: model:ir.ui.menu,name:calendar.menu_calendar_alarm
 #: model_terms:ir.ui.view,arch_db:calendar.calendar_alarm_view_form
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_alarm_tree
-#. openerp-web
 msgid "Calendar Alarm"
 msgstr "Alarm Kalender"
 
@@ -1548,8 +1553,8 @@ msgid "Calendar Filters"
 msgstr "Filter Kalender"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 msgid "Calendar Invitation"
 msgstr "Kalender Undangan"
 
@@ -1574,8 +1579,8 @@ msgid "Calendar Provider Configuration Wizard"
 msgstr "Wizard Konfigurasi Penyedia Kalender"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 msgid "Calendar Settings"
 msgstr "Pengaturan Kalender"
 
@@ -1605,9 +1610,9 @@ msgid "Calendar: Reminder"
 msgstr "Kalender: Pengingat"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.calendar_popover_delete_view
 #: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
-#. openerp-web
 msgid "Cancel"
 msgstr "Batal"
 
@@ -1642,14 +1647,14 @@ msgstr ""
 "Semua Acara tidak diizinkan saat tanggal atau waktu dimodifikasi"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 msgid "Client ID"
 msgstr "Client ID"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 msgid "Client Secret"
 msgstr "Klien Rahasia"
 
@@ -1702,6 +1707,7 @@ msgstr "Kontak"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "Contact Attendees"
@@ -1753,9 +1759,9 @@ msgid "Daily"
 msgstr "Harian"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
-#. openerp-web
 msgid "Date"
 msgstr "Tanggal"
 
@@ -1772,8 +1778,8 @@ msgid "Day"
 msgstr "Hari"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Day of Month"
 msgstr "Tanggal Bulan"
 
@@ -1791,9 +1797,9 @@ msgid "Days"
 msgstr "Hari"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
-#. openerp-web
 msgid "Decline"
 msgstr "Tolak"
 
@@ -1811,8 +1817,8 @@ msgid "Delete"
 msgstr "Hapus"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_popover_delete_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_popover_delete_view
 msgid "Delete Event"
 msgstr "Hapus Acara"
 
@@ -1832,15 +1838,15 @@ msgid "Delete this event"
 msgstr "Hapus acara ini"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 msgid "Describe your meeting"
 msgstr "Deskripsikan meeting Anda"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__description
 #: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
-#. openerp-web
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -1904,9 +1910,9 @@ msgid "Dtstart"
 msgstr "Dtstart"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__duration
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
-#. openerp-web
 msgid "Duration"
 msgstr "Durasi"
 
@@ -1916,8 +1922,8 @@ msgid "Duration in minutes"
 msgstr "Durasi dalam menit"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "EMAIL"
 msgstr "EMAIL"
 
@@ -1929,8 +1935,8 @@ msgid "Edit Recurrent event"
 msgstr "Edit acara Rutin"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Edit recurring event"
 msgstr "Edit acara rutin"
 
@@ -1961,9 +1967,9 @@ msgid "Employee"
 msgstr "Karyawan"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__stop_date
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_tree
-#. openerp-web
 msgid "End Date"
 msgstr "Tanggal Berakhir"
 
@@ -2005,6 +2011,7 @@ msgstr "Waktu Acara"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Days"
@@ -2012,6 +2019,7 @@ msgstr "Setiap %(interval)s Hari"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Days for %(count)s events"
@@ -2019,6 +2027,7 @@ msgstr "Setiap %(interval)s Hari untuk %(count)s acara"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Days until %(until)s"
@@ -2026,6 +2035,7 @@ msgstr "Setiap %(interval)s Hari sampai %(until)s"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Months day %(day)s"
@@ -2033,6 +2043,7 @@ msgstr "Setiap %(interval)s Bulan %(day)s day"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Months day %(day)s for %(count)s events"
@@ -2040,6 +2051,7 @@ msgstr "Setiap %(interval)s Bulan %(day)s hari untuk %(count)s acara"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Months day %(day)s until %(until)s"
@@ -2047,6 +2059,7 @@ msgstr "Setiap %(interval)s Bulan %(day)s hari sampai %(until)s"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Months on the %(position)s %(weekday)s"
@@ -2054,6 +2067,7 @@ msgstr "Setiap %(interval)s Bulan pada %(position)s %(weekday)s"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid ""
@@ -2064,6 +2078,7 @@ msgstr ""
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid ""
@@ -2073,6 +2088,7 @@ msgstr ""
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Weeks on %(days)s"
@@ -2080,6 +2096,7 @@ msgstr "Setiap %(interval)s Minggu pada %(days)s"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Weeks on %(days)s for %(count)s events"
@@ -2087,6 +2104,7 @@ msgstr "Setiap %(interval)s Minggu pada %(days)s untuk %(count)s acara"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Weeks on %(days)s until %(until)s"
@@ -2094,6 +2112,7 @@ msgstr "Setiap %(interval)s Minggu pada %(days)s sampai %(until)s"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Years"
@@ -2101,6 +2120,7 @@ msgstr "Setiap %(interval)s Tahun"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Years for %(count)s events"
@@ -2108,6 +2128,7 @@ msgstr "Setiap %(interval)s Tahun untuk %(count)s acara"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "Every %(interval)s Years until %(until)s"
@@ -2115,6 +2136,7 @@ msgstr "Setiap %(interval)s Tahun sampai %(until)s"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/mail_activity.py:0
 #, python-format
 msgid "Feedback: %(feedback)s"
@@ -2128,6 +2150,7 @@ msgstr "Pertama"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "First you have to specify the date of the invitation."
@@ -2161,8 +2184,8 @@ msgid "Fourth"
 msgstr "Keempat"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 msgid "Free"
 msgstr "Bebas"
 
@@ -2184,14 +2207,14 @@ msgid "Google"
 msgstr "Google"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 msgid "Google Calendar"
 msgstr "Google Calendar"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 msgid "Google Calendar icon"
 msgstr "Ikon Google Calendar"
 
@@ -2211,8 +2234,8 @@ msgid "Google Synchronization Paused"
 msgstr "Sinkronisasi Google Dipause"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -2301,8 +2324,8 @@ msgid "Invitation Token"
 msgstr "Token Undangan"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Invitation details"
 msgstr "Detail Undangan"
 
@@ -2312,8 +2335,8 @@ msgid "Invitation email to new attendees"
 msgstr "Email undangan ke peserta baru"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 msgid "Invitation for"
 msgstr "Undangan untuk"
 
@@ -2323,8 +2346,8 @@ msgid "Invitation to {{ object.event_id.name }}"
 msgstr "Undangan ke {{ object.event_id.name }}"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Invitations"
 msgstr "Undangan"
 
@@ -2344,10 +2367,10 @@ msgid "Is the Organizer Alone"
 msgstr "Apakah Organizer Sendiri"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_calendar
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
-#. openerp-web
 msgid "Join Video Call"
 msgstr "Masuk ke Video Call"
 
@@ -2394,15 +2417,15 @@ msgid "Let the event automatically repeat at that interval"
 msgstr "Biarkan acara mengulang otomatis pada interval tersebut"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__location
 #: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
-#. openerp-web
 msgid "Location"
 msgstr "Lokasi"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 msgid "Logo"
 msgstr "Logo"
 
@@ -2425,14 +2448,15 @@ msgid "Me"
 msgstr "Saya"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields.selection,name:calendar.selection__mail_activity_type__category__meeting
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
-#. openerp-web
 msgid "Meeting"
 msgstr "Rapat"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid ""
@@ -2447,10 +2471,10 @@ msgid "Meeting Subject"
 msgstr "Pokok Pertemuan"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.actions.act_window,name:calendar.action_calendar_event_type
 #: model:ir.ui.menu,name:calendar.menu_calendar_event_type
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_type_tree
-#. openerp-web
 msgid "Meeting Types"
 msgstr "Jenis Rapat"
 
@@ -2465,6 +2489,7 @@ msgid "Meeting linked"
 msgstr "Pertemuan terkait"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.actions.act_window,name:calendar.action_calendar_event
 #: model:ir.model.fields,field_description:calendar.field_res_partner__meeting_ids
 #: model:ir.model.fields,field_description:calendar.field_res_users__meeting_ids
@@ -2473,7 +2498,6 @@ msgstr "Pertemuan terkait"
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_tree
 #: model_terms:ir.ui.view,arch_db:calendar.view_partners_form
-#. openerp-web
 msgid "Meetings"
 msgstr "Pertemuan"
 
@@ -2488,8 +2512,8 @@ msgid "Messages"
 msgstr "Pesan"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 msgid "Microsoft Outlook icon"
 msgstr "Ikon Microsoft Outlook"
 
@@ -2539,8 +2563,8 @@ msgid "More Options"
 msgstr "Lebih Banyak Opsi"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 msgid "My Meetings"
 msgstr "Pertemuan Saya"
 
@@ -2579,14 +2603,14 @@ msgid "No"
 msgstr "Tidak"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 msgid "No I'm not going."
 msgstr "Tidak, saya tidak hadir."
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 msgid "No feedback yet"
 msgstr "Belum ada umpan balik"
 
@@ -2686,14 +2710,14 @@ msgid "Onboarding Step"
 msgstr "Langkah Onbaording"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Online Meeting"
 msgstr "Online Meeting"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 msgid "Only Internal Users"
 msgstr "Hanya User Internal"
 
@@ -2703,9 +2727,9 @@ msgid "Only internal users"
 msgstr "Hanya pengguna internal"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.mail_activity_schedule_view_form
 #: model_terms:ir.ui.view,arch_db:calendar.mail_activity_view_form_popup
-#. openerp-web
 msgid "Open Calendar"
 msgstr "Buka Kalender"
 
@@ -2715,9 +2739,9 @@ msgid "Option"
 msgstr "Opsi"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__user_id
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_calendar
-#. openerp-web
 msgid "Organizer"
 msgstr "Pengelola"
 
@@ -2727,8 +2751,8 @@ msgid "Outlook"
 msgstr "Outlook"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 msgid "Outlook Calendar"
 msgstr "Kalender Outlook"
 
@@ -2773,22 +2797,22 @@ msgid "Privacy"
 msgstr "Privasi"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields.selection,name:calendar.selection__calendar_event__privacy__private
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
-#. openerp-web
 msgid "Private"
 msgstr "Pribadi"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields.selection,name:calendar.selection__calendar_event__privacy__public
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
-#. openerp-web
 msgid "Public"
 msgstr "Umum"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 msgid "Read More"
 msgstr "Lihat Lebih"
 
@@ -2814,9 +2838,9 @@ msgid "Recurrence Update"
 msgstr "Update Pengulangan"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__recurrency
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
-#. openerp-web
 msgid "Recurrent"
 msgstr "Berulang"
 
@@ -2852,8 +2876,8 @@ msgid "Repeat Until"
 msgstr "Ulangi Hingga"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Repeat every"
 msgstr "Ulang setiap"
 
@@ -2875,8 +2899,8 @@ msgid "Reschedule"
 msgstr "Jadwal Ulang"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 msgid "Responsible"
 msgstr "Penanggung Jawab"
 
@@ -2909,6 +2933,7 @@ msgstr "Jadwalkan berdasarkan"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/wizard/mail_activity_schedule.py:0
 #, python-format
 msgid ""
@@ -2919,8 +2944,8 @@ msgstr ""
 "dari satu record."
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_search
 msgid "Search Meetings"
 msgstr "Cari Pertemuan"
 
@@ -2931,26 +2956,26 @@ msgid "Second"
 msgstr "Kedua"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Select attendees..."
 msgstr "Pilih peserta..."
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Send Email to attendees"
 msgstr "Kirim Email ke peserta"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Send Invitations"
 msgstr "Kirim Undangan"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_tree
 msgid "Send Mail"
 msgstr "Kirim email"
 
@@ -2993,9 +3018,9 @@ msgid "Start"
 msgstr "Mulai"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__start_date
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_tree
-#. openerp-web
 msgid "Start Date"
 msgstr "Tanggal Mulai"
 
@@ -3010,8 +3035,8 @@ msgid "Status"
 msgstr "Status"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Status:"
 msgstr "Status:"
 
@@ -3026,14 +3051,14 @@ msgid "Stop date of an event, without time for full days events"
 msgstr "Tanggal berakhirnya acara, tanpa jam untuk acara sehari penuh"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_tree
 msgid "Subject"
 msgstr "Judul"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.calendar_popover_delete_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.calendar_popover_delete_view
 msgid "Submit"
 msgstr "Menyerahkan"
 
@@ -3050,16 +3075,16 @@ msgid "Sunday"
 msgstr "Minggu"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
-#. openerp-web
 msgid "Synchronize your calendar with Google Calendar"
 msgstr "Sinkronisasi kalendar Anda dengan Google Calendar"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.calendar_provider_config_view_form
 #: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
-#. openerp-web
 msgid "Synchronize your calendar with Outlook"
 msgstr "Sinkronisasikan kalender Anda dengan Outlook"
 
@@ -3079,8 +3104,8 @@ msgid "Template used to render mail reminder content."
 msgstr "Templat yang digunakan untuk merender konten pengingat email."
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 msgid "Tentative"
 msgstr "Sementara"
 
@@ -3090,8 +3115,8 @@ msgid "Tentative Count"
 msgstr "Jumlah Tentatif"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "The"
 msgstr "The"
 
@@ -3112,6 +3137,7 @@ msgstr "Hari harus di antara 1 dan 31"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid ""
@@ -3121,6 +3147,7 @@ msgstr ""
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "The ending date cannot be earlier than the starting date."
@@ -3128,6 +3155,7 @@ msgstr "Tanggal akhir tidak boleh lebih dulu dari tanggal mulai."
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "The interval cannot be negative."
@@ -3135,6 +3163,7 @@ msgstr "Interval tidak boleh negatif."
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "The number of repetitions cannot be negative."
@@ -3142,6 +3171,7 @@ msgstr "Jumlah pengulangan tidak boleh negatif."
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "There are no attendees on these events"
@@ -3194,6 +3224,7 @@ msgstr "Timezone yang digunakan untuk menampilkan waktu di templat email"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/res_users.py:0
 #, python-format
 msgid "Today's Meetings"
@@ -3223,14 +3254,15 @@ msgstr "Jenis"
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "Unable to save the recurrence with \"This Event\""
 msgstr "Tidak dapat menyimpan pengulangan dengan \"Acara Ini\""
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "Uncertain"
 msgstr "Tidak pasti"
 
@@ -3240,9 +3272,9 @@ msgid "Unit"
 msgstr "Unit"
 
 #. module: calendar
+#. openerp-web
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__until
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
-#. openerp-web
 msgid "Until"
 msgstr "Hingga"
 
@@ -3267,9 +3299,9 @@ msgid "Videocall Source"
 msgstr "Sumber VIdeocall"
 
 #. module: calendar
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
-#. openerp-web
 msgid "Videocall URL"
 msgstr "URL Videocall"
 
@@ -3334,13 +3366,14 @@ msgid "Yes"
 msgstr "Ya"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.invitation_page_anonymous
 msgid "Yes I'm going."
 msgstr "Ya, saya akan datang."
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_event.py:0
 #, python-format
 msgid "You can't update a recurrence without base event."
@@ -3348,6 +3381,7 @@ msgstr "Anda tidak dapat mengupdate pengulangan tanpa acara dasar."
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_attendee.py:0
 #, python-format
 msgid "You cannot duplicate a calendar attendee."
@@ -3355,6 +3389,7 @@ msgstr "Anda tidak dapat menggandakan peserta kalender."
 
 #. module: calendar
 #. xrp-python
+#. xrp-javascript
 #: code:addons/calendar/models/calendar_recurrence.py:0
 #, python-format
 msgid "You have to choose at least one day in the week"
@@ -3382,8 +3417,8 @@ msgid "attendees"
 msgstr "peserta"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "awaiting"
 msgstr "menunggu"
 
@@ -3395,26 +3430,26 @@ msgid "declined"
 msgstr "ditolak"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "e.g. Business Lunch"
 msgstr "mis: Makan Siang Bisnis"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "e.g: 12/31/2023"
 msgstr "contoh: 12/31/2023"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "maybe,"
 msgstr "mungkin,"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "no,"
 msgstr "tidak,"
 
@@ -3433,8 +3468,8 @@ msgid "uncertain"
 msgstr "tidak yakin"
 
 #. module: calendar
-#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
 msgid "yes,"
 msgstr "ya,"
 

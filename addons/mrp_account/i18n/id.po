@@ -21,56 +21,56 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.mrp_production_form_view_inherited
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.mrp_production_form_view_inherited
 msgid "<span class=\"o_stat_text\">Analytic Account</span>"
 msgstr "<span class=\"o_stat_text\">Akun Analitik</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.mrp_production_form_view_inherited
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.mrp_production_form_view_inherited
 msgid "<span class=\"o_stat_text\">Valuation</span>"
 msgstr "<span class=\"o_stat_text\">Valuation</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "<span style=\"margin-right: 15px;\">Total</span>"
 msgstr "<span style=\"margin-right: 15px;\">Total</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "<span>Amount</span>"
 msgstr "<span>Nominal</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "<span>Date</span>"
 msgstr "<span>Tanggal</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "<span>Product</span>"
 msgstr "<span>Produk</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "<span>Quantity</span>"
 msgstr "<span>Jumlah</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "<span>Ref.</span>"
 msgstr "<span>Referensi.</span>"
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "<span>Unit of Measure</span>"
 msgstr "<span>Satuan Ukuran</span>"
 
@@ -83,6 +83,7 @@ msgstr "Akun Analitik"
 
 #. module: mrp_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mrp_account/models/mrp_production.py:0
 #, python-format
 msgid "Analytic Accounts"
@@ -131,10 +132,10 @@ msgstr "Daftar Kebutuhan Material (BOM)"
 
 #. module: mrp_account
 #. xrp-python
+#. openerp-web
 #: code:addons/mrp_account/models/analytic_account.py:0
 #: model_terms:ir.ui.view,arch_db:mrp_account.account_analytic_account_view_form_mrp
 #, python-format
-#. openerp-web
 msgid "Bills of Materials"
 msgstr "Daftar Kebutuhan Material (BOM)"
 
@@ -154,20 +155,20 @@ msgid "Category"
 msgstr "Kategori"
 
 #. module: mrp_account
+#. openerp-web
 #: model:ir.actions.server,name:mrp_account.action_compute_price_bom_product
 #: model:ir.actions.server,name:mrp_account.action_compute_price_bom_template
 #: model_terms:ir.ui.view,arch_db:mrp_account.product_product_ext_form_view2
 #: model_terms:ir.ui.view,arch_db:mrp_account.product_product_view_form_normal_inherit_extended
 #: model_terms:ir.ui.view,arch_db:mrp_account.product_variant_easy_edit_view_bom_inherit
-#. openerp-web
 msgid "Compute Price from BoM"
 msgstr "Hitung Harga dari BoM"
 
 #. module: mrp_account
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:mrp_account.product_product_ext_form_view2
 #: model_terms:ir.ui.view,arch_db:mrp_account.product_product_view_form_normal_inherit_extended
 #: model_terms:ir.ui.view,arch_db:mrp_account.product_variant_easy_edit_view_bom_inherit
-#. openerp-web
 msgid ""
 "Compute the price of the product using products and operations of related "
 "bill of materials, for manufactured products only."
@@ -215,10 +216,10 @@ msgstr "Manufacturing Order"
 
 #. module: mrp_account
 #. xrp-python
+#. openerp-web
 #: code:addons/mrp_account/models/analytic_account.py:0
 #: model_terms:ir.ui.view,arch_db:mrp_account.account_analytic_account_view_form_mrp
 #, python-format
-#. openerp-web
 msgid "Manufacturing Orders"
 msgstr "Manufacturing Orders"
 
@@ -291,8 +292,8 @@ msgstr ""
 "tersisa pada akun setelah produksi selesai."
 
 #. module: mrp_account
-#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:mrp_account.report_wip
 msgid "WIP Report for"
 msgstr "Laporan WIP untuk"
 
@@ -328,6 +329,7 @@ msgstr "Jumlah SPK"
 
 #. module: mrp_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mrp_account/models/analytic_account.py:0
 #, python-format
 msgid "Work Orders"
@@ -340,6 +342,7 @@ msgstr "Pusat kerja"
 
 #. module: mrp_account
 #. xrp-python
+#. xrp-javascript
 #: code:addons/mrp_account/models/mrp_production.py:0
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 #, python-format

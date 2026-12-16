@@ -23,8 +23,8 @@ msgstr ""
 "X-Generator: Weblate 5.16.2\n"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-address-card text-primary mt-1\"/>\n"
 "                    <b>Address</b>"
@@ -33,8 +33,8 @@ msgstr ""
 "                    <b>Alamat</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-building mt-1 text-primary\"/>\n"
 "                    <b>Type</b>"
@@ -43,8 +43,8 @@ msgstr ""
 "                    <b>Tipe</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-building text-primary\"/>\n"
 "                    <b>Company type</b>"
@@ -53,8 +53,8 @@ msgstr ""
 "                    <b>Tipe perusahaan</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-calendar text-primary\"/>\n"
 "                    <b>Founded</b>"
@@ -63,8 +63,8 @@ msgstr ""
 "                    <b>Didirikan</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-cube text-primary\"/>\n"
 "                    <b>Technologies Used</b>"
@@ -73,8 +73,8 @@ msgstr ""
 "                    <b>Teknologi yang Digunakan</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-envelope text-primary\" style=\"margin-top: 3px;"
 "\"/>\n"
@@ -85,8 +85,8 @@ msgstr ""
 "                    <b>Email</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-envelope text-primary\"/>\n"
 "                    <b>Email</b>"
@@ -95,8 +95,8 @@ msgstr ""
 "                    <b>Email</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-folder mt-1 text-primary\"/>\n"
 "                    <b>Tax ID</b>"
@@ -105,8 +105,8 @@ msgstr ""
 "                    <b>ID Pajak</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-globe mt-1 text-primary\"/>\n"
 "                    <b>Website</b>"
@@ -115,8 +115,8 @@ msgstr ""
 "                    <b>Website</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-globe text-primary\"/>\n"
 "                    <b>Timezone</b>"
@@ -125,8 +125,8 @@ msgstr ""
 "                    <b>Zona waktu</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-industry text-primary\"/>\n"
 "                    <b>Industries</b>"
@@ -135,8 +135,8 @@ msgstr ""
 "                    <b>Industri</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-industry text-primary\"/>\n"
 "                    <b>Sectors</b>"
@@ -145,8 +145,8 @@ msgstr ""
 "                    <b>Sektor-Sektor</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-money mt-1 text-primary\"/>\n"
 "                    <b>Estimated revenue</b>"
@@ -155,8 +155,8 @@ msgstr ""
 "                    <b>Estimasi pendapatan</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-money text-primary\"/>\n"
 "                    <b>Estimated revenue</b>"
@@ -165,8 +165,8 @@ msgstr ""
 "                    <b>Perkiraan pendapatan</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-phone mt-1 text-primary\"/>\n"
 "                    <b>Phone</b>"
@@ -175,8 +175,8 @@ msgstr ""
 "                    <b>Telepon</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-phone text-primary\"/>\n"
 "                    <b>Phone</b>"
@@ -185,8 +185,8 @@ msgstr ""
 "                    <b>Telepon</b>"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-twitter text-primary\"/>\n"
 "                    <b>Twitter</b>"
@@ -195,9 +195,9 @@ msgstr ""
 "                    <b>Twitter</b>"
 
 #. module: iap_mail
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
-#. openerp-web
 msgid ""
 "<i class=\"fa fa-fw me-2 fa-users text-primary\"/>\n"
 "                    <b>Employees</b>"
@@ -206,9 +206,9 @@ msgstr ""
 "                    <b>Karyawan-Karyawan</b>"
 
 #. module: iap_mail
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
-#. openerp-web
 msgid "<span> per year</span>"
 msgstr "<span> per tahun</span>"
 
@@ -225,13 +225,13 @@ msgid "IAP Account"
 msgstr "Akun IAP"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid "followers"
 msgstr "follower"
 
 #. module: iap_mail
-#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid "http://www.twitter.com/"
 msgstr "http://www.twitter.com/"

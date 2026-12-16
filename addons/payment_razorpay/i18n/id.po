@@ -21,8 +21,8 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: payment_razorpay
-#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 msgid ""
 "<i class=\"oi oi-fw o_button_icon oi-arrow-right\"/>\n"
 "                        Enable recurring payments on Razorpay"
@@ -32,6 +32,7 @@ msgstr ""
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -45,25 +46,27 @@ msgstr "Kode"
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_provider.py:0
 #, python-format
 msgid "Could not establish the connection to the API."
 msgstr "Tidak dapat membuat hubungan ke API."
 
 #. module: payment_razorpay
-#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 msgid "Key Id"
 msgstr "Key Id"
 
 #. module: payment_razorpay
-#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 msgid "Key Secret"
 msgstr "Key Secret"
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "No transaction found matching reference %s."
@@ -108,6 +111,7 @@ msgstr "Razorpay Webhook Secret"
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_provider.py:0
 #, python-format
 msgid "Razorpay gave us the following information: '%s'"
@@ -115,6 +119,7 @@ msgstr "Razorpay memberikan kami informasi berikut: '%s'"
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with invalid status: %s"
@@ -122,6 +127,7 @@ msgstr "Menerima data dengan status tidak valid: %s"
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing entity id."
@@ -129,6 +135,7 @@ msgstr "Menerima data tanpa entity id."
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing reference."
@@ -136,6 +143,7 @@ msgstr "Menerima data dengan referensi yang kurang lengkap."
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing status."
@@ -143,6 +151,7 @@ msgstr "Menerima data tanpa status."
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "Received incomplete refund data."
@@ -155,6 +164,7 @@ msgstr "Key yang hanya digunakan untuk mengidentifikasi akun dengan Razorpay."
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "The phone number is invalid."
@@ -162,6 +172,7 @@ msgstr "Nomor telepon tidak valid"
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "The phone number is missing."
@@ -174,6 +185,7 @@ msgstr "Kode teknis penyedia pembayaran ini."
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "The transaction is not linked to a token."
@@ -181,6 +193,7 @@ msgstr "Transaksi ini tidak terhubung ke token."
 
 #. module: payment_razorpay
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_razorpay/models/payment_transaction.py:0
 #, python-format
 msgid "Transactions processed by Razorpay can't be manually voided from XRP."
@@ -189,8 +202,8 @@ msgstr ""
 "dari XRP."
 
 #. module: payment_razorpay
-#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
 msgid "Webhook Secret"
 msgstr "Webhook Secret"
 

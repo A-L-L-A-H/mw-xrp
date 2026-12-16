@@ -25,6 +25,7 @@ msgstr ""
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 #, python-format
 msgid "\"Check Out\" time cannot be earlier than \"Check In\" time."
@@ -32,14 +33,15 @@ msgstr "Jam \"Absen Keluar\" harus lebih awal dari jam \"Absen Masuk\"."
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 #, python-format
 msgid "%s : (%s-%s)"
 msgstr "%s : (%s-%s)"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid ""
 "<br/>\n"
 "                            <span>\n"
@@ -56,8 +58,8 @@ msgstr ""
 "                            <br/>"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.view_hr_attendance_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.view_hr_attendance_kanban
 msgid ""
 "<i class=\"fa fa-calendar\" aria-label=\"Period\" role=\"img\" "
 "title=\"Period\"/>"
@@ -66,9 +68,9 @@ msgstr ""
 "title=\"Periode\"/>"
 
 #. module: hr_attendance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_user_view_form
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_employee_form_inherit_hr_attendance
-#. openerp-web
 msgid ""
 "<span class=\"o_stat_text\">\n"
 "                            This Month\n"
@@ -79,15 +81,15 @@ msgstr ""
 "                        </span>"
 
 #. module: hr_attendance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_user_view_form
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_employee_form_inherit_hr_attendance
-#. openerp-web
 msgid "<span class=\"o_stat_text\">Extra Hours</span>"
 msgstr "<span class=\"o_stat_text\">Jam Tambahan</span>"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_employees_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_employees_view_kanban
 msgid ""
 "<span id=\"oe_hr_attendance_status\" class=\"fa fa-circle text-success "
 "me-1\" role=\"img\" aria-label=\"Available\" title=\"Available\"/>"
@@ -96,8 +98,8 @@ msgstr ""
 "me-1\" role=\"img\" aria-label=\"Available\" title=\"Tersedia\"/>"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_employees_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_employees_view_kanban
 msgid ""
 "<span id=\"oe_hr_attendance_status\" class=\"fa fa-circle text-warning "
 "me-1\" role=\"img\" aria-label=\"Not available\" title=\"Not available\">\n"
@@ -108,14 +110,14 @@ msgstr ""
 "                                    </span>"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "<span> Minutes</span>"
 msgstr "<span> Menit</span>"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid ""
 "<span> Minutes</span>\n"
 "                                <br/>\n"
@@ -126,14 +128,14 @@ msgstr ""
 "                                <br/>"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "<span> seconds</span>"
 msgstr "<span> detik</span>"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "<span>Time Period </span>"
 msgstr "<span>Periode Waktu</span>"
 
@@ -143,8 +145,8 @@ msgid "Action Needed"
 msgstr "Action Dibutuhkan"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Activate the count of employees' extra hours."
 msgstr "Aktifkan jumlah jam tambahan karyawan."
 
@@ -177,14 +179,14 @@ msgid "All"
 msgstr "Semua"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Allow Users to Check in/out from XRP."
 msgstr "Mungkinkan user untuk Check in/out dari XRP."
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid ""
 "Allow a period of time (around working hours) where extra time will not be "
 "counted, in benefit of the company"
@@ -193,8 +195,8 @@ msgstr ""
 "dihitung, untuk kepentingan perusahaan"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid ""
 "Allow a period of time (around working hours) where extra time will not be "
 "deducted, in benefit of the employee"
@@ -203,14 +205,14 @@ msgstr ""
 "dikurangi, untuk kepentingan karyawan"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_user_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_user_view_form
 msgid "Amount of extra hours"
 msgstr "Jumlah jam tambaha"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "At Work"
 msgstr "Sedang Bekerja"
 
@@ -228,7 +230,6 @@ msgstr "Jumlah Lampiran"
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_employee_form_inherit_hr_attendance
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_employee_tree_inherit_leave
 #, python-format
-#. openerp-web
 msgid "Attendance"
 msgstr "Absensi"
 
@@ -288,17 +289,18 @@ msgid "Attendance Status"
 msgstr "Status Absensi"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
 #: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
 #: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
 #: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-#. openerp-web
 msgid "Attendances"
 msgstr "Absensi"
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_employee.py:0
 #: code:addons/hr_attendance/models/res_users.py:0
 #, python-format
@@ -306,8 +308,8 @@ msgid "Attendances This Month"
 msgstr "Absensi Bulan Ini"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Attendances from Backend"
 msgstr "Absensi dari Backend"
 
@@ -351,14 +353,15 @@ msgid "Before"
 msgstr "Sebelum"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__in_browser
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
-#. openerp-web
 msgid "Browser"
 msgstr "Browser"
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 #, python-format
 msgid ""
@@ -370,6 +373,7 @@ msgstr ""
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 #, python-format
 msgid ""
@@ -381,6 +385,7 @@ msgstr ""
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_employee.py:0
 #, python-format
 msgid ""
@@ -400,13 +405,13 @@ msgid "Check IN"
 msgstr "Check IN"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__check_in
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_employee__last_check_in
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_employee_public__last_check_in
 #: model:ir.model.fields,field_description:hr_attendance.field_res_users__last_check_in
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
-#. openerp-web
 msgid "Check In"
 msgstr "Absen Masuk"
 
@@ -418,13 +423,13 @@ msgid "Check OUT"
 msgstr "Check OUT"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__check_out
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_employee__last_check_out
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_employee_public__last_check_out
 #: model:ir.model.fields,field_description:hr_attendance.field_res_users__last_check_out
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
-#. openerp-web
 msgid "Check Out"
 msgstr "Absen Keluar"
 
@@ -467,8 +472,8 @@ msgid "Checked out at"
 msgstr "Check out pada"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Choose how long the greeting message will be displayed."
 msgstr "Pilih seberapa panjang greeting message yang akan ditampilkan."
 
@@ -500,8 +505,8 @@ msgid "Company Logo"
 msgstr "Logo Perusahaan"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Compare attendance with working hours set on employee."
 msgstr "Bandingkan absensi dengan jam kerja yang ditetapkan pada karyawan."
 
@@ -529,14 +534,14 @@ msgid "Count Extra Hours"
 msgstr "Hitung Jam Ekstra"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Count of Extra Hours"
 msgstr "Jumlah Jam Ekstra"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid ""
 "Count of extra hours is considered from this date. Potential extra hours "
 "prior to this date are not considered."
@@ -572,14 +577,14 @@ msgid "Day"
 msgstr "Hari"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Define the camera used for the barcode scan."
 msgstr "Definisikan kamera yang digunakan untuk scan barcode."
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Define the way the user will be identified by the application."
 msgstr "Definisikan cara user akan diidentifikasi oleh aplikasi."
 
@@ -592,23 +597,23 @@ msgid "Department"
 msgstr "Departemen"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_res_company__hr_attendance_display_overtime
 #: model:ir.model.fields,field_description:hr_attendance.field_res_config_settings__hr_attendance_display_overtime
 #: model:ir.model.fields,field_description:hr_attendance.field_res_users__display_extra_hours
 #: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-#. openerp-web
 msgid "Display Extra Hours"
 msgstr "Tampilkan Jam-Jam Ekstra"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Display Extra Hours in Kiosk mode and on User profile."
 msgstr "Tampilkan Jam-Jam Ekstra di mode Kiosk dan pada profil User."
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Display Extra Hours."
 msgstr "Tampilkan Jam-Jam Ekstra."
 
@@ -619,13 +624,14 @@ msgid "Display Name"
 msgstr "Nama Tampilan"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Display Time"
 msgstr "Tampilkan Waktu"
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 #, python-format
 msgid ""
@@ -644,7 +650,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_employees_view_kanban
 #, python-format
-#. openerp-web
 msgid "Employee"
 msgstr "Karyawan"
 
@@ -655,9 +660,9 @@ msgid "Employee PIN Identification"
 msgstr "Identifikasi PIN Karyawan"
 
 #. module: hr_attendance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_attendance_tree
-#. openerp-web
 msgid "Employee attendances"
 msgstr "Absensi karyawan"
 
@@ -674,17 +679,17 @@ msgid "Error: could not find corresponding employee."
 msgstr "Eror: tidak dapat menemukan karyawan terkait."
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "Errors"
 msgstr "Error"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.actions.act_window,name:hr_attendance.hr_attendance_overtime_action
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance_overtime__duration
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 #: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-#. openerp-web
 msgid "Extra Hours"
 msgstr "Jam Ekstra"
 
@@ -723,6 +728,7 @@ msgstr "Pengikut (Partner)"
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 #, python-format
 msgid "From %s"
@@ -734,14 +740,14 @@ msgid "Front Camera"
 msgstr "Kamera Depan"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 msgid "GPS Coordinates"
 msgstr "Koordinat GPS"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Generate a new Kiosk Mode URL"
 msgstr "Buat URL Mode Kiosk baru"
 
@@ -762,8 +768,8 @@ msgid "Goodbye"
 msgstr "Selamat tinggal"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -773,9 +779,9 @@ msgid "Has Message"
 msgstr "Memiliki Pesan"
 
 #. module: hr_attendance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_user_view_form
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_employee_form_inherit_hr_attendance
-#. openerp-web
 msgid "Hours"
 msgstr "Jam"
 
@@ -817,8 +823,8 @@ msgid "Hours Today :"
 msgstr "Jam-Jam Hari Ini:"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "Hr Attendance Search"
 msgstr "Cari Kehadiran"
 
@@ -829,9 +835,9 @@ msgid "ID"
 msgstr "ID"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__in_ip_address
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
-#. openerp-web
 msgid "IP Address"
 msgstr "Alamat IP"
 
@@ -872,33 +878,33 @@ msgid "Kiosk"
 msgstr "Kiosk"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_kiosk_no_user_mode
 #: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-#. openerp-web
 msgid "Kiosk Mode"
 msgstr "Mode Kios"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Kiosk Mode Adress"
 msgstr "Alamat Mode Kiosk"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Kiosk Settings"
 msgstr "Pengaturan Kiosk"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "Last 3 Months"
 msgstr "3 Bulan Terakhir"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "Last 7 days"
 msgstr "7 Hari terakhir"
 
@@ -931,8 +937,8 @@ msgid "Latitude"
 msgstr "Lintang"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 msgid "Localisation"
 msgstr "Lokalisasi"
 
@@ -968,27 +974,27 @@ msgid "Messages"
 msgstr "Pesan-Pesan"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__in_mode
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
-#. openerp-web
 msgid "Mode"
 msgstr "Mod"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Modes"
 msgstr "Mode-Mode"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "My Attendances"
 msgstr "Absensiku"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_filter
 msgid "My Team"
 msgstr "Tim Saya"
 
@@ -1078,14 +1084,15 @@ msgid "Out Mode"
 msgstr "Out Mode"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__overtime_hours
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_attendance_tree
-#. openerp-web
 msgid "Over Time"
 msgstr "Lembur"
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_employee.py:0
 #: code:addons/hr_attendance/models/res_users.py:0
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_employee__overtime_ids
@@ -1158,8 +1165,8 @@ msgid "Search..."
 msgstr "Mencari..."
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Set PIN codes in the employee detail form (in HR Settings tab)."
 msgstr ""
 "Set kode PIN pada halaman detail karyawan (pada halaman pengaturan HR)."
@@ -1184,8 +1191,8 @@ msgid "Since"
 msgstr "Semenjak"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Start from"
 msgstr "Mulai dari"
 
@@ -1235,18 +1242,18 @@ msgstr ""
 "mereka ditetapkan sebagai manajer absensi"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_res_company__overtime_company_threshold
 #: model:ir.model.fields,field_description:hr_attendance.field_res_config_settings__overtime_company_threshold
 #: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-#. openerp-web
 msgid "Tolerance Time In Favor Of Company"
 msgstr "Waktu Tolerasi yang Menguntungkan Perusahaan"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_res_company__overtime_employee_threshold
 #: model:ir.model.fields,field_description:hr_attendance.field_res_config_settings__overtime_employee_threshold
 #: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-#. openerp-web
 msgid "Tolerance Time In Favor Of Employee"
 msgstr "Waktu Toleransi yang Menguntungkan Karyawan"
 
@@ -1273,20 +1280,21 @@ msgstr "Total hari ini"
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/controllers/main.py:0
 #, python-format
 msgid "Unknown"
 msgstr "Tidak Diketahui"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid "Use PIN codes (defined on the Employee's profile) to check-in."
 msgstr "Gunakan kode PIN (didefinisikan pada profil Karyawan) untuk check-in."
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
 msgid ""
 "Use this url to access your kiosk mode from any device. Warning, anybody "
 "with the link can access your kiosk."
@@ -1305,8 +1313,8 @@ msgid "User: Read his own attendances"
 msgstr "User: Baca absensi mereka sendiri"
 
 #. module: hr_attendance
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_form
 msgid "View on Maps"
 msgstr "Lihat pada Peta"
 
@@ -1349,24 +1357,24 @@ msgid "Welcome!"
 msgstr "Selamat Datang!"
 
 #. module: hr_attendance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_simple_tree_view
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_attendance_tree
-#. openerp-web
 msgid "Work Hours"
 msgstr "Jam Kerja"
 
 #. module: hr_attendance
+#. openerp-web
 #: model:ir.model.fields,field_description:hr_attendance.field_hr_attendance__worked_hours
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_graph
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_view_pivot
-#. openerp-web
 msgid "Worked Hours"
 msgstr "Jumlah Jam Kerja"
 
 #. module: hr_attendance
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr_attendance.hr_user_view_form
 #: model_terms:ir.ui.view,arch_db:hr_attendance.view_employee_form_inherit_hr_attendance
-#. openerp-web
 msgid "Worked hours this month"
 msgstr "Total jam bekerja bulan ini"
 
@@ -1379,6 +1387,7 @@ msgstr "Pin Salah"
 
 #. module: hr_attendance
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 #, python-format
 msgid "You cannot duplicate an attendance."

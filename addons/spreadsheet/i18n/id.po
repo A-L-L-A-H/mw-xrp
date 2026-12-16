@@ -2648,8 +2648,8 @@ msgid "Does not contain"
 msgstr "Tidak berisi"
 
 #. module: spreadsheet
-#: model_terms:ir.ui.view,arch_db:spreadsheet.public_spreadsheet_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:spreadsheet.public_spreadsheet_layout
 msgid "Download"
 msgstr "Unduh"
 
@@ -3035,8 +3035,8 @@ msgid "Friday"
 msgstr "Jumat"
 
 #. module: spreadsheet
-#: model_terms:ir.ui.view,arch_db:spreadsheet.public_spreadsheet_layout
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:spreadsheet.public_spreadsheet_layout
 msgid "Frozen and copied on"
 msgstr "Dibekukan dan disalin pada"
 
@@ -3809,6 +3809,7 @@ msgstr "Tidak valid"
 
 #. module: spreadsheet
 #. xrp-python
+#. xrp-javascript
 #: code:addons/spreadsheet/models/spreadsheet_mixin.py:0
 #, python-format
 msgid "Invalid JSON Data"
@@ -5896,6 +5897,7 @@ msgstr "layar"
 
 #. module: spreadsheet
 #. xrp-python
+#. xrp-javascript
 #: code:addons/spreadsheet/models/spreadsheet_mixin.py:0
 #, python-format
 msgid "Sheet1"

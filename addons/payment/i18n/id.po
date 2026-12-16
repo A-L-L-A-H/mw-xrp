@@ -28,6 +28,7 @@ msgstr "Tanggal Diambil"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_onboarding_wizard.py:0
 #, python-format
 msgid ""
@@ -38,8 +39,8 @@ msgstr ""
 "li><li>Pemilik Akun: %s</li></ul>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 msgid ""
 "<i class=\"fa fa-exclamation-triangle\"/> These properties are set to\n"
 "                                match the behavior of providers and that of "
@@ -58,16 +59,16 @@ msgstr ""
 "terlebih dahulu."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.portal_breadcrumb
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.portal_breadcrumb
 msgid ""
 "<i class=\"fa fa-home\" role=\"img\" title=\"Home\" aria-label=\"Home\"/>"
 msgstr ""
 "<i class=\"fa fa-home\" role=\"img\" title=\"Home\" aria-label=\"Home\"/>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 msgid ""
 "<i class=\"fa fa-info-circle oe_inline\" "
 "invisible=\"support_partial_capture != 'full_only'\" title=\"Some of the "
@@ -80,8 +81,8 @@ msgstr ""
 "transaksi secara individu untuk mengambil hanya jumlah parsial.\"/>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.token_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.token_form
 msgid ""
 "<i class=\"fa fa-trash\" title=\"Delete payment method\" data-bs-"
 "toggle=\"tooltip\" data-bs-placement=\"top\" data-bs-delay=\"0\"/>"
@@ -96,8 +97,8 @@ msgstr ""
 "<i class=\"oi oi-arrow-right me-1\"></i> Konfigurasikan penyedia pembayaran"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid ""
 "<i class=\"oi oi-fw o_button_icon oi-arrow-right\"/>\n"
 "                                            Enable Payment Methods"
@@ -106,32 +107,32 @@ msgstr ""
 "                                            Aktifkan Metode Pembayaran"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.method_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.method_form
 msgid "<small class=\"text-600\">Save my payment details</small>"
 msgstr "<small class=\"text-600\">Simpan detail pembayaran saya</small>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "<span class=\"o_stat_text text-danger\">Unpublished</span>"
 msgstr "<span class=\"o_stat_text text-danger\">Belum diterbitka</span>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "<span class=\"o_stat_text text-success\">Published</span>"
 msgstr "<span class=\"o_stat_text text-success\">Diterbitkan</span>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.view_partners_form_payment_defaultcreditcard
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.view_partners_form_payment_defaultcreditcard
 msgid "<span class=\"o_stat_text\">Saved Payment Methods</span>"
 msgstr "<span class=\"o_stat_text\">Metode Pembayaran Tersimpan</span>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 msgid ""
 "<span class=\"oe_inline text-muted\" invisible=\"supported_country_ids\">\n"
 "                                All countries are supported.\n"
@@ -142,8 +143,8 @@ msgstr ""
 "                            </span>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 msgid ""
 "<span class=\"oe_inline text-muted\" invisible=\"supported_currency_ids\">\n"
 "                                All currencies are supported.\n"
@@ -154,15 +155,15 @@ msgstr ""
 "                            </span>"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.method_form
 #: model_terms:ir.ui.view,arch_db:payment.token_form
-#. openerp-web
 msgid "<span><i class=\"fa fa-lock\"/> Secured by</span>"
 msgstr "<span><i class=\"fa fa-lock\"/> Diamankan oleh</span>"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
 msgid ""
 "<span><i class=\"oi oi-arrow-right\"/> How to configure your PayPal account</"
 "span>"
@@ -171,9 +172,9 @@ msgstr ""
 "PayPal Anda</span>"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.pay
 #: model_terms:ir.ui.view,arch_db:payment.payment_methods
-#. openerp-web
 msgid ""
 "<strong>No suitable payment method could be found.</strong><br/>\n"
 "                                If you believe that it is an error, please "
@@ -186,8 +187,8 @@ msgstr ""
 "                                website."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 msgid ""
 "<strong>Warning!</strong> There is a partial capture pending. Please wait a\n"
 "                    moment for it to be processed. Check your payment "
@@ -201,8 +202,8 @@ msgstr ""
 "                    capture masih pending setelah beberapa menit."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 msgid ""
 "<strong>Warning!</strong> You can not capture a negative amount nor more\n"
 "                    than"
@@ -212,8 +213,8 @@ msgstr ""
 "                    dari"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid ""
 "<strong>Warning</strong> Creating a payment provider from the <em>CREATE</"
 "em> button is not supported.\n"
@@ -224,8 +225,8 @@ msgstr ""
 "                        Mohon alih-alih gunakan action <em>Duplikat</em>."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.pay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.pay
 msgid ""
 "<strong>Warning</strong> Make sure you are logged in as the\n"
 "                                    correct partner before making this "
@@ -236,19 +237,20 @@ msgstr ""
 "pembayaran ini."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.pay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.pay
 msgid "<strong>Warning</strong> The currency is missing or incorrect."
 msgstr "<strong>Peringatan</strong> Mata uang ini hilang atau tidak benar."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.pay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.pay
 msgid "<strong>Warning</strong> You must be logged in to pay."
 msgstr "<strong>Peringatan</strong> Anda harus log in untuk membayar."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -260,6 +262,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_token.py:0
 #, python-format
 msgid "A token cannot be unarchived once it has been archived."
@@ -267,6 +270,7 @@ msgstr "Token tidak dapat diarsip setelah diarsip."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -275,6 +279,7 @@ msgstr "Transaksi dengan referensi %(ref)s telah dimulai (%(provider_name)s)."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -286,6 +291,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -297,6 +303,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_onboarding_wizard.py:0
 #, python-format
 msgid "Account"
@@ -308,8 +315,8 @@ msgid "Account Number"
 msgstr "Nomor Rekening"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
 msgid "Activate"
 msgstr "Aktifkan"
 
@@ -320,9 +327,9 @@ msgid "Active"
 msgstr "Aktif"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_address
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#. openerp-web
 msgid "Address"
 msgstr "Alamat"
 
@@ -364,7 +371,6 @@ msgstr "Layanan Amazon Payment"
 #: model_terms:ir.ui.view,arch_db:payment.confirm
 #: model_terms:ir.ui.view,arch_db:payment.pay
 #, python-format
-#. openerp-web
 msgid "Amount"
 msgstr "Jumlah"
 
@@ -379,21 +385,21 @@ msgid "Amount To Capture"
 msgstr "Jumlah Untuk Di-capture"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.transaction_status
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.transaction_status
 msgid "An error occurred during the processing of your payment."
 msgstr "Error terjadi saat memproses pembayaran Anda."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
 msgid "Apply"
 msgstr "Terapkan"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -405,8 +411,8 @@ msgid "Are you sure you want to delete this payment method?"
 msgstr "Apakah Anda yakin ingin menghapus metode pembayaran ini?"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 msgid ""
 "Are you sure you want to void the authorized transaction? This action can't "
 "be undone."
@@ -440,19 +446,20 @@ msgid "Authorized Amount"
 msgstr "Jumlah yang Diotorisasi"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Availability"
 msgstr "Ketersediaan"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_method_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_method_search
 msgid "Available methods"
 msgstr "Metode-metode yang tersedia"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_onboarding_wizard.py:0
 #, python-format
 msgid "Bank"
@@ -464,9 +471,9 @@ msgid "Bank Name"
 msgstr "Nama Bank"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_method__brand_ids
 #: model_terms:ir.ui.view,arch_db:payment.payment_method_form
-#. openerp-web
 msgid "Brands"
 msgstr "Brand"
 
@@ -501,8 +508,8 @@ msgid "Callback Record ID"
 msgstr "Callback Record ID"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
 msgid "Cancel"
 msgstr "Batal"
 
@@ -532,10 +539,10 @@ msgstr "Tidak dapat menyimpan metode pembayaran"
 
 #. module: payment
 #. xrp-python
+#. openerp-web
 #: code:addons/payment/models/payment_transaction.py:0
 #: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 #, python-format
-#. openerp-web
 msgid "Capture"
 msgstr "Capture"
 
@@ -545,8 +552,8 @@ msgid "Capture Amount Manually"
 msgstr "Capture Jumlah secara Manual"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 msgid "Capture Transaction"
 msgstr "Cetak Transaksi"
 
@@ -567,35 +574,35 @@ msgid "Child Transactions"
 msgstr "Child Transactions"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 msgid "Child transactions"
 msgstr "Child transactions"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.form
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
-#. openerp-web
 msgid "Choose a payment method"
 msgstr "Pilih metode pembayaran"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.form
 msgid "Choose another method <i class=\"oi oi-arrow-down\"/>"
 msgstr "Pilih metode lain <i class=\"oi oi-arrow-down\"/>"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_city
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#. openerp-web
 msgid "City"
 msgstr "Kota"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.payment_capture_wizard_view_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
-#. openerp-web
 msgid "Close"
 msgstr "Tutup"
 
@@ -616,6 +623,7 @@ msgid "Companies"
 msgstr "Perusahaan"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_link_wizard__company_id
 #: model:ir.model.fields,field_description:payment.field_payment_provider__company_id
 #: model:ir.model.fields,field_description:payment.field_payment_token__company_id
@@ -623,14 +631,13 @@ msgstr "Perusahaan"
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_search
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
-#. openerp-web
 msgid "Configuration"
 msgstr "Konfigurasi"
 
@@ -662,9 +669,9 @@ msgid "Countries"
 msgstr "Negara"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_country_id
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#. openerp-web
 msgid "Country"
 msgstr "Negara"
 
@@ -702,14 +709,15 @@ msgstr "Dibuat pada"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid "Creating a transaction from an archived token is forbidden."
 msgstr "Dilarang membuat transaksi dari token yang diarsip."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Credentials"
 msgstr "Kredensial"
 
@@ -754,9 +762,9 @@ msgid "Demo"
 msgstr "Demo"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields.selection,name:payment.selection__payment_provider__state__disabled
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
-#. openerp-web
 msgid "Disabled"
 msgstr "Dinonaktifkan"
 
@@ -782,11 +790,11 @@ msgid "Draft"
 msgstr "Draft"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_link_wizard__partner_email
 #: model:ir.model.fields,field_description:payment.field_payment_provider_onboarding_wizard__paypal_email_account
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_email
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
-#. openerp-web
 msgid "Email"
 msgstr "Surel"
 
@@ -796,8 +804,8 @@ msgid "Enabled"
 msgstr "Diaktifkan"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
 msgid "Enterprise"
 msgstr "Enterprise"
 
@@ -808,6 +816,7 @@ msgstr "Error!"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid "Error: %s"
@@ -849,8 +858,8 @@ msgid "Full Only"
 msgstr "Hanya Penuh"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
 msgid "Generate Payment Link"
 msgstr "Buat Link Pembayaran"
 
@@ -860,22 +869,22 @@ msgid "Generate Sales Payment Link"
 msgstr "Buat Link Pembayaran Penjualan"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
 msgid "Generate and Copy Payment Link"
 msgstr "Buat dan Salin Link Pembayaran"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.confirm
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.confirm
 msgid "Go to my Account <i class=\"oi oi-arrow-right ms-2\"/>"
 msgstr "Pergi ke Akun saya <i class=\"oi oi-arrow-right ms-2\"/>"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_search
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -944,9 +953,9 @@ msgid "Inline Form Template"
 msgstr "Templat Form Inline"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
-#. openerp-web
 msgid "Install"
 msgstr "Pasang"
 
@@ -956,8 +965,8 @@ msgid "Installation State"
 msgstr "Status Penginstalan"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 msgid "Installed"
 msgstr "Terpasang"
 
@@ -1034,6 +1043,7 @@ msgstr "Ayo lakukan"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -1044,8 +1054,8 @@ msgstr ""
 "dinonaktifkan."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.portal_my_home_payment
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.portal_my_home_payment
 msgid "Manage your payment methods"
 msgstr "Kelola metode pembayaran Anda"
 
@@ -1075,15 +1085,15 @@ msgid "Mercado Pago"
 msgstr "Mercado Pago"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__state_message
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#. openerp-web
 msgid "Message"
 msgstr "Pesan"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Messages"
 msgstr "Pesan"
 
@@ -1098,12 +1108,12 @@ msgid "Mollie"
 msgstr "Mollie"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_method__name
 #: model:ir.model.fields,field_description:payment.field_payment_provider__name
 #: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_method_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
-#. openerp-web
 msgid "Name"
 msgstr "Nama"
 
@@ -1114,6 +1124,7 @@ msgstr "Tidak Ada Provider yang Ditetapkan"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_onboarding_wizard.py:0
 #, python-format
 msgid ""
@@ -1131,6 +1142,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_token.py:0
 #, python-format
 msgid "No token can be assigned to the public partner."
@@ -1178,6 +1190,7 @@ msgstr "Pembayaran online dengan pengalihan"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_onboarding_wizard.py:0
 #, python-format
 msgid "Only administrators can access this data."
@@ -1185,6 +1198,7 @@ msgstr "Hanya administrator yang dapat mengakses data ini."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid "Only authorized transactions can be voided."
@@ -1192,6 +1206,7 @@ msgstr "Hanya transaksi yang diotorisasi yang dapat dibatalkan."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid "Only confirmed transactions can be refunded."
@@ -1204,6 +1219,7 @@ msgstr "Operasi"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_method.py:0
 #, python-format
 msgid "Operation not supported."
@@ -1215,8 +1231,8 @@ msgid "Other"
 msgstr "Lainnya"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.form
 msgid "Other payment methods"
 msgstr "Metode pembayaran lainnya"
 
@@ -1233,11 +1249,11 @@ msgid "Partial"
 msgstr "Sebagian"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_link_wizard__partner_id
 #: model:ir.model.fields,field_description:payment.field_payment_token__partner_id
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_search
-#. openerp-web
 msgid "Partner"
 msgstr "Rekanan"
 
@@ -1247,8 +1263,8 @@ msgid "Partner Name"
 msgstr "Nama Rekanan"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.form
 msgid "Pay"
 msgstr "Bayar"
 
@@ -1271,14 +1287,14 @@ msgid "Payment Details"
 msgstr "Detail Pembayaran"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Payment Followup"
 msgstr "Followup Pembayaran"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Payment Form"
 msgstr "Formulir Pembayaran"
 
@@ -1293,13 +1309,13 @@ msgid "Payment Link"
 msgstr "Link Pembayaran"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model,name:payment.model_payment_method
 #: model:ir.model.fields,field_description:payment.field_payment_provider_onboarding_wizard__payment_method
 #: model:ir.model.fields,field_description:payment.field_payment_token__payment_method_id
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__payment_method_id
 #: model_terms:ir.ui.view,arch_db:payment.confirm
 #: model_terms:ir.ui.view,arch_db:payment.payment_method_form
-#. openerp-web
 msgid "Payment Method"
 msgstr "Metode Pembayaran"
 
@@ -1311,11 +1327,11 @@ msgstr "Kode Metode Pembayaran"
 
 #. module: payment
 #. xrp-python
+#. openerp-web
 #: code:addons/payment/models/payment_provider.py:0
 #: model:ir.actions.act_window,name:payment.action_payment_method
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #, python-format
-#. openerp-web
 msgid "Payment Methods"
 msgstr "Metode-Metode Pembayaran"
 
@@ -1325,9 +1341,9 @@ msgid "Payment Provider"
 msgstr "Penyedia Pembayaran"
 
 #. module: payment
+#. openerp-web
 #: model:ir.actions.act_window,name:payment.action_payment_provider
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_list
-#. openerp-web
 msgid "Payment Providers"
 msgstr "Penyedia Pembayaran"
 
@@ -1344,13 +1360,13 @@ msgid "Payment Token Count"
 msgstr "Jumlah Token Pembayaran"
 
 #. module: payment
+#. openerp-web
 #: model:ir.actions.act_window,name:payment.action_payment_token
 #: model:ir.model.fields,field_description:payment.field_res_partner__payment_token_ids
 #: model:ir.model.fields,field_description:payment.field_res_users__payment_token_ids
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_list
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_search
-#. openerp-web
 msgid "Payment Tokens"
 msgstr "Token Pembayaran"
 
@@ -1360,11 +1376,11 @@ msgid "Payment Transaction"
 msgstr "Transaksi Tagihan"
 
 #. module: payment
+#. openerp-web
 #: model:ir.actions.act_window,name:payment.action_payment_transaction
 #: model:ir.model.fields,field_description:payment.field_payment_token__transaction_ids
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_list
-#. openerp-web
 msgid "Payment Transactions"
 msgstr "Transaksi Tagihan"
 
@@ -1375,14 +1391,15 @@ msgstr "Transaksi Pembayaran yang di-Link ke Token"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_token.py:0
 #, python-format
 msgid "Payment details saved on %(date)s"
 msgstr "Detail pembayaran disimpan pada %(date)s"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.portal_my_home_payment
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.portal_my_home_payment
 msgid "Payment methods"
 msgstr "Metode pembayaran"
 
@@ -1394,8 +1411,8 @@ msgid "Payment processing failed"
 msgstr "Pemrosesan pembayaran gagal"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Payment provider"
 msgstr "Penyedia pembayaran"
 
@@ -1405,8 +1422,8 @@ msgid "Payment provider onboarding wizard"
 msgstr "Wizard onboarding penyedia pembayaran"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_token_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_form
 msgid "Payments"
 msgstr "Pembayaran"
 
@@ -1427,6 +1444,7 @@ msgstr "Telepon"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_method.py:0
 #, python-format
 msgid "Please make sure that %(payment_method)s is supported by %(provider)s."
@@ -1434,6 +1452,7 @@ msgstr "Pastikan bahwa %(payment_method)s didukung oleh %(provider)s."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_link_wizard.py:0
 #, python-format
 msgid "Please set a positive amount."
@@ -1441,14 +1460,15 @@ msgstr "Mohon tetapkan jumlah positif."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_link_wizard.py:0
 #, python-format
 msgid "Please set an amount lower than %s."
 msgstr "Mohon tetapkan jumlah yang lebih sedikit dari %s."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.company_mismatch_warning
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.company_mismatch_warning
 msgid "Please switch to company"
 msgstr "Mohon ganti ke perusahaan"
 
@@ -1458,18 +1478,18 @@ msgid "Primary Payment Method"
 msgstr "Metode Pembayaran Utama"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.confirm
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.confirm
 msgid "Processed by"
 msgstr "Diproses oleh"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_token__provider_id
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__provider_id
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_token_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_search
-#. openerp-web
 msgid "Provider"
 msgstr "Pemberi"
 
@@ -1486,16 +1506,16 @@ msgid "Provider Reference"
 msgstr "Referensi Provider"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_method__provider_ids
 #: model_terms:ir.ui.view,arch_db:payment.payment_method_form
-#. openerp-web
 msgid "Providers"
 msgstr "Penyedia"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_provider__is_published
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
-#. openerp-web
 msgid "Published"
 msgstr "Terpublikasi"
 
@@ -1506,6 +1526,7 @@ msgstr "Razorpay"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid "Reason: %s"
@@ -1523,7 +1544,6 @@ msgstr "Templat Formulir Pengalihan"
 #: model_terms:ir.ui.view,arch_db:payment.confirm
 #: model_terms:ir.ui.view,arch_db:payment.pay
 #, python-format
-#. openerp-web
 msgid "Reference"
 msgstr "Referensi"
 
@@ -1534,6 +1554,7 @@ msgstr "Referensi harus unik!"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #: model:ir.model.fields.selection,name:payment.selection__payment_transaction__operation__refund
 #, python-format
@@ -1550,8 +1571,8 @@ msgstr ""
 "langsung dari pembayaran di XRP."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 msgid "Refunds"
 msgstr "Pengembalian"
 
@@ -1581,34 +1602,34 @@ msgid "SEPA Direct Debit"
 msgstr "SEPA Direct Debit"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.form
 msgid "Save"
 msgstr "Simpan"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 msgid "Select countries. Leave empty to allow any."
 msgstr "Pilih negara. Biarkan kosong untuk mengizinkan semua negara."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Select countries. Leave empty to make available everywhere."
 msgstr ""
 "Pilih negara. Biarkan kosong untuk membuatnya tersedia untuk diseluruh dunia."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Select currencies. Leave empty not to restrict any."
 msgstr ""
 "Pilih mata uang. Biarkan kosong untuk tidak membatasi mata uang apapun."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 msgid "Select currencies. Leave empty to allow any."
 msgstr "Pilih mata uang. Biarkan kosong untuk mengizinkan semua mata uang."
 
@@ -1677,6 +1698,7 @@ msgstr "Lewati"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_capture_wizard.py:0
 #, python-format
 msgid ""
@@ -1693,18 +1715,18 @@ msgid "Source Transaction"
 msgstr "Sumber Transaksi"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_provider__state
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_state_id
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#. openerp-web
 msgid "State"
 msgstr "Status"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__state
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_search
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
@@ -1740,21 +1762,21 @@ msgid "Supported Payment Methods"
 msgstr "Metode Pembayaran yang Didukung"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_method_form
 msgid "Supported by"
 msgstr "Didukung oleh"
 
 #. module: payment
+#. openerp-web
 #: model:ir.model.fields.selection,name:payment.selection__payment_provider__state__test
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
-#. openerp-web
 msgid "Test Mode"
 msgstr "Mode Testing"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.transaction_status
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.transaction_status
 msgid "Thank you!"
 msgstr ""
 "<p>Dear ${object.partner_name atau 'pelamar'},</p>\n"
@@ -1769,6 +1791,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/controllers/portal.py:0
 #, python-format
 msgid "The access token is invalid."
@@ -1776,6 +1799,7 @@ msgstr "Token akses tidak valid."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_capture_wizard.py:0
 #, python-format
 msgid "The amount to capture must be positive and cannot be superior to %s."
@@ -1837,6 +1861,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #, python-format
 msgid "The following fields must be filled: %s"
@@ -1844,6 +1869,7 @@ msgstr "Field-field berikut harus diisi: %s"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/controllers/portal.py:0
 #, python-format
 msgid "The following kwargs are not whitelisted: %s"
@@ -1928,6 +1954,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/controllers/portal.py:0
 #, python-format
 msgid ""
@@ -2019,6 +2046,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -2030,6 +2058,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -2041,6 +2070,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -2062,19 +2092,21 @@ msgstr "Belum ada token yang dibuat."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/wizards/payment_link_wizard.py:0
 #, python-format
 msgid "There is nothing to be paid."
 msgstr "Tidak ada yang perlu dibayar."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.pay
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.pay
 msgid "There is nothing to pay."
 msgstr "Tidak ada yang perlu dibayar."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_method.py:0
 #, python-format
 msgid ""
@@ -2086,6 +2118,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -2123,8 +2156,8 @@ msgstr ""
 "Apple Pay dari mana informasi alamat dikumpulkan pada pembayaran."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
 msgid ""
 "This partner has no email, which may cause issues with some payment "
 "providers.\n"
@@ -2136,6 +2169,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_method.py:0
 #, python-format
 msgid ""
@@ -2147,6 +2181,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -2183,6 +2218,7 @@ msgstr "Transaksi"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -2205,15 +2241,15 @@ msgid "Unable to contact the server. Please wait."
 msgstr "Tidak dapat menghubungi server. Mohon tunggu."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
 msgid "Unpublished"
 msgstr "Belum dipublikasikan"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
-#. openerp-web
 msgid "Upgrade"
 msgstr "Upgrade"
 
@@ -2228,13 +2264,14 @@ msgid "Void Remaining Amount"
 msgstr "Batalkan Jumlah Tersisa"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 msgid "Void Transaction"
 msgstr "Batalkan Transaksi"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_method.py:0
 #: code:addons/payment/models/payment_provider.py:0
 #, python-format
@@ -2306,6 +2343,7 @@ msgstr "Xendit"
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -2317,6 +2355,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_method.py:0
 #, python-format
 msgid "You cannot delete the default payment method."
@@ -2324,6 +2363,7 @@ msgstr "Anda tidak dapat menghapus metode pembayaran standar."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -2334,6 +2374,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #, python-format
 msgid "You cannot publish a disabled provider."
@@ -2341,6 +2382,7 @@ msgstr "Anda tidak dapat menerbitkan penyedia yang dinonaktifkan."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/controllers/portal.py:0
 #, python-format
 msgid "You do not have access to this payment token."
@@ -2357,6 +2399,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #: model_terms:payment.provider,auth_msg:payment.payment_provider_adyen
 #: model_terms:payment.provider,auth_msg:payment.payment_provider_aps
@@ -2380,6 +2423,7 @@ msgstr "Tagihan Anda telah disahkan."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #: model_terms:payment.provider,cancel_msg:payment.payment_provider_adyen
 #: model_terms:payment.provider,cancel_msg:payment.payment_provider_aps
@@ -2403,6 +2447,7 @@ msgstr "Pembayaran Anda telah dibatalkan."
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #: model_terms:payment.provider,pending_msg:payment.payment_provider_adyen
 #: model_terms:payment.provider,pending_msg:payment.payment_provider_aps
@@ -2427,6 +2472,7 @@ msgstr ""
 
 #. module: payment
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment/models/payment_provider.py:0
 #: model_terms:payment.provider,done_msg:payment.payment_provider_adyen
 #: model_terms:payment.provider,done_msg:payment.payment_provider_aps
@@ -2449,20 +2495,20 @@ msgid "Your payment has been successfully processed."
 msgstr "Pembayaran Anda sukses diproses."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.transaction_status
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.transaction_status
 msgid "Your payment has not been processed yet."
 msgstr "Pembayaran Anda belum diproses."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.form
 msgid "Your payment methods"
 msgstr "Metode pembayaran Anda"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 msgid "ZIP"
 msgstr "Kode Pos"
 
@@ -2472,8 +2518,8 @@ msgid "Zip"
 msgstr "Kode Pos"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
 msgid "payment method"
 msgstr "metode pembayaran"
 
@@ -2483,15 +2529,15 @@ msgid "payment: post-process transactions"
 msgstr "pembayaran: transaksi post-process"
 
 #. module: payment
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_kanban
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_search
-#. openerp-web
 msgid "provider"
 msgstr "penyedia"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.company_mismatch_warning
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment.company_mismatch_warning
 msgid ""
 "to make this\n"
 "                    payment."

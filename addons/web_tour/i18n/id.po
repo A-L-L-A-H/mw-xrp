@@ -71,8 +71,8 @@ msgid "ID"
 msgstr "ID"
 
 #. module: web_tour
-#: model_terms:ir.ui.view,arch_db:web_tour.edit_tour_list
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_tour.edit_tour_list
 msgid "Menu"
 msgstr "Menu"
 
@@ -168,8 +168,8 @@ msgid "Testing tours"
 msgstr "Mengetes tur"
 
 #. module: web_tour
-#: model_terms:ir.ui.view,arch_db:web_tour.edit_tour_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:web_tour.edit_tour_search
 msgid "Tip"
 msgstr "Tip"
 

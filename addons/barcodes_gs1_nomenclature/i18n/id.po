@@ -24,6 +24,7 @@ msgstr ""
 
 #. module: barcodes_gs1_nomenclature
 #. xrp-python
+#. xrp-javascript
 #: code:addons/barcodes_gs1_nomenclature/models/barcode_nomenclature.py:0
 #, python-format
 msgid ""
@@ -182,6 +183,7 @@ msgstr "Kuantitas"
 
 #. module: barcodes_gs1_nomenclature
 #. xrp-python
+#. xrp-javascript
 #: code:addons/barcodes_gs1_nomenclature/models/barcode_nomenclature.py:0
 #, python-format
 msgid "The FNC1 Separator Alternative is not a valid Regex: "
@@ -205,6 +207,7 @@ msgstr ""
 
 #. module: barcodes_gs1_nomenclature
 #. xrp-python
+#. xrp-javascript
 #: code:addons/barcodes_gs1_nomenclature/models/barcode_rule.py:0
 #, python-format
 msgid "The rule pattern \"%s\" is not a valid Regex: "
@@ -212,6 +215,7 @@ msgstr "Pola peraturan \"%s\" tidak merupakan Regex valid: "
 
 #. module: barcodes_gs1_nomenclature
 #. xrp-python
+#. xrp-javascript
 #: code:addons/barcodes_gs1_nomenclature/models/barcode_rule.py:0
 #, python-format
 msgid ""
@@ -226,6 +230,7 @@ msgstr ""
 
 #. module: barcodes_gs1_nomenclature
 #. xrp-python
+#. xrp-javascript
 #: code:addons/barcodes_gs1_nomenclature/models/barcode_nomenclature.py:0
 #, python-format
 msgid ""

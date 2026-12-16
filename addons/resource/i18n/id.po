@@ -23,6 +23,7 @@ msgstr ""
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #: code:addons/resource/models/resource_resource.py:0
 #, python-format
@@ -30,14 +31,14 @@ msgid "%s (copy)"
 msgstr "%s (salin)"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 msgid "<span class=\"o_stat_text\">Time Off</span>"
 msgstr "<span class=\"o_stat_text\">Cuti</span>"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 msgid "<span class=\"o_stat_text\">Work Resources</span>"
 msgstr "<span class=\"o_stat_text\">Sumber Daya Kerja</span>"
 
@@ -53,17 +54,17 @@ msgid "Afternoon"
 msgstr "Sore"
 
 #. module: resource
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 #: model_terms:ir.ui.view,arch_db:resource.resource_resource_form
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_search
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 msgid ""
 "Are you sure you want to switch this calendar to 1 week calendar? All "
 "entries will be lost"
@@ -72,8 +73,8 @@ msgstr ""
 "kalender 1 minggu? Semua entri akan hilang"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 msgid ""
 "Are you sure you want to switch this calendar to 2 weeks calendar? All "
 "entries will be lost"
@@ -83,6 +84,7 @@ msgstr ""
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Attendances can't overlap."
@@ -123,13 +125,13 @@ msgid "Companies"
 msgstr "Perusahaan"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields,field_description:resource.field_resource_calendar__company_id
 #: model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__company_id
 #: model:ir.model.fields,field_description:resource.field_resource_mixin__company_id
 #: model:ir.model.fields,field_description:resource.field_resource_resource__company_id
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -150,8 +152,8 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 msgid "Date"
 msgstr "Tanggal"
 
@@ -226,6 +228,7 @@ msgstr "Pertama"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar_attendance.py:0
 #, python-format
 msgid "First week"
@@ -238,6 +241,7 @@ msgstr "Jumat"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Friday Afternoon"
@@ -245,6 +249,7 @@ msgstr "Jumat Sore"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Friday Lunch"
@@ -252,6 +257,7 @@ msgstr "Makan Siang Jumat"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Friday Morning"
@@ -268,22 +274,22 @@ msgid "Global Time Off"
 msgstr "Cuti Global"
 
 #. module: resource
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_attendance_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_attendance_form
 msgid "Hours"
 msgstr "Jam"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields.selection,name:resource.selection__resource_resource__resource_type__user
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "Human"
 msgstr "Manusia"
 
@@ -324,6 +330,7 @@ msgstr ""
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid ""
@@ -349,9 +356,9 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields.selection,name:resource.selection__resource_resource__resource_type__material
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "Material"
 msgstr "Material"
 
@@ -362,6 +369,7 @@ msgstr "Senin"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Monday Afternoon"
@@ -369,6 +377,7 @@ msgstr "Senin Sore"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Monday Lunch"
@@ -376,6 +385,7 @@ msgstr "Makan Siang Senin"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Monday Morning"
@@ -399,16 +409,16 @@ msgid "Other"
 msgstr "Lainnya"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 msgid "Period"
 msgstr "Periode"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__name
 #: model_terms:ir.ui.view,arch_db:resource.resource_calendar_leave_form
 #: model_terms:ir.ui.view,arch_db:resource.resource_calendar_leave_tree
-#. openerp-web
 msgid "Reason"
 msgstr "Alasan"
 
@@ -418,6 +428,7 @@ msgid "Related user name for the resource to manage its access."
 msgstr "Nama pengguna terkait untuk sumber daya untuk mengelola aksesnya."
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields,field_description:resource.field_resource_calendar_attendance__resource_id
 #: model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__resource_id
 #: model:ir.model.fields,field_description:resource.field_resource_mixin__resource_id
@@ -425,7 +436,6 @@ msgstr "Nama pengguna terkait untuk sumber daya untuk mengelola aksesnya."
 #: model_terms:ir.ui.view,arch_db:resource.resource_resource_form
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
-#. openerp-web
 msgid "Resource"
 msgstr "Sumber Daya"
 
@@ -457,13 +467,13 @@ msgid "Resource's Calendar"
 msgstr "Kalender Sumber Daya"
 
 #. module: resource
+#. openerp-web
 #: model:ir.actions.act_window,name:resource.action_resource_resource_tree
 #: model:ir.actions.act_window,name:resource.resource_resource_action_from_calendar
 #: model:ir.model,name:resource.model_resource_resource
 #: model:ir.model.fields,field_description:resource.field_res_users__resource_ids
 #: model:ir.ui.menu,name:resource.menu_resource_resource
 #: model_terms:ir.ui.view,arch_db:resource.resource_resource_tree
-#. openerp-web
 msgid "Resources"
 msgstr "Sumber Daya"
 
@@ -490,20 +500,20 @@ msgid "Saturday"
 msgstr "Sabtu"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
 msgid "Search Resource"
 msgstr "Cari Sumber Daya"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 msgid "Search Working Period Time Off"
 msgstr "Cari Cuti Periode Kerja"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_search
 msgid "Search Working Time"
 msgstr "Cari Jam Kerja"
 
@@ -514,6 +524,7 @@ msgstr "Kedua"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar_attendance.py:0
 #, python-format
 msgid "Second week"
@@ -531,6 +542,7 @@ msgstr "Urutan"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/res_company.py:0
 #, python-format
 msgid "Standard 40 hours/week"
@@ -556,8 +568,8 @@ msgid "Starting Date"
 msgstr "Tanggal Mulai"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
 msgid "Starting Date of Time Off"
 msgstr "Tanggal Mulai Cuti"
 
@@ -567,14 +579,14 @@ msgid "Sunday"
 msgstr "Minggu"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 msgid "Switch to 1 week calendar"
 msgstr "Ganti ke kalender 1 minggu"
 
 #. module: resource
-#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
 msgid "Switch to 2 weeks calendar"
 msgstr "Ganti ke kalender 2 minggu"
 
@@ -585,6 +597,7 @@ msgstr "Technical field for UX purpose."
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "The current week (from %s to %s) correspond to the  %s one."
@@ -592,6 +605,7 @@ msgstr "Minggu saat ini (dari %s sampai %s) sesuai dengan %s."
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar_leaves.py:0
 #, python-format
 msgid "The start date of the time off must be earlier than the end date."
@@ -628,6 +642,7 @@ msgstr "Kamis"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Thursday Afternoon"
@@ -635,6 +650,7 @@ msgstr "Kamis Sore"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Thursday Lunch"
@@ -642,6 +658,7 @@ msgstr "Makan Siang Kamis"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Thursday Morning"
@@ -654,9 +671,9 @@ msgid "Time Off"
 msgstr "Cuti"
 
 #. module: resource
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:resource.resource_calendar_leave_form
 #: model_terms:ir.ui.view,arch_db:resource.resource_calendar_leave_tree
-#. openerp-web
 msgid "Time Off Detail"
 msgstr "Detail Cuti"
 
@@ -689,6 +706,7 @@ msgstr "Selasa"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Tuesday Afternoon"
@@ -696,6 +714,7 @@ msgstr "Selasa Sore"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Tuesday Lunch"
@@ -703,23 +722,24 @@ msgstr "Makan Siang Selasa"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Tuesday Morning"
 msgstr "Selasa Pagi"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields,field_description:resource.field_resource_resource__resource_type
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "Type"
 msgstr "Jenis"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model,name:resource.model_res_users
 #: model:ir.model.fields,field_description:resource.field_resource_resource__user_id
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "User"
 msgstr "Pengguna"
 
@@ -730,6 +750,7 @@ msgstr "Rabu"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Wednesday Afternoon"
@@ -737,6 +758,7 @@ msgstr "Rabu Sore"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Wednesday Lunch"
@@ -744,6 +766,7 @@ msgstr "Makan Siang Rabu"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Wednesday Morning"
@@ -777,16 +800,17 @@ msgid "Work to"
 msgstr "Kerja hingga"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields,field_description:resource.field_res_company__resource_calendar_ids
 #: model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__calendar_id
 #: model:ir.model.fields,field_description:resource.field_resource_mixin__resource_calendar_id
 #: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
-#. openerp-web
 msgid "Working Hours"
 msgstr "Jam Kerja"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "Working Hours of %s"
@@ -799,6 +823,7 @@ msgid "Working Schedules"
 msgstr "Jadwal Kerja"
 
 #. module: resource
+#. openerp-web
 #: model:ir.model.fields,field_description:resource.field_resource_calendar__attendance_ids
 #: model:ir.model.fields,field_description:resource.field_resource_resource__calendar_id
 #: model_terms:ir.ui.view,arch_db:resource.resource_calendar_form
@@ -807,12 +832,12 @@ msgstr "Jadwal Kerja"
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_search
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_tree
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_resource_search
-#. openerp-web
 msgid "Working Time"
 msgstr "Waktu Kerja"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "You can't delete section between weeks."
@@ -820,6 +845,7 @@ msgstr "Anda tidak dapat menghapus bagian di antara minggu."
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "first"
@@ -827,6 +853,7 @@ msgstr "pertama"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar_attendance.py:0
 #, python-format
 msgid "other week"
@@ -834,6 +861,7 @@ msgstr "minggu lain"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar.py:0
 #, python-format
 msgid "second"
@@ -841,6 +869,7 @@ msgstr "detik"
 
 #. module: resource
 #. xrp-python
+#. xrp-javascript
 #: code:addons/resource/models/resource_calendar_attendance.py:0
 #, python-format
 msgid "this week"

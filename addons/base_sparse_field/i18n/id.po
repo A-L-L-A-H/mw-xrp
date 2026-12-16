@@ -31,6 +31,7 @@ msgstr "Boolean"
 
 #. module: base_sparse_field
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_sparse_field/models/models.py:0
 #, python-format
 msgid "Changing the storing system for field \"%s\" is not allowed."
@@ -119,6 +120,7 @@ msgstr "Rekanan"
 
 #. module: base_sparse_field
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_sparse_field/models/models.py:0
 #, python-format
 msgid "Renaming sparse field \"%s\" is not allowed"
@@ -136,6 +138,7 @@ msgstr "Field Serialisasi"
 
 #. module: base_sparse_field
 #. xrp-python
+#. xrp-javascript
 #: code:addons/base_sparse_field/models/models.py:0
 #, python-format
 msgid "Serialization field %r not found for sparse field %s!"

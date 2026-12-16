@@ -25,7 +25,6 @@ msgstr ""
 #: code:addons/portal_rating/static/src/js/portal_rating_composer.js:0
 #: model_terms:ir.ui.view,arch_db:portal_rating.rating_stars_static_popup_composer
 #, python-format
-#. openerp-web
 msgid "Add Review"
 msgstr "Tambahkan Tinjauan"
 
@@ -55,7 +54,6 @@ msgstr "Tutup"
 #: code:addons/portal_rating/static/src/xml/portal_chatter.xml:0
 #: model_terms:ir.ui.view,arch_db:portal_rating.rating_rating_view_form
 #, python-format
-#. openerp-web
 msgid "Comment"
 msgstr "Komentar"
 
@@ -95,7 +93,6 @@ msgstr "Edit"
 #: code:addons/portal_rating/static/src/js/portal_rating_composer.js:0
 #: model_terms:ir.ui.view,arch_db:portal_rating.rating_stars_static_popup_composer
 #, python-format
-#. openerp-web
 msgid "Edit Review"
 msgstr "Edit Tinjaua"
 
@@ -155,6 +152,7 @@ msgstr "Saya suka sekali"
 
 #. module: portal_rating
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal_rating/controllers/portal_rating.py:0
 #, python-format
 msgid "Invalid rating"
@@ -229,7 +227,6 @@ msgstr "Hapus Pilihan"
 #: code:addons/portal_rating/static/src/js/portal_rating_composer.js:0
 #: model_terms:ir.ui.view,arch_db:portal_rating.rating_stars_static_popup_composer
 #, python-format
-#. openerp-web
 msgid "Review"
 msgstr "Tinjauan"
 
@@ -253,6 +250,7 @@ msgstr "Update komentar"
 
 #. module: portal_rating
 #. xrp-python
+#. xrp-javascript
 #: code:addons/portal_rating/models/rating_rating.py:0
 #, python-format
 msgid "Updating rating comment require write access on related record"

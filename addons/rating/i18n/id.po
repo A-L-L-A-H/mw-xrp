@@ -25,26 +25,26 @@ msgid "# Ratings"
 msgstr "# Rating"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_view
 msgid "<i class=\"fa fa-arrow-left me-1\"/> Back to the Homepage"
 msgstr "<i class=\"fa fa-arrow-left me-1\"/> Kembali ke Beranda"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 msgid "<i class=\"fa fa-clock-o me-2\" aria-label=\"Create date\"/>"
 msgstr "<i class=\"fa fa-clock-o me-2\" aria-label=\"Tanggal buat\"/>"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 msgid "<i class=\"fa fa-folder me-2\" aria-label=\"Open folder\"/>"
 msgstr "<i class=\"fa fa-folder me-2\" aria-label=\"Buka folder\"/>"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 msgid "A star"
 msgstr "Satu bintang"
 
@@ -80,15 +80,15 @@ msgid "Created by"
 msgstr "Dibuat oleh"
 
 #. module: rating
+#. openerp-web
 #: model:ir.model.fields,field_description:rating.field_rating_rating__partner_id
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
-#. openerp-web
 msgid "Customer"
 msgstr "Pelanggan"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 msgid "Date"
 msgstr "Tanggal"
 
@@ -99,6 +99,7 @@ msgstr "Nama Tampilan"
 
 #. module: rating
 #. xrp-python
+#. openerp-web
 #: code:addons/rating/controllers/main.py:0
 #: model:ir.model.fields.selection,name:rating.selection__discuss_channel__rating_avg_text__ko
 #: model:ir.model.fields.selection,name:rating.selection__product_template__rating_avg_text__ko
@@ -108,14 +109,13 @@ msgstr "Nama Tampilan"
 #: model:ir.model.fields.selection,name:rating.selection__slide_channel__rating_avg_text__ko
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #, python-format
-#. openerp-web
 msgid "Dissatisfied"
 msgstr "Tidak puas"
 
 #. module: rating
+#. openerp-web
 #: model:ir.model.fields,field_description:rating.field_rating_rating__res_id
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_form
-#. openerp-web
 msgid "Document"
 msgstr "Dokumen"
 
@@ -130,8 +130,8 @@ msgid "Email Thread"
 msgstr "Thread email"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_submit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_submit
 msgid "Feel free to share feedback on your experience:"
 msgstr "Jangan sungkan membagikan feedback mengenai pengalaman Anda:"
 
@@ -151,14 +151,14 @@ msgid "Followers (Partners)"
 msgstr "Follower (Mitra)"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
 msgid "Half a star"
 msgstr "Setengah bintang"
 
@@ -202,6 +202,7 @@ msgstr "URL Gambar"
 
 #. module: rating
 #. xrp-python
+#. xrp-javascript
 #: code:addons/rating/controllers/main.py:0
 #, python-format
 msgid "Incorrect rating: should be 1, 3 or 5 (received %d)"
@@ -209,6 +210,7 @@ msgstr "Rating tidak benar: harusnya 1, 3 atau 5 (menerima %d)"
 
 #. module: rating
 #. xrp-python
+#. xrp-javascript
 #: code:addons/rating/models/mail_thread.py:0
 #, python-format
 msgid "Invalid token or rating."
@@ -220,14 +222,14 @@ msgid "Is Follower"
 msgstr "Adalah Follower"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 msgid "Last 30 days"
 msgstr "30 hari terakhir"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 msgid "Last 7 days"
 msgstr "7 hari terakhir"
 
@@ -258,8 +260,8 @@ msgid "Messages"
 msgstr "Pesan"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 msgid "My Ratings"
 msgstr "Rating-Rating Saya"
 
@@ -305,6 +307,7 @@ msgstr "Jumlah pesan dengan kesalahan pengiriman"
 
 #. module: rating
 #. xrp-python
+#. openerp-web
 #: code:addons/rating/controllers/main.py:0
 #: model:ir.model.fields.selection,name:rating.selection__discuss_channel__rating_avg_text__ok
 #: model:ir.model.fields.selection,name:rating.selection__product_template__rating_avg_text__ok
@@ -314,7 +317,6 @@ msgstr "Jumlah pesan dengan kesalahan pengiriman"
 #: model:ir.model.fields.selection,name:rating.selection__slide_channel__rating_avg_text__ok
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #, python-format
-#. openerp-web
 msgid "Okay"
 msgstr "Okay"
 
@@ -334,8 +336,8 @@ msgid "Parent Document Name"
 msgstr "Nama Dokumen Induk"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_form
 msgid "Parent Holder"
 msgstr "Holder Induk"
 
@@ -356,24 +358,25 @@ msgstr "Persentase rating bahagia"
 
 #. module: rating
 #. xrp-python
+#. xrp-javascript
 #: code:addons/rating/models/mail_thread.py:0
 #, python-format
 msgid "Posting a rating should be done using message post API."
 msgstr "Memposting rating harus dilakukan menggunakan message post API."
 
 #. module: rating
+#. openerp-web
 #: model:ir.model.fields,field_description:rating.field_rating_rating__rated_partner_id
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
-#. openerp-web
 msgid "Rated Operator"
 msgstr "Operator Dengan Rating"
 
 #. module: rating
+#. openerp-web
 #: model:ir.model,name:rating.model_rating_rating
 #: model:ir.model.fields,field_description:rating.field_rating_rating__rating_text
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_form_text
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
-#. openerp-web
 msgid "Rating"
 msgstr "Rating"
 
@@ -426,9 +429,9 @@ msgid "Rating Value"
 msgstr "Nilai Rating"
 
 #. module: rating
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_graph
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_pivot
-#. openerp-web
 msgid "Rating Value (/5)"
 msgstr "Nilai Rating (/5)"
 
@@ -450,6 +453,7 @@ msgid "Rating:"
 msgstr "Rating:"
 
 #. module: rating
+#. openerp-web
 #: model:ir.actions.act_window,name:rating.rating_rating_action
 #: model:ir.model.fields,field_description:rating.field_account_analytic_account__rating_ids
 #: model:ir.model.fields,field_description:rating.field_calendar_event__rating_ids
@@ -484,7 +488,6 @@ msgstr "Rating:"
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_pivot
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_tree
-#. openerp-web
 msgid "Ratings"
 msgstr "Rating"
 
@@ -500,8 +503,8 @@ msgid "Related ratings"
 msgstr "Rating terkait"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 msgid "Resource"
 msgstr "Sumber Daya"
 
@@ -517,6 +520,7 @@ msgstr "Nama sumber daya"
 
 #. module: rating
 #. xrp-python
+#. openerp-web
 #: code:addons/rating/controllers/main.py:0
 #: model:ir.model.fields.selection,name:rating.selection__discuss_channel__rating_avg_text__top
 #: model:ir.model.fields.selection,name:rating.selection__product_template__rating_avg_text__top
@@ -526,7 +530,6 @@ msgstr "Nama sumber daya"
 #: model:ir.model.fields.selection,name:rating.selection__slide_channel__rating_avg_text__top
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #, python-format
-#. openerp-web
 msgid "Satisfied"
 msgstr "Puas"
 
@@ -536,8 +539,8 @@ msgid "Security Token"
 msgstr "Token Keamanan"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_submit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_submit
 msgid "Send Feedback"
 msgstr "Kirim Feedback"
 
@@ -547,14 +550,14 @@ msgid "Submitted on"
 msgstr "Diserahkan pada"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_submit
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_submit
 msgid "Thank you for rating our services!"
 msgstr "Terima kasih telah memberikan rating untuk layanan kami!"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_view
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_view
 msgid "Thank you for your feedback!"
 msgstr "Terima kasih untuk feedback Anda!"
 
@@ -564,8 +567,8 @@ msgid "There is no rating for this object at the moment."
 msgstr "Tidak ada rating untuk object ini pada saat ini."
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_search
 msgid "Today"
 msgstr "Hari Ini"
 
@@ -576,25 +579,26 @@ msgstr "Hanya Terlihat Secara Internal"
 
 #. module: rating
 #. xrp-python
+#. xrp-javascript
 #: code:addons/rating/models/mail_thread.py:0
 #, python-format
 msgid "Wrong rating value. A rate should be between 0 and 5 (received %d)."
 msgstr "Nilai rating salah. Rating harus di antara 0 dan 5 (menerima %d)."
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban
 msgid "by"
 msgstr "oleh"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban
 msgid "for"
 msgstr "untuk"
 
 #. module: rating
-#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban
 msgid "on"
 msgstr "pada"

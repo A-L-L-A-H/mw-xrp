@@ -21,8 +21,8 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_step
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_step
 msgid "#{alt}"
 msgstr "#{alt}"
 
@@ -32,8 +32,8 @@ msgid "All Onboarding Progress Records (across companies)."
 msgstr "Semua Record Progress Onboarding (di seluruh perusahaan)."
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_step
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_step
 msgid "All done!"
 msgstr "Selesai"
 
@@ -50,6 +50,7 @@ msgstr "Teks Alternatif untuk Step Image"
 
 #. module: onboarding
 #. xrp-python
+#. xrp-javascript
 #: code:addons/onboarding/models/onboarding_onboarding_step.py:0
 #, python-format
 msgid ""
@@ -60,8 +61,8 @@ msgstr ""
 "dihubungkan ke panel onbaording: %(step_titles)s"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 msgid "Are you sure you want to hide these configuration steps?"
 msgstr ""
 "Apakah Anda yakin ingin menyembunyikan langkah-langkah konfigurasi ini?"
@@ -72,26 +73,26 @@ msgid "Button text"
 msgstr "Teks tombol"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 msgid "Cancel"
 msgstr "Batal"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 msgid "Close"
 msgstr "Tutup"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 msgid "Close Panel"
 msgstr "Tutup Panel"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 msgid "Close the onboarding panel"
 msgstr "Tutup panel onboarding"
 
@@ -160,14 +161,14 @@ msgid "Font Awesome Icon when completed"
 msgstr "Ikon Font Awesome saat selesai"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 msgid "Get them out of my sight!"
 msgstr "Jauhkan mereka dari pandanganku!"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_container
 msgid "Hide Onboarding Tips"
 msgstr "Sembunyikan Tip-Tip Onboarding"
 
@@ -210,10 +211,10 @@ msgstr "Terakhir Diperbarui pada"
 
 #. module: onboarding
 #. xrp-python
+#. openerp-web
 #: code:addons/onboarding/models/onboarding_onboarding_step.py:0
 #: model_terms:ir.ui.view,arch_db:onboarding.onboarding_step
 #, python-format
-#. openerp-web
 msgid "Let's do it"
 msgstr "Ayo lakukan"
 
@@ -243,6 +244,7 @@ msgstr ""
 
 #. module: onboarding
 #. xrp-python
+#. xrp-javascript
 #: code:addons/onboarding/models/onboarding_onboarding.py:0
 #, python-format
 msgid "Nice work! Your configuration is done."
@@ -308,9 +310,9 @@ msgid "Onboarding Step Progress"
 msgstr "Progress Onboarding Step"
 
 #. module: onboarding
+#. openerp-web
 #: model:ir.actions.act_window,name:onboarding.action_view_onboarding_step
 #: model_terms:ir.ui.view,arch_db:onboarding.onboarding_onboarding_step_view_tree
-#. openerp-web
 msgid "Onboarding Steps"
 msgstr "Onboarding Steps"
 
@@ -330,12 +332,12 @@ msgid "Onboarding steps"
 msgstr "Onboarding steps"
 
 #. module: onboarding
+#. openerp-web
 #: model:ir.actions.act_window,name:onboarding.action_view_onboarding_onboarding
 #: model:ir.model.fields,field_description:onboarding.field_onboarding_onboarding_step__onboarding_ids
 #: model:ir.ui.menu,name:onboarding.menu_onboarding
 #: model_terms:ir.ui.view,arch_db:onboarding.onboarding_onboarding_step_view_form
 #: model_terms:ir.ui.view,arch_db:onboarding.onboarding_onboarding_view_tree
-#. openerp-web
 msgid "Onboardings"
 msgstr "Onboardings"
 
@@ -387,6 +389,7 @@ msgstr "Tunjukkan saat tidak mungkin memuat gambar"
 
 #. module: onboarding
 #. xrp-python
+#. xrp-javascript
 #: code:addons/onboarding/models/onboarding_onboarding_step.py:0
 #, python-format
 msgid "Step Completed!"
@@ -408,8 +411,8 @@ msgid "Step Progress"
 msgstr "Progress Step"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_onboarding_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_onboarding_view_form
 msgid "Steps"
 msgstr "Langkah-langkah"
 
@@ -434,9 +437,9 @@ msgid "Title"
 msgstr "Judul"
 
 #. module: onboarding
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:onboarding.onboarding_onboarding_view_form
 #: model_terms:ir.ui.view,arch_db:onboarding.onboarding_onboarding_view_tree
-#. openerp-web
 msgid "Toggle visibility"
 msgstr "Toggle visibilitas"
 
@@ -447,13 +450,13 @@ msgid "Was panel closed?"
 msgstr "Apakah panel ditutup?"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_step
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_step
 msgid "o_onboarding_confetti"
 msgstr "o_onboarding_confetti"
 
 #. module: onboarding
-#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_panel
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:onboarding.onboarding_panel
 msgid "onboarding.onboarding.step"
 msgstr "onboarding.onboarding.step"

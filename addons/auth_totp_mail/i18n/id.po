@@ -68,13 +68,14 @@ msgstr ""
 "        "
 
 #. module: auth_totp_mail
-#: model_terms:ir.ui.view,arch_db:auth_totp_mail.account_security_setting_update
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_totp_mail.account_security_setting_update
 msgid "<span>Consider</span>"
 msgstr "<span>Pertimbangkan</span>"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/auth_totp_device.py:0
 #, python-format
 msgid "A trusted device has just been added to your account: %(device_name)s"
@@ -83,6 +84,7 @@ msgstr ""
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/auth_totp_device.py:0
 #, python-format
 msgid ""
@@ -92,6 +94,7 @@ msgstr ""
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/res_users.py:0
 #, python-format
 msgid "Account Security"
@@ -109,6 +112,7 @@ msgstr "Undangan untuk mengaktifkan autentikasi dua-faktor pada akun XRP Anda"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/res_users.py:0
 #, python-format
 msgid ""
@@ -119,8 +123,8 @@ msgstr ""
 "berikut: %s"
 
 #. module: auth_totp_mail
-#: model_terms:ir.ui.view,arch_db:auth_totp_mail.view_users_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_totp_mail.view_users_form
 msgid "Invite to use 2FA"
 msgstr "Undang untuk menggunakan 2FA"
 
@@ -130,8 +134,8 @@ msgid "Invite to use two-factor authentication"
 msgstr "Undang untuk menggunakan autentikasi dua-faktor"
 
 #. module: auth_totp_mail
-#: model_terms:ir.ui.view,arch_db:auth_totp_mail.res_users_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_totp_mail.res_users_view_form
 msgid "Name"
 msgstr "Nama"
 
@@ -142,6 +146,7 @@ msgstr "Buka konfigurasi autentikasi dua-faktor"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/res_users.py:0
 #, python-format
 msgid "Security Update: 2FA Activated"
@@ -149,6 +154,7 @@ msgstr "Update Keamanan: 2FA Diaktifkan"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/res_users.py:0
 #, python-format
 msgid "Security Update: 2FA Deactivated"
@@ -156,6 +162,7 @@ msgstr "Update Keamanan: 2FA Dinonaktifkan"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/auth_totp_device.py:0
 #, python-format
 msgid "Security Update: Device Added"
@@ -163,6 +170,7 @@ msgstr "Update Keamanan: Perangkat Ditambahkan"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/auth_totp_device.py:0
 #, python-format
 msgid "Security Update: Device Removed"
@@ -175,6 +183,7 @@ msgstr "Pengaturan: Undangan 2FA"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/res_users.py:0
 #, python-format
 msgid "Two-factor authentication has been activated on your account"
@@ -182,6 +191,7 @@ msgstr "Autentikasi dua-faktor telah diaktifkan pada akun Anda"
 
 #. module: auth_totp_mail
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_totp_mail/models/res_users.py:0
 #, python-format
 msgid "Two-factor authentication has been deactivated on your account"
@@ -193,7 +203,7 @@ msgid "User"
 msgstr "Pengguna"
 
 #. module: auth_totp_mail
-#: model_terms:ir.ui.view,arch_db:auth_totp_mail.account_security_setting_update
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:auth_totp_mail.account_security_setting_update
 msgid "activating Two-factor Authentication"
 msgstr "mengaktifkan Autentikasi Dua-faktor"

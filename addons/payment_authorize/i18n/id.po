@@ -21,8 +21,8 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid ""
 "<select id=\"o_authorize_account_type\" required=\"\" class=\"form-"
 "select\">\n"
@@ -43,8 +43,8 @@ msgstr ""
 "                    </select>"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "ABA Routing Number"
 msgstr "Nomor Routing ABA"
 
@@ -69,8 +69,8 @@ msgid "API Transaction Key"
 msgstr "API Transaction Key"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "Account Number"
 msgstr "Nomor Rekening"
 
@@ -85,26 +85,26 @@ msgid "Authorize.Net Profile ID"
 msgstr "ID Profil Authorize.Net"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "Bank Account Type"
 msgstr "Tipe Akun Bank"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "Bank Name"
 msgstr "Nama Bank"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "Card Code"
 msgstr "Kode Kartu"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "Card Number"
 msgstr "Nomor Kartu"
 
@@ -115,6 +115,7 @@ msgstr "Kode"
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -126,6 +127,7 @@ msgstr ""
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -135,13 +137,14 @@ msgstr ""
 "Tidak dapat menemukan detail transaksi (kode error: %s; error_Details: %s)"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "Expiration"
 msgstr "Kadaluwarsa"
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -152,31 +155,32 @@ msgstr ""
 "%s"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.payment_provider_form
 msgid "Generate Client Key"
 msgstr "Buat Client Key"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.payment_provider_form
 msgid "How to get paid with Authorize.Net"
 msgstr "Cara dibayar dengan Authorize.Net"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "MM"
 msgstr "MM"
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "Name On Account"
 msgstr "Nama Pada Akun"
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_transaction.py:0
 #, python-format
 msgid "No transaction found matching reference %s."
@@ -184,6 +188,7 @@ msgstr "Tidak ada transaksi dengan referensi %s yang cocok."
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_provider.py:0
 #, python-format
 msgid "Only one currency can be selected by Authorize.Net account."
@@ -213,6 +218,7 @@ msgstr "Pemrosesan pembayaran gagal"
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -222,14 +228,15 @@ msgstr ""
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/controllers/main.py:0
 #, python-format
 msgid "Received tampered payment request data."
 msgstr "Menerima data permintaan pembayaran yang diubah tanpa izin."
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.payment_provider_form
 msgid "Set Account Currency"
 msgstr "Tetapkan Mata Uang Akun"
 
@@ -255,6 +262,7 @@ msgstr "Kode teknis penyedia pembayaran ini."
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_transaction.py:0
 #, python-format
 msgid ""
@@ -264,6 +272,7 @@ msgstr ""
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_transaction.py:0
 #, python-format
 msgid "The transaction is not linked to a token."
@@ -278,13 +287,14 @@ msgstr "Referensi unik untuk kombinasi partner/token di Authorize.net backend."
 
 #. module: payment_authorize
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_authorize/models/payment_provider.py:0
 #, python-format
 msgid "This action cannot be performed while the provider is disabled."
 msgstr "Action ini tidak dapat dilakukan selama penyedia dinonaktifkan."
 
 #. module: payment_authorize
-#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 msgid "YY"
 msgstr "YY"

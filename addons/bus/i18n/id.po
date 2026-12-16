@@ -171,6 +171,7 @@ msgstr "Pengguna"
 
 #. module: bus
 #. xrp-python
+#. xrp-javascript
 #: code:addons/bus/controllers/home.py:0
 #, python-format
 msgid ""

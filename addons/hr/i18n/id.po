@@ -31,14 +31,15 @@ msgstr "# email untuk dikirim"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_job.py:0
 #, python-format
 msgid "%s (copy)"
 msgstr "%s (salin)"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_job_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_job_view_kanban
 msgid "&amp;nbsp;"
 msgstr "&amp;nbsp;"
 
@@ -104,6 +105,7 @@ msgstr "4 Hari setelah Wawancara"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid ""
@@ -114,8 +116,8 @@ msgstr ""
 "href=\"%s\">rencana onboarding?</a>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
 msgid ""
 "<i class=\"fa fa-building-o\" role=\"img\" aria-label=\"Company\" "
 "title=\"Company\"/>"
@@ -124,16 +126,16 @@ msgstr ""
 "title=\"Perusahaan\"/>"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_kanban
 #: model_terms:ir.ui.view,arch_db:hr.hr_kanban_view_employees
-#. openerp-web
 msgid "<i class=\"fa fa-fw me-2 fa-envelope text-primary\" title=\"Email\"/>"
 msgstr "<i class=\"fa fa-fw me-2 fa-envelope text-primary\" title=\"Email\"/>"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_kanban
 #: model_terms:ir.ui.view,arch_db:hr.hr_kanban_view_employees
-#. openerp-web
 msgid "<i class=\"fa fa-fw me-2 fa-phone text-primary\" title=\"Phone\"/>"
 msgstr "<i class=\"fa fa-fw me-2 fa-phone text-primary\" title=\"Telepon\"/>"
 
@@ -149,16 +151,16 @@ msgid "<small><b>READ</b></small>"
 msgstr "<small><b>BACA</b></small>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid ""
 "<span class=\"flex-shrink-0 ml8 me-2\">IP Addresses (comma-separated)</span>"
 msgstr ""
 "<span class=\"flex-shrink-0 ml8 me-2\">Alamat IP (dipisahkan-koma)</span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid ""
 "<span class=\"flex-shrink-0 ml8 me-2\">Minimum number of emails to send</"
 "span>"
@@ -167,14 +169,14 @@ msgstr ""
 "span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
 msgid "<span class=\"fw-bolder\">Reporting</span>"
 msgstr "<span class=\"fw-bolder\">Melapoor</span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 msgid ""
 "<span class=\"o_form_label o_hr_form_label cursor-default\">Close "
 "Activities</span>"
@@ -183,8 +185,8 @@ msgstr ""
 "span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 msgid ""
 "<span class=\"o_form_label o_hr_form_label cursor-default\">Detailed Reason</"
 "span>"
@@ -193,8 +195,8 @@ msgstr ""
 "span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 msgid ""
 "<span class=\"o_form_label o_hr_form_label cursor-default\">HR Info</span>"
 msgstr ""
@@ -202,8 +204,8 @@ msgstr ""
 "span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid ""
 "<span class=\"o_stat_text\">\n"
 "                                    Not Connected\n"
@@ -214,14 +216,14 @@ msgstr ""
 "                                </span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid "<span class=\"o_stat_text\">Connected Since</span>"
 msgstr "<span class=\"o_stat_text\">Terhubung sejak</span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_partner_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_partner_view_form
 msgid "<span class=\"o_stat_text\">Employee</span>"
 msgstr "<span class=\"o_stat_text\">Karyawan</span>"
 
@@ -259,14 +261,14 @@ msgid "<span class=\"text-muted small\">Time to Answer</span>"
 msgstr "<span class=\"text-muted small\">Waktu untuk Menjawab</span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "<span>Km</span>"
 msgstr "<span>Km</span>"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 msgid "<span>new Employees</span>"
 msgstr "<span>Karyawan baru</span>"
 
@@ -356,8 +358,8 @@ msgid "Activity Type Icon"
 msgstr "Ikon Jenis Aktivitas"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_tree
 msgid "Activity by"
 msgstr "Kegiatan oleh"
 
@@ -391,6 +393,7 @@ msgstr "Informasi Tambahan"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid ""
@@ -444,8 +447,8 @@ msgid "Advanced Presence Control"
 msgstr "Advanced Presence Control"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Advanced presence of employees"
 msgstr "Kehadiran karyawan advanced"
 
@@ -456,38 +459,39 @@ msgid "Alias Contact Security"
 msgstr "Alias Kontak Keamanan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Allow employees to update their own data"
 msgstr "Izinkan karyawan untuk mengupdate data mereka sendiri"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Allow employees to update their own data."
 msgstr "Izinkan karyawan untuk mengupdate data mereka sendiri."
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Application Settings"
 msgstr "Pengaturan Lamaran"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 msgid "Apply"
 msgstr "Terapkan"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Approvers"
 msgstr "Approver"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_search
 #: model_terms:ir.ui.view,arch_db:hr.view_department_filter
@@ -496,7 +500,6 @@ msgstr "Approver"
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
@@ -549,14 +552,14 @@ msgid "Attachment Count"
 msgstr "Hitungan Lampiran"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid "Attendance"
 msgstr "Absensi"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Attendance/Point of Sale"
 msgstr "Absensi/POS"
 
@@ -566,8 +569,8 @@ msgid "Authenticated Employees"
 msgstr "Karyawan Terotentikasi"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.discuss_channel_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.discuss_channel_view_form
 msgid "Auto Subscribe Departments"
 msgstr "Berlangganan Otomatis Departemen"
 
@@ -590,14 +593,14 @@ msgid "Autonomy"
 msgstr "Otonomi"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid "Available"
 msgstr "Tersedia"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.mail_activity_plan_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.mail_activity_plan_view_form
 msgid "Available for all Departments"
 msgstr "Tersedia untuk semua Departeme"
 
@@ -632,8 +635,8 @@ msgid "Avatar 512"
 msgstr "Avatar 512"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid "Away"
 msgstr "Menjauh"
 
@@ -712,8 +715,8 @@ msgid "Can Edit"
 msgstr "Dapatkah Edit"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_users_simple_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_users_simple_form
 msgid "Cancel"
 msgstr "Batal"
 
@@ -751,16 +754,16 @@ msgid "Child Departments"
 msgstr "Departemen Anak"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Citizenship"
 msgstr "Kewarganegaraan"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "City"
 msgstr "Kota"
 
@@ -775,6 +778,7 @@ msgstr "Mentor"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan_template.py:0
 #, python-format
 msgid "Coach of employee %s is not set."
@@ -786,9 +790,9 @@ msgid "Code"
 msgstr "Kod"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.view_department_form
 #: model_terms:ir.ui.view,arch_db:hr.view_department_tree
-#. openerp-web
 msgid "Color"
 msgstr "Warna"
 
@@ -802,13 +806,14 @@ msgid "Color Index"
 msgstr "Indeks Warna"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model,name:hr.model_res_company
 #: model_terms:ir.ui.view,arch_db:hr.view_department_tree
-#. openerp-web
 msgid "Companies"
 msgstr "Perusahaan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_department__company_id
 #: model:ir.model.fields,field_description:hr.field_hr_employee__company_id
 #: model:ir.model.fields,field_description:hr.field_hr_employee_base__company_id
@@ -817,7 +822,6 @@ msgstr "Perusahaan"
 #: model:ir.model.fields,field_description:hr.field_hr_work_location__company_id
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_search
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
-#. openerp-web
 msgid "Company"
 msgstr "Perusahaan"
 
@@ -827,8 +831,8 @@ msgid "Company Country"
 msgstr "Negara Perusahaan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.print_employee_badge
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.print_employee_badge
 msgid "Company Logo"
 msgstr "Logo Perusahaan"
 
@@ -853,9 +857,9 @@ msgid "Config Settings"
 msgstr "Pengaturan Konfigurasi"
 
 #. module: hr
+#. openerp-web
 #: model:ir.ui.menu,name:hr.menu_human_resources_configuration
 #: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
-#. openerp-web
 msgid "Configuration"
 msgstr "Konfigurasi"
 
@@ -870,8 +874,8 @@ msgid "Contact"
 msgstr "Kontak"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid "Contact Information"
 msgstr "Informasi Kontak"
 
@@ -893,8 +897,8 @@ msgid "Contract Type"
 msgstr "Jenis Kontrak"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_contract_type_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_contract_type_view_tree
 msgid "Contract Types"
 msgstr "Jenis Kontrak"
 
@@ -904,10 +908,10 @@ msgid "Contractor"
 msgstr "Kontraktor"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_contract_type__country_id
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Country"
 msgstr "Negara"
 
@@ -933,13 +937,14 @@ msgid "Create Date"
 msgstr "Tanggal dibuat"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_users_simple_form_inherit_hr
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_users_simple_form_inherit_hr
 msgid "Create Employee"
 msgstr "Buat Karyawan"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #: model:ir.actions.server,name:hr.action_hr_employee_create_user
 #, python-format
@@ -974,8 +979,8 @@ msgid "Create content that will help our users on a daily basis"
 msgstr "Buat konten yang akan membantu user kami dari hari ke hari"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form
 msgid "Create employee"
 msgstr "Buat karyawan"
 
@@ -1033,6 +1038,7 @@ msgstr "Tanggal Lahir"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_departure_reason.py:0
 #, python-format
 msgid "Default departure reasons cannot be deleted."
@@ -1087,7 +1093,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
 #, python-format
-#. openerp-web
 msgid "Department"
 msgstr "Departemen"
 
@@ -1104,18 +1109,18 @@ msgid "Department Organization"
 msgstr "Organisasi Departemen"
 
 #. module: hr
+#. openerp-web
 #: model:ir.actions.act_window,name:hr.hr_department_kanban_action
 #: model:ir.actions.act_window,name:hr.hr_department_tree_action
 #: model:ir.ui.menu,name:hr.menu_hr_department_kanban
 #: model:ir.ui.menu,name:hr.menu_hr_department_tree
 #: model_terms:ir.ui.view,arch_db:hr.view_department_filter
-#. openerp-web
 msgid "Departments"
 msgstr "Departemen"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Departure"
 msgstr "Resign"
 
@@ -1144,8 +1149,8 @@ msgid "Departure Wizard"
 msgstr "Departure Wizard"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid "Dependant"
 msgstr "Dependant"
 
@@ -1161,8 +1166,8 @@ msgid "Directory"
 msgstr "Direktori"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 msgid "Discard"
 msgstr "Buang"
 
@@ -1196,8 +1201,8 @@ msgid "Display Name"
 msgstr "Nama Tampilan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid ""
 "Display remote work settings for each employee and dedicated reports. "
 "Presence icons will be updated with remote work location."
@@ -1260,16 +1265,16 @@ msgid "Eat &amp; Drink"
 msgstr "Makan &amp; Minum"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Education"
 msgstr "Pendidikan"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Email"
 msgstr "Surel"
 
@@ -1279,14 +1284,15 @@ msgid "Email Aliases"
 msgstr "Alias Email"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Emergency"
 msgstr "Emergency"
 
 #. module: hr
 #. xrp-python
+#. openerp-web
 #: code:addons/hr/models/res_partner.py:0 code:addons/hr/models/res_users.py:0
 #: model:ir.model,name:hr.model_hr_employee
 #: model:ir.model.fields,field_description:hr.field_hr_departure_wizard__employee_id
@@ -1301,7 +1307,6 @@ msgstr "Emergency"
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #: model_terms:ir.ui.view,arch_db:hr.view_users_simple_form_inherit_hr
 #, python-format
-#. openerp-web
 msgid "Employee"
 msgstr "Karyawan"
 
@@ -1321,8 +1326,8 @@ msgid "Employee Editing"
 msgstr "Editing Karyawan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.print_employee_badge
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.print_employee_badge
 msgid "Employee Image"
 msgstr "Foto Karyawan"
 
@@ -1332,9 +1337,9 @@ msgid "Employee Lang"
 msgstr "Bahasa Karyawan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_employee__name
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
-#. openerp-web
 msgid "Employee Name"
 msgstr "Nama Karyawan"
 
@@ -1344,10 +1349,10 @@ msgid "Employee Properties"
 msgstr "Properti Karyawan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.actions.act_window,name:hr.open_view_categ_form
 #: model:ir.model.fields,field_description:hr.field_res_users__category_ids
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_category_form
-#. openerp-web
 msgid "Employee Tags"
 msgstr "Tag Karyawan"
 
@@ -1365,8 +1370,8 @@ msgid "Employee Type"
 msgstr "Tipe Karyawan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Employee Update Rights"
 msgstr "Update Hak Karyawan"
 
@@ -1393,11 +1398,11 @@ msgid "Employee's Country Code"
 msgstr "Negara Karyawan"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_kanban
 #: model_terms:ir.ui.view,arch_db:hr.hr_kanban_view_employees
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Employee's Name"
 msgstr "Nama Karyawan"
 
@@ -1407,6 +1412,7 @@ msgid "Employee's Working Hours"
 msgstr "Jam Kerja Karyawan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.actions.act_window,name:hr.act_employee_from_department
 #: model:ir.actions.act_window,name:hr.hr_employee_public_action
 #: model:ir.actions.act_window,name:hr.open_view_employee_list
@@ -1426,7 +1432,6 @@ msgstr "Jam Kerja Karyawan"
 #: model_terms:ir.ui.view,arch_db:hr.view_department_tree
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_tree
-#. openerp-web
 msgid "Employees"
 msgstr "Karyawan"
 
@@ -1442,15 +1447,15 @@ msgid "Employees Structure"
 msgstr "Struktur Karyawan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_category_list
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_category_list
 msgid "Employees Tags"
 msgstr "Tag Karyawan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_job__contract_type_id
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
-#. openerp-web
 msgid "Employment Type"
 msgstr "Tipe Pekerjaan"
 
@@ -1461,8 +1466,8 @@ msgid "Employment Types"
 msgstr "Tipe Pekerjaan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Enrich employee profiles with skills and resumes"
 msgstr "Perkaya profil karyawan dengan ketrampilan dan resume"
 
@@ -1501,8 +1506,8 @@ msgid "Experienced Developer"
 msgstr "Pengembang Berpengalaman"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Family Status"
 msgstr "Status Keluarga"
 
@@ -1543,6 +1548,7 @@ msgstr "Ikon font awesome, misalnya fa-tasks"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/discuss_channel.py:0
 #, python-format
 msgid ""
@@ -1574,8 +1580,8 @@ msgid "Full-Time"
 msgstr "Full-Time"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 msgid "Future Activities"
 msgstr "Kegiatan - Kegiatan Mendatang"
 
@@ -1586,14 +1592,14 @@ msgid "Gender"
 msgstr "Jenis kelamin"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Generate"
 msgstr "Buat"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_departure_wizard_view_form
 msgid "Give more details about the reason of archiving the employee."
 msgstr "Dapatkan lebih banyak detail mengenai alasan mengarsip karyawan."
 
@@ -1626,10 +1632,10 @@ msgstr ""
 "Tim hebat penuh orang-orang pintar, di dalam budaya yang ramah dan terbuka"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_search
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
-#. openerp-web
 msgid "Group By"
 msgstr "Dikelompokkan berdasarkan"
 
@@ -1651,9 +1657,9 @@ msgid "HR Presence Status"
 msgstr "Status Kehadiran HR"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "HR Settings"
 msgstr "Pengaturan HR"
 
@@ -1817,6 +1823,7 @@ msgstr "Gambar 512"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid "Import Template for Employees"
@@ -1845,10 +1852,10 @@ msgid "Is System"
 msgstr "Apakah Sistem"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 #: model_terms:ir.ui.view,arch_db:hr.view_hr_job_tree
-#. openerp-web
 msgid "Job"
 msgstr "Pekerjaan"
 
@@ -1858,6 +1865,7 @@ msgid "Job Description"
 msgstr "Deskripsi Pekerjaan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model,name:hr.model_hr_job
 #: model:ir.model.fields,field_description:hr.field_hr_employee__job_id
 #: model:ir.model.fields,field_description:hr.field_hr_employee_base__job_id
@@ -1866,7 +1874,6 @@ msgstr "Deskripsi Pekerjaan"
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
-#. openerp-web
 msgid "Job Position"
 msgstr "Jabatan Kerja"
 
@@ -1877,25 +1884,25 @@ msgid "Job Positions"
 msgstr "Jabatan Kerja"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 msgid "Job Summary"
 msgstr "Ringkasan Pekerjaan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_employee__job_title
 #: model:ir.model.fields,field_description:hr.field_hr_employee_base__job_title
 #: model:ir.model.fields,field_description:hr.field_hr_employee_public__job_title
 #: model:ir.model.fields,field_description:hr.field_res_users__job_title
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
-#. openerp-web
 msgid "Job Title"
 msgstr "Jabatan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_department__jobs_ids
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
-#. openerp-web
 msgid "Jobs"
 msgstr "Pekerjaan"
 
@@ -1905,9 +1912,9 @@ msgid "Lang"
 msgstr "Bahasa"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Language"
 msgstr "Bahasa"
 
@@ -1954,16 +1961,16 @@ msgid "Last Updated on"
 msgstr "Terakhir Diperbarui pada"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 msgid "Late Activities"
 msgstr "Aktivitas terakhir"
 
 #. module: hr
+#. openerp-web
 #: model:ir.actions.act_window,name:hr.plan_wizard_action
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_tree
-#. openerp-web
 msgid "Launch Plan"
 msgstr "Rencana Peluncuran"
 
@@ -1989,10 +1996,10 @@ msgid "Let's create a job position."
 msgstr "Mari membuat jabatan kerja."
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Location"
 msgstr "Lokasi"
 
@@ -2043,6 +2050,7 @@ msgid "Management"
 msgstr "Manajemen"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_department__manager_id
 #: model:ir.model.fields,field_description:hr.field_hr_employee__parent_id
 #: model:ir.model.fields,field_description:hr.field_hr_employee_base__parent_id
@@ -2051,22 +2059,22 @@ msgstr "Manajemen"
 #: model:ir.model.fields.selection,name:hr.selection__mail_activity_plan_template__responsible_type__manager
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_search
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
-#. openerp-web
 msgid "Manager"
 msgstr "Manajer"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan_template.py:0
 #, python-format
 msgid "Manager of employee %s is not set."
 msgstr "Manajer dari karyawan %s tidak diatur."
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_employee__marital
 #: model:ir.model.fields,field_description:hr.field_res_users__marital
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
-#. openerp-web
 msgid "Marital Status"
 msgstr "Status Pernikahan"
 
@@ -2149,9 +2157,9 @@ msgid "My Activity Deadline"
 msgstr "Deadline Kegiatan Saya"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_search
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
-#. openerp-web
 msgid "My Department"
 msgstr "Departemen Saya"
 
@@ -2163,9 +2171,9 @@ msgid "My Profile"
 msgstr "Profil Saya"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_search
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
-#. openerp-web
 msgid "My Team"
 msgstr "Kelompok ku"
 
@@ -2193,19 +2201,19 @@ msgid "Negotiate and contract"
 msgstr "Negosiasi dan kontrak"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_view_graph
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_view_pivot
-#. openerp-web
 msgid "New Employees Over Time"
 msgstr "Karyawan-Karyawan Baru dari Waktu ke Waktu"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_employee__newly_hired
 #: model:ir.model.fields,field_description:hr.field_hr_employee_base__newly_hired
 #: model:ir.model.fields,field_description:hr.field_hr_employee_public__newly_hired
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_search
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
-#. openerp-web
 msgid "Newly Hired"
 msgstr "Baru Direkrut"
 
@@ -2273,8 +2281,8 @@ msgstr ""
 "kemandirian"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 msgid "Not available"
 msgstr "Tidak tersedia"
 
@@ -2389,6 +2397,7 @@ msgstr "Buka Profil"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee_base.py:0
 #, python-format
 msgid "Operation not supported"
@@ -2419,8 +2428,8 @@ msgid "PIN"
 msgstr "PIN"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "PIN Code"
 msgstr "Kode PIN"
 
@@ -2474,8 +2483,8 @@ msgid "Passport No"
 msgstr "Nomor Passport"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Payroll"
 msgstr "Payroll"
 
@@ -2519,15 +2528,16 @@ msgstr "Evolusi Pribadi"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/res_users.py:0
 #, python-format
 msgid "Personal information update."
 msgstr "Update informasi pribadi."
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Phone"
 msgstr "Telepon"
 
@@ -2544,6 +2554,7 @@ msgstr "Rencana"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan.py:0
 #, python-format
 msgid ""
@@ -2555,6 +2566,7 @@ msgstr ""
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan.py:0
 #, python-format
 msgid ""
@@ -2565,8 +2577,8 @@ msgstr ""
 "atau karyawan karena hanya digunakan untuk rencana karyawan."
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_department_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_department_form
 msgid "Plans"
 msgstr "Rencana"
 
@@ -2603,20 +2615,20 @@ msgstr ""
 "- pengikut: hanya pengikut dokumen terkait\n"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Presence Control"
 msgstr "Kontrol Kehadiran"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Presence of employees"
 msgstr "Kehadiran Karyawan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Presence reporting screen, email and IP address control."
 msgstr "Layar pelaporan kehadiran, kontrol email dan IP address"
 
@@ -2638,16 +2650,16 @@ msgid "Present but not active"
 msgstr "Hadir tapi tidak aktif"
 
 #. module: hr
+#. openerp-web
 #: model:ir.actions.report,name:hr.hr_employee_print_badge
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Print Badge"
 msgstr "Cetak Lencana"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Private Address"
 msgstr "Alamat Pribadi"
 
@@ -2663,8 +2675,8 @@ msgid "Private City"
 msgstr "Kota Privat"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Private Contact"
 msgstr "Kontak Pribadi"
 
@@ -2681,9 +2693,9 @@ msgid "Private Email"
 msgstr "Email Pribadi"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Private Information"
 msgstr "Informasi Pribadi"
 
@@ -2782,14 +2794,15 @@ msgid "Reason Code"
 msgstr "Kode Alasan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.ui.menu,name:hr.menu_config_recruitment
 #: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
-#. openerp-web
 msgid "Recruitment"
 msgstr "Perekrutan"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #: model:ir.actions.act_window,name:hr.hr_departure_wizard_action
 #, python-format
@@ -2798,14 +2811,15 @@ msgstr "Daftarkan Resign"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/res_partner.py:0 code:addons/hr/models/res_users.py:0
 #, python-format
 msgid "Related Employees"
 msgstr "Karyawan-Karyawan Terkait"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Related User"
 msgstr "Pengguna Terkait"
 
@@ -2907,14 +2921,14 @@ msgid "Sales"
 msgstr "Penjualan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_users_simple_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_users_simple_form
 msgid "Save"
 msgstr "Simpan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 msgid "Schedule"
 msgstr "Jadwal"
 
@@ -2949,8 +2963,8 @@ msgid "Sequence"
 msgstr "Urutan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Set default company schedule to manage your employees working time"
 msgstr ""
 "Tetapkan jadwal default perusahaan untuk mengelola jam kerja karyawan Anda"
@@ -2998,6 +3012,7 @@ msgstr "Nomor Keamanan Sosial"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee_base.py:0
 #, python-format
 msgid "Some employee already have a work contact"
@@ -3027,22 +3042,22 @@ msgid "Spouse Complete Name"
 msgstr "Nama Lengkap Pasangan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 msgid "Start Date"
 msgstr "Tanggal Mulai"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "State"
 msgstr "Status"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Status"
 msgstr "Status"
 
@@ -3060,16 +3075,16 @@ msgstr ""
 "Direncanakan: Aktivitas yang akan datang."
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Street 2..."
 msgstr "Tambahan nama jalan..."
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Street..."
 msgstr "Jalan..."
 
@@ -3100,11 +3115,11 @@ msgid "Tag name already exists!"
 msgstr "Nama tag sudah ada!"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_employee__category_ids
 #: model:ir.ui.menu,name:hr.menu_view_employee_category_form
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Tags"
 msgstr "Label"
 
@@ -3180,6 +3195,7 @@ msgstr ""
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid "The PIN must be a sequence of digits."
@@ -3187,6 +3203,7 @@ msgstr "Nomor PIN hanya boleh terdiri atas angka."
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan_template.py:0
 #, python-format
 msgid "The employee %s should be linked to a user."
@@ -3212,6 +3229,7 @@ msgstr "Jumlah karyawan baru yang diperkirakan harus positif."
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid ""
@@ -3222,6 +3240,7 @@ msgstr ""
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/res_users.py:0
 #, python-format
 msgid "The following fields were modified by %s"
@@ -3229,6 +3248,7 @@ msgstr "Field-field berikut dimodifikasi oleh %s"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan_template.py:0
 #, python-format
 msgid "The manager of %s should be linked to a user."
@@ -3241,6 +3261,7 @@ msgstr "Nama jabatan harus unik tiap departemen di perusahaan!"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan_template.py:0
 #, python-format
 msgid "The user of %s's coach is not set."
@@ -3261,6 +3282,7 @@ msgstr ""
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid "The work permit of %(employee)s expires at %(date)s."
@@ -3268,6 +3290,7 @@ msgstr "Izin kerja %(employee)s berakhir pada %(date)s."
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid "This employee already has an user."
@@ -3286,6 +3309,7 @@ msgstr ""
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_activity_plan_template.py:0
 #, python-format
 msgid "Those responsible types are limited to Employee plans."
@@ -3307,6 +3331,7 @@ msgstr "Untuk mendefinisikan"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid ""
@@ -3325,8 +3350,8 @@ msgid "To define"
 msgstr "Untuk mendefinisikan"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 msgid "Today Activities"
 msgstr "Aktivitas Hari ini"
 
@@ -3370,10 +3395,10 @@ msgid "Undetermined"
 msgstr "Belum ditentukan"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.view_department_filter
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_filter
 #: model_terms:ir.ui.view,arch_db:hr.view_job_filter
-#. openerp-web
 msgid "Unread Messages"
 msgstr "Pesan Belum Dibaca"
 
@@ -3398,8 +3423,8 @@ msgid "User's partner"
 msgstr "Partner user"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_job_view_kanban
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_job_view_kanban
 msgid "Vacancies:"
 msgstr "Lowongan:"
 
@@ -3441,6 +3466,7 @@ msgstr "No. Visa"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid "Warning"
@@ -3557,14 +3583,15 @@ msgid "Work Email"
 msgstr "Email Kantor"
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Work Information"
 msgstr "Informasi Tempat Kerja"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model,name:hr.model_hr_work_location
 #: model:ir.model.fields,field_description:hr.field_hr_employee__work_location_id
 #: model:ir.model.fields,field_description:hr.field_hr_employee_base__work_location_id
@@ -3573,7 +3600,6 @@ msgstr "Informasi Tempat Kerja"
 #: model:ir.model.fields,field_description:hr.field_res_users__work_location_id
 #: model_terms:ir.ui.view,arch_db:hr.hr_work_location_form_view
 #: model_terms:ir.ui.view,arch_db:hr.hr_work_location_tree_view
-#. openerp-web
 msgid "Work Location"
 msgstr "Lokasi Kerja"
 
@@ -3592,16 +3618,16 @@ msgid "Work Mobile"
 msgstr "Nomor HP"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.res_config_settings_view_form
 msgid "Work Organization"
 msgstr "Organisasi Pekerjaan"
 
 #. module: hr
+#. openerp-web
 #: model:ir.model.fields,field_description:hr.field_hr_employee__has_work_permit
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "Work Permit"
 msgstr "Ijin Kerja"
 
@@ -3641,6 +3667,7 @@ msgstr "Jadwal Kerja"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/res_users.py:0
 #, python-format
 msgid ""
@@ -3659,6 +3686,7 @@ msgstr "Anda hanya dapat caht dengan karyawan lain yang memiliki user khusus."
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_department.py:0
 #, python-format
 msgid "You cannot create recursive departments."
@@ -3666,6 +3694,7 @@ msgstr "Anda tidak dapat membuat departemen rekursif."
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/hr_employee.py:0
 #, python-format
 msgid "You do not have access to this document."
@@ -3717,6 +3746,7 @@ msgstr ""
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/res_config_settings.py:0
 #, python-format
 msgid "You should select at least one Advanced Presence Control option."
@@ -3748,39 +3778,41 @@ msgstr ""
 "La-Neuve dan Namur)."
 
 #. module: hr
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:hr.res_users_view_form_profile
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
-#. openerp-web
 msgid "ZIP"
 msgstr "Kode Pos"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/mail_alias.py:0
 #, python-format
 msgid "addresses linked to registered employees"
 msgstr "alamat-alamat yang di-link ke karyawan yang terdaftar"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_department_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_department_form
 msgid "department"
 msgstr "departemen"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.hr_employee_public_view_form
 msgid "e.g. John Doe"
 msgstr "misalnya John Doe"
 
 #. module: hr
-#: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:hr.view_hr_job_form
 msgid "e.g. Sales Manager"
 msgstr "mis. Manajer Penjualan"
 
 #. module: hr
 #. xrp-python
+#. xrp-javascript
 #: code:addons/hr/models/models.py:0
 #, python-format
 msgid "restricted to employees"

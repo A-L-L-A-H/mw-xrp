@@ -45,6 +45,7 @@ msgstr "Kata Sandi"
 
 #. module: auth_password_policy
 #. xrp-python
+#. xrp-javascript
 #: code:addons/auth_password_policy/models/res_users.py:0
 #, python-format
 msgid "Passwords must have at least %d characters, got %d."

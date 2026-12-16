@@ -22,6 +22,7 @@ msgstr ""
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/models/phone_blacklist.py:0
 #, python-format
 msgid " Please correct the number and try again."
@@ -44,14 +45,15 @@ msgid "Add a phone number in the blacklist"
 msgstr "Tambahkan nomor telepon di blacklist"
 
 #. module: phone_validation
+#. openerp-web
 #: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_form
 #: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_search
-#. openerp-web
 msgid "Archived"
 msgstr "Diarsipkan"
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/models/mail_thread_phone.py:0
 #: code:addons/phone_validation/models/phone_blacklist.py:0
 #, python-format
@@ -70,14 +72,14 @@ msgid "Base"
 msgstr "Base"
 
 #. module: phone_validation
-#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_form
 msgid "Blacklist"
 msgstr "Blacklist"
 
 #. module: phone_validation
-#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_tree
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_tree
 msgid "Blacklist Date"
 msgstr "Blacklist Tanggal"
 
@@ -103,6 +105,7 @@ msgstr "Nomor telepon yang di-blacklist tidak akan menerima SMS Mailing lain."
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/models/res_users.py:0
 #, python-format
 msgid ""
@@ -113,8 +116,8 @@ msgstr ""
 "%(user_name)s (#%(user_id)s)"
 
 #. module: phone_validation
-#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
 msgid "Confirm"
 msgstr "Konfirmasi"
 
@@ -136,8 +139,8 @@ msgid "Created on"
 msgstr "Dibuat pada"
 
 #. module: phone_validation
-#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
 msgid "Discard"
 msgstr "Buang"
 
@@ -203,6 +206,7 @@ msgstr ""
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/tools/phone_validation.py:0
 #, python-format
 msgid "Impossible number %s: not a valid country prefix."
@@ -210,6 +214,7 @@ msgstr "Angka mustahil %s: bukan merupakan awalan negara yang valid."
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/tools/phone_validation.py:0
 #, python-format
 msgid "Impossible number %s: not enough digits."
@@ -217,6 +222,7 @@ msgstr "Angka mustahil %s: jumlah angka tidak cukup."
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/tools/phone_validation.py:0
 #, python-format
 msgid "Impossible number %s: probably invalid number of digits."
@@ -224,6 +230,7 @@ msgstr "Nomor mustahil %s: kemungkinan memiliki jumlah angka yang tidak valid."
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/tools/phone_validation.py:0
 #, python-format
 msgid "Impossible number %s: too many digits."
@@ -253,6 +260,7 @@ msgstr ""
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/tools/phone_validation.py:0
 #, python-format
 msgid "Invalid number %s: probably incorrect prefix."
@@ -260,6 +268,7 @@ msgstr "Nomor tidak valid %s: kemungkin memiliki awalan yang salah."
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/models/mail_thread_phone.py:0
 #, python-format
 msgid "Invalid primary phone field on model %s"
@@ -297,6 +306,7 @@ msgstr "Pesan"
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/models/mail_thread_phone.py:0
 #, python-format
 msgid "Missing definition of phone fields."
@@ -342,11 +352,11 @@ msgid "Phone / SMS"
 msgstr "Telepon / SMS"
 
 #. module: phone_validation
+#. openerp-web
 #: model:ir.model,name:phone_validation.model_phone_blacklist
 #: model:ir.ui.menu,name:phone_validation.phone_blacklist_menu
 #: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_form
 #: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_tree
-#. openerp-web
 msgid "Phone Blacklist"
 msgstr "Blacklist Telepon"
 
@@ -361,10 +371,10 @@ msgid "Phone Blacklisted"
 msgstr "Telepon Diblacklist"
 
 #. module: phone_validation
+#. openerp-web
 #: model:ir.model.fields,field_description:phone_validation.field_phone_blacklist__number
 #: model:ir.model.fields,field_description:phone_validation.field_phone_blacklist_remove__phone
 #: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
-#. openerp-web
 msgid "Phone Number"
 msgstr "Nomor Telepon"
 
@@ -375,6 +385,7 @@ msgstr "Telepon/Mobile"
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/models/mail_thread_phone.py:0
 #, python-format
 msgid ""
@@ -383,9 +394,9 @@ msgstr ""
 "Mohon masukkan setidaknya 3 karakter saat mencari nomor Telepon/Mobile."
 
 #. module: phone_validation
+#. openerp-web
 #: model:ir.model.fields,field_description:phone_validation.field_phone_blacklist_remove__reason
 #: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
-#. openerp-web
 msgid "Reason"
 msgstr "Alasan"
 
@@ -401,19 +412,21 @@ msgstr "Nomor Dibersihkan"
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/tools/phone_validation.py:0
 #, python-format
 msgid "Unable to parse %(phone)s: %(error)s"
 msgstr "Tidak dapat parse %(phone)s: %(error)s"
 
 #. module: phone_validation
-#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_view_form
 msgid "Unblacklist"
 msgstr "Hapus dari blacklist"
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/wizard/phone_blacklist_remove.py:0
 #, python-format
 msgid "Unblock Reason: %(reason)s"
@@ -426,6 +439,7 @@ msgstr "Pengguna"
 
 #. module: phone_validation
 #. xrp-python
+#. xrp-javascript
 #: code:addons/phone_validation/models/mail_thread_phone.py:0
 #, python-format
 msgid ""
@@ -436,7 +450,7 @@ msgstr ""
 "Silakan hubungi administrator Anda."
 
 #. module: phone_validation
-#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:phone_validation.phone_blacklist_remove_view_form
 msgid "phone_blacklist_removal"
 msgstr "phone_blacklist_removal"

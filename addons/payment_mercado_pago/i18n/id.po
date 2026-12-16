@@ -21,13 +21,14 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: payment_mercado_pago
-#: model_terms:ir.ui.view,arch_db:payment_mercado_pago.payment_provider_form
 #. openerp-web
+#: model_terms:ir.ui.view,arch_db:payment_mercado_pago.payment_provider_form
 msgid "Access Token"
 msgstr "Token Akses"
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid ""
@@ -39,6 +40,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "Check expiration date."
@@ -46,6 +48,7 @@ msgstr "Periksa tanggal kadaluwarsa."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "Check the card number."
@@ -53,6 +56,7 @@ msgstr "Periksa nomor kartu"
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "Check the card security code."
@@ -60,6 +64,7 @@ msgstr "Periksa kode keamanan kartu."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "Check the data."
@@ -72,6 +77,7 @@ msgstr "Kode"
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_provider.py:0
 #, python-format
 msgid "Could not establish the connection to the API."
@@ -89,6 +95,7 @@ msgstr "Token Akses Mercado Pago"
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_transaction.py:0
 #, python-format
 msgid "No transaction found matching reference %s."
@@ -106,6 +113,7 @@ msgstr "Transaksi Tagihan"
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "Payment was not processed, use another card or contact issuer."
@@ -113,6 +121,7 @@ msgstr "Pembayaran tidak diproses, gunakan kartu lain atau hubungi penerbit."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with invalid status: %s"
@@ -120,6 +129,7 @@ msgstr "Menerima data dengan status tidak valid: %s"
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing payment id."
@@ -127,6 +137,7 @@ msgstr "Menerima data tanpa id pembayaran."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing reference."
@@ -134,6 +145,7 @@ msgstr "Menerima data dengan referensi yang kurang lengkap."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_transaction.py:0
 #, python-format
 msgid "Received data with missing status."
@@ -141,6 +153,7 @@ msgstr "Menerima data tanpa status."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -152,6 +165,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/models/payment_provider.py:0
 #, python-format
 msgid ""
@@ -168,6 +182,7 @@ msgstr "Kode teknis penyedia pembayaran ini."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "This payment method does not process payments in installments."
@@ -175,6 +190,7 @@ msgstr "Metode pembayaran ini tidak memproses pembayaran secara cicilan."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid ""
@@ -186,6 +202,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid ""
@@ -199,6 +216,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid ""
@@ -209,6 +227,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "We were unable to process your payment, please use another card."
@@ -217,6 +236,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid ""
@@ -228,6 +248,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid ""
@@ -239,6 +260,7 @@ msgstr ""
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "You must authorize the payment with this card."
@@ -246,6 +268,7 @@ msgstr "Anda harus mengotorisasi pembayaran dengan kartu ini."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid "Your card has not enough funds."
@@ -253,6 +276,7 @@ msgstr "Saldo kartu Anda tidak cukup."
 
 #. module: payment_mercado_pago
 #. xrp-python
+#. xrp-javascript
 #: code:addons/payment_mercado_pago/const.py:0
 #, python-format
 msgid ""
