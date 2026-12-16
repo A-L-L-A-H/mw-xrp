@@ -1460,7 +1460,7 @@ msgstr "Edit"
 #: model_terms:ir.ui.view,arch_db:crm.quick_create_opportunity_form
 #. openerp-web
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: crm
 #: model:ir.model.fields,field_description:crm.field_crm_team__alias_email

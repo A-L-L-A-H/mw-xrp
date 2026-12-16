@@ -113,6 +113,25 @@ TRANSLATIONS = {
 }
 
 
+# The strings the upstream catalogues translate, but differently from what
+# this product calls them. The upstream's wording is not wrong — it is
+# another product's — so the entries are replaced rather than left.
+#
+# "Email" is the one that shows: it is the label on the login field, the
+# first word of English anyone reads.
+OVERRIDES = {
+    "Email": "Surel",
+    "Emails": "Surel",
+    "Email Address": "Alamat Surel",
+    "Password": "Kata Sandi",
+    "Internal User": "Pengguna Internal",
+    "Database": "Basis Data",
+    "New": "Baru",
+    "Save": "Simpan",
+    "Discard": "Buang",
+}
+
+
 # The English names the model descriptions carry, and the Indonesian they
 # are known by. A record posts a message on its creation that names the
 # model — "Contact created" — and the name is resolved in the language of
@@ -153,6 +172,36 @@ def retitle_creation_messages(env):
     print(f"  retitled {retitled} creation message(s)")
 
 
+def refresh_view_translations(env, lang):
+    """Push the current catalogue wording into the translated views.
+
+    A view's translated arch is written once, when the module is updated,
+    and kept afterwards. The catalogues here are edited after that — the
+    wording a few strings use is the product's own — so the views keep the
+    wording they were translated with the first time round. The login
+    page's "Email" label is the one that shows: it is the first word of
+    English anyone reads.
+
+    The stored arch for the language is dropped, and the views are
+    translated again from the catalogue.
+    """
+    cr = env.cr
+    # The translated arch is a column on the view's table, keyed by
+    # language.
+    cr.execute(
+        """
+        UPDATE ir_ui_view
+           SET arch_db = arch_db - %s
+         WHERE arch_db ? %s
+        """,
+        (lang, lang),
+    )
+    dropped = cr.rowcount
+    installed = env["ir.module.module"].search([("state", "=", "installed")])
+    installed._update_translations([lang], overwrite=False)
+    print(f"  refreshed the translated views ({dropped} re-translated)")
+
+
 def fill_translation_gaps(env):
     """Fill the empty entries in the catalogues with the ones that matter.
 
@@ -178,10 +227,17 @@ def fill_translation_gaps(env):
                 continue
             if not lines[i + 1].startswith("msgstr "):
                 continue
-            if lines[i + 1].strip() != 'msgstr ""':
-                continue
-            target = TRANSLATIONS.get(msgid)
+            # A string is either a gap to fill or an entry to override.
+            # The override wins: it is the product's own wording, and the
+            # upstream's is wrong for it.
+            target = OVERRIDES.get(msgid)
+            if target is None:
+                if lines[i + 1].strip() != 'msgstr ""':
+                    continue
+                target = TRANSLATIONS.get(msgid)
             if not target:
+                continue
+            if lines[i + 1] == f'msgstr "{target}"':
                 continue
             lines[i + 1] = f'msgstr "{target}"'
             changed = True
@@ -193,6 +249,13 @@ def fill_translation_gaps(env):
 
 def main():
     config.parse_config(["-c", "/opt/xrp-runtime/xrp.conf"])
+
+    # The catalogues are filled in first. They are the source the views are
+    # translated from, so a word changed in a catalogue has to be in place
+    # before the views are translated again — otherwise the views keep the
+    # wording they had the first time round.
+    fill_translation_gaps(None)
+
     with db_connect(DB).cursor() as cr:
         env = api.Environment(cr, SUPERUSER_ID, {})
 
@@ -219,6 +282,12 @@ def main():
         installed = env["ir.module.module"].search([("state", "=", "installed")])
         installed._update_translations([LANG], overwrite=False)
         print(f"  imported the translations into {len(installed)} module(s)")
+
+        # The catalogues are read into the views when the modules are
+        # updated, so the words that were changed in the catalogues have to
+        # be pushed into the views afterwards. Without this the views keep
+        # the wording they were translated with the first time round.
+        refresh_view_translations(env, LANG)
 
         # Every user gets it, unless they chose another one.
         users = env["res.users"].search([])
@@ -269,9 +338,6 @@ def main():
                 company.currency_id = idr
                 print("  set the company currency to IDR")
 
-    # The catalogues are read when the server starts, so they are filled in
-    # before that rather than at runtime.
-    fill_translation_gaps(None)
     print("  done")
 
 

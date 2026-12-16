@@ -786,7 +786,7 @@ msgstr "Jatuh tempo hari ini"
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_details_fields
 #. openerp-web
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: portal
 #: model_terms:ir.ui.view,arch_db:portal.wizard_view
@@ -884,7 +884,7 @@ msgstr "Catatan Internal"
 #: model_terms:ir.ui.view,arch_db:portal.wizard_view
 #. openerp-web
 msgid "Internal User"
-msgstr "User Internal"
+msgstr "Pengguna Internal"
 
 #. module: portal
 #. xrp-javascript

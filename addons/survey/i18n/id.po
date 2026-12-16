@@ -2070,7 +2070,7 @@ msgstr "Edit di backend"
 #: model_terms:ir.ui.view,arch_db:survey.survey_user_input_view_search
 #. openerp-web
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: survey
 #: model_terms:ir.ui.view,arch_db:survey.survey_survey_view_kanban

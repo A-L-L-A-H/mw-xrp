@@ -1271,7 +1271,7 @@ msgstr "Pendidikan"
 #: model_terms:ir.ui.view,arch_db:hr.view_employee_form
 #. openerp-web
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: hr
 #: model:ir.model,name:hr.model_mail_alias

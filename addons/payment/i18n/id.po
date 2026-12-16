@@ -788,7 +788,7 @@ msgstr "Draft"
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_onboarding_wizard_form
 #. openerp-web
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: payment
 #: model:ir.model.fields.selection,name:payment.selection__payment_provider__state__enabled

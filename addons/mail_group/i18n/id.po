@@ -575,7 +575,7 @@ msgstr "Nama Tampilan"
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_member__email
 #: model:ir.model.fields,field_description:mail_group.field_mail_group_moderation__email
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: mail_group
 #. xrp-python
@@ -614,7 +614,7 @@ msgstr "Domain email misal 'contoh.com' di 'xrp@contoh.com'"
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
 #. openerp-web
 msgid "Emails"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: mail_group
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
