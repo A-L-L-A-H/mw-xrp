@@ -1,0 +1,81 @@
+NOTICE
+======
+
+XRP
+Copyright (C) 2026 A-L-L-A-H
+
+This product is a fork of Flectra.
+
+    Flectra
+    Copyright (C) 2004-2015 Odoo S.A.
+    Copyright (C) 2017-today FlectraHQ
+
+    Upstream project: https://gitlab.com/flectra-hq/flectra
+    Branch branched from: 3.0
+    Upstream licence: GNU Lesser General Public License v3 (LGPLv3)
+
+Flectra itself is a fork of Odoo, which is published under the LGPLv3 as well.
+See LICENSE for the full licence text and COPYRIGHT for the upstream copyright
+attribution.
+
+What this fork changed
+----------------------
+
+1. Slicing. The upstream tree carries 595 addons and about 1.1 GB, of which
+   roughly 700 MB is translation catalogues in 147 languages. This fork keeps
+   the 53 addons that form the accounting, sales, purchase, stock and
+   manufacturing core, and keeps the Indonesian (`id`) translation only.
+   English is the source language and therefore needs no catalogue.
+
+2. Rebranding. The product name is XRP throughout: the Python package is
+   `xrp` instead of `flectra`, the JavaScript global is `xrp`, the QWeb
+   document root is `<xrp>`, the environment variables are `XRP_*`, and the
+   configuration file is `~/.xrprc`.
+
+3. One addition. `xrp/addons/base/data/ir_module_category_enterprise_data.xml`
+   declares the seven application categories that upstream creates inside the
+   addons this edition does not ship. Without it, loading `base` fails with a
+   missing external ID. No upstream file was modified to achieve this.
+
+What this fork did not change
+-----------------------------
+
+The upstream copyright header is kept on every source file:
+
+    # Part of Odoo, Flectra. See LICENSE file for full copyright and licensing details.
+
+The LGPL requires the attribution to remain visible, so it was not rewritten.
+This NOTICE records the origin once, for the project as a whole.
+
+The following upstream references are also kept verbatim, because they point
+at infrastructure this fork does not own:
+
+  - https://www.flectrahq.com - the upstream project's website, linked from
+    module descriptions and mail templates
+  - https://fonts.flectracdn.com - the CDN serving the Noto web fonts
+  - https://download.flectracdn.com - the CDN serving the digest illustrations
+  - https://translate.flectrahq.com and https://app.transifex.com/flectra -
+    the upstream translation project
+  - https://github.com/flectra/owl - the upstream fork of the OWL library
+  - FlectraHQ, as the author and copyright holder of the original work
+
+Every URL on the upstream host keeps its original path. A rewritten path on
+somebody else's server would 404.
+
+The upstream `.mailmap` is kept as well: it maps contributor aliases to their
+real names, which is attribution rather than branding.
+
+Third-party components
+----------------------
+
+This fork contains third-party libraries that carry their own licences. Their
+licence files are kept next to the code, unmodified. Notable ones:
+
+  - OWL (addons/web/static/lib/owl/) - MIT
+  - Ace editor (addons/web/static/lib/ace/) - BSD
+  - jQuery (addons/web/static/lib/jquery/) - MIT
+  - the SFU client (addons/mail/static/lib/xrp_sfu/) - see its own
+    licenses file
+  - Every addon's own third-party code, licensed by its authors
+
+No third-party licence text was changed by the rebranding.

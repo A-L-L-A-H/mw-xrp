@@ -1,0 +1,138 @@
+# Translation of XRP Server.
+# This file contains the translation of the following modules:
+# 	* http_routing
+#
+# Translators:
+# Wil XRP, 2023
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: XRP Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-29 18:38+0000\n"
+"PO-Revision-Date: 2023-10-26 23:09+0000\n"
+"Last-Translator: Wil XRP, 2023\n"
+"Language-Team: Indonesian (https://app.transifex.com/flectra/teams/41243/id/)\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.403
+#. openerp-web
+msgid "403: Forbidden"
+msgstr "403: Dilarang"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.404
+#. openerp-web
+msgid ""
+"<b>Don't panic.</b> If you think it's our mistake, please send us a message "
+"on"
+msgstr ""
+"<b>Jangan panik.</b> Bila Anda merasa ini salah kami, silakan kirim kami "
+"pesan pada"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.error_message
+#: model_terms:ir.ui.view,arch_db:http_routing.http_error_debug
+#. openerp-web
+msgid "<strong>Error message:</strong>"
+msgstr "<strong>Pesan error:</strong>"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.500
+#. openerp-web
+msgid "Back"
+msgstr "Kembali"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.http_error_debug
+#. openerp-web
+msgid "Error"
+msgstr "Error!"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.404
+#. openerp-web
+msgid "Error 404"
+msgstr "Error 404"
+
+#. module: http_routing
+#: model:ir.model,name:http_routing.model_ir_http
+msgid "HTTP Routing"
+msgstr "HTTP routing"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.404
+#: model_terms:ir.ui.view,arch_db:http_routing.500
+#. openerp-web
+msgid "Home"
+msgstr "Beranda"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.404
+#. openerp-web
+msgid "Maybe you were looking for one of these <b>popular pages?</b>"
+msgstr "Mungkin Anda sedang mencari salah satu <b>halaman populer</b> ini?"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.400
+#. openerp-web
+msgid "Oops! Something went wrong."
+msgstr "Oops! Terjadi kesalahan."
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.http_error_debug
+#. openerp-web
+msgid "QWeb"
+msgstr "QWeb"
+
+#. module: http_routing
+#: model:ir.model,name:http_routing.model_ir_qweb
+msgid "Qweb"
+msgstr "Qweb"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.400
+#. openerp-web
+msgid "Take a look at the error message below."
+msgstr "Silakan lihat pesan error di bawah."
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.http_error_debug
+#. openerp-web
+msgid "The error occurred while rendering the template"
+msgstr "Error terjadi saat render templat"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.403
+#. openerp-web
+msgid "The page you were looking for could not be authorized."
+msgstr "Halaman yang Anda cari tidak dapat disahkan."
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.http_error_debug
+#. openerp-web
+msgid "Traceback"
+msgstr "Melacak kembali"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.404
+#. openerp-web
+msgid "We couldn't find the page you're looking for!"
+msgstr "Kita tidak dapat mencari halaman yang Anda cari!"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.http_error_debug
+#. openerp-web
+msgid "and evaluating the following expression:"
+msgstr "dan mengevaluasi ekspresi berikut:"
+
+#. module: http_routing
+#: model_terms:ir.ui.view,arch_db:http_routing.404
+#. openerp-web
+msgid "this page"
+msgstr "halaman ini"

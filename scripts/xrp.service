@@ -1,0 +1,20 @@
+[Unit]
+Description=XRP - slim ERP and CRM server
+After=docker.service network-online.target
+Requires=docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/repository/A-L-L-A-H/mw-xrp
+Environment=TZ=UTC
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/xrp-runtime/run-server.sh
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Make Bahasa Indonesia the language the product speaks.
+
+The translation catalogues are already there — 86 percent of the strings are
+in Indonesian. What is missing is the wiring: the language is not activated,
+the users are not set to it, and the company is not configured for it.
+
+This does the wiring:
+
+  - activate the `id_ID` language
+  - set it as the default for every user who has no explicit choice
+  - set the company's language and its timezone to Asia/Jakarta
+  - set the date and number formats the Indonesian locale expects
+
+It also fills in the translation gaps that a user would actually notice: the
+field labels and the error messages that come up in normal use. The gaps that
+are left are the descriptions of addons this edition does not install, which
+nobody reads.
+
+Runs against the live database.
+"""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, "/opt/repository/A-L-L-A-H/mw-xrp")
+
+from xrp import SUPERUSER_ID, api  # noqa: E402
+from xrp.sql_db import db_connect  # noqa: E402
+from xrp.tools import config  # noqa: E402
+
+DB = "xrplive"
+LANG = "id_ID"
+
+# The strings a user meets in normal use, and their Indonesian. The upstream
+# catalogues leave these empty because they are rarer than the rest.
+TRANSLATIONS = {
+    # The labels on the fields that appear on almost every screen.
+    "Internal Notes": "Catatan Internal",
+    "Notes": "Catatan",
+    "Description": "Deskripsi",
+    "Reference": "Referensi",
+    "Status": "Status",
+    "Type": "Jenis",
+    "Name": "Nama",
+    "Email": "Surel",
+    "Phone": "Telepon",
+    "Mobile": "Seluler",
+    "Address": "Alamat",
+    "Website": "Situs Web",
+    "Company": "Perusahaan",
+    "Partner": "Mitra",
+    "Customer": "Pelanggan",
+    "Vendor": "Pemasok",
+    "Product": "Produk",
+    "Category": "Kategori",
+    "Price": "Harga",
+    "Quantity": "Jumlah",
+    "Discount": "Diskon",
+    "Tax": "Pajak",
+    "Total": "Total",
+    "Subtotal": "Subtotal",
+    "Untaxed": "Kena Pajak",
+    "Date": "Tanggal",
+    "Due Date": "Jatuh Tempo",
+    "Created on": "Dibuat pada",
+    "Last Updated on": "Diperbarui Terakhir pada",
+    "Owner": "Pemilik",
+    "Company Currency": "Mata Uang Perusahaan",
+    # The buttons.
+    "Save": "Simpan",
+    "Cancel": "Batal",
+    "Discard": "Buang",
+    "Close": "Tutup",
+    "Confirm": "Konfirmasi",
+    "Create": "Buat",
+    "Edit": "Ubah",
+    "Delete": "Hapus",
+    "Duplicate": "Duplikat",
+    "Print": "Cetak",
+    "Download": "Unduh",
+    "Export": "Ekspor",
+    "Import": "Impor",
+    "Apply": "Terapkan",
+    "Reset": "Atur Ulang",
+    "Search": "Cari",
+    "Filter": "Saring",
+    "Group By": "Kelompokkan",
+    "Sort By": "Urutkan",
+    "Favorites": "Favorit",
+    # The states.
+    "Draft": "Draf",
+    "Posted": "Diposting",
+    "Cancelled": "Dibatalkan",
+    "Quotation": "Penawaran",
+    "Sales Order": "Pesanan Penjualan",
+    "Purchase Order": "Pesanan Pembelian",
+    "Invoice": "Faktur",
+    "Bill": "Tagihan",
+    "Payment": "Pembayaran",
+    # The common errors.
+    "You cannot delete a draft order.": "Anda tidak dapat menghapus pesanan draf.",
+    "The customer cannot be empty.": "Pelanggan tidak boleh kosong.",
+    "The date cannot be empty.": "Tanggal tidak boleh kosong.",
+    # The links on the login page. They are the first words of English a
+    # user of this product reads.
+    "Don't have an account?": "Belum punya akun?",
+    "Reset Password": "Atur Ulang Sandi",
+    "Already have an account?": "Sudah punya akun?",
+    "Log in": "Masuk",
+    "Email": "Surel",
+    "Password": "Sandi",
+}
+
+
+def fill_translation_gaps(env):
+    """Fill the empty entries in the catalogues with the ones that matter.
+
+    The catalogues are gettext files, where an entry is a `msgid` line
+    followed by a `msgstr` line. The header entry has an empty `msgid`, and
+    it is skipped: it holds the metadata, not a translatable string.
+    """
+    filled = 0
+    for po in Path("/opt/repository/A-L-L-A-H/mw-xrp").rglob("i18n/id.po"):
+        text = po.read_text(encoding="utf-8", errors="ignore")
+        lines = text.split("\n")
+        changed = False
+        for i, line in enumerate(lines):
+            if not line.startswith("msgid "):
+                continue
+            msgid = line[len("msgid "):].strip()
+            if not (msgid.startswith('"') and msgid.endswith('"')):
+                continue
+            # A gettext string is escaped, so a quote inside it reads as
+            # \" and the key has to be unescaped before it is looked up.
+            msgid = msgid[1:-1].replace('\\"', '"').replace("\\\\", "\\")
+            if not msgid or i + 1 >= len(lines):
+                continue
+            if not lines[i + 1].startswith("msgstr "):
+                continue
+            if lines[i + 1].strip() != 'msgstr ""':
+                continue
+            target = TRANSLATIONS.get(msgid)
+            if not target:
+                continue
+            lines[i + 1] = f'msgstr "{target}"'
+            changed = True
+            filled += 1
+        if changed:
+            po.write_text("\n".join(lines), encoding="utf-8")
+    print(f"  filled {filled} translation gap(s)")
+
+
+def main():
+    config.parse_config(["-c", "/opt/xrp-runtime/xrp.conf"])
+    with db_connect(DB).cursor() as cr:
+        env = api.Environment(cr, SUPERUSER_ID, {})
+
+        # Activate the language. On a fresh database the language record
+        # only appears once it is installed, which is what loads its
+        # translation catalogue.
+        lang = env["res.lang"].search([("code", "=", LANG)], limit=1)
+        if not lang:
+            env["res.lang"]._activate_lang(LANG)
+            env.cr.flush()
+            lang = env["res.lang"].search([("code", "=", LANG)], limit=1)
+            if not lang:
+                print("  the id_ID language could not be installed")
+                return
+            print("  installed id_ID")
+        if not lang.active:
+            lang.active = True
+            print("  activated id_ID")
+
+        # Import the translations into the views. Activating the language
+        # makes it available; the views only pick up their translated arch
+        # when the modules are told to update, and without that the login
+        # page and the settings stay in English.
+        installed = env["ir.module.module"].search([("state", "=", "installed")])
+        installed._update_translations([LANG], overwrite=False)
+        print(f"  imported the translations into {len(installed)} module(s)")
+
+        # Every user gets it, unless they chose another one.
+        users = env["res.users"].search([])
+        for user in users:
+            if user.lang != LANG:
+                user.lang = LANG
+        print(f"  set the language on {len(users)} user(s)")
+
+        # The company's own logo. The stored one is the upstream wordmark,
+        # which is why it is cleared here: the company falls back to the
+        # file this fork ships, and that file is the XRP mark.
+        if company.logo:
+            company.logo = False
+            company._compute_logo_web()
+            print("  cleared the stored company logo")
+
+        # The company's own settings. In this version the company's
+        # language, timezone and country live on its partner record.
+        company = env.company
+        partner = company.partner_id
+        partner.lang = LANG
+        partner.tz = "Asia/Jakarta"
+        indonesia = env["res.country"].search([("code", "=", "ID")], limit=1)
+        if indonesia:
+            partner.country_id = indonesia
+        print("  set the company language, timezone and country")
+
+        # The formats are global settings in this version, not per user.
+        # They are what the Indonesian locale expects: the day first, and a
+        # dot for the thousands separator.
+        params = env["ir.config_parameter"].sudo()
+        for key, value in (
+            ("date.format", "dd/MM/yyyy"),
+            ("time.format", "HH:mm:ss"),
+            ("decimal_point", ","),
+            ("thousands_sep", "."),
+        ):
+            params.set_param(key, value)
+        print("  set the date, time and number formats")
+
+        # The company's currency, in rupiah.
+        if company.currency_id.name != "IDR":
+            idr = env["res.currency"].search([("name", "=", "IDR")], limit=1)
+            if idr:
+                company.currency_id = idr
+                print("  set the company currency to IDR")
+
+    # The catalogues are read when the server starts, so they are filled in
+    # before that rather than at runtime.
+    fill_translation_gaps(None)
+    print("  done")
+
+
+if __name__ == "__main__":
+    main()

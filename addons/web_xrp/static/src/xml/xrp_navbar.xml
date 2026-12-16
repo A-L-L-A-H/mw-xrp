@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the wordmark in the navbar.
+
+    The navbar shows the current application's name. On the home screen there
+    is no application, so the brand was missing entirely and the bar sat
+    empty on the left.
+
+    This shows the wordmark there instead, and keeps the application's name
+    when one is open, which is what tells the user where they are.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-inherit="web.NavBar" t-inherit-mode="extension" owl="1">
+        <xpath expr="//*[hasclass('o_main_navbar')]" position="inside">
+            <a t-if="!currentApp"
+               href="/web"
+               class="o_xrp_wordmark d-none d-md-flex align-items-center"
+               title="XRP">
+                <img class="xrp-wordmark"
+                     src="/web/static/img/xrp_logo_dark.svg"
+                     alt="XRP"
+                     height="26"/>
+            </a>
+        </xpath>
+    </t>
+
+</templates>

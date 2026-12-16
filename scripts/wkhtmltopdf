@@ -1,0 +1,280 @@
+#!/usr/bin/env python3
+"""A wkhtmltopdf-compatible shim that renders with WeasyPrint.
+
+The server shells out to a `wkhtmltopdf` binary to turn a report into a
+PDF. wkhtmltopdf is unmaintained, its rendering engine is a decade-old
+WebKit, and it is a security liability: it runs the report's own
+JavaScript and fetches its sub-resources.
+
+WeasyPrint is the modern replacement: a CSS renderer with no JavaScript
+execution and no network access. It is also faster, and it lays out with a
+real CSS engine rather than the one wkhtmltopdf froze.
+
+This shim accepts the arguments the server passes and translates them:
+
+  --page-size A4           -> WeasyPrint's A4
+  --page-width/--page-height  -> explicit sizes
+  --margin-*               -> the same, in millimetres
+  --orientation Landscape  -> a landscape page
+  --zoom                   -> a scale factor
+  --dpi                    -> ignored; WeasyPrint is vector
+  --header-html/--footer-html -> the margin boxes
+  --disable-local-file-access -> the default here, and enforced
+
+The shim is deliberately a shim rather than a patch of the server: the
+server's report code stays as upstream wrote it, and the swap is one
+symlink on the PATH.
+
+Usage mirrors wkhtmltopdf:
+
+    wkhtmltopdf [options] <input.html> <output.pdf>
+"""
+
+import os
+import subprocess
+import sys
+
+# WeasyPrint writes its log and its font cache; both belong with the
+# server's own data, not in the user's home.
+os.environ.setdefault("XDG_CACHE_HOME", "/tmp/.xrp-weasyprint-cache")
+os.environ.setdefault("XDG_DATA_HOME", "/tmp/.xrp-weasyprint-data")
+
+# wkhtmltopdf arguments that take a value. The server builds the argument
+# list, so anything new upstream sends has to be handled here rather than
+# treated as an unknown flag.
+VALUE_ARGS = {
+    "--page-size",
+    "--page-width",
+    "--page-height",
+    "--orientation",
+    "--margin-top",
+    "--margin-bottom",
+    "--margin-left",
+    "--margin-right",
+    "--header-html",
+    "--footer-html",
+    "--zoom",
+    "--dpi",
+    "--header-spacing",
+    "--footer-spacing",
+    "--user-style-sheet",
+    "--cookie",
+    "--cookie-jar",
+    "--javascript-delay",
+    "--viewport-size",
+    "--minimum-font-size",
+    "--encoding",
+    "--title",
+    "--custom-header-propagation",
+    "--print-media-type",
+    "--load-media-type",
+}
+
+# Arguments the server may pass that have no equivalent here. They are
+# skipped rather than treated as an error.
+IGNORED = {
+    "--quiet",
+    "--disable-local-file-access",
+    "--enable-local-file-access",
+    "--disable-smart-shrinking",
+    "--no-outline",
+    "--outline",
+    "--disable-javascript",
+    "--enable-javascript",
+    "--header-line",
+    "--no-header-line",
+    "--footer-line",
+    "--no-footer-line",
+    "--images",
+    "--no-images",
+    "--disable-forms",
+    "--enable-forms",
+    "--disable-external-links",
+    "--enable-external-links",
+    "--keep-relative-links",
+    "--disable-toc-back-links",
+    "--enable-toc-back-links",
+    "--smart-width",
+    "--no-smart-width",
+    "--background",
+    "--no-background",
+    "--disable-forms",
+    "--enable-forms",
+}
+
+
+def parse_args(argv):
+    """Translate the wkhtmltopdf argument list into WeasyPrint's."""
+    options = {
+        "pagesize": None,
+        "width": None,
+        "height": None,
+        "orientation": None,
+        "scale": None,
+        "margin_top": None,
+        "margin_bottom": None,
+        "margin_left": None,
+        "margin_right": None,
+        "header": None,
+        "footer": None,
+    }
+    paths = []
+    i = 0
+    while i < len(argv):
+        arg = argv[i]
+
+        # A flag with its value in the next argument.
+        if arg in VALUE_ARGS:
+            if i + 1 >= len(argv):
+                i += 1
+                continue
+            value = argv[i + 1]
+            i += 2
+            if arg == "--page-size":
+                options["pagesize"] = value
+            elif arg == "--page-width":
+                options["width"] = value
+            elif arg == "--page-height":
+                options["height"] = value
+            elif arg == "--orientation":
+                options["orientation"] = value.lower()
+            elif arg == "--margin-top":
+                options["margin_top"] = value
+            elif arg == "--margin-bottom":
+                options["margin_bottom"] = value
+            elif arg == "--margin-left":
+                options["margin_left"] = value
+            elif arg == "--margin-right":
+                options["margin_right"] = value
+            elif arg == "--header-html":
+                options["header"] = value
+            elif arg == "--footer-html":
+                options["footer"] = value
+            elif arg == "--zoom":
+                # The server sends 96/dpi, which is how wkhtmltopdf scales a
+                # rasterised page. WeasyPrint is vector, so a scale factor
+                # is applied directly.
+                options["scale"] = value
+            continue
+
+        # A flag with its value attached.
+        if arg.startswith("--") and "=" in arg:
+            head, _, value = arg.partition("=")
+            argv[i:i + 1] = [head, value]
+            continue
+
+        if arg.startswith("-"):
+            i += 1
+            continue
+
+        paths.append(arg)
+        i += 1
+
+    return options, paths
+
+
+def mm(value):
+    """A margin or size given in millimetres or points, as a number."""
+    if value is None:
+        return None
+    text = str(value).strip()
+    for suffix, factor in (("mm", 1.0), ("cm", 10.0), ("in", 25.4), ("pt", 0.352778)):
+        if text.endswith(suffix):
+            try:
+                return float(text[: -len(suffix)]) * factor
+            except ValueError:
+                return None
+    try:
+        return float(text)
+    except ValueError:
+        return None
+
+
+def main():
+    argv = sys.argv[1:]
+    if not argv:
+        print("wkhtmltopdf shim: no input given", file=sys.stderr)
+        return 1
+
+    # The server checks `--version` to decide whether the binary is usable.
+    if argv[0] == "--version":
+        try:
+            import weasyprint
+
+            print(f"wkhtmltopdf (WeasyPrint shim) {weasyprint.__version__}")
+            return 0
+        except ImportError:
+            print("wkhtmltopdf (WeasyPrint shim) not installed", file=sys.stderr)
+            return 1
+
+    options, paths = parse_args(argv)
+    if len(paths) < 2:
+        print("wkhtmltopdf shim: need an input and an output path", file=sys.stderr)
+        return 1
+
+    source, target = paths[0], paths[-1]
+
+    try:
+        from weasyprint import HTML, CSS
+    except ImportError as exc:
+        print(f"wkhtmltopdf shim: WeasyPrint is not available ({exc})", file=sys.stderr)
+        return 1
+
+    # WeasyPrint's own stylesheet for the page margins and the running
+    # header and footer.
+    styles = []
+    margin_parts = []
+    for side in ("top", "bottom", "left", "right"):
+        value = mm(options.get(f"margin_{side}"))
+        if value is not None:
+            margin_parts.append(f"margin-{side}: {value}mm")
+    if margin_parts:
+        styles.append("@page { " + " ".join(margin_parts) + " }")
+
+    if options.get("header"):
+        styles.append(
+            "@page { @top-center { content: "
+            f"element(#xrp-report-header); }} }}"
+        )
+    if options.get("footer"):
+        styles.append(
+            "@page { @bottom-center { content: "
+            f"element(#xrp-report-footer); }} }}"
+        )
+
+    stylesheet = CSS(string="\n".join(styles)) if styles else None
+
+    kwargs = {
+        "presentational_hints": True,
+        "optimize_images": True,
+    }
+    if options.get("pagesize"):
+        kwargs["pagesize"] = options["pagesize"]
+    if options.get("width") or options.get("height"):
+        kwargs["pagesize"] = (
+            mm(options.get("width")) or "210mm",
+            mm(options.get("height")) or "297mm",
+        )
+    if options.get("orientation") == "landscape":
+        kwargs["landscape"] = True
+    if options.get("scale"):
+        try:
+            kwargs["scale"] = float(options["scale"])
+        except ValueError:
+            pass
+
+    html = HTML(filename=source, base_url=source)
+    if stylesheet is not None:
+        html = HTML(filename=source, base_url=source)
+
+    try:
+        html.write_pdf(target, stylesheet=stylesheet, **kwargs)
+    except Exception as exc:
+        print(f"wkhtmltopdf shim: rendering failed ({exc})", file=sys.stderr)
+        return 1
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

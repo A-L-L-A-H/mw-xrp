@@ -1,0 +1,372 @@
+//
+// XRP — the customer portal.
+//
+// The portal is the product's face to the outside: a customer signs in to
+// read their invoices and download a quotation. It has to look like the
+// same product as the back office, and it has to look designed rather
+// than assembled.
+//
+// The changes from the upstream look:
+//
+//   the soft card     -> a bordered plane
+//   the rounded badge -> a square label
+//   the blue link     -> the brand teal
+//   the floating table -> a table with a hairline and a tinted header
+//
+// The tokens travel with this file rather than being imported: the portal
+// does not depend on the brand addon, so an import would not be
+// guaranteed to have been resolved before this file is compiled.
+//
+
+$xrp-gray-50:  #f7f9f8;
+$xrp-gray-100: #eff3f2;
+$xrp-gray-200: #e2e8e7;
+$xrp-gray-300: #cbd4d3;
+$xrp-gray-400: #9aa6a5;
+$xrp-gray-500: #6f7d7c;
+$xrp-gray-600: #52605f;
+$xrp-gray-700: #3c4847;
+$xrp-gray-800: #28312f;
+$xrp-gray-900: #161d1c;
+
+// ── Primitives: the accent ramp ────────────────────────────────────────
+// The brand is #0e7c66. These are its steps.
+$xrp-accent-50:  #eaf5f2;
+$xrp-accent-100: #cbe9e1;
+$xrp-accent-200: #97d4c4;
+$xrp-accent-300: #5cbba5;
+$xrp-accent-400: #2ea18a;
+$xrp-accent-500: #0e7c66;
+$xrp-accent-600: #0b6353;
+$xrp-accent-700: #094c40;
+$xrp-accent-800: #07372f;
+$xrp-accent-900: #05231e;
+
+// ── Semantics: the surface stack ───────────────────────────────────────
+// Five planes, each one step apart. This is what replaces Odoo's
+// shadow-and-card separation.
+$xrp-surface-canvas: $xrp-gray-50;   // the app background
+$xrp-surface-raised: #ffffff;        // the content plane
+$xrp-surface-overlay: #ffffff;       // menus, dialogs, popovers
+$xrp-surface-sunken: $xrp-gray-100;  // table headers, wells, inactive tabs
+$xrp-surface-inverse: $xrp-gray-900; // the navbar
+
+// ── Semantics: text ────────────────────────────────────────────────────
+$xrp-text-primary: $xrp-gray-900;
+$xrp-text-secondary: $xrp-gray-600;
+$xrp-text-tertiary: $xrp-gray-500;
+$xrp-text-muted: $xrp-gray-400;
+$xrp-text-inverse: #ffffff;
+
+// ── Semantics: borders ─────────────────────────────────────────────────
+$xrp-border-subtle: $xrp-gray-200;
+$xrp-border-default: $xrp-gray-300;
+$xrp-border-strong: $xrp-gray-400;
+$xrp-border-accent: $xrp-accent-500;
+
+// ── Semantics: status ──────────────────────────────────────────────────
+// Subdued, so a screen can be read for eight hours without the status
+// colours shouting.
+$xrp-success: #1f7a4d;
+$xrp-warning: #9a6b01;
+$xrp-danger:  #b3261e;
+$xrp-info:    #1d5f8a;
+
+// ── Semantics: radius ──────────────────────────────────────────────────
+// Sharp. This is the single most visible change from the stock theme.
+$xrp-radius-sm: 2px;
+$xrp-radius:    3px;
+$xrp-radius-lg: 4px;
+
+// ── Semantics: spacing ─────────────────────────────────────────────────
+// A 4px scale. The dense surfaces use the small steps.
+$xrp-space-xs:  4px;
+$xrp-space-sm:  8px;
+$xrp-space-md:  12px;
+$xrp-space-lg:  16px;
+$xrp-space-xl:  24px;
+
+// ── Semantics: elevation ───────────────────────────────────────────────
+// One hairline, not a stack of shadows. A shadow is used only where an
+// element genuinely floats over the page.
+$xrp-shadow-overlay: 0 1px 2px rgba(22, 29, 28, .06), 0 8px 24px rgba(22, 29, 28, .10);
+
+// ── Semantics: type ────────────────────────────────────────────────────
+$xrp-font-sans: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$xrp-font-mono: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace;
+
+$xrp-size-xs:   11px;
+$xrp-size-sm:   12px;
+$xrp-size-base: 13px;
+$xrp-size-md:   14px;
+$xrp-size-lg:   16px;
+$xrp-size-xl:   20px;
+$xrp-size-2xl:  26px;
+
+// ── Components ─────────────────────────────────────────────────────────
+// The values a component uses, named for the role they play.
+$xrp-row-height: 32px;        // a list row
+$xrp-control-height: 30px;    // a button or an input
+$xrp-navbar-height: 48px;     // the app bar
+$xrp-sidebar-width: 232px;
+
+.o_web_client {
+    --xrp-radius: #{$xrp-radius};
+    --xrp-radius-sm: #{$xrp-radius-sm};
+    --xrp-radius-lg: #{$xrp-radius-lg};
+}
+
+.o_web_client .o_form_view,
+.o_web_client .o_list_view,
+.o_web_client .o_kanban_view,
+.o_web_client .o_graph_view,
+.o_web_client .o_pivot_view,
+.o_web_client .o_calendar_view {
+    border-radius: $xrp-radius;
+}
+
+// ── The portal navbar ──────────────────────────────────────────────────
+
+.o_portal_navbar {
+    background-color: $xrp-surface-inverse;
+    border-bottom: 1px solid $xrp-gray-800;
+
+    .navbar-brand {
+        padding: $xrp-space-sm 0;
+
+        img {
+            // The wordmark sits on a dark ground, so the inverse is used.
+            max-height: 30px;
+        }
+    }
+
+    .nav-link {
+        color: $xrp-gray-300;
+        font-size: $xrp-size-base;
+        font-weight: 500;
+        padding: $xrp-space-sm $xrp-space-md;
+        border-radius: $xrp-radius-sm;
+
+        &:hover,
+        &:focus {
+            color: $xrp-text-inverse;
+            background-color: $xrp-gray-800;
+        }
+
+        &.active {
+            color: $xrp-text-inverse;
+            background-color: $xrp-gray-800;
+        }
+    }
+}
+
+// ── The page shell ─────────────────────────────────────────────────────
+// The portal's content sits on the canvas, not on a card that floats on
+// white. The border is what separates them.
+
+.o_portal {
+    background-color: $xrp-surface-canvas;
+    color: $xrp-text-primary;
+    font-family: $xrp-font-sans;
+}
+
+// ── Headings ───────────────────────────────────────────────────────────
+
+.o_portal h1,
+.o_portal h2,
+.o_portal h3 {
+    color: $xrp-text-primary;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.o_portal h1 {
+    font-size: $xrp-size-2xl;
+}
+
+.o_portal h2 {
+    font-size: $xrp-size-xl;
+}
+
+.o_portal h3 {
+    font-size: $xrp-size-lg;
+}
+
+// ── Cards ──────────────────────────────────────────────────────────────
+
+.o_portal .card {
+    border: 1px solid $xrp-border-subtle;
+    border-radius: $xrp-radius;
+    box-shadow: none;
+    background-color: $xrp-surface-raised;
+}
+
+.o_portal .card-header {
+    background-color: $xrp-surface-canvas;
+    border-bottom: 1px solid $xrp-border-subtle;
+    border-radius: $xrp-radius $xrp-radius 0 0;
+    font-weight: 500;
+    font-size: $xrp-size-md;
+    padding: $xrp-space-md $xrp-space-lg;
+}
+
+.o_portal .card-body {
+    padding: $xrp-space-lg;
+}
+
+.o_portal .card-footer {
+    background-color: $xrp-surface-canvas;
+    border-top: 1px solid $xrp-border-subtle;
+    border-radius: 0 0 $xrp-radius $xrp-radius;
+    padding: $xrp-space-md $xrp-space-lg;
+}
+
+// ── Tables ─────────────────────────────────────────────────────────────
+
+.o_portal table.table {
+    border-radius: $xrp-radius;
+    overflow: hidden;
+    margin-bottom: 0;
+
+    thead th {
+        background-color: $xrp-surface-sunken;
+        color: $xrp-text-secondary;
+        font-weight: 500;
+        font-size: $xrp-size-sm;
+        text-transform: none;
+        letter-spacing: 0;
+        border-bottom: 1px solid $xrp-border-default;
+        padding: $xrp-space-sm $xrp-space-md;
+    }
+
+    tbody td {
+        border-bottom: 1px solid $xrp-border-subtle;
+        padding: $xrp-space-sm $xrp-space-md;
+        font-size: $xrp-size-base;
+        vertical-align: middle;
+    }
+
+    tbody tr:nth-of-type(odd) {
+        background-color: $xrp-gray-50;
+    }
+
+    tbody tr:hover {
+        background-color: $xrp-accent-50;
+    }
+
+    // The money columns line up.
+    td.o_list_number,
+    td[data-field-type='monetary'] {
+        font-family: $xrp-font-mono;
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+    }
+}
+
+// ── Buttons ────────────────────────────────────────────────────────────
+
+.o_portal .btn {
+    border-radius: $xrp-radius;
+    font-weight: 500;
+    box-shadow: none;
+    height: $xrp-control-height;
+    padding-left: $xrp-space-md;
+    padding-right: $xrp-space-md;
+}
+
+.o_portal .btn-primary {
+    background-color: $xrp-accent-600;
+    border-color: $xrp-accent-600;
+    color: $xrp-text-inverse;
+
+    &:hover,
+    &:focus {
+        background-color: $xrp-accent-700;
+        border-color: $xrp-accent-700;
+        color: $xrp-text-inverse;
+    }
+}
+
+.o_portal .btn-secondary {
+    color: $xrp-text-secondary;
+    background-color: $xrp-surface-raised;
+    border: 1px solid $xrp-border-default;
+
+    &:hover,
+    &:focus {
+        background-color: $xrp-gray-50;
+        color: $xrp-text-primary;
+        border-color: $xrp-border-strong;
+    }
+}
+
+// ── Badges and labels ──────────────────────────────────────────────────
+// A badge in the portal marks a state. It is a label, not a pill.
+
+.o_portal .badge {
+    border-radius: $xrp-radius-sm;
+    font-size: $xrp-size-xs;
+    font-weight: 500;
+    padding: 2px $xrp-space-sm;
+    letter-spacing: 0;
+}
+
+// ── Links ──────────────────────────────────────────────────────────────
+
+.o_portal a:not(.btn):not(.navbar-brand) {
+    color: $xrp-accent-600;
+    text-decoration: none;
+
+    &:hover {
+        color: $xrp-accent-700;
+        text-decoration: underline;
+    }
+}
+
+// ── The empty state ─────────────────────────────────────────────────────
+// An empty list should invite the next step rather than just say "none".
+
+.o_portal .o_portal_empty,
+.o_portal .alert-warning {
+    border-radius: $xrp-radius;
+    border: 1px solid $xrp-border-subtle;
+    background-color: $xrp-surface-raised;
+}
+
+// ── The document, which is what a portal is for ────────────────────────
+
+.o_portal .o_portal_document {
+    border: 1px solid $xrp-border-subtle;
+    border-radius: $xrp-radius;
+    background-color: $xrp-surface-raised;
+    overflow: hidden;
+}
+
+// ── The footer ──────────────────────────────────────────────────────────
+
+.o_portal footer {
+    border-top: 1px solid $xrp-border-subtle;
+    background-color: $xrp-surface-canvas;
+    color: $xrp-text-tertiary;
+    font-size: $xrp-size-sm;
+}
+
+// ── The search bar and the filter chips ────────────────────────────────
+
+.o_portal .o_portal_search {
+    border-radius: $xrp-radius;
+    border-color: $xrp-border-default;
+    font-size: $xrp-size-base;
+
+    &:focus {
+        border-color: $xrp-accent-500;
+        box-shadow: 0 0 0 2px $xrp-accent-100;
+    }
+}
+
+.o_portal .o_portal_filters {
+    border: 1px solid $xrp-border-default;
+    border-radius: $xrp-radius-sm;
+    background-color: $xrp-surface-raised;
+    font-size: $xrp-size-sm;
+}

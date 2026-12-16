@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Module categories for the applications that this slim edition does not
+    ship.
+
+    The upstream `base` module lists every commercial application in
+    `data/ir_module_module.xml`, and each of those rows points at a category
+    such as `base.module_category_services_timesheets`. Upstream those
+    categories are created by the addon that provides the application - for
+    example `hr_timesheet` creates `base.module_category_services_timesheets`
+    in its own security file.
+
+    In this slim edition those addons are not installed, so the category the
+    module row points at would not exist and loading `base` would fail with
+    "External ID not found in the system". The categories are declared here
+    instead, so the module list stays complete and the applications can still
+    be installed from the apps store later on.
+
+    They follow the upstream shape: a sub-category under the parent category
+    that `base` already defines, with the same name and description the
+    upstream addon would have used. No access rules are attached.
+-->
+<xrp>
+    <data noupdate="0">
+
+        <record id="base.module_category_inventory_inventory" model="ir.module.category">
+            <field name="name">Inventory</field>
+            <field name="description">Helps you manage your inventory and main stock operations: delivery orders, receptions, etc.</field>
+            <field name="sequence">4</field>
+            <field name="parent_id" ref="module_category_inventory"/>
+        </record>
+
+        <record id="base.module_category_manufacturing_manufacturing" model="ir.module.category">
+            <field name="name">Manufacturing</field>
+            <field name="description">Helps you manage your manufacturing processes and generate reports on those processes.</field>
+            <field name="sequence">5</field>
+            <field name="parent_id" ref="module_category_manufacturing"/>
+        </record>
+
+        <record id="base.module_category_marketing_email_marketing" model="ir.module.category">
+            <field name="name">Email Marketing</field>
+            <field name="description">Helps you manage your mass mailing to design professional emails and reuse templates.</field>
+            <field name="sequence">19</field>
+            <field name="parent_id" ref="module_category_marketing"/>
+        </record>
+
+        <record id="base.module_category_sales_sales" model="ir.module.category">
+            <field name="name">Sales</field>
+            <field name="description">Helps you handle your quotations, sale orders and invoicing.</field>
+            <field name="sequence">1</field>
+            <field name="parent_id" ref="module_category_sales"/>
+        </record>
+
+        <record id="base.module_category_services_project" model="ir.module.category">
+            <field name="name">Project</field>
+            <field name="description">Helps you manage your projects and tasks by tracking them, generating plannings, etc...</field>
+            <field name="sequence">3</field>
+            <field name="parent_id" ref="module_category_services"/>
+        </record>
+
+        <record id="base.module_category_services_timesheets" model="ir.module.category">
+            <field name="name">Timesheets</field>
+            <field name="description">Helps you manage the timesheets.</field>
+            <field name="sequence">13</field>
+            <field name="parent_id" ref="module_category_services"/>
+        </record>
+
+        <record id="base.module_category_website_website" model="ir.module.category">
+            <field name="name">Website</field>
+            <field name="sequence">23</field>
+            <field name="parent_id" ref="module_category_website"/>
+        </record>
+
+    </data>
+</xrp>

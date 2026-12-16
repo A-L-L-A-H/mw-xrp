@@ -1,0 +1,1292 @@
+//
+// XRP — the visual transform.
+//
+// This file takes the web client away from the look of the product it was
+// forked from. It works by overriding the traits that make it
+// recognisable:
+//
+//   the rounded card     -> a bordered plane
+//   the shadow           -> a hairline
+//   the 40px row         -> a 32px row
+//   the grey chrome      -> a tinted one
+//   the uppercase header -> sentence case
+//
+// Everything here is an override of an existing class, so nothing in the
+// upstream markup has to change. The result is a client that is the same
+// software and a different product.
+//
+// The tokens are in the same file rather than a separate one: the asset
+// compiler resolves an @import against the first file in the bundle rather
+// than against the file that asks for it, so a cross-file import would look
+// for the token file inside the bootstrap directory.
+//
+
+//
+// XRP design tokens.
+//
+// The web client is Odoo's, but it should not look like it. These tokens
+// describe a different product: an operator tool, not a back office.
+//
+// The differences that matter, and why:
+//
+//   Flat, not raised.   Odoo separates surfaces with shadows and rounded
+//                       cards. XRP separates them with a hairline and a
+//                       tinted plane, the way a terminal does. Shadows read
+//                       as "web app"; borders read as "instrument".
+//
+//   Sharp, not round.   A 4px radius on a 40px row is a rounded pill. At
+//                       XRP's density it reads as a bubble. The radius goes
+//                       to 2px, and only form fields keep 3px.
+//
+//   Dense, not airy.    An operator reads a list of 200 rows. Row height
+//                       drops from 40px to 32px, and the type scale tightens
+//                       with it, so more rows fit without scrolling.
+//
+//   Tinted, not gray.   Pure gray (#eee) is the tell of a stock theme. The
+//                       neutrals carry a trace of the brand hue, which is
+//                       what makes a screen feel designed rather than
+//                       defaulted-out.
+//
+// Layering follows the three-layer contract: primitives, then semantics,
+// then the component values that use them.
+//
+
+// ── Primitives: the neutral ramp ───────────────────────────────────────
+// Warm-tinted neutrals. The hue matches the accent so the greys read as
+// part of the same family rather than as default grey.
+$xrp-gray-50:  #f7f9f8;
+$xrp-gray-100: #eff3f2;
+$xrp-gray-200: #e2e8e7;
+$xrp-gray-300: #cbd4d3;
+$xrp-gray-400: #9aa6a5;
+$xrp-gray-500: #6f7d7c;
+$xrp-gray-600: #52605f;
+$xrp-gray-700: #3c4847;
+$xrp-gray-800: #28312f;
+$xrp-gray-900: #161d1c;
+
+// ── Primitives: the accent ramp ────────────────────────────────────────
+// The brand is #0e7c66. These are its steps.
+$xrp-accent-50:  #eaf5f2;
+$xrp-accent-100: #cbe9e1;
+$xrp-accent-200: #97d4c4;
+$xrp-accent-300: #5cbba5;
+$xrp-accent-400: #2ea18a;
+$xrp-accent-500: #0e7c66;
+$xrp-accent-600: #0b6353;
+$xrp-accent-700: #094c40;
+$xrp-accent-800: #07372f;
+$xrp-accent-900: #05231e;
+
+// ── Semantics: the surface stack ───────────────────────────────────────
+// Five planes, each one step apart. This is what replaces Odoo's
+// shadow-and-card separation.
+$xrp-surface-canvas: $xrp-gray-50;   // the app background
+$xrp-surface-raised: #ffffff;        // the content plane
+$xrp-surface-overlay: #ffffff;       // menus, dialogs, popovers
+$xrp-surface-sunken: $xrp-gray-100;  // table headers, wells, inactive tabs
+$xrp-surface-inverse: $xrp-gray-900; // the navbar
+
+// ── Semantics: text ────────────────────────────────────────────────────
+$xrp-text-primary: $xrp-gray-900;
+$xrp-text-secondary: $xrp-gray-600;
+$xrp-text-tertiary: $xrp-gray-500;
+$xrp-text-muted: $xrp-gray-400;
+$xrp-text-inverse: #ffffff;
+
+// ── Semantics: borders ─────────────────────────────────────────────────
+$xrp-border-subtle: $xrp-gray-200;
+$xrp-border-default: $xrp-gray-300;
+$xrp-border-strong: $xrp-gray-400;
+$xrp-border-accent: $xrp-accent-500;
+
+// ── Semantics: status ──────────────────────────────────────────────────
+// Subdued, so a screen can be read for eight hours without the status
+// colours shouting.
+$xrp-success: #1f7a4d;
+$xrp-warning: #9a6b01;
+$xrp-danger:  #b3261e;
+$xrp-info:    #1d5f8a;
+
+// ── Semantics: radius ──────────────────────────────────────────────────
+// Sharp. This is the single most visible change from the stock theme.
+$xrp-radius-sm: 2px;
+$xrp-radius:    3px;
+$xrp-radius-lg: 4px;
+
+// ── Semantics: spacing ─────────────────────────────────────────────────
+// A 4px scale. The dense surfaces use the small steps.
+$xrp-space-xs:  4px;
+$xrp-space-sm:  8px;
+$xrp-space-md:  12px;
+$xrp-space-lg:  16px;
+$xrp-space-xl:  24px;
+$xrp-space-2xl: 32px;
+$xrp-space-3xl: 48px;
+
+// ── Semantics: elevation ───────────────────────────────────────────────
+// One hairline, not a stack of shadows. A shadow is used only where an
+// element genuinely floats over the page.
+$xrp-shadow-overlay: 0 1px 2px rgba(22, 29, 28, .06), 0 8px 24px rgba(22, 29, 28, .10);
+
+// ── Semantics: type ────────────────────────────────────────────────────
+$xrp-font-sans: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$xrp-font-mono: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, monospace;
+
+$xrp-size-xs:   11px;
+$xrp-size-sm:   12px;
+$xrp-size-base: 13px;
+$xrp-size-md:   14px;
+$xrp-size-lg:   16px;
+$xrp-size-xl:   20px;
+$xrp-size-2xl:  26px;
+
+// ── Components ─────────────────────────────────────────────────────────
+// The values a component uses, named for the role they play.
+$xrp-row-height: 32px;        // a list row
+$xrp-control-height: 30px;    // a button or an input
+$xrp-navbar-height: 48px;     // the app bar
+$xrp-sidebar-width: 232px;
+
+.o_web_client {
+    --xrp-radius: #{$xrp-radius};
+    --xrp-radius-sm: #{$xrp-radius-sm};
+    --xrp-radius-lg: #{$xrp-radius-lg};
+}
+
+.o_web_client .o_form_view,
+.o_web_client .o_list_view,
+.o_web_client .o_kanban_view,
+.o_web_client .o_graph_view,
+.o_web_client .o_pivot_view,
+.o_web_client .o_calendar_view {
+    border-radius: $xrp-radius;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 2. Surfaces — planes instead of cards
+// ═══════════════════════════════════════════════════════════════════════
+
+// The content plane sits on the canvas, separated by a hairline. The
+// stock theme uses a drop shadow, which is what makes it read as a
+// consumer web app.
+.o_web_client .o_action_manager > .o_action > .o_content {
+    background-color: $xrp-surface-raised;
+    box-shadow: none;
+    border: 1px solid $xrp-border-subtle;
+    border-radius: $xrp-radius;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 3. The list view — the most-seen surface, and the one that gives the
+//    upstream product away fastest
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_list_view .o_list_table {
+    border-radius: $xrp-radius;
+    overflow: hidden;
+}
+
+// The stock header is a flat grey band. XRP's is a tinted plane with a
+// hairline under it, so the header reads as part of the table rather than
+// as a separate grey object.
+.o_list_view .o_list_table thead,
+.o_list_view .o_list_table tfoot {
+    background-color: $xrp-surface-sunken;
+    color: $xrp-text-secondary;
+    border-bottom: 1px solid $xrp-border-default;
+    border-top: 1px solid $xrp-border-default;
+}
+
+// Uppercase headers are a template tell and they slow scanning. Sentence
+// case keeps the lowercase letterforms that make columns readable.
+.o_list_view .o_list_table th {
+    font-weight: 500;
+    font-size: $xrp-size-sm;
+    text-transform: none;
+    letter-spacing: 0;
+    color: $xrp-text-secondary;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-bottom: none;
+}
+
+// The stock theme stripes rows in a pure grey. XRP stripes in a tinted
+// neutral, and the stripe is faint enough to read as structure rather than
+// as alternating colours.
+.o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: $xrp-gray-50;
+}
+
+.o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(even) {
+    background-color: $xrp-surface-raised;
+}
+
+// Row height. 40px is the stock default; 32px fits a third more rows on
+// screen, and the row is the unit an operator actually works in.
+.o_list_view .o_list_table td {
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: $xrp-size-base;
+    border-bottom: 1px solid $xrp-border-subtle;
+}
+
+// The selection state should read as a tint of the brand, not as a blue
+// wash.
+.o_list_view .o_list_table tr.o_selected_row > td,
+.o_list_view .o_list_table tbody tr.o_selected_row {
+    background-color: $xrp-accent-50;
+}
+
+.o_list_view .o_list_table tr.o_selected_row:hover > td {
+    background-color: $xrp-accent-100;
+}
+
+// The stock theme puts an inset shadow on the first row, which is a
+// scroll-affordance trick. XRP uses a hairline instead.
+.o_list_view tbody:first-of-type > tr:first-child:not(.o_group_header) {
+    box-shadow: none;
+}
+
+// The footer totals row: a tinted plane, not a dark block.
+.o_list_view .o_list_table tfoot > tr > td {
+    background-color: $xrp-surface-sunken;
+    color: $xrp-text-primary;
+    font-weight: 500;
+    border-top: 1px solid $xrp-border-default;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 4. The form view
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_form_view {
+    background-color: $xrp-surface-raised;
+}
+
+// The sheet header. The stock theme centres the title on a large white
+// field; XRP left-aligns it and puts it on a tinted plane, so the
+// record's identity reads as a header rather than as a hero.
+.o_form_view .o_form_sheet {
+    border-radius: $xrp-radius;
+    box-shadow: none;
+    border: 1px solid $xrp-border-subtle;
+}
+
+.o_form_view .o_form_sheet > .o_form_header {
+    background-color: $xrp-surface-canvas;
+    border-bottom: 1px solid $xrp-border-subtle;
+    padding: $xrp-space-sm $xrp-space-lg;
+}
+
+.o_form_view .o_form_sheet > .o_form_header .o_form_title {
+    font-size: $xrp-size-xl;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: $xrp-text-primary;
+}
+
+// Field labels. The stock theme uses a wide gutter of grey text; XRP
+// tightens it so the value column starts sooner, which matters on a
+// 13-inch screen.
+.o_form_view .o_form_label {
+    font-size: $xrp-size-sm;
+    color: $xrp-text-tertiary;
+    font-weight: 500;
+    padding-right: $xrp-space-sm;
+}
+
+.o_form_view .o_field_widget {
+    font-size: $xrp-size-base;
+}
+
+// The notebook. The stock tabs are large and floaty; XRP's are a compact
+// strip with an underline for the active one.
+.o_form_view .o_notebook_content {
+    border-radius: $xrp-radius;
+}
+
+.o_form_view .o_notebook .nav-tabs > li > a {
+    font-size: $xrp-size-base;
+    color: $xrp-text-tertiary;
+    padding: $xrp-space-sm $xrp-space-md;
+}
+
+.o_form_view .o_notebook .nav-tabs > li.active > a {
+    color: $xrp-accent-600;
+    border-bottom: 2px solid $xrp-accent-500;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 5. Controls — square, compact, tinted
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_web_client .btn {
+    border-radius: $xrp-radius;
+    font-size: $xrp-size-base;
+    font-weight: 500;
+    height: $xrp-control-height;
+    padding-left: $xrp-space-md;
+    padding-right: $xrp-space-md;
+    box-shadow: none;
+}
+
+.o_web_client .btn-primary {
+    background-color: $xrp-accent-600;
+    border-color: $xrp-accent-600;
+    color: $xrp-text-inverse;
+
+    &:hover,
+    &:focus,
+    &:active {
+        background-color: $xrp-accent-700;
+        border-color: $xrp-accent-700;
+        color: $xrp-text-inverse;
+    }
+}
+
+// The secondary button. The stock one is a grey block; XRP's is an
+// outlined control, which is quieter in a dense toolbar.
+.o_web_client .btn-secondary {
+    color: $xrp-text-secondary;
+    background-color: $xrp-surface-raised;
+    border: 1px solid $xrp-border-default;
+
+    &:hover,
+    &:focus {
+        background-color: $xrp-gray-50;
+        color: $xrp-text-primary;
+        border-color: $xrp-border-strong;
+    }
+}
+
+// Inputs.
+.o_web_client input[type='text'],
+.o_web_client input[type='number'],
+.o_web_client input[type='email'],
+.o_web_client input[type='url'],
+.o_web_client input[type='password'],
+.o_web_client input[type='date'],
+.o_web_client input[type='datetime'],
+.o_web_client textarea,
+.o_web_client select {
+    border-radius: $xrp-radius-sm;
+    border-color: $xrp-border-default;
+    font-size: $xrp-size-base;
+    min-height: $xrp-control-height;
+    background-color: $xrp-surface-raised;
+
+    &:focus {
+        border-color: $xrp-accent-500;
+        box-shadow: 0 0 0 2px $xrp-accent-100;
+    }
+}
+
+// The dropdown menu.
+.o_web_client .o_menu {
+    border-radius: $xrp-radius;
+    border: 1px solid $xrp-border-default;
+    box-shadow: $xrp-shadow-overlay;
+    padding: $xrp-space-xs 0;
+}
+
+.o_web_client .o_menu .o_menu_item {
+    font-size: $xrp-size-base;
+    padding: 5px $xrp-space-md;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 6. The navbar
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_web_client .o_main_navbar {
+    background-color: $xrp-surface-inverse;
+    border-bottom: 1px solid $xrp-gray-800;
+    min-height: $xrp-navbar-height;
+    box-shadow: none;
+}
+
+.o_web_client .o_main_navbar .o_menu_brand {
+    font-size: $xrp-size-lg;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.o_web_client .o_main_navbar .o_navbar_apps_menu {
+    color: $xrp-gray-300;
+
+    &:hover {
+        color: $xrp-text-inverse;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 7. The apps menu — the launcher
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_web_client .o_apps_menu {
+    background-color: $xrp-surface-overlay;
+    border: 1px solid $xrp-border-default;
+    border-radius: $xrp-radius;
+    box-shadow: $xrp-shadow-overlay;
+    padding: $xrp-space-md;
+}
+
+.o_web_client .o_apps_menu .o_app {
+    border: 1px solid $xrp-border-subtle;
+    border-radius: $xrp-radius;
+    background-color: $xrp-surface-raised;
+
+    &:hover {
+        border-color: $xrp-accent-300;
+        background-color: $xrp-accent-50;
+    }
+}
+
+.o_web_client .o_apps_menu .o_app .o_app_icon {
+    border-radius: $xrp-radius-sm;
+}
+
+.o_web_client .o_apps_menu .o_search input {
+    border-radius: $xrp-radius;
+    background-color: $xrp-gray-50;
+    border-color: $xrp-border-default;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 8. The search panel and facets
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_search_panel_section {
+    font-size: $xrp-size-sm;
+    color: $xrp-text-tertiary;
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 500;
+}
+
+.o_searchview_facet {
+    border-radius: $xrp-radius-sm;
+    background-color: $xrp-accent-50;
+    border: 1px solid $xrp-accent-200;
+    color: $xrp-accent-700;
+    font-size: $xrp-size-sm;
+    padding: 1px $xrp-space-sm;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 9. Dialogs and popovers
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_dialog {
+    border-radius: $xrp-radius;
+    border: 1px solid $xrp-border-default;
+    box-shadow: $xrp-shadow-overlay;
+}
+
+.o_dialog .o_dialog_title {
+    font-size: $xrp-size-lg;
+    font-weight: 600;
+    padding: $xrp-space-md $xrp-space-lg;
+    border-bottom: 1px solid $xrp-border-subtle;
+}
+
+.o_dialog .o_dialog_content {
+    padding: $xrp-space-lg;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 10. Status colours — subdued, so a screen can be read for hours
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_form_view .o_field_widget[name='state'] .o_badge,
+.o_list_renderer .o_badge {
+    border-radius: $xrp-radius-sm;
+    font-size: $xrp-size-xs;
+    font-weight: 500;
+    padding: 1px $xrp-space-sm;
+}
+
+// The chatter. The stock theme separates the messages with a hairline;
+// XRP keeps that but tightens the spacing so a thread is readable at a
+// glance.
+.o_web_client .o_chatter {
+    border-left: 1px solid $xrp-border-subtle;
+    background-color: $xrp-surface-raised;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 11. Numbers — the product deals in money, so the figures get a mono
+//     face and tabular figures, so columns of numbers line up
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_list_view .o_list_table td.o_list_number,
+.o_list_view .o_list_table td[data-field-type='monetary'],
+.o_form_view .o_field_widget[name='amount_total'],
+.o_form_view .o_field_widget[name='price_unit'],
+.o_form_view .o_field_widget[name='amount_untaxed'],
+.o_form_view .o_field_widget[name='amount_tax'] {
+    font-family: $xrp-font-mono;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 12. Scrollbars — a visible, thin one, so a long list reads as a list
+//     with more below it rather than as a page that simply ends
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_web_client ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+.o_web_client ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.o_web_client ::-webkit-scrollbar-thumb {
+    background-color: $xrp-gray-300;
+    border-radius: 5px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+
+    &:hover {
+        background-color: $xrp-gray-400;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// 13. Dark mode
+// ═══════════════════════════════════════════════════════════════════
+$xrp-dark-canvas:    #101614;
+$xrp-dark-raised:    #161e1b;
+$xrp-dark-overlay:   #1c2522;
+$xrp-dark-sunken:    #131a18;
+$xrp-dark-inverse:   #0b100f;
+
+$xrp-dark-border-subtle:  #232e2b;
+$xrp-dark-border-default: #2f3b37;
+$xrp-dark-border-strong:  #43514d;
+
+$xrp-dark-text-primary:   #e8efec;
+$xrp-dark-text-secondary: #a7b5b1;
+$xrp-dark-text-tertiary:  #7d8c88;
+$xrp-dark-text-muted:     #5c6a66;
+
+// The accent walks up for the dark ground. #0e7c66 is 3.4:1 on near-black,
+// which is unreadable for body text; #5cbba5 is 7.1:1.
+$xrp-dark-accent:      #5cbba5;
+$xrp-dark-accent-hover: #7bc9b6;
+$xrp-dark-accent-fg:   #08110e;
+
+$xrp-dark-accent-tint: #17302a;
+$xrp-dark-accent-line: #2d5a4e;
+
+// Status colours, lifted for the same reason: the light-theme values sit
+// at 4.5:1 on white, which inverts badly on near-black.
+$xrp-dark-success: #52b788;
+$xrp-dark-warning: #d9a441;
+$xrp-dark-danger:  #e8776d;
+$xrp-dark-info:    #62a9d6;
+
+// ── The surfaces ───────────────────────────────────────────────────────
+
+body.f_dark_mode,
+body.o_web_client.f_dark_mode {
+    background-color: $xrp-dark-canvas !important;
+    color: $xrp-dark-text-primary;
+
+    html, body {
+        color: $xrp-dark-text-primary;
+        background-color: $xrp-dark-canvas;
+    }
+
+    // The content plane sits on the canvas, separated by a hairline.
+    .o_action_manager > .o_action > .o_content {
+        background-color: $xrp-dark-raised;
+        border-color: $xrp-dark-border-subtle;
+    }
+
+    // The navbar goes darker still, so the app bar reads as the frame
+    // around the work rather than as another surface.
+    .o_main_navbar {
+        background-color: $xrp-dark-inverse;
+        border-bottom-color: $xrp-dark-border-subtle;
+    }
+
+    .o_main_navbar .o_navbar_apps_menu {
+        color: $xrp-dark-text-tertiary;
+
+        &:hover {
+            color: $xrp-dark-text-primary;
+        }
+    }
+}
+
+// ── The list view ──────────────────────────────────────────────────────
+
+body.f_dark_mode {
+    .o_list_view .o_list_table thead,
+    .o_list_view .o_list_table tfoot {
+        background-color: $xrp-dark-sunken;
+        color: $xrp-dark-text-secondary;
+        border-bottom-color: $xrp-dark-border-default;
+        border-top-color: $xrp-dark-border-default;
+    }
+
+    .o_list_view .o_list_table th {
+        color: $xrp-dark-text-secondary;
+    }
+
+    .o_list_view .o_list_table td {
+        border-bottom-color: $xrp-dark-border-subtle;
+        color: $xrp-dark-text-primary;
+    }
+
+    // The stripe has to be visible on a dark ground, so it is a step
+    // lighter rather than a step darker.
+    .o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(odd) {
+        background-color: $xrp-dark-raised;
+    }
+
+    .o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(even) {
+        background-color: $xrp-dark-canvas;
+    }
+
+    .o_list_view .o_list_table tr.o_selected_row > td,
+    .o_list_view .o_list_table tbody tr.o_selected_row {
+        background-color: $xrp-dark-accent-tint;
+    }
+
+    .o_list_view .o_list_table tr.o_selected_row:hover > td {
+        background-color: $xrp-dark-accent-line;
+    }
+
+    .o_list_view .o_list_table tfoot > tr > td {
+        background-color: $xrp-dark-sunken;
+        color: $xrp-dark-text-primary;
+    }
+}
+
+// ── The form view ──────────────────────────────────────────────────────
+
+body.f_dark_mode {
+    .o_form_view {
+        background-color: $xrp-dark-raised;
+    }
+
+    .o_form_view .o_form_sheet {
+        background-color: $xrp-dark-raised;
+        border-color: $xrp-dark-border-subtle;
+    }
+
+    .o_form_view .o_form_sheet > .o_form_header {
+        background-color: $xrp-dark-canvas;
+        border-bottom-color: $xrp-dark-border-subtle;
+    }
+
+    .o_form_view .o_form_label {
+        color: $xrp-dark-text-tertiary;
+    }
+
+    .o_form_view .o_notebook .nav-tabs > li > a {
+        color: $xrp-dark-text-tertiary;
+    }
+
+    .o_form_view .o_notebook .nav-tabs > li.active > a {
+        color: $xrp-dark-accent;
+        border-bottom-color: $xrp-dark-accent;
+    }
+
+    .o_chatter {
+        background-color: $xrp-dark-raised;
+        border-left-color: $xrp-dark-border-subtle;
+    }
+}
+
+// ── Controls ───────────────────────────────────────────────────────────
+
+body.f_dark_mode {
+    .o_web_client .btn-primary {
+        background-color: $xrp-dark-accent;
+        border-color: $xrp-dark-accent;
+        color: $xrp-dark-accent-fg;
+
+        &:hover,
+        &:focus,
+        &:active {
+            background-color: $xrp-dark-accent-hover;
+            border-color: $xrp-dark-accent-hover;
+            color: $xrp-dark-accent-fg;
+        }
+    }
+
+    .o_web_client .btn-secondary {
+        color: $xrp-dark-text-secondary;
+        background-color: $xrp-dark-raised;
+        border-color: $xrp-dark-border-default;
+
+        &:hover,
+        &:focus {
+            background-color: $xrp-dark-overlay;
+            color: $xrp-dark-text-primary;
+            border-color: $xrp-dark-border-strong;
+        }
+    }
+
+    .o_web_client input[type='text'],
+    .o_web_client input[type='number'],
+    .o_web_client input[type='email'],
+    .o_web_client input[type='password'],
+    .o_web_client textarea,
+    .o_web_client select {
+        background-color: $xrp-dark-sunken;
+        border-color: $xrp-dark-border-default;
+        color: $xrp-dark-text-primary;
+
+        &:focus {
+            border-color: $xrp-dark-accent;
+            box-shadow: 0 0 0 2px $xrp-dark-accent-line;
+        }
+    }
+
+    .o_web_client .o_menu {
+        background-color: $xrp-dark-overlay;
+        border-color: $xrp-dark-border-default;
+        color: $xrp-dark-text-primary;
+    }
+
+    .o_searchview_facet {
+        background-color: $xrp-dark-accent-tint;
+        border-color: $xrp-dark-accent-line;
+        color: $xrp-dark-accent;
+    }
+
+    .o_dialog {
+        background-color: $xrp-dark-overlay;
+        border-color: $xrp-dark-border-default;
+    }
+
+    .o_dialog .o_dialog_title {
+        border-bottom-color: $xrp-dark-border-subtle;
+    }
+}
+
+// ── Scrollbars ─────────────────────────────────────────────────────────
+
+body.f_dark_mode .o_web_client ::-webkit-scrollbar-thumb {
+    background-color: $xrp-dark-border-strong;
+}
+
+// ── Links ──────────────────────────────────────────────────────────────
+// The upstream dark theme keeps the light blue, which is 3.2:1 on
+// near-black. The accent is used instead, so a link reads as a link.
+
+body.f_dark_mode {
+    a,
+    :link:not(cite) {
+        color: $xrp-dark-accent;
+    }
+
+    a:hover,
+    :link:not(cite):hover {
+        color: $xrp-dark-accent-hover;
+    }
+}
+
+
+// ═══════════════════════════════════════════════════════════════════
+// 14. The public surfaces — login page and customer portal
+// ═══════════════════════════════════════════════════════════════════
+body.o_login {
+    background-color: $xrp-surface-canvas;
+
+    // The card becomes a bordered plane. A floating card with a shadow is
+    // the clearest sign of a stock login page.
+    .card.o_database_list {
+        max-width: 420px;
+        border: 1px solid $xrp-border-default;
+        border-radius: $xrp-radius;
+        box-shadow: none;
+        background-color: $xrp-surface-raised;
+    }
+
+    .card.o_database_list .card-body {
+        background-color: $xrp-surface-raised;
+        border-radius: $xrp-radius;
+        box-shadow: none;
+        padding: $xrp-space-xl;
+    }
+
+    // The heading sits on a hairline rather than floating in white space.
+    .o_database_list h2,
+    .o_database_list h3 {
+        font-size: $xrp-size-lg;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: $xrp-text-primary;
+    }
+
+    .o_database_list .btn-primary {
+        background-color: $xrp-accent-600;
+        border-color: $xrp-accent-600;
+        color: $xrp-text-inverse;
+        border-radius: $xrp-radius;
+        font-weight: 500;
+        height: $xrp-control-height;
+
+        &:hover,
+        &:focus {
+            background-color: $xrp-accent-700;
+            border-color: $xrp-accent-700;
+            color: $xrp-text-inverse;
+        }
+    }
+
+    .o_database_list input[type='text'],
+    .o_database_list input[type='password'] {
+        border-radius: $xrp-radius-sm;
+        border-color: $xrp-border-default;
+        min-height: $xrp-control-height;
+
+        &:focus {
+            border-color: $xrp-accent-500;
+            box-shadow: 0 0 0 2px $xrp-accent-100;
+        }
+    }
+
+    // The brand mark above the form.
+    .o_database_list .o_logo_margend {
+        margin-bottom: $xrp-space-lg;
+    }
+
+    .oe_login_form button.btn-link {
+        color: $xrp-text-tertiary;
+        font-weight: 500;
+        font-size: $xrp-size-sm;
+
+        &:hover {
+            color: $xrp-accent-600;
+        }
+    }
+
+    .alert-info {
+        color: $xrp-info;
+        background-color: $xrp-accent-50;
+        border-color: $xrp-accent-200;
+        border-radius: $xrp-radius-sm;
+    }
+}
+
+// ── The customer portal ────────────────────────────────────────────────
+
+.o_portal {
+    // The portal's own pages are document surfaces: the document itself is
+    // the product, so it stays on a white plane and the chrome around it
+    // carries the brand.
+    .o_portal_my_documents,
+    .o_portal_my_details,
+    .o_portal_forms,
+    .o_portal_composer {
+        .o_portal_search_panel,
+        .o_portal_filters {
+            border-radius: $xrp-radius;
+        }
+    }
+
+    // The portal navbar.
+    .o_portal_navbar {
+        background-color: $xrp-surface-inverse;
+        border-bottom: 1px solid $xrp-gray-800;
+
+        .o_portal_navbar_item {
+            color: $xrp-gray-300;
+
+            &:hover {
+                color: $xrp-text-inverse;
+            }
+        }
+    }
+
+    // Tables in the portal: the same density rules as the backend.
+    .o_portal table.table {
+        border-radius: $xrp-radius;
+        overflow: hidden;
+
+        thead th {
+            background-color: $xrp-surface-sunken;
+            color: $xrp-text-secondary;
+            font-weight: 500;
+            font-size: $xrp-size-sm;
+            text-transform: none;
+            letter-spacing: 0;
+            border-bottom: 1px solid $xrp-border-default;
+        }
+
+        td {
+            border-bottom: 1px solid $xrp-border-subtle;
+            font-size: $xrp-size-base;
+        }
+
+        tbody tr:nth-of-type(odd) {
+            background-color: $xrp-gray-50;
+        }
+    }
+
+    // The portal's primary buttons.
+    .btn-primary {
+        background-color: $xrp-accent-600;
+        border-color: $xrp-accent-600;
+        color: $xrp-text-inverse;
+        border-radius: $xrp-radius;
+
+        &:hover,
+        &:focus {
+            background-color: $xrp-accent-700;
+            border-color: $xrp-accent-700;
+            color: $xrp-text-inverse;
+        }
+    }
+
+    // The portal's secondary buttons.
+    .btn-secondary {
+        color: $xrp-text-secondary;
+        background-color: $xrp-surface-raised;
+        border: 1px solid $xrp-border-default;
+        border-radius: $xrp-radius;
+
+        &:hover,
+        &:focus {
+            background-color: $xrp-gray-50;
+            color: $xrp-text-primary;
+            border-color: $xrp-border-strong;
+        }
+    }
+
+    // Money in the portal gets the same mono face as the backend.
+    .o_portal td[data-field-type='monetary'],
+    .o_portal .o_payment_amount {
+        font-family: $xrp-font-mono;
+        font-variant-numeric: tabular-nums;
+    }
+}
+
+// ── The database manager ───────────────────────────────────────────────
+// It is on the login page, so it gets the same treatment.
+
+.o_database_manager {
+    .o_database_list {
+        border-radius: $xrp-radius;
+        border: 1px solid $xrp-border-default;
+        box-shadow: none;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 1. The app shell — flat, not a gradient
+// ═══════════════════════════════════════════════════════════════════════
+
+// The upstream apps menu painted the whole screen with a mint-to-blue
+// gradient. It is replaced with the flat tinted plane the rest of the
+// product uses.
+//
+// The selector has to be an id as well: upstream paints `#apps_menu`, and
+// an id beats a class whatever the order, so a class rule would lose.
+#apps_menu,
+.o_apps_menu {
+    background-image: none !important;
+    background-color: $xrp-surface-canvas;
+}
+
+.home_menu_page .o_main_navbar,
+.o_main_navbar {
+    background-image: none !important;
+    background-color: $xrp-surface-inverse;
+    border-bottom: 1px solid $xrp-gray-800;
+}
+
+// On the home screen the upstream theme painted the navbar text dark,
+// because the navbar was light. It is dark now, so the text is light.
+.home_menu_page .o_main_navbar {
+    .dropdown-toggle,
+    .f-theme-customizer-toggler > .text-white {
+        color: $xrp-gray-300 !important;
+    }
+}
+
+// The apps menu is the launcher: it is a light plane with the
+// applications on it, so the icons' own colours read against white.
+#apps_menu,
+.o_apps_menu {
+    background-image: none !important;
+    background-color: $xrp-surface-canvas;
+}
+
+#apps_menu {
+    .o_apps_menu_header,
+    .o_apps_menu_search {
+        color: $xrp-text-tertiary;
+    }
+
+    .o_app {
+        background-color: $xrp-surface-raised;
+        border-color: $xrp-border-subtle;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 2. The wordmark in the navbar
+// ═══════════════════════════════════════════════════════════════════════
+
+// On the home screen the navbar shows the current application, and there
+// is none, so the brand was missing. The wordmark is shown instead.
+.o_main_navbar .o_menu_brand {
+    img.xrp-wordmark {
+        height: 26px;
+        width: auto;
+        display: block;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 3. The list view
+// ═══════════════════════════════════════════════════════════════════════
+
+// The upstream theme sets the header background with `!important`, so a
+// plain rule loses no matter what order the files load in. The header has to
+// carry the same weight to win.
+.o_list_view thead {
+    background-color: $xrp-surface-sunken !important;
+}
+
+// The client paints the header from a custom property, and the table's own
+// background from another. Setting the properties is how the client's
+// density switch works, so it is what this uses too.
+//
+// The table sets `--table-bg` on itself, so the override has to be on the
+// table and not on the view.
+.o_list_renderer .o_list_table,
+.o_list_view .o_list_table {
+    --table-bg: #{$xrp-surface-sunken};
+    --ListRenderer-thead-bg-color: #{$xrp-surface-sunken};
+    --ListRenderer-thead-padding-y: 6px;
+}
+
+// The header cells themselves.
+.o_list_renderer .o_list_table thead,
+.o_list_view .o_list_table thead {
+    background-color: $xrp-surface-sunken !important;
+}
+
+.o_list_renderer .o_list_table thead th,
+.o_list_view .o_list_table thead > tr > th {
+    background-color: transparent !important;
+    color: $xrp-text-secondary;
+    font-weight: 500;
+    font-size: $xrp-size-sm;
+    text-transform: none;
+    letter-spacing: 0;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid $xrp-border-default;
+}
+
+// The row height. The client sets the vertical padding through a custom
+// property, so that is what has to be set: a rule on the cell is
+// overridden by the density mode the user has chosen.
+.o_list_view {
+    --ListRenderer-thead-padding-y: 6px;
+}
+
+// The rows themselves. The default density leaves 46px a row, which is
+// generous for a table an operator reads down: the cell padding is 12px
+// above and below a 20px line.
+//
+// The selector replaces the client's own, so it has to be the same shape:
+// the client styles
+// `.o_list_renderer .o_list_table tbody > tr > td:not(...)` with
+// `!important`, and a shorter selector loses however specific it looks on
+// paper. The list table is not inside an `.o_list_view` element — the
+// renderer is the ancestor — so the rule names the renderer.
+.o_list_renderer .o_list_table tbody > tr > td:not(.o_list_record_selector):not(.o_handle_cell):not(.o_list_button):not(.o_list_record_remove) {
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+    font-size: $xrp-size-base;
+    border-bottom: 1px solid $xrp-border-subtle;
+}
+
+// The stripe. The upstream theme uses a pure grey; this is the tinted
+// neutral, so it reads as structure rather than as alternating colours.
+.o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: $xrp-gray-50;
+}
+
+.o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(even) {
+    background-color: $xrp-surface-raised;
+}
+
+// The selection state reads as a tint of the brand, not as a blue wash.
+.o_list_view .o_list_table tr.o_selected_row > td,
+.o_list_view .o_list_table tbody tr.o_selected_row {
+    background-color: $xrp-accent-50;
+}
+
+.o_list_view .o_list_table tr.o_selected_row:hover > td {
+    background-color: $xrp-accent-100;
+}
+
+// The upstream theme puts an inset shadow on the first row, which is a
+// scroll-affordance trick. A hairline does the same job.
+.o_list_view tbody:first-of-type > tr:first-child:not(.o_group_header) {
+    box-shadow: none;
+}
+
+// The footer totals row: a tinted plane, not a dark block.
+.o_list_view .o_list_table tfoot > tr > td {
+    background-color: $xrp-surface-sunken;
+    color: $xrp-text-primary;
+    font-weight: 500;
+    border-top: 1px solid $xrp-border-default;
+}
+
+// The money columns line up.
+.o_list_view .o_list_table td.o_list_number,
+.o_list_view .o_list_table td[data-field-type='monetary'] {
+    font-family: $xrp-font-mono;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 4. The onboarding panels
+// ═══════════════════════════════════════════════════════════════════════
+
+// The onboarding panels are upstream's, and they are two things this
+// product is not: they are in English, on top of an Indonesian
+// interface, and they are upsell content — "Activate Stripe!", "Customise
+// the look of your documents". On a record screen they take the top half
+// of the viewport, above the data the user came for.
+//
+// They are hidden. The panels are an upstream marketing surface, and the
+// product's own setup is the seed script and the settings.
+.o_onboarding_container,
+.o_onboarding_main,
+.o_onboarding_wrap {
+    display: none !important;
+}
+
+
+// ═══════════════════════════════════════════════════════════════════════
+// 5. The login card
+// ═══════════════════════════════════════════════════════════════════════
+
+// The upstream card carried a soft shadow. The product's surfaces are
+// planes with a hairline, and the login card is the first thing anyone
+// sees.
+//
+// The card sits outside the login form, so it is selected on its own
+// class rather than through the form.
+// The login page nests two cards: an outer one that carries the layout
+// and an inner one that carries the form. The outer one is tinted by the
+// `bg-100` utility, and that tint is what reads as a second box around
+// the form. It is made transparent so only the hairline shows.
+.card.border-0 {
+    background-color: transparent !important;
+}
+
+.card.o_database_list {
+    box-shadow: none !important;
+    // The card carries the `border-0` utility, which sets the border to
+    // nothing with `!important`. The hairline has to carry the same weight
+    // and a higher specificity to survive it.
+    border: 1px solid $xrp-border-default !important;
+    border-radius: $xrp-radius;
+    background-color: $xrp-surface-raised !important;
+
+    .card-body {
+        box-shadow: none !important;
+        background-color: $xrp-surface-raised !important;
+        border-radius: $xrp-radius;
+        padding: $xrp-space-xl;
+    }
+
+    // The footer strip at the bottom of the card, which upstream separates
+    // with a border of its own. That border is the line that reads as a
+    // second box inside the first, so it goes: the card's own hairline is
+    // enough.
+    .border-bottom {
+        border-bottom: 0 !important;
+    }
+}
+
+// The login form.
+//
+// The selector is on the form rather than on the body: the login page does
+// not carry the `o_login` class, only a background one.
+.oe_login_form {
+    .o_login_buttons,
+    a {
+        margin-right: $xrp-space-sm;
+    }
+
+    // The two links sit at the ends of their row, so they touch: the first
+    // one ends exactly where the second one begins.
+    //
+    // The row is packed to the left rather than spread between its ends.
+    // With the spread, the second link is pushed to the right edge and the
+    // space between them is whatever is left over, which is nothing. A
+    // margin on the first link does the spacing instead.
+    .justify-content-between {
+        justify-content: flex-start;
+
+        > a:first-child {
+            margin-right: $xrp-space-lg;
+        }
+    }
+
+    .btn-link {
+        color: $xrp-text-tertiary;
+        font-size: $xrp-size-sm;
+
+        &:hover {
+            color: $xrp-accent-600;
+        }
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 6. The system tray
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_main_navbar .o_menu_systray .btn {
+    border-radius: $xrp-radius-sm;
+    color: $xrp-gray-300;
+
+    &:hover {
+        background-color: $xrp-gray-800;
+        color: $xrp-text-inverse;
+    }
+}
+
+// The user menu, which is the teal square at the right of the navbar.
+.o_main_navbar .o_menu_systray .o_user_menu .o_avatar {
+    border-radius: $xrp-radius-sm;
+    background-color: $xrp-accent-600;
+    color: $xrp-text-inverse;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 6. The command palette
+// ═══════════════════════════════════════════════════════════════════════
+
+.o_command_palette {
+    border-radius: $xrp-radius;
+    border: 1px solid $xrp-border-default;
+    box-shadow: $xrp-shadow-overlay;
+
+    .o_command_palette_input {
+        border-radius: $xrp-radius $xrp-radius 0 0;
+        border-bottom: 1px solid $xrp-border-subtle;
+    }
+}
