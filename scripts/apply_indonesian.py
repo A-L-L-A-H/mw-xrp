@@ -113,6 +113,46 @@ TRANSLATIONS = {
 }
 
 
+# The English names the model descriptions carry, and the Indonesian they
+# are known by. A record posts a message on its creation that names the
+# model — "Contact created" — and the name is resolved in the language of
+# the context.
+MODEL_NAMES = {
+    "res.partner": ("Contact", "Kontak"),
+    "res.users": ("User", "Pengguna"),
+    "res.company": ("Companies", "Perusahaan"),
+    "sale.order": ("Sales Order", "Pesanan Penjualan"),
+    "account.move": ("Invoice", "Faktur"),
+    "product.template": ("Product", "Produk"),
+    "project.project": ("Project", "Proyek"),
+    "project.task": ("Task", "Tugas"),
+    "mail.thread": ("Email Thread", "Thread Email"),
+}
+
+
+def retitle_creation_messages(env):
+    """Retitle the log messages that were posted before the language was set.
+
+    The records were seeded over the JSON-RPC endpoint, which has no
+    language of its own, so the creation messages name the model in
+    English — "Contact created" — on an interface that is otherwise in
+    Indonesian. The messages are already in the database, so they are
+    retitled here rather than left as they are.
+    """
+    retitled = 0
+    messages = env["mail.message"].sudo().search([("model", "in", list(MODEL_NAMES))])
+    for message in messages:
+        body = message.body or ""
+        if not body:
+            continue
+        english, indonesian = MODEL_NAMES[message.model]
+        if english not in body:
+            continue
+        message.body = body.replace(english, indonesian)
+        retitled += 1
+    print(f"  retitled {retitled} creation message(s)")
+
+
 def fill_translation_gaps(env):
     """Fill the empty entries in the catalogues with the ones that matter.
 
@@ -187,14 +227,6 @@ def main():
                 user.lang = LANG
         print(f"  set the language on {len(users)} user(s)")
 
-        # The company's own logo. The stored one is the upstream wordmark,
-        # which is why it is cleared here: the company falls back to the
-        # file this fork ships, and that file is the XRP mark.
-        if company.logo:
-            company.logo = False
-            company._compute_logo_web()
-            print("  cleared the stored company logo")
-
         # The company's own settings. In this version the company's
         # language, timezone and country live on its partner record.
         company = env.company
@@ -205,6 +237,17 @@ def main():
         if indonesia:
             partner.country_id = indonesia
         print("  set the company language, timezone and country")
+
+        # The company's own logo. The stored one is the upstream wordmark,
+        # which is why it is cleared here: the company falls back to the
+        # file this fork ships, and that file is the XRP mark.
+        if company.logo:
+            company.logo = False
+            company._compute_logo_web()
+            print("  cleared the stored company logo")
+
+        # The log messages that were posted before the language was set.
+        retitle_creation_messages(env)
 
         # The formats are global settings in this version, not per user.
         # They are what the Indonesian locale expects: the day first, and a

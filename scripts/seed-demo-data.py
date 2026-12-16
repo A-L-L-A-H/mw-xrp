@@ -46,6 +46,21 @@ class Rpc:
             raise SystemExit(f"{model}.{method} failed: {body['error']['message']}")
         return body["result"]
 
+    def call_in(self, model, method, args, kwargs=None, lang="id_ID"):
+        """A call in a given language.
+
+        The records this script creates post a log message on creation, and
+        the message names the model in the language of the context. The
+        seed runs over the JSON-RPC endpoint, which has no language of its
+        own, so without this the message says "Contact created" in English
+        on an interface that is otherwise in Indonesian.
+        """
+        kwargs = dict(kwargs or {})
+        context = dict(kwargs.get("context") or {})
+        context["lang"] = lang
+        kwargs["context"] = context
+        return self.call(model, method, args, kwargs)
+
 
 def find_one(rpc, model, domain):
     """The id of the first record matching a domain, or None."""
@@ -66,7 +81,7 @@ def main():
     # A customer.
     partner_id = find_one(rpc, "res.partner", [("name", "=", "PT Maju Nusantara")])
     if partner_id is None:
-        partner_id = rpc.call(
+        partner_id = rpc.call_in(
             "res.partner",
             "create",
             [[{
@@ -84,7 +99,7 @@ def main():
     # A service product.
     product_id = find_one(rpc, "product.template", [("name", "=", "XRP Consulting - hourly")])
     if product_id is None:
-        product_id = rpc.call(
+        product_id = rpc.call_in(
             "product.template",
             "create",
             [[{
@@ -101,7 +116,7 @@ def main():
     # A quotation on it.
     order_id = find_one(rpc, "sale.order", [("partner_id", "=", partner_id)])
     if order_id is None:
-        order_id = rpc.call(
+        order_id = rpc.call_in(
             "sale.order",
             "create",
             [[{
@@ -125,7 +140,7 @@ def main():
         ("partner_id", "=", partner_id),
     ])
     if invoice_id is None:
-        invoice_id = rpc.call(
+        invoice_id = rpc.call_in(
             "account.move",
             "create",
             [[{

@@ -64,6 +64,10 @@
             'web_xrp/static/src/scss/theme/form_view_extra.scss',
             'web_xrp/static/src/scss/fonts.scss',
             'web_xrp/static/src/scss/preloader.scss',
+            # The layout corrections. They go last, because the
+            # upstream's own stylesheets are registered late in this
+            # list and paint the navbar's entries with `!important`.
+            'web_xrp/static/src/scss/theme/xrp_layout_fixes.scss',
         ],
         'web.assets_qweb': [
             'web_xrp/static/src/xml/menu.xml',

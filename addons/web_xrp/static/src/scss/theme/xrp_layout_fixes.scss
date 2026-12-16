@@ -1,0 +1,312 @@
+//
+// XRP — the layout corrections.
+//
+// These are the defects that showed up when the running screens were
+// looked at rather than the stylesheet.
+//
+// ─────────────────────────────────────────────────────────────────────────
+//
+// 1. The navbar was two colours.
+//
+// The upstream theme paints the navbar's *children* — the app sections,
+// the brand, the apps button — with the brand colour and `!important`,
+// while the theme here paints the navbar *itself* with the inverse
+// surface. The children win, so the left half of the bar was brand green
+// and the right half was near-black, with a hard vertical seam down the
+// middle. It read as two bars stacked on top of each other.
+//
+// The fix takes the paint off the children and lets the bar carry it.
+// A child that is transparent shows whatever is behind it, which is the
+// bar, so the bar stays the single source of the colour.
+//
+// Odoo 16's own navbar is written against custom properties —
+// `--NavBar-entry-backgroundColor` and friends — so the entries are set
+// through those. That is the contract the client actually has, and it
+// does not have to out-specify the upstream rules to win.
+//
+// 2. The thing that overlapped the navbar was the tour pointer.
+//
+// The pointer is the little arrow that points at whatever the product
+// tour is talking about. It is `position: fixed` with a `z-index` of
+// 1080, so it draws over the whole interface, and it was parked over
+// the content with its arrowhead sticking up.
+//
+// The pointer belongs to the tour. The tour is an upstream marketing
+// surface that this product does not run — the same reason the
+// onboarding panels are hidden — so the pointer goes with it.
+//
+// 3. The search facet chip.
+//
+// The chip is the little tag in the search bar that names the filter in
+// force. Odoo draws it as a grey pill with a green label; the theme
+// elsewhere draws tags as a tinted plane with a hairline. It is aligned
+// to the theme here.
+//
+// The chip is also taller than the input it sits in, which pushed the
+// search bar's own underline out of line. The chip and the input are
+// given the same height.
+//
+// ─────────────────────────────────────────────────────────────────────────
+//
+
+// ═══════════════════════════════════════════════════════════════════════
+// 1. The navbar — one plane, not two
+// ═══════════════════════════════════════════════════════════════════════
+//
+// The upstream rules carry `!important`, so the entries are made
+// transparent with the same weight.
+//
+// A transparent entry shows the bar behind it, so the bar stays the one
+// place the colour comes from.
+.o_main_navbar {
+    .o_navbar_apps_menu,
+    .o_menu_brand,
+    .o_nav_entry,
+    .dropdown-toggle {
+        background: transparent !important;
+    }
+}
+
+// The same rule, stated against the sections, because upstream states it
+// there too and it is the more specific of the two.
+.o_main_navbar .o_menu_sections .o_nav_entry,
+.o_main_navbar .o_menu_sections .dropdown-toggle {
+    background: transparent !important;
+}
+
+// The apps button's own toggler is a different element from the one
+// above, and upstream gives that one a background too.
+.o_main_navbar .o_navbar_apps_menu .dropdown-toggle {
+    background: transparent !important;
+}
+
+// The bar itself. The rule names the id as well, because upstream paints
+// `#apps_menu` and an id beats a class whatever the order the files load
+// in.
+.home_menu_page .o_main_navbar,
+.o_main_navbar {
+    background-image: none !important;
+    background-color: $xrp-surface-inverse !important;
+    border-bottom: 1px solid $xrp-gray-800;
+}
+
+// The entries' text is light, because the bar is dark.
+.o_main_navbar {
+    --NavBar-entry-color: #{$xrp-gray-300};
+    --NavBar-entry-color--hover: #{$xrp-text-inverse};
+    --NavBar-entry-color--active: #{$xrp-text-inverse};
+
+    // The hover and focus states were translucent black, which is right on
+    // a light bar and wrong on a dark one. They are the bar's own colour,
+    // one step lighter.
+    --NavBar-entry-backgroundColor: transparent;
+    --NavBar-entry-backgroundColor--hover: #{$xrp-gray-800};
+    --NavBar-entry-backgroundColor--focus: #{$xrp-gray-800};
+    --NavBar-entry-backgroundColor--active: #{$xrp-gray-800};
+
+    --NavBar-brand-color: #{$xrp-text-inverse};
+
+    .o_nav_entry:hover,
+    .dropdown-toggle:hover,
+    .o_nav_entry:focus,
+    .dropdown-toggle:focus {
+        background-color: $xrp-gray-800 !important;
+        color: $xrp-text-inverse;
+    }
+
+    .o_menu_brand {
+        color: $xrp-text-inverse;
+        font-weight: 600;
+    }
+
+    .o_navbar_apps_menu {
+        color: $xrp-gray-300;
+
+        &:hover {
+            color: $xrp-text-inverse;
+        }
+    }
+}
+
+// The dropdown menus that hang off the bar are light, so their items are
+// dark text. Upstream paints them dark, which would put dark text on a
+// dark ground.
+.o_main_navbar .dropdown-menu {
+    background-color: $xrp-surface-overlay;
+
+    .dropdown-item {
+        color: $xrp-text-primary;
+
+        &:hover,
+        &:focus {
+            background-color: $xrp-gray-100;
+            color: $xrp-text-primary;
+        }
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 2. The tour pointer
+// ═══════════════════════════════════════════════════════════════════════
+//
+// It is `position: fixed` with a `z-index` of 1080, so it draws over the
+// whole interface, and it was parked over the content with its arrowhead
+// sticking up through it.
+//
+// The tour is an upstream marketing surface. This product does not run
+// it, the same way it does not run the onboarding panels, so the pointer
+// has nothing to point at and is taken off the screen with it.
+.o_tour_pointer,
+.o_tour_pointer_container,
+.o_tour_pointer_tip {
+    display: none !important;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 3. The search bar and its facet chip
+// ═══════════════════════════════════════════════════════════════════════
+//
+// The chip is the tag in the search bar that names the filter in force.
+// Odoo draws it as a grey pill with a solid green label; the theme
+// elsewhere draws tags as a tinted plane with a hairline.
+.o_searchview_facet {
+    background-color: $xrp-accent-50 !important;
+    border: 1px solid $xrp-accent-200 !important;
+    border-radius: $xrp-radius-sm !important;
+    height: 30px;
+    overflow: hidden;
+
+    // The label is the coloured half of the chip.
+    .o_searchview_facet_label {
+        background-color: $xrp-accent-500 !important;
+        color: $xrp-text-inverse !important;
+        border-radius: 0 !important;
+        height: 100%;
+    }
+
+    .o_facet_values {
+        color: $xrp-accent-700 !important;
+        border: 0 !important;
+        height: 100%;
+        align-items: center;
+    }
+
+    .o_facet_remove {
+        color: $xrp-accent-700 !important;
+        margin-left: $xrp-space-xs;
+    }
+}
+
+// The input and the chip are the same height, so the search bar's own
+// underline runs straight.
+.o_searchview_input,
+.o_searchview_facet {
+    height: 30px;
+}
+
+// The magnifying glass is a separate element from the input, outside the
+// input's container. It has to keep its own space.
+.o_searchview .o_searchview_icon {
+    color: $xrp-text-tertiary;
+    margin-right: $xrp-space-sm;
+    align-self: center;
+}
+
+// The search field's underline is the accent, and it is the one accent
+// line in the control panel.
+.o_searchview {
+    border-bottom: 1px solid $xrp-accent-500 !important;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 4. The "New" button
+// ═══════════════════════════════════════════════════════════════════════
+//
+// Upstream paints it as a solid block of brand colour with a square
+// corner. The control panel is flat everywhere else, so it is a tinted
+// one.
+//
+// The button carries `btn-primary`, and the theme paints that with
+// `!important`, so the rules here have to carry it as well — and the
+// selector has to be the one the button actually has. It is
+// `o_list_button_add`, not `o_list_button_create`: the latter is the
+// name the form view's button goes by, and it is a different element.
+.o_control_panel .o_list_button_add,
+.o_control_panel .o-kanban-button-new,
+.o_control_panel .o_form_button_create {
+    background-color: transparent !important;
+    border: 1px solid $xrp-accent-500 !important;
+    color: $xrp-accent-500 !important;
+    border-radius: $xrp-radius-sm !important;
+
+    &:hover,
+    &:focus {
+        background-color: $xrp-accent-50 !important;
+        color: $xrp-accent-600 !important;
+        border-color: $xrp-accent-600 !important;
+    }
+}
+
+// The button that hangs the "New" menu off the "New" button. It is the
+// same colour, so it is the same treatment.
+.o_control_panel .o_list_button_add + .dropdown-toggle,
+.o_control_panel .o_cp_bottom_left .dropdown-toggle.btn-primary {
+    background-color: transparent !important;
+    border: 1px solid $xrp-accent-500 !important;
+    color: $xrp-accent-500 !important;
+
+    &:hover {
+        background-color: $xrp-accent-50 !important;
+        color: $xrp-accent-600 !important;
+    }
+}
+
+// The buttons in the control panel are square in the upstream theme.
+// The rest of the product is not.
+.o_control_panel .btn {
+    border-radius: $xrp-radius-sm !important;
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 5. The theme customizer panel
+// ═══════════════════════════════════════════════════════════════════════
+//
+// The panel slides in from the right. It is off-screen when closed, and
+// its header is a separate plane from the bar it hangs off.
+.f-theme-customizer-panel {
+    border-left: 1px solid $xrp-border-default;
+    box-shadow: $xrp-shadow-overlay;
+
+    .f-theme-customizer-header {
+        background-color: $xrp-surface-sunken;
+        border-bottom: 1px solid $xrp-border-default;
+
+        .close a {
+            color: $xrp-text-secondary;
+        }
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 6. The apps menu
+// ═══════════════════════════════════════════════════════════════════════
+//
+// The launcher is a light plane. The rule names the id, because upstream
+// paints `#apps_menu` and an id beats a class.
+#apps_menu,
+.o_apps_menu {
+    background-image: none !important;
+    background-color: $xrp-surface-canvas;
+}
+
+#apps_menu {
+    .o_apps_menu_header,
+    .o_apps_menu_search {
+        color: $xrp-text-tertiary;
+    }
+
+    .o_app {
+        background-color: $xrp-surface-raised;
+        border-color: $xrp-border-subtle;
+    }
+}
