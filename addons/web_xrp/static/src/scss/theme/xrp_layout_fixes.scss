@@ -268,6 +268,40 @@
 }
 
 // ═══════════════════════════════════════════════════════════════════════
+// 7. The breadcrumb
+// ═══════════════════════════════════════════════════════════════════════
+//
+// The control panel sits on the dark ground the brand theme paints, and
+// the breadcrumb — the name of the screen the person is on — was still
+// in the upstream's dark grey. On a dark ground that is a word nobody
+// can read, and it is the one word that tells a person where they are.
+//
+// The links are the accent, which is the one colour that reads on both
+// grounds, and the plain text is the light one.
+.o_control_panel {
+    .o_control_panel_breadcrumbs,
+    .o_breadcrumb,
+    .o_last_breadcrumb_item {
+        color: $xrp-gray-300;
+    }
+
+    .o_last_breadcrumb_item.active {
+        color: $xrp-gray-300;
+    }
+
+    .o_breadcrumb a,
+    .o_control_panel_breadcrumbs a {
+        color: $xrp-accent-500 !important;
+    }
+
+    // The gear beside the breadcrumb opens the actions on the screen.
+    .o_cp_breadcrumb .o_cp_button,
+    .o_breadcrumb .fa-cog {
+        color: $xrp-gray-400;
+    }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
 // 5. The theme customizer panel
 // ═══════════════════════════════════════════════════════════════════════
 //
