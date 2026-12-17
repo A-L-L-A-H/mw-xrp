@@ -23,11 +23,11 @@
             <div class="xrp-help"
                  role="dialog"
                  aria-modal="true"
-                 aria-label="Keyboard shortcuts"
+                 aria-label="Pintasan keyboard"
                  t-ref="panel"
                  tabindex="-1">
                 <div class="xrp-help-header">
-                    <h2 class="xrp-help-title">Keyboard shortcuts</h2>
+                    <h2 class="xrp-help-title">Pintasan keyboard</h2>
                     <button type="button"
                             class="xrp-help-close"
                             aria-label="Close"
@@ -64,7 +64,7 @@
                 <div class="xrp-help-footer">
                     <span class="xrp-help-hint">
                         <kbd class="xrp-help-key">Esc</kbd>
-                        <span>to close</span>
+                        <span>untuk menutup</span>
                     </span>
                 </div>
             </div>

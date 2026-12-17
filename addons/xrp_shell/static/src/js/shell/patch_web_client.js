@@ -49,8 +49,8 @@ function registerShortcuts(client) {
 
     keyboard.add({
         keys: "?",
-        label: "Show the keyboard shortcuts",
-        group: "General",
+        label: "Tampilkan pintasan keyboard",
+        group: "Umum",
         allowInInput: true,
         run: () => client.env.bus.trigger("XRP_SHORTCUT_HELP"),
     });
@@ -58,14 +58,14 @@ function registerShortcuts(client) {
     // The chords. The first key says "I am going somewhere", the second
     // says where.
     const chords = [
-        { key: "g", label: "Go somewhere" },
-        { key: "c", label: "Create" },
+        { key: "g", label: "Pindah ke suatu tempat" },
+        { key: "c", label: "Buat" },
     ];
     for (const chord of chords) {
         keyboard.add({
             keys: chord.key,
             label: chord.label,
-            group: "General",
+            group: "Umum",
             chord: true,
             run: () => {},
         });
@@ -77,18 +77,18 @@ function registerShortcuts(client) {
     // gives it; the English name is kept beside it for the records that
     // have not been translated.
     const destinations = [
-        { key: "d", label: "Go to the dashboard", run: () => goHome(client) },
-        { key: "i", label: "Go to the invoices", keywords: "faktur invoice" },
-        { key: "o", label: "Go to the sales orders", keywords: "penjualan order sale" },
-        { key: "c", label: "Go to the contacts", keywords: "kontak contact partner" },
-        { key: "p", label: "Go to the products", keywords: "produk product" },
-        { key: "t", label: "Go to the tasks", keywords: "tugas task project" },
+        { key: "d", label: "Buka dasbor", run: () => goHome(client) },
+        { key: "i", label: "Buka faktur", keywords: "faktur invoice" },
+        { key: "o", label: "Buka pesanan penjualan", keywords: "penjualan order sale" },
+        { key: "c", label: "Buka kontak", keywords: "kontak contact partner" },
+        { key: "p", label: "Buka produk", keywords: "produk product" },
+        { key: "t", label: "Buka tugas", keywords: "tugas task project" },
     ];
     for (const destination of destinations) {
         keyboard.add({
             keys: `g ${destination.key}`,
             label: destination.label,
-            group: "Go to",
+            group: "Pindah ke",
             run: () => openByKeyword(client, destination.keywords || destination.label),
         });
     }
