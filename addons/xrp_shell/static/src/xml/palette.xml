@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the command palette.
+
+    The palette is the shell's own layer: it is not a dialog, so it can
+    take the keyboard while it is open and sit above everything else.
+
+    The root of the template is always rendered and the condition sits
+    inside it. A root that is itself conditional produces no node at all
+    when the condition is false, and a component whose first render
+    produces nothing never runs its effects — and the bus subscription
+    lives in an effect. The palette would then never open.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_shell.CommandPalette">
+        <div class="xrp-palette-host">
+            <t t-if="state.open">
+                <div class="xrp-palette-backdrop" t-on-click="close"/>
+                <div class="xrp-palette" role="dialog" aria-modal="true" aria-label="Command palette">
+                    <div class="xrp-palette-input">
+                        <i class="fa fa-search xrp-palette-icon"/>
+                        <input t-ref="input"
+                               type="text"
+                               class="xrp-palette-field"
+                               placeholder="Type a command or search…"
+                               t-att-value="state.query"
+                               t-on-input="onInput"
+                               t-on-keydown="onKeydown"/>
+                        <span class="xrp-palette-hint">esc</span>
+                    </div>
+                    <div class="xrp-palette-body">
+                        <t t-if="state.loading">
+                            <div class="xrp-palette-empty">Loading…</div>
+                        </t>
+                        <t t-elif="!flatCommands.length">
+                            <div class="xrp-palette-empty">
+                                <span t-if="state.query">Nothing matches “<t t-esc="state.query"/>”</span>
+                                <span t-else="">No commands available</span>
+                            </div>
+                        </t>
+                        <t t-else="">
+                            <t t-foreach="visibleGroups" t-as="group" t-key="group.name">
+                                <div class="xrp-palette-group">
+                                    <div class="xrp-palette-group-name" t-esc="group.name"/>
+                                    <t t-foreach="group.commands" t-as="command" t-key="command.id">
+                                        <div class="xrp-palette-item"
+                                             t-att-class="{'xrp-palette-item-active': flatCommands[state.selected] === command}"
+                                             t-on-click="() => run(command)"
+                                             >
+                                            <div class="xrp-palette-item-main">
+                                                <span class="xrp-palette-item-name" t-esc="command.name"/>
+                                                <span class="xrp-palette-item-hint" t-if="command.hint" t-esc="command.hint"/>
+                                            </div>
+                                            <span class="xrp-palette-item-enter" t-if="flatCommands[state.selected] === command">↵</span>
+                                        </div>
+                                    </t>
+                                </div>
+                            </t>
+                        </t>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+
+</templates>

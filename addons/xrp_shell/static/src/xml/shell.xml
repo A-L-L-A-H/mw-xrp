@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the shell.
+
+    The layer that sits above the application: the palette, the toasts.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_shell.Shell">
+        <div class="xrp-shell">
+            <!-- A component is called by naming it: a tag whose name
+                 starts with a capital is the component of that name, and
+                 the engine looks it up on the parent's `components`.
+                 `t-component` is for a component that is only known at
+                 runtime, and it is not what a static child is. -->
+            <CommandPalette/>
+            <ToastContainer/>
+        </div>
+    </t>
+
+</templates>

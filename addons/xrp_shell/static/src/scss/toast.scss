@@ -1,0 +1,163 @@
+//
+// XRP — the toasts.
+//
+// A toast confirms that something happened and, where the action can be
+// taken back, offers to take it back.
+//
+// The toasts sit in the bottom right on a desktop and at the bottom on a
+// phone, and they are the only thing in the product that is allowed to
+// float above the interface.
+//
+
+$xrp-toast-z: 2100;
+
+$xrp-toast-bg: #161d1c;
+$xrp-toast-fg: #ffffff;
+$xrp-toast-muted: #cbd4d3;
+$xrp-toast-line: rgba(255, 255, 255, .12);
+
+$xrp-toast-success: #4ade80;
+$xrp-toast-danger: #f87171;
+$xrp-toast-warning: #fbbf24;
+$xrp-toast-info: #60a5fa;
+
+.xrp-toasts {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: $xrp-toast-z;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+    pointer-events: none;
+}
+
+.xrp-toast {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-width: 280px;
+    max-width: 420px;
+    padding: 12px 14px;
+    background: $xrp-toast-bg;
+    color: $xrp-toast-fg;
+    border: 1px solid $xrp-toast-line;
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(16, 24, 22, .28);
+    font-size: 13px;
+    animation: xrp-toast-in 200ms cubic-bezier(.16, 1, .3, 1);
+}
+
+@keyframes xrp-toast-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+// The type is carried by a bar on the left of the toast, so the colour
+// does not have to be read from the text.
+.xrp-toast {
+    position: relative;
+    padding-left: 18px;
+
+    &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 8px;
+        bottom: 8px;
+        width: 3px;
+        border-radius: 0 2px 2px 0;
+        background: $xrp-toast-info;
+    }
+}
+
+.xrp-toast-success::before {
+    background: $xrp-toast-success;
+}
+
+.xrp-toast-danger::before {
+    background: $xrp-toast-danger;
+}
+
+.xrp-toast-warning::before {
+    background: $xrp-toast-warning;
+}
+
+.xrp-toast-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.xrp-toast-title {
+    font-weight: 600;
+}
+
+.xrp-toast-message {
+    color: $xrp-toast-fg;
+    opacity: .92;
+}
+
+.xrp-toast-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.xrp-toast-undo {
+    border: 1px solid $xrp-toast-line;
+    background: transparent;
+    color: $xrp-toast-fg;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+        background: rgba(255, 255, 255, .1);
+    }
+
+    &:disabled {
+        opacity: .5;
+        cursor: default;
+    }
+}
+
+.xrp-toast-close {
+    border: 0;
+    background: transparent;
+    color: $xrp-toast-muted;
+    cursor: pointer;
+    padding: 2px 4px;
+    font-size: 12px;
+
+    &:hover {
+        color: $xrp-toast-fg;
+    }
+}
+
+@media (max-width: 767px) {
+    .xrp-toasts {
+        right: 8px;
+        left: 8px;
+        bottom: 8px;
+        align-items: stretch;
+    }
+
+    .xrp-toast {
+        min-width: 0;
+        max-width: none;
+    }
+}

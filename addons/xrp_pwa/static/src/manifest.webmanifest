@@ -1,0 +1,41 @@
+{
+    "name": "XRP",
+    "short_name": "XRP",
+    "description": "The XRP ERP server, installable as an application.",
+    "start_url": "/web",
+    "scope": "/",
+    "id": "/web",
+    "display": "standalone",
+    "display_override": ["standalone", "minimal-ui", "browser"],
+    "orientation": "any",
+    "background_color": "#f7f9f8",
+    "theme_color": "#161d1c",
+    "prefer_related_applications": false,
+    "categories": ["business", "productivity", "finance"],
+    "icons": [
+        {
+            "src": "/xrp_pwa/static/src/img/xrp-icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/xrp_pwa/static/src/img/xrp-icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/xrp_pwa/static/src/icons/xrp-icon-192-maskable.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/xrp_pwa/static/src/icons/xrp-icon-512-maskable.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

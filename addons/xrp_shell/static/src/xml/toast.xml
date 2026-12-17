@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the toasts.
+
+    A toast confirms that something happened and, where the action can be
+    taken back, offers to take it back.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_shell.ToastContainer">
+        <div class="xrp-toasts" role="status" aria-live="polite">
+            <t t-foreach="toast.toasts" t-as="item" t-key="item.id">
+                <div class="xrp-toast" t-att-class="'xrp-toast-' + item.type">
+                    <div class="xrp-toast-body">
+                        <span class="xrp-toast-title" t-if="item.title" t-esc="item.title"/>
+                        <span class="xrp-toast-message" t-esc="item.message"/>
+                    </div>
+                    <div class="xrp-toast-actions">
+                        <button t-if="item.undo"
+                                class="xrp-toast-undo"
+                                t-att-disabled="item.undoing"
+                                t-on-click="onUndo(item.id)">
+                            <t t-if="item.undoing">Working…</t>
+                            <t t-else="">Undo</t>
+                        </button>
+                        <button class="xrp-toast-close" aria-label="Close" t-on-click="onDismiss(item.id)">
+                            <i class="fa fa-times"/>
+                        </button>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+
+</templates>

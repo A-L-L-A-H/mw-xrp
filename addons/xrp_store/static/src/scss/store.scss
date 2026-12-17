@@ -1,0 +1,101 @@
+//
+// XRP — the pending marker.
+//
+// A record whose write has not been confirmed yet is marked, and that is
+// all this file does.
+//
+// The marker has to be quiet. A write is confirmed a moment later almost
+// every time, and a loud marker would be a flicker on every keystroke:
+// the screen would be busy announcing something that is not news. So the
+// mark is a dot at low opacity, or a hairline down the left of the field,
+// and it is drawn in the colour of the text it sits next to. It says
+// "this is not settled yet" to somebody who is already looking at the
+// field, and it says nothing to anybody else.
+//
+// The tokens are in this file rather than shared. Each stylesheet is
+// compiled on its own, so a variable defined in another one is not
+// visible here, and the marker has to work without borrowing.
+//
+
+// The mark, in the light theme: the text's own colour, dimmed.
+$xrp-store-pending-mark: #6f7d7c;
+
+// The mark on a dark ground. It is a step lighter than the light theme's,
+// because a dimmed mark on near-black disappears rather than recedes.
+$xrp-store-pending-mark-dark: #7d8c88;
+
+// The border that marks a pending field.
+$xrp-store-pending-border: rgba(110, 125, 124, .55);
+
+// The same border on a dark ground.
+$xrp-store-pending-border-dark: rgba(125, 140, 136, .5);
+
+// The dot that marks a pending record.
+$xrp-store-pending-dot: rgba(110, 125, 124, .7);
+
+// The same dot on a dark ground.
+$xrp-store-pending-dot-dark: rgba(168, 181, 177, .65);
+
+// The size of the dot. Small on purpose: it has to fit beside a value
+// without pushing the layout around.
+$xrp-store-pending-size: 5px;
+
+// The marker on a record row.
+.xrp-store-pending {
+    position: relative;
+}
+
+// The dot, drawn at the end of the record.
+//
+// It is a pseudo-element rather than a node of its own so that a view can
+// mark a record by adding a class and nothing else: no extra markup, no
+// extra component, no state to keep in step.
+.xrp-store-pending::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    width: $xrp-store-pending-size;
+    height: $xrp-store-pending-size;
+    margin-top: -($xrp-store-pending-size * .5);
+    border-radius: 50%;
+    background: $xrp-store-pending-dot;
+    pointer-events: none;
+}
+
+// The marker on a field.
+//
+// A hairline down the left of the field, rather than a dot beside the
+// value: a field is a box, and the box already has a left edge for the
+// marker to take the place of.
+.xrp-store-field-pending {
+    position: relative;
+    border-left: 2px solid $xrp-store-pending-border !important;
+    padding-left: 8px !important;
+}
+
+// The marker on a whole row, where the value is the row.
+//
+// The row keeps its own left edge, so the mark is a bar on that edge
+// rather than a change to the padding.
+.xrp-store-row-pending {
+    box-shadow: inset 2px 0 0 $xrp-store-pending-border;
+}
+
+// The marker in dark mode.
+//
+// The class on the body is the same one the brand theme uses, so the two
+// agree about what dark means instead of fighting over it.
+body.f_dark_mode {
+    .xrp-store-pending::after {
+        background: $xrp-store-pending-dot-dark;
+    }
+
+    .xrp-store-field-pending {
+        border-left-color: $xrp-store-pending-border-dark !important;
+    }
+
+    .xrp-store-row-pending {
+        box-shadow: inset 2px 0 0 $xrp-store-pending-border-dark;
+    }
+}

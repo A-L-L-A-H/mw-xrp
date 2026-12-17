@@ -1,0 +1,185 @@
+//
+// XRP — the command palette.
+//
+// The palette is the shell's own layer. It is drawn above everything,
+// in its own stacking context, and it is the product's front door for
+// anything that is not a click.
+//
+// The look is deliberately not a dialog: no title bar, no footer, no
+// buttons. One field, one list, the keyboard does the rest.
+//
+
+$xrp-shell-z: 2000;
+$xrp-palette-width: 640px;
+
+// The palette's own tokens. They are set here rather than inherited from
+// the product's theme, because the palette is on a ground of its own and
+// has to read on every screen.
+$xrp-palette-bg: #ffffff;
+$xrp-palette-fg: #161d1c;
+$xrp-palette-muted: #6f7d7c;
+$xrp-palette-line: #e2e8e7;
+$xrp-palette-active: #eaf5f2;
+$xrp-palette-accent: #0e7c66;
+$xrp-palette-shadow: 0 24px 64px rgba(16, 24, 22, .18), 0 2px 8px rgba(16, 24, 22, .08);
+$xrp-palette-radius: 12px;
+
+// The palette sets its own typeface rather than taking the product's,
+// because it draws on a ground of its own and has to read the same way
+// on every screen. It is the same face the product uses, named here so
+// the shell does not have to depend on another addon's stylesheet.
+$xrp-shell-font: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$xrp-shell-mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+.xrp-shell-root {
+    position: relative;
+    z-index: $xrp-shell-z;
+}
+
+.xrp-palette-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(16, 24, 22, .28);
+    backdrop-filter: blur(2px);
+}
+
+.xrp-palette {
+    position: fixed;
+    top: 12vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: $xrp-palette-width;
+    max-width: calc(100vw - 32px);
+    max-height: 68vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: $xrp-palette-bg;
+    color: $xrp-palette-fg;
+    border: 1px solid $xrp-palette-line;
+    border-radius: $xrp-palette-radius;
+    box-shadow: $xrp-palette-shadow;
+    font-size: 14px;
+    font-family: $xrp-shell-font;
+
+    // The whole palette is one motion: it arrives, it leaves.
+    animation: xrp-palette-in 140ms cubic-bezier(.16, 1, .3, 1);
+}
+
+@keyframes xrp-palette-in {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-8px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0) scale(1);
+    }
+}
+
+.xrp-palette-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid $xrp-palette-line;
+}
+
+.xrp-palette-icon {
+    color: $xrp-palette-muted;
+    font-size: 15px;
+}
+
+.xrp-palette-field {
+    flex: 1;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: $xrp-palette-fg;
+    font-size: 15px;
+    line-height: 1.4;
+
+    &::placeholder {
+        color: $xrp-palette-muted;
+    }
+}
+
+.xrp-palette-hint {
+    font-size: 11px;
+    color: $xrp-palette-muted;
+    background: $xrp-palette-line;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-family: $xrp-shell-mono;
+}
+
+.xrp-palette-body {
+    overflow-y: auto;
+    padding: 8px 0;
+    overscroll-behavior: contain;
+}
+
+.xrp-palette-group + .xrp-palette-group {
+    margin-top: 4px;
+}
+
+.xrp-palette-group-name {
+    padding: 6px 16px 4px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: $xrp-palette-muted;
+}
+
+.xrp-palette-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-left: 2px solid transparent;
+
+    &:hover {
+        background: rgba(14, 124, 102, .04);
+    }
+}
+
+.xrp-palette-item-active {
+    background: $xrp-palette-active;
+    border-left-color: $xrp-palette-accent;
+}
+
+.xrp-palette-item-main {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    min-width: 0;
+}
+
+.xrp-palette-item-name {
+    color: $xrp-palette-fg;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.xrp-palette-item-hint {
+    font-size: 12px;
+    color: $xrp-palette-muted;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.xrp-palette-item-enter {
+    color: $xrp-palette-accent;
+    font-size: 13px;
+}
+
+.xrp-palette-empty {
+    padding: 28px 16px;
+    text-align: center;
+    color: $xrp-palette-muted;
+}

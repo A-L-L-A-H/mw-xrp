@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the shortcut cheatsheet.
+
+    The overlay that answers the question "what can I press?". It is a
+    list rather than a search: the palette already searches, and the
+    point of this one is to show everything at once, so that a person
+    can read the groups and learn the shape of the keyboard rather than
+    the one key they were already looking for.
+
+    The keys are drawn as keycaps because a shortcut is not a word: it is
+    a thing that is pressed, and it has to look like one.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_help.ShortcutHelp">
+        <t t-if="state.open">
+            <!-- The scrim is behind the panel and closes the overlay
+                 when it is clicked. It is a sibling rather than a
+                 parent, so that a click inside the panel does not
+                 bubble into it. -->
+            <div class="xrp-help-scrim" t-on-click="close"/>
+            <div class="xrp-help"
+                 role="dialog"
+                 aria-modal="true"
+                 aria-label="Keyboard shortcuts"
+                 t-ref="panel"
+                 tabindex="-1">
+                <div class="xrp-help-header">
+                    <h2 class="xrp-help-title">Keyboard shortcuts</h2>
+                    <button type="button"
+                            class="xrp-help-close"
+                            aria-label="Close"
+                            t-on-click="close">
+                        <i class="fa fa-times"/>
+                    </button>
+                </div>
+                <div class="xrp-help-body">
+                    <t t-if="!hasShortcuts">
+                        <div class="xrp-help-empty">
+                            No shortcuts are available.
+                        </div>
+                    </t>
+                    <t t-else="">
+                        <t t-foreach="groups" t-as="group" t-key="group.name">
+                            <div class="xrp-help-group">
+                                <div class="xrp-help-group-name" t-esc="group.name"/>
+                                <t t-foreach="group.shortcuts" t-as="shortcut" t-key="shortcut.keys">
+                                    <div class="xrp-help-row">
+                                        <div class="xrp-help-keys">
+                                            <!-- A chord is two presses, so it
+                                                 is two keycaps. -->
+                                            <t t-foreach="keysOf(shortcut)" t-as="key" t-key="key">
+                                                <kbd class="xrp-help-key" t-esc="labelOf(key)"/>
+                                            </t>
+                                        </div>
+                                        <div class="xrp-help-label" t-esc="shortcut.label"/>
+                                    </div>
+                                </t>
+                            </div>
+                        </t>
+                    </t>
+                </div>
+                <div class="xrp-help-footer">
+                    <span class="xrp-help-hint">
+                        <kbd class="xrp-help-key">Esc</kbd>
+                        <span>to close</span>
+                    </span>
+                </div>
+            </div>
+        </t>
+    </t>
+
+</templates>

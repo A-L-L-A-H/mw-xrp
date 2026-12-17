@@ -1,0 +1,174 @@
+//
+// XRP — the token layer.
+//
+// Every colour, every step of spacing and every radius the product
+// uses is published here, once, as a CSS custom property. The
+// stylesheets read them and the scripts read them, so a colour is
+// written down in one place and changed in one place.
+//
+// Why custom properties and not SCSS variables: a SCSS variable dies
+// with the file that declares it. libsass compiles each file of the
+// bundle on its own, so a variable declared in one file is invisible
+// to the next one — and the whole point here is that the next file
+// can read it. A custom property is resolved by the browser, so it
+// crosses every file, and it can also be changed at runtime.
+//
+// Why the values are written out longhand: this file is compiled on
+// its own, so it cannot borrow the theme's variables, and it must not
+// declare names the theme already uses. The literals below are the
+// same values the theme holds, restated as properties.
+//
+// The dark values live in one block at the bottom of the file. The
+// class is the one the theme's own dark rules read, so the two agree
+// about what dark means instead of arguing about it.
+//
+
+:root {
+    // ── Primitives: the neutral ramp ───────────────────────────────────
+    // Warm-tinted neutrals. The hue matches the accent, so the greys
+    // read as part of the same family rather than as default grey.
+    // A ramp is a palette: it does not change when the theme does.
+    --xrp-gray-50: #f7f9f8;
+    --xrp-gray-100: #eff3f2;
+    --xrp-gray-200: #e2e8e7;
+    --xrp-gray-300: #cbd4d3;
+    --xrp-gray-400: #9aa6a5;
+    --xrp-gray-500: #6f7d7c;
+    --xrp-gray-600: #52605f;
+    --xrp-gray-700: #3c4847;
+    --xrp-gray-800: #28312f;
+    --xrp-gray-900: #161d1c;
+
+    // ── Primitives: the accent ramp ────────────────────────────────────
+    // The brand is #0e7c66. These are its steps.
+    --xrp-accent-50: #eaf5f2;
+    --xrp-accent-100: #cbe9e1;
+    --xrp-accent-200: #97d4c4;
+    --xrp-accent-300: #5cbba5;
+    --xrp-accent-400: #2ea18a;
+    --xrp-accent-500: #0e7c66;
+    --xrp-accent-600: #0b6353;
+    --xrp-accent-700: #094c40;
+    --xrp-accent-800: #07372f;
+    --xrp-accent-900: #05231e;
+
+    // ── Semantics: the surface stack ───────────────────────────────────
+    // Five planes, each one step apart. This is what replaces the
+    // shadow-and-card separation of the product this was forked from.
+    --xrp-canvas: #f7f9f8;    // the app background
+    --xrp-raised: #ffffff;    // the content plane
+    --xrp-sunken: #eff3f2;    // table headers, wells, inactive tabs
+    --xrp-overlay: #ffffff;   // menus, dialogs, popovers
+    --xrp-inverse: #161d1c;   // the navbar, and anything on it
+
+    // ── Semantics: text ────────────────────────────────────────────────
+    --xrp-text: #161d1c;
+    --xrp-text-secondary: #52605f;
+    --xrp-text-tertiary: #6f7d7c;
+    --xrp-text-muted: #9aa6a5;
+    --xrp-text-inverse: #ffffff;
+
+    // ── Semantics: borders ─────────────────────────────────────────────
+    --xrp-border-subtle: #e2e8e7;
+    --xrp-border: #cbd4d3;
+    --xrp-border-strong: #9aa6a5;
+
+    // ── Semantics: status ──────────────────────────────────────────────
+    // Subdued, so a screen can be read for eight hours without the
+    // status colours shouting.
+    --xrp-success: #1f7a4d;
+    --xrp-warning: #9a6b01;
+    --xrp-danger: #b3261e;
+    --xrp-info: #1d5f8a;
+
+    // ── Semantics: radius ──────────────────────────────────────────────
+    // Sharp. This is the single most visible change from the stock
+    // theme: a 4px radius on a 40px row reads as a bubble.
+    --xrp-radius-sm: 2px;
+    --xrp-radius: 3px;
+    --xrp-radius-lg: 4px;
+
+    // ── Semantics: spacing ─────────────────────────────────────────────
+    // A 4px scale. The dense surfaces use the small steps.
+    --xrp-space-xs: 4px;
+    --xrp-space-sm: 8px;
+    --xrp-space-md: 12px;
+    --xrp-space-lg: 16px;
+    --xrp-space-xl: 24px;
+    --xrp-space-2xl: 32px;
+    --xrp-space-3xl: 48px;
+
+    // ── Semantics: elevation ───────────────────────────────────────────
+    // One hairline, not a stack of shadows. A shadow is used only
+    // where an element genuinely floats over the page.
+    --xrp-shadow-overlay: 0 1px 2px rgba(22, 29, 28, .06), 0 8px 24px rgba(22, 29, 28, .10);
+
+    // ── Semantics: type ────────────────────────────────────────────────
+    --xrp-font: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --xrp-font-mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+    // ── Components ─────────────────────────────────────────────────────
+    // The values the surfaces of the client actually use, named for the
+    // role they play rather than for the component they sit in.
+    --xrp-table-bg: #ffffff;
+    --xrp-table-header-bg: #eff3f2;
+    --xrp-search-bg: #ffffff;
+    --xrp-panel-bg: #ffffff;
+}
+
+//
+// The dark ground.
+//
+// The class is the one the theme's own dark rules read, so the two
+// palettes agree instead of overlapping.
+//
+// A dark theme is not an inverted light one: every plane is given a
+// value of its own, and the text steps are lifted, because the light
+// values fall below the contrast floor on a near-black ground.
+//
+body.f_dark_mode {
+    // The planes. One step apart, and darker than their light
+    // counterparts rather than lighter: the canvas is the darkest
+    // thing on the screen, and the overlay is the lightest.
+    --xrp-canvas: #101614;
+    --xrp-raised: #161e1b;
+    --xrp-sunken: #131a18;
+    --xrp-overlay: #1c2522;
+    --xrp-inverse: #0b100f;
+
+    // The text steps. The light values are walked back up the ramp,
+    // because on a dark ground the more prominent text is the lighter
+    // one.
+    --xrp-text: #e8edec;
+    --xrp-text-secondary: #9aa6a5;
+    --xrp-text-tertiary: #6f7d7c;
+    --xrp-text-muted: #52605f;
+    --xrp-text-inverse: #e8edec;
+
+    // The borders, walked up the same ramp: what was subtle on white
+    // is the default on near-black, and what was the default is now
+    // the strong one.
+    --xrp-border-subtle: #28312f;
+    --xrp-border: #3c4847;
+    --xrp-border-strong: #52605f;
+
+    // The accent. #0e7c66 is 3.4:1 on near-black, which is
+    // unreadable; #5cbba5 is 7.1:1. The step above it is the hover
+    // step, and on a dark ground a hover is lighter, not darker.
+    --xrp-accent-500: #5cbba5;
+    --xrp-accent-600: #7bc9b6;
+
+    // The status colours, lifted for the same reason the accent is:
+    // the light values sit at 4.5:1 on white, which inverts badly on
+    // near-black.
+    --xrp-success: #52b788;
+    --xrp-warning: #d9a441;
+    --xrp-danger: #e8776d;
+    --xrp-info: #62a9d6;
+
+    // The surfaces the client draws, following their planes.
+    --xrp-table-bg: #161e1b;
+    --xrp-table-header-bg: #131a18;
+    --xrp-search-bg: #161e1b;
+    --xrp-panel-bg: #161e1b;
+}

@@ -116,15 +116,15 @@ QUnit.module("utils", () => {
         assert.strictEqual(escape("<a>this is a link</a>"), "&lt;a&gt;this is a link&lt;/a&gt;");
         assert.strictEqual(
             escape(`<a href="https://www.flectrahq.com">xrp<a>`),
-            `&lt;a href=&quot;https://www.flectrahq.com&quot;&gt;flectra&lt;a&gt;`
+            `&lt;a href=&quot;https://www.flectrahq.com&quot;&gt;xrp&lt;a&gt;`
         );
         assert.strictEqual(
             escape(`<a href='https://www.flectrahq.com'>xrp<a>`),
-            `&lt;a href=&#x27;https://www.flectrahq.com&#x27;&gt;flectra&lt;a&gt;`
+            `&lt;a href=&#x27;https://www.flectrahq.com&#x27;&gt;xrp&lt;a&gt;`
         );
         assert.strictEqual(
             escape("<a href='https://www.flectrahq.com'>XRP`s website<a>"),
-            `&lt;a href=&#x27;https://www.flectrahq.com&#x27;&gt;Flectra&#x60;s website&lt;a&gt;`
+            `&lt;a href=&#x27;https://www.flectrahq.com&#x27;&gt;XRP&#x60;s website&lt;a&gt;`
         );
     });
 
