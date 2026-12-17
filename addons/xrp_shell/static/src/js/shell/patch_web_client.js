@@ -72,13 +72,17 @@ function registerShortcuts(client) {
     }
 
     // `g` then a key.
+    // The words are the ones the person sees. The product speaks
+    // Indonesian, so a chord stands for a thing by the name the menu
+    // gives it; the English name is kept beside it for the records that
+    // have not been translated.
     const destinations = [
         { key: "d", label: "Go to the dashboard", run: () => goHome(client) },
-        { key: "i", label: "Go to the invoices", keywords: "invoice" },
-        { key: "o", label: "Go to the sales orders", keywords: "order sale" },
-        { key: "c", label: "Go to the contacts", keywords: "contact partner" },
-        { key: "p", label: "Go to the products", keywords: "product" },
-        { key: "t", label: "Go to the tasks", keywords: "task project" },
+        { key: "i", label: "Go to the invoices", keywords: "faktur invoice" },
+        { key: "o", label: "Go to the sales orders", keywords: "penjualan order sale" },
+        { key: "c", label: "Go to the contacts", keywords: "kontak contact partner" },
+        { key: "p", label: "Go to the products", keywords: "produk product" },
+        { key: "t", label: "Go to the tasks", keywords: "tugas task project" },
     ];
     for (const destination of destinations) {
         keyboard.add({
@@ -109,12 +113,17 @@ async function openByKeyword(client, keywords) {
     const results = await Promise.all(
         sources.map(async (source) => {
             try {
-                return await source.fetch();
+                // The sources read the services from the environment, so
+                // it has to be given to them.
+                return await source.fetch(client.env);
             } catch (error) {
                 return [];
             }
         })
     );
+    // The product speaks Indonesian, so a chord stands for a thing by the
+    // name the person sees. The English name is kept as a second chance,
+    // for the records whose name has not been translated.
     const needle = keywords.toLowerCase().split(/\s+/);
     const all = results.flat();
     const match = all.find((command) => {

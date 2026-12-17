@@ -9,7 +9,7 @@
 
     <t t-name="xrp_shell.ToastContainer">
         <div class="xrp-toasts" role="status" aria-live="polite">
-            <t t-foreach="toast.toasts" t-as="item" t-key="item.id">
+            <t t-foreach="state.toasts" t-as="item" t-key="item.id">
                 <div class="xrp-toast" t-att-class="'xrp-toast-' + item.type">
                     <div class="xrp-toast-body">
                         <span class="xrp-toast-title" t-if="item.title" t-esc="item.title"/>
@@ -19,11 +19,11 @@
                         <button t-if="item.undo"
                                 class="xrp-toast-undo"
                                 t-att-disabled="item.undoing"
-                                t-on-click="onUndo(item.id)">
+                                t-on-click="() => onUndo(item.id)">
                             <t t-if="item.undoing">Working…</t>
                             <t t-else="">Undo</t>
                         </button>
-                        <button class="xrp-toast-close" aria-label="Close" t-on-click="onDismiss(item.id)">
+                        <button class="xrp-toast-close" aria-label="Close" t-on-click="() => onDismiss(item.id)">
                             <i class="fa fa-times"/>
                         </button>
                     </div>

@@ -90,6 +90,42 @@ body {
     --xrp-panel-bg: #{$xrp-dark-raised};
 }
 
+// The token values are published on the document element, so the dark
+// values have to be published there too: a value on the body is not
+// visible to the document element, and code that reads a token asks the
+// document element.
+:root:has(body.f_dark_mode) {
+    --xrp-accent: #{$xrp-dark-accent};
+    --xrp-accent-strong: #{$xrp-dark-accent-strong};
+    --xrp-accent-soft: #{$xrp-dark-accent-soft};
+
+    --xrp-canvas: #{$xrp-dark-canvas};
+    --xrp-raised: #{$xrp-dark-raised};
+    --xrp-sunken: #{$xrp-dark-sunken};
+    --xrp-overlay: #{$xrp-dark-overlay};
+    --xrp-inverse: #{$xrp-dark-inverse};
+
+    --xrp-text: #{$xrp-dark-text};
+    --xrp-text-secondary: #{$xrp-dark-text-secondary};
+    --xrp-text-tertiary: #{$xrp-dark-text-tertiary};
+    --xrp-text-muted: #{$xrp-dark-text-muted};
+    --xrp-text-inverse: #{$xrp-dark-text-inverse};
+
+    --xrp-border-subtle: #{$xrp-dark-border-subtle};
+    --xrp-border: #{$xrp-dark-border};
+    --xrp-border-strong: #{$xrp-dark-border-strong};
+
+    --xrp-success: #{$xrp-dark-success};
+    --xrp-warning: #{$xrp-dark-warning};
+    --xrp-danger: #{$xrp-dark-danger};
+    --xrp-info: #{$xrp-dark-info};
+
+    --xrp-table-bg: #{$xrp-dark-raised};
+    --xrp-table-header-bg: #{$xrp-dark-sunken};
+    --xrp-search-bg: #{$xrp-dark-raised};
+    --xrp-panel-bg: #{$xrp-dark-raised};
+}
+
 body.f_dark_mode {
     background-color: $xrp-dark-canvas !important;
     color: $xrp-dark-text !important;

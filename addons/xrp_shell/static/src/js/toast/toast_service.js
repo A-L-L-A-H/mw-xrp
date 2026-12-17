@@ -1,7 +1,7 @@
 /** @xrp-module **/
 
 import { registry } from "@web/core/registry";
-import { Component, markRaw, reactive } from "@xrp/owl";
+import { markRaw, reactive } from "@xrp/owl";
 
 /**
  * @typedef {{
@@ -13,16 +13,32 @@ import { Component, markRaw, reactive } from "@xrp/owl";
  * }} ToastOptions
  */
 
+/**
+ * The bus event the toasts are announced on.
+ *
+ * The service cannot draw: it is not a component, and a reactive value
+ * outside a component has nobody to redraw. So the service keeps the
+ * toasts and announces them, and the container that draws them listens
+ * for the announcement.
+ */
+export const TOAST_EVENT = "XRP_TOASTS_CHANGED";
+
 class ToastService {
     /**
      * The toasts on screen, newest first.
      */
-    toasts = reactive([]);
+    toasts = [];
 
     /**
      * @type {number}
      */
     nextId = 1;
+
+    /**
+     * The bus the announcements go out on. The service is given the
+     * environment when the client starts it.
+     */
+    bus = null;
 
     /**
      * Show a toast.
@@ -45,6 +61,7 @@ class ToastService {
         if (toast.timeout) {
             toast.timer = setTimeout(() => this.dismiss(toast.id), toast.timeout);
         }
+        this.announce();
         return toast.id;
     }
 
@@ -56,7 +73,7 @@ class ToastService {
     }
 
     /**
-     * Report something that went wrong.
+     * Report that something went wrong.
      */
     danger(message, options = {}) {
         return this.show(message, { ...options, type: "danger", timeout: 8000 });
@@ -86,6 +103,7 @@ class ToastService {
         if (index !== -1) {
             this.toasts.splice(index, 1);
         }
+        this.announce();
     }
 
     /**
@@ -99,13 +117,29 @@ class ToastService {
             return;
         }
         toast.undoing = true;
+        this.announce();
         try {
             await toast.undo();
             this.dismiss(id);
         } catch (error) {
             toast.undoing = false;
+            this.announce();
             console.error("the undo failed", error);
         }
+    }
+
+    /**
+     * Say that the toasts have changed.
+     *
+     * The container that draws them listens for this and redraws. A
+     * listener that throws must not stop the others, so each one is
+     * called on its own.
+     */
+    announce() {
+        if (!this.bus) {
+            return;
+        }
+        this.bus.trigger(TOAST_EVENT, this.toasts);
     }
 }
 
@@ -117,7 +151,10 @@ export const toastService = new ToastService();
  * The service is a singleton: the toasts it holds are the toasts on
  * screen, so there is one of them and it is shared.
  */
-toastService.start = () => toastService;
+toastService.start = (env) => {
+    toastService.bus = env ? env.bus : null;
+    return toastService;
+};
 
 registry.category("services").add("toast", toastService);
 
