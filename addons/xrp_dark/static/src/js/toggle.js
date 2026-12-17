@@ -1,26 +1,4 @@
-/**
- * @xrp-module
- *
- * The toggle.
- *
- * One button in the system tray, in the navbar, that switches the client
- * between its light colours and its dark ones. It is the smallest piece
- * of the dark mode that a person actually touches, so it is the piece
- * that has to be right: the button has to say what it does, and it has
- * to keep working for somebody who is not allowed to change the system
- * settings.
- *
- * The convention every product uses is the one followed here. The button
- * shows the sun when the page is dark, because clicking it brings the
- * light back; it shows the moon when the page is light, because clicking
- * it brings the dark. The glyph is the thing that is on the other side
- * of the click, not the thing that is on the screen now, so the person
- * reads it as an action and not as a state.
- *
- * The button lives in the navbar, which is dark in both modes, so the
- * glyph is light in both. That is the brand theme's own rule for the
- * system tray, and it is followed rather than overridden.
- */
+/** @xrp-module **/
 
 import { Component, xml } from "@xrp/owl";
 import { registry } from "@web/core/registry";
@@ -95,7 +73,7 @@ ThemeToggle.template = xml`
         <i class="fa" t-att-class="icon"/>
     </button>
 `;
-ThemeToggle.props = {};
+ThemeToggle.props = [];
 
 /**
  * The system tray entry.

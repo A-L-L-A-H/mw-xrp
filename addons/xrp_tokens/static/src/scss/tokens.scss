@@ -55,6 +55,10 @@
     // ── Semantics: the surface stack ───────────────────────────────────
     // Five planes, each one step apart. This is what replaces the
     // shadow-and-card separation of the product this was forked from.
+    --xrp-accent: #0e7c66;     // the brand, where it is the accent
+    --xrp-accent-strong: #0b6353;
+    --xrp-accent-soft: #eaf5f2;
+
     --xrp-canvas: #f7f9f8;    // the app background
     --xrp-raised: #ffffff;    // the content plane
     --xrp-sunken: #eff3f2;    // table headers, wells, inactive tabs
@@ -130,6 +134,10 @@ body.f_dark_mode {
     // The planes. One step apart, and darker than their light
     // counterparts rather than lighter: the canvas is the darkest
     // thing on the screen, and the overlay is the lightest.
+    --xrp-accent: #5cbba5;
+    --xrp-accent-strong: #7bc9b6;
+    --xrp-accent-soft: #122a25;
+
     --xrp-canvas: #101614;
     --xrp-raised: #161e1b;
     --xrp-sunken: #131a18;

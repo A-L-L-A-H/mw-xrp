@@ -4,7 +4,7 @@
     "version": "3.0",
     "author": "A-L-L-A-H",
     "license": "LGPL-3",
-    "depends": ["base", "web"],
+    "depends": ["base", "web", "xrp_tokens"],
     "auto_install": True,
     "description": """
 Native dark mode for the XRP client.

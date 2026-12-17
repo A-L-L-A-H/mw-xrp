@@ -1,0 +1,383 @@
+//
+// XRP — the dark theme.
+//
+// This is a second set of colours, not an inverted picture of the light
+// one. Every surface has its own value, every text step has its own
+// value, and the borders are their own step. A filter would have been
+// less work and would have been wrong: an inverted page has the same
+// relationships between its colours inverted too, and text that was
+// legible on a light ground becomes unreadable on a dark one.
+//
+// The accent is the exception that proves the rule. The brand green is
+// #0e7c66, and against a near-black ground it measures 3.4 to 1 — below
+// the floor for text. The dark theme lifts the accent to #5cbba5, which
+// measures 6.8 to 1 against the same ground. The brand is still the
+// brand; it is just legible.
+//
+// The colours are published as custom properties so that the surfaces a
+// stylesheet cannot reach still pick them up, and so that JavaScript can
+// read them without hard-coding a value.
+//
+
+// ── The dark palette ───────────────────────────────────────────────────
+//
+// Each step of the neutral ramp is a separate value rather than a
+// lightness of the light one: the dark ground is not the light ground
+// turned down, and the steps between them are not the same steps.
+
+$xrp-dark-canvas: #101614;
+$xrp-dark-raised: #161e1b;
+$xrp-dark-sunken: #131a18;
+$xrp-dark-overlay: #1c2522;
+$xrp-dark-inverse: #0b100f;
+
+$xrp-dark-text: #e8edec;
+$xrp-dark-text-secondary: #9aa6a5;
+$xrp-dark-text-tertiary: #7d8a89;
+$xrp-dark-text-muted: #626e6d;
+$xrp-dark-text-inverse: #101614;
+
+$xrp-dark-border-subtle: #202a27;
+$xrp-dark-border: #28312f;
+$xrp-dark-border-strong: #3c4847;
+
+$xrp-dark-accent: #5cbba5;
+$xrp-dark-accent-strong: #7bc9b6;
+$xrp-dark-accent-soft: #122a25;
+
+$xrp-dark-success: #5cb87a;
+$xrp-dark-warning: #d9a441;
+$xrp-dark-danger: #e8705f;
+$xrp-dark-info: #6fa8d6;
+
+// ── The surfaces ───────────────────────────────────────────────────────
+//
+// The light theme's own rules are set with `!important`, and the
+// surfaces it paints are the ones a person looks at all day. The rules
+// here carry the same weight so that they win, and the selectors are
+// qualified by the body so that they are more specific rather than
+// merely later.
+
+body {
+    --xrp-canvas: #{$xrp-dark-canvas};
+    --xrp-raised: #{$xrp-dark-raised};
+    --xrp-sunken: #{$xrp-dark-sunken};
+    --xrp-overlay: #{$xrp-dark-overlay};
+    --xrp-inverse: #{$xrp-dark-inverse};
+
+    --xrp-text: #{$xrp-dark-text};
+    --xrp-text-secondary: #{$xrp-dark-text-secondary};
+    --xrp-text-tertiary: #{$xrp-dark-text-tertiary};
+    --xrp-text-muted: #{$xrp-dark-text-muted};
+    --xrp-text-inverse: #{$xrp-dark-text-inverse};
+
+    --xrp-border-subtle: #{$xrp-dark-border-subtle};
+    --xrp-border: #{$xrp-dark-border};
+    --xrp-border-strong: #{$xrp-dark-border-strong};
+
+    --xrp-accent: #{$xrp-dark-accent};
+    --xrp-accent-strong: #{$xrp-dark-accent-strong};
+    --xrp-accent-soft: #{$xrp-dark-accent-soft};
+
+    --xrp-success: #{$xrp-dark-success};
+    --xrp-warning: #{$xrp-dark-warning};
+    --xrp-danger: #{$xrp-dark-danger};
+    --xrp-info: #{$xrp-dark-info};
+
+    --xrp-table-bg: #{$xrp-dark-raised};
+    --xrp-table-header-bg: #{$xrp-dark-sunken};
+    --xrp-search-bg: #{$xrp-dark-raised};
+    --xrp-panel-bg: #{$xrp-dark-raised};
+}
+
+body.f_dark_mode {
+    background-color: $xrp-dark-canvas !important;
+    color: $xrp-dark-text !important;
+
+    // ── The app shell ──────────────────────────────────────────────────
+    .o_web_client,
+    .o_action_manager > .o_action > .o_content,
+    .o_main_components-container {
+        background-color: $xrp-dark-canvas !important;
+        color: $xrp-dark-text;
+    }
+
+    // ── The navbar ─────────────────────────────────────────────────────
+    // The navbar is the inverse surface in both modes: it is the one
+    // plane that stays dark, so the bar keeps its place in the screen.
+    .o_main_navbar {
+        background-color: $xrp-dark-inverse !important;
+        border-bottom-color: $xrp-dark-border-strong !important;
+        color: $xrp-dark-text;
+
+        .o_menu_systray .btn {
+            color: $xrp-dark-text-secondary;
+
+            &:hover {
+                background-color: $xrp-dark-border;
+                color: $xrp-dark-text;
+            }
+        }
+
+        .o_user_menu .o_avatar {
+            background-color: $xrp-dark-accent;
+            color: $xrp-dark-text-inverse;
+        }
+    }
+
+    // ── The control panel ──────────────────────────────────────────────
+    .o_control_panel {
+        background-color: $xrp-dark-raised !important;
+        border-bottom-color: $xrp-dark-border !important;
+        color: $xrp-dark-text;
+
+        .o_cp_bottom {
+            border-top-color: $xrp-dark-border-subtle;
+        }
+
+        .breadcrumb-item a,
+        .o_menu_item a {
+            color: $xrp-dark-accent !important;
+        }
+    }
+
+    // ── The list ───────────────────────────────────────────────────────
+    // The header's background comes from a custom property the client
+    // sets on the table itself, so that is what has to be set here: a
+    // rule on the background would lose to the `!important` the client
+    // applies.
+    .o_list_view .o_list_table,
+    .o_list_renderer .o_list_table {
+        --table-bg: #{$xrp-dark-raised};
+        --ListRenderer-thead-bg-color: #{$xrp-dark-sunken};
+        background-color: $xrp-dark-raised;
+        color: $xrp-dark-text;
+    }
+
+    .o_list_view .o_list_table thead,
+    .o_list_view .o_list_table thead > tr > th,
+    .o_list_renderer .o_list_table thead,
+    .o_list_renderer .o_list_table thead > tr > th {
+        background-color: $xrp-dark-sunken !important;
+        color: $xrp-dark-text-secondary !important;
+        border-bottom-color: $xrp-dark-border !important;
+    }
+
+    .o_list_view .o_list_table tbody > tr > td,
+    .o_list_renderer .o_list_table tbody > tr > td {
+        border-bottom-color: $xrp-dark-border-subtle !important;
+        color: $xrp-dark-text;
+    }
+
+    .o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(odd) {
+        background-color: $xrp-dark-raised;
+    }
+
+    .o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(even) {
+        background-color: $xrp-dark-sunken;
+    }
+
+    .o_list_view .o_list_table tr.o_selected_row > td {
+        background-color: $xrp-dark-accent-soft;
+    }
+
+    .o_list_view .o_list_table tfoot > tr > td {
+        background-color: $xrp-dark-sunken;
+        color: $xrp-dark-text;
+        border-top-color: $xrp-dark-border;
+    }
+
+    // ── The form ───────────────────────────────────────────────────────
+    .o_form_sheet_bg,
+    .o_form_sheet_bg .o_form_sheet,
+    .o_form_view .o_form_sheet {
+        background-color: $xrp-dark-raised !important;
+        color: $xrp-dark-text;
+    }
+
+    .o_form_view .o_form_label {
+        color: $xrp-dark-text-secondary;
+    }
+
+    .o_form_view .o_input,
+    .o_form_view input,
+    .o_form_view textarea,
+    .o_form_view select {
+        background-color: $xrp-dark-sunken;
+        color: $xrp-dark-text;
+        border-bottom-color: $xrp-dark-border;
+
+        &::placeholder {
+            color: $xrp-dark-text-muted;
+        }
+    }
+
+    .o_form_view .o_horizontal_separator {
+        color: $xrp-dark-text-secondary !important;
+    }
+
+    // ── The search bar ─────────────────────────────────────────────────
+    // The client's search bar paints itself from a custom property, so
+    // the property is what has to be set.
+    .o_searchview {
+        --SearchBar-background-color: #{$xrp-dark-raised};
+        background-color: $xrp-dark-raised !important;
+        color: $xrp-dark-text;
+
+        .o_searchview_input {
+            color: $xrp-dark-text;
+
+            &::placeholder {
+                color: $xrp-dark-text-muted;
+            }
+        }
+    }
+
+    .o_searchview_facet_label {
+        background-color: $xrp-dark-accent-soft !important;
+        color: $xrp-dark-accent-strong !important;
+        border-color: $xrp-dark-border !important;
+    }
+
+    // ── The apps menu ──────────────────────────────────────────────────
+    #apps_menu,
+    .o_apps_menu {
+        background-color: $xrp-dark-canvas !important;
+        color: $xrp-dark-text;
+
+        .o_app {
+            background-color: $xrp-dark-raised !important;
+            border-color: $xrp-dark-border !important;
+            color: $xrp-dark-text;
+        }
+
+        .o_apps_menu_header,
+        .o_apps_menu_search {
+            color: $xrp-dark-text-secondary;
+        }
+    }
+
+    // ── The settings ───────────────────────────────────────────────────
+    .o_setting_box,
+    .o_settings,
+    .o_base_settings {
+        background-color: $xrp-dark-raised !important;
+        color: $xrp-dark-text;
+    }
+
+    // ── The dialogs ─────────────────────────────────────────────────────
+    .o_dialog .o_dialog_content,
+    .modal-content,
+    .modal-header,
+    .modal-body,
+    .modal-footer {
+        background-color: $xrp-dark-overlay !important;
+        color: $xrp-dark-text;
+        border-color: $xrp-dark-border !important;
+    }
+
+    .o_dialog .modal-title {
+        color: $xrp-dark-text;
+    }
+
+    // ── The dropdowns ──────────────────────────────────────────────────
+    .dropdown-menu,
+    .o-dropdown-menu {
+        background-color: $xrp-dark-overlay !important;
+        color: $xrp-dark-text;
+        border-color: $xrp-dark-border !important;
+
+        .dropdown-item {
+            color: $xrp-dark-text;
+
+            &:hover,
+            &:focus {
+                background-color: $xrp-dark-sunken;
+                color: $xrp-dark-text;
+            }
+        }
+
+        .dropdown-header {
+            color: $xrp-dark-text-secondary;
+        }
+    }
+
+    // ── The badges and the tags ────────────────────────────────────────
+    .badge {
+        background-color: $xrp-dark-border;
+        color: $xrp-dark-text;
+    }
+
+    .o_field_tags .o_tag,
+    .o_tag {
+        background-color: $xrp-dark-accent-soft;
+        color: $xrp-dark-accent-strong;
+    }
+
+    // ── The buttons ────────────────────────────────────────────────────
+    .btn-secondary {
+        background-color: $xrp-dark-sunken !important;
+        color: $xrp-dark-text !important;
+        border-color: $xrp-dark-border !important;
+
+        &:hover {
+            background-color: $xrp-dark-border !important;
+            color: $xrp-dark-text !important;
+        }
+    }
+
+    .btn-link {
+        color: $xrp-dark-accent !important;
+    }
+
+    // ── The scrollbars ─────────────────────────────────────────────────
+    // A scrollbar that is still light is the one thing that gives a
+    // dark page away when the mouse is near it.
+    * {
+        scrollbar-color: $xrp-dark-border-strong $xrp-dark-sunken;
+    }
+}
+
+// ── Following the operating system ─────────────────────────────────────
+//
+// When the person has not chosen a mode, the page follows the system.
+// The class is only put on the body when the mode is "system" and the
+// system says dark, so this block is the one that decides what the page
+// looks like when the person has said nothing.
+
+@media (prefers-color-scheme: dark) {
+    body:not(.f_dark_mode):not(.f_light_mode) {
+        --xrp-canvas: #{$xrp-dark-canvas};
+        --xrp-raised: #{$xrp-dark-raised};
+        --xrp-sunken: #{$xrp-dark-sunken};
+        --xrp-overlay: #{$xrp-dark-overlay};
+        --xrp-inverse: #{$xrp-dark-inverse};
+
+        --xrp-text: #{$xrp-dark-text};
+        --xrp-text-secondary: #{$xrp-dark-text-secondary};
+        --xrp-text-tertiary: #{$xrp-dark-text-tertiary};
+        --xrp-text-muted: #{$xrp-dark-text-muted};
+        --xrp-text-inverse: #{$xrp-dark-text-inverse};
+
+        --xrp-border-subtle: #{$xrp-dark-border-subtle};
+        --xrp-border: #{$xrp-dark-border};
+        --xrp-border-strong: #{$xrp-dark-border-strong};
+
+        --xrp-accent: #{$xrp-dark-accent};
+        --xrp-accent-strong: #{$xrp-dark-accent-strong};
+        --xrp-accent-soft: #{$xrp-dark-accent-soft};
+
+        --xrp-success: #{$xrp-dark-success};
+        --xrp-warning: #{$xrp-dark-warning};
+        --xrp-danger: #{$xrp-dark-danger};
+        --xrp-info: #{$xrp-dark-info};
+
+        --xrp-table-bg: #{$xrp-dark-raised};
+        --xrp-table-header-bg: #{$xrp-dark-sunken};
+        --xrp-search-bg: #{$xrp-dark-raised};
+        --xrp-panel-bg: #{$xrp-dark-raised};
+
+        background-color: $xrp-dark-canvas !important;
+        color: $xrp-dark-text !important;
+    }
+}

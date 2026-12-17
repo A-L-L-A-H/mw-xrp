@@ -1,27 +1,4 @@
-/**
- * @xrp-module
- *
- * The theme.
- *
- * The client has one theme at a time, and this service is what decides
- * which. It holds the mode — "light", "dark" or "system" — persists it,
- * and paints it.
- *
- * The mode is a per-user preference, so it is stored in
- * `ir.config_parameter` under `xrp.dark_mode`. The value in the database
- * is "1" or "0"; the mode in memory is one of three names, because
- * "system" is a third thing and neither 1 nor 0 describes it.
- *
- * The theme is applied by putting a class on the body. The class is
- * `f_dark_mode`, which is the class the brand theme already uses for its
- * own dark rules, so the two agree about what dark means instead of
- * fighting over it.
- *
- * "system" is not a third palette but a rule: the page follows the
- * operating system, and the operating system is watched. A person who
- * turns their machine to dark at dusk gets the client with them, without
- * having to think about it.
- */
+/** @xrp-module **/
 
 import { registry } from "@web/core/registry";
 import { reactive } from "@xrp/owl";
@@ -160,6 +137,10 @@ class ThemeService {
             this.watchSystem();
         } else {
             this.unwatchSystem();
+            // The mode that is on screen is the mode that was chosen.
+            // Without this the resolved value keeps whatever it was, and
+            // choosing "dark" would leave the page light.
+            this.state.resolved = mode;
         }
         this.apply();
     }
