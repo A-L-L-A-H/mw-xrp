@@ -9,7 +9,7 @@
                 <span class="fw-bold" t-field="lead.name"/>
                 <span>into this one.</span>
             </div>
-            <blockquote class="border-start" data-x-mail-quote="1">
+            <blockquote class="border-start" data-o-mail-quote="1">
                 <div t-if="lead.expected_revenue">
                     <span>Expected Revenues:</span>
                     <span t-if="lead.expected_revenue">

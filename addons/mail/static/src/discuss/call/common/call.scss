@@ -5,7 +5,7 @@
 .x-discuss-Call {
     height: 50%; // ensures that the view returns to the right height when resized
     min-height: 50%;
-    background: var(--x-discuss-Call-bgColor, #{$dark});
+    background: var(--o-discuss-Call-bgColor, #{$dark});
 
     &.x-minimized {
         height: 20%; // ensures that the view returns to the right height when resized

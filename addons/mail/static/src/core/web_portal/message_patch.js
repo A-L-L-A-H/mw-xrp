@@ -26,7 +26,7 @@ patch(Message.prototype, {
 
     /**
      * Modifies the message to add the 'read more/read less' functionality
-     * All element nodes with 'data-x-mail-quote' attribute are concerned.
+     * All element nodes with 'data-o-mail-quote' attribute are concerned.
      * All text nodes after a ``#stopSpelling`` element are concerned.
      * Those text nodes need to be wrapped in a span (toggle functionality).
      * All consecutive elements are joined in one 'read more/read less'.
@@ -56,16 +56,16 @@ patch(Message.prototype, {
                 // Convert Text nodes to Element nodes
                 $child = $("<span>", {
                     text: child.textContent,
-                    "data-x-mail-quote": "1",
+                    "data-o-mail-quote": "1",
                 });
                 child.parentNode.replaceChild($child[0], child);
             }
 
             // Create array for each 'read more' with nodes to toggle
             if (
-                $child.attr("data-x-mail-quote") ||
+                $child.attr("data-o-mail-quote") ||
                 ($child.get(0).nodeName === "BR" &&
-                    $child.prev('[data-x-mail-quote="1"]').length > 0)
+                    $child.prev('[data-o-mail-quote="1"]').length > 0)
             ) {
                 if (!readMoreNodes) {
                     readMoreNodes = [];

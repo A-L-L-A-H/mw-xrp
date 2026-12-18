@@ -101,13 +101,13 @@ describe('Copy', () => {
                 },
             });
             await testEditor(BasicEditor, {
-                contentBefore: '<p><strong><em><u><font class="text-x-color-1">hello [there]</font></u></em></strong></p>',
+                contentBefore: '<p><strong><em><u><font class="text-o-color-1">hello [there]</font></u></em></strong></p>',
                 stepFunction: async editor => {
                     const clipboardData = new DataTransfer();
                     triggerEvent(editor.editable, 'copy', { clipboardData });
                     window.chai.expect(clipboardData.getData('text/plain')).to.be.equal('there');
-                    window.chai.expect(clipboardData.getData('text/html')).to.be.equal('<p><strong><em><u><font class="text-x-color-1">there</font></u></em></strong></p>');
-                    window.chai.expect(clipboardData.getData('text/xrp-editor')).to.be.equal('<p><strong><em><u><font class="text-x-color-1">there</font></u></em></strong></p>');
+                    window.chai.expect(clipboardData.getData('text/html')).to.be.equal('<p><strong><em><u><font class="text-o-color-1">there</font></u></em></strong></p>');
+                    window.chai.expect(clipboardData.getData('text/xrp-editor')).to.be.equal('<p><strong><em><u><font class="text-o-color-1">there</font></u></em></strong></p>');
                 },
             });
         });

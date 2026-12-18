@@ -99,10 +99,10 @@ export class CropOverlay extends Component {
         if (!iconPoint) {
             iconPoint = point;
         }
-        this.cropContainerRef.el.style.setProperty("--x-crop-x", `${point.x}px`);
-        this.cropContainerRef.el.style.setProperty("--x-crop-y", `${point.y}px`);
-        this.cropContainerRef.el.style.setProperty("--x-crop-icon-x", `${iconPoint.x}px`);
-        this.cropContainerRef.el.style.setProperty("--x-crop-icon-y", `${iconPoint.y}px`);
+        this.cropContainerRef.el.style.setProperty("--o-crop-x", `${point.x}px`);
+        this.cropContainerRef.el.style.setProperty("--o-crop-y", `${point.y}px`);
+        this.cropContainerRef.el.style.setProperty("--o-crop-icon-x", `${iconPoint.x}px`);
+        this.cropContainerRef.el.style.setProperty("--o-crop-icon-y", `${iconPoint.y}px`);
     }
 
     pointerDown(event) {

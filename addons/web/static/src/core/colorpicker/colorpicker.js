@@ -141,7 +141,7 @@ export class Colorpicker extends Component {
         // be caught, which will open the crash manager. Prefilling the inputs sets
         // the baseline correctly from the start so the layout doesn't change.
         Object.entries(this.colorComponents).forEach(([component, value]) => {
-            const input = this.el.querySelector(`.o_${component}_input`);
+            const input = this.el.querySelector(`.x_${component}_input`);
             if (input) {
                 input.value = value;
             }
@@ -222,7 +222,7 @@ export class Colorpicker extends Component {
     _updateUI() {
         // Update inputs
         for (const [color, value] of Object.entries(this.colorComponents)) {
-            this.$el.find(`.o_${color}_input`).val(value);
+            this.$el.find(`.x_${color}_input`).val(value);
         }
 
         // Update preview

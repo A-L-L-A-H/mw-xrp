@@ -234,7 +234,7 @@
                 }
             }
             .x_group_caret {
-                margin-inline-start: calc(var(--x-list-group-level, 0) * #{map-get($spacers, 4)});
+                margin-inline-start: calc(var(--o-list-group-level, 0) * #{map-get($spacers, 4)});
             }
         }
         tbody + tbody {

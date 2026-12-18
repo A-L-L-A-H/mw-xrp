@@ -421,7 +421,7 @@ export class XRPEditor extends EventTarget {
         for (const direction of ['row', 'column']) {
             // Create the containers and the menu toggler.
             const iconClass = (direction === 'row') ? 'fa-ellipsis-v' : 'fa-ellipsis-h';
-            const ui = parser.parseFromString(`<div class="x_table_ui o_${direction}_ui" style="visibility: hidden;">
+            const ui = parser.parseFromString(`<div class="x_table_ui x_${direction}_ui" style="visibility: hidden;">
                 <div>
                     <span class="x_table_ui_menu_toggler fa ${iconClass}"></span>
                     <div class="x_table_ui_menu"></div>

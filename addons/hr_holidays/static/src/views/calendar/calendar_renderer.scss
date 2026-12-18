@@ -29,7 +29,7 @@
             }
 
             .fc-day-top.fc-today.hr_mandatory_day_top_#{$size - 1} {
-                --x-cw-bg: var(--mandatory-day-color);
+                --o-cw-bg: var(--mandatory-day-color);
             }
         }
     }

@@ -215,10 +215,10 @@
 .fa-download:before {
   content: "\f019";
 }
-.fa-arrow-circle-x-down:before {
+.fa-arrow-circle-o-down:before {
   content: "\f01a";
 }
-.fa-arrow-circle-x-up:before {
+.fa-arrow-circle-o-up:before {
   content: "\f01b";
 }
 .fa-inbox:before {
@@ -530,10 +530,10 @@
 .fa-comments:before {
   content: "\f086";
 }
-.fa-thumbs-x-up:before {
+.fa-thumbs-o-up:before {
   content: "\f087";
 }
-.fa-thumbs-x-down:before {
+.fa-thumbs-o-down:before {
   content: "\f088";
 }
 .fa-star-half:before {
@@ -613,16 +613,16 @@
 .fa-certificate:before {
   content: "\f0a3";
 }
-.fa-hand-x-right:before {
+.fa-hand-o-right:before {
   content: "\f0a4";
 }
-.fa-hand-x-left:before {
+.fa-hand-o-left:before {
   content: "\f0a5";
 }
-.fa-hand-x-up:before {
+.fa-hand-o-up:before {
   content: "\f0a6";
 }
-.fa-hand-x-down:before {
+.fa-hand-o-down:before {
   content: "\f0a7";
 }
 .fa-arrow-circle-left:before {
@@ -1076,15 +1076,15 @@
   content: "\f14e";
 }
 .fa-toggle-down:before,
-.fa-caret-square-x-down:before {
+.fa-caret-square-o-down:before {
   content: "\f150";
 }
 .fa-toggle-up:before,
-.fa-caret-square-x-up:before {
+.fa-caret-square-o-up:before {
   content: "\f151";
 }
 .fa-toggle-right:before,
-.fa-caret-square-x-right:before {
+.fa-caret-square-o-right:before {
   content: "\f152";
 }
 .fa-euro:before,
@@ -1266,14 +1266,14 @@
 .fa-stack-exchange:before {
   content: "\f18d";
 }
-.fa-arrow-circle-x-right:before {
+.fa-arrow-circle-o-right:before {
   content: "\f18e";
 }
-.fa-arrow-circle-x-left:before {
+.fa-arrow-circle-o-left:before {
   content: "\f190";
 }
 .fa-toggle-left:before,
-.fa-caret-square-x-left:before {
+.fa-caret-square-o-left:before {
   content: "\f191";
 }
 .fa-dot-circle-o:before {
@@ -1462,7 +1462,7 @@
 .fa-life-ring:before {
   content: "\f1cd";
 }
-.fa-circle-x-notch:before {
+.fa-circle-o-notch:before {
   content: "\f1ce";
 }
 .fa-ra:before,

@@ -496,7 +496,7 @@ export class Link extends Component {
                 do {
                     contentWrapperEl = child || contentWrapperEl;
                     child = [...contentWrapperEl.children].find(
-                        (element) => !element.hasAttribute("data-x-link-zws")
+                        (element) => !element.hasAttribute("data-o-link-zws")
                     );
                 } while (child?.innerText.replaceAll('\u200B', '').replaceAll('\uFEFF', '').trim() === text);
                 contentWrapperEl.innerText = linkInfos.content;

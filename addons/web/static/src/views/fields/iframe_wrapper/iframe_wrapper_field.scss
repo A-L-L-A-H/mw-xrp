@@ -24,8 +24,8 @@ $preview_scale: 0.50;
     -ms-zoom: 0.5;
     -moz-transform: scale($scale);
     -moz-transform-origin: 0 0;
-    -x-transform: scale($scale);
-    -x-transform-origin: 0 0;
+    -o-transform: scale($scale);
+    -o-transform-origin: 0 0;
     -webkit-transform: scale($scale);
     -webkit-transform-origin: 0 0;
   }

@@ -225,7 +225,7 @@
             <div class="x_portal_my_home">
                 <div class="oe_structure" id="oe_structure_portal_my_home_1"/>
                 <div class="x_portal_docs row g-2">
-                    <div class="x_portal_doc_spinner spinner-border text-x-color-2 align-self-center mt-5"/>
+                    <div class="x_portal_doc_spinner spinner-border text-o-color-2 align-self-center mt-5"/>
                     <div t-if="portal_alert_category_enable" class="x_portal_category row g-2 mt-3" id="portal_alert_category"/>
                     <div t-if="portal_client_category_enable" class="x_portal_category row g-2 mt-3" id="portal_client_category"/>
                     <div t-if="portal_service_category_enable" class="x_portal_category row g-2 mt-3" id="portal_service_category"/>

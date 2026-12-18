@@ -816,7 +816,7 @@ export class ListRenderer extends Component {
             classNames.push("x_list_button");
         }
         if (column.widget) {
-            classNames.push(`o_${column.widget}_cell`);
+            classNames.push(`x_${column.widget}_cell`);
         }
 
         return classNames.join(" ");
@@ -900,7 +900,7 @@ export class ListRenderer extends Component {
                     classNames.push(typeClass);
                 }
                 if (column.widget) {
-                    classNames.push(`o_${column.widget}_cell`);
+                    classNames.push(`x_${column.widget}_cell`);
                 }
             }
             this.cellClassByColumn[column.id] = classNames;

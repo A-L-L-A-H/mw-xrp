@@ -29,7 +29,7 @@
     }
 }
 
-.x_mg_message *[data-x-mail-quote]:not(.visible)  {
+.x_mg_message *[data-o-mail-quote]:not(.visible)  {
     // Hide the quotation of the parent email in the body
     // The "visible" class with be toggled in JS
     display: none!important;

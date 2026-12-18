@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — tempel spreadsheet ke daftar.
+
+    Panel konfirmasi: berapa baris yang akan dibuat, kolom mana yang
+    akan terisi, aturan pencocokan yang dipakai, dan beberapa baris
+    pertama seperti apa hasilnya.
+
+    Akar template selalu dirender dan syaratnya diletakkan di
+    dalamnya: template yang akarnya bersyarat tidak menghasilkan node
+    sama sekali ketika syaratnya salah, dan komponen yang render
+    pertamanya kosong tidak pernah menjalankan efeknya.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_sheet.PastePanel">
+        <div class="xrp-sheet-root">
+            <t t-if="state.open">
+                <div class="xrp-sheet-scrim" t-on-click="() => this.close()"/>
+                <div class="xrp-sheet-panel"
+                     role="dialog"
+                     aria-modal="true"
+                     aria-label="Konfirmasi tempel spreadsheet"
+                     t-on-keydown="(ev) => this.onKeydown(ev)">
+                    <div class="xrp-sheet-head">
+                        <div class="xrp-sheet-title">
+                            <i class="fa fa-table xrp-sheet-icon"/>
+                            <span>Tempel dari Spreadsheet</span>
+                        </div>
+                        <button type="button"
+                                class="xrp-sheet-close"
+                                aria-label="Tutup"
+                                t-on-click="() => this.close()">
+                            <i class="fa fa-times"/>
+                        </button>
+                    </div>
+
+                    <div class="xrp-sheet-body">
+                        <div class="xrp-sheet-lead">
+                            <t t-esc="state.prepared.length"/>
+                            baris akan dibuat di
+                            <t t-esc="state.modelLabel"/>.
+                        </div>
+
+                        <div class="xrp-sheet-rule">
+                            <i class="fa fa-random xrp-sheet-rule-icon"/>
+                            <span t-esc="matchLabel"/>
+                        </div>
+
+                        <div class="xrp-sheet-block" t-if="state.columns.length">
+                            <div class="xrp-sheet-block-title">Kolom yang diisi</div>
+                            <div class="xrp-sheet-chips">
+                                <t t-foreach="state.columns" t-as="column" t-key="column.name">
+                                    <span class="xrp-sheet-chip" t-esc="column.label"/>
+                                </t>
+                            </div>
+                        </div>
+
+                        <div class="xrp-sheet-block" t-if="state.skipped.length">
+                            <div class="xrp-sheet-block-title">Kolom yang dilewati</div>
+                            <div class="xrp-sheet-chips">
+                                <t t-foreach="state.skipped" t-as="column" t-key="column.label">
+                                    <span class="xrp-sheet-chip xrp-sheet-chip-muted">
+                                        <t t-esc="column.label"/>
+                                        <span class="xrp-sheet-chip-reason" t-esc="column.reason"/>
+                                    </span>
+                                </t>
+                            </div>
+                        </div>
+
+                        <div class="xrp-sheet-block" t-if="preview.length">
+                            <div class="xrp-sheet-block-title">Pratinjau</div>
+                            <div class="xrp-sheet-preview">
+                                <table class="xrp-sheet-table">
+                                    <thead>
+                                        <tr>
+                                            <t t-foreach="state.columns" t-as="column" t-key="column.name">
+                                                <th t-esc="column.label"/>
+                                            </t>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr t-foreach="preview" t-as="row" t-key="row_index">
+                                            <t t-foreach="row.cells" t-as="cell" t-key="cell_index">
+                                                <td t-esc="cell.value"/>
+                                            </t>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="xrp-sheet-more" t-if="hasMoreRows">
+                                <t t-esc="state.prepared.length - preview.length"/>
+                                baris lainnya.
+                            </div>
+                        </div>
+
+                        <div class="xrp-sheet-error" t-if="state.error">
+                            <i class="fa fa-exclamation-triangle"/>
+                            <span t-esc="state.error"/>
+                        </div>
+                    </div>
+
+                    <div class="xrp-sheet-foot">
+                        <button type="button"
+                                class="xrp-sheet-btn xrp-sheet-btn-quiet"
+                                t-on-click="() => this.close()">
+                            Batal
+                        </button>
+                        <button type="button"
+                                class="xrp-sheet-btn xrp-sheet-btn-primary"
+                                t-att-disabled="state.busy or !state.prepared.length"
+                                t-on-click="() => this.confirm()">
+                            <t t-if="state.busy">
+                                <i class="fa fa-circle-o-notch fa-spin"/> Sedang menyimpan…
+                            </t>
+                            <t t-else="">
+                                Tempel <t t-esc="state.prepared.length"/> baris
+                            </t>
+                        </button>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+
+    <!--
+        The panel is not added to the list's markup. It is mounted into
+        the document instead, so that it sits over the application rather
+        than over the rows: a list that scrolls would otherwise carry
+        the panel away with it, and a panel that is a child of the list
+        has to be drawn again every time the list is.
+    -->
+
+</templates>

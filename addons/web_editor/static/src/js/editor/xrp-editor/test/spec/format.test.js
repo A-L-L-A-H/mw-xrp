@@ -1123,9 +1123,9 @@ describe('Format', () => {
                 contentAfter: `<p><span style="font-size: 80px;"><font class="text-gradient" style="background-image: linear-gradient(135deg, rgb(214, 255, 127) 0%, rgb(0, 179, 204) 100%);">[abcdefg]</font></span></p>`,
             });
             await testEditor(BasicEditor, {
-                contentBefore: `<p><font class="bg-x-color-1 text-black">[abcdefg]</font></p>`,
+                contentBefore: `<p><font class="bg-o-color-1 text-black">[abcdefg]</font></p>`,
                 stepFunction: setFontSize("72px"),
-                contentAfter: `<p><span style="font-size: 72px;"><font class="bg-x-color-1 text-black">[abcdefg]</font></span></p>`,
+                contentAfter: `<p><span style="font-size: 72px;"><font class="bg-o-color-1 text-black">[abcdefg]</font></span></p>`,
             });
         });
     });

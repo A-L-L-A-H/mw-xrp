@@ -205,7 +205,7 @@
 // SNIPPET PANEL
 #oe_snippets {
     @include x-input-number-no-arrows();
-    @include x-position-absolute(var(--x-we-toolbar-height), 0, 0, auto);
+    @include x-position-absolute(var(--o-we-toolbar-height), 0, 0, auto);
     position: fixed;
     z-index: $x-we-zindex;
     display: flex;
@@ -1766,7 +1766,7 @@
 
         // Many2one search more indicator
         .x_we_m2o_search_more {
-            color: var(--x-cc1-btn-primary);
+            color: var(--o-cc1-btn-primary);
             margin-top: 1px;
             width: 100%;
             cursor: pointer;

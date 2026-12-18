@@ -7,7 +7,7 @@
     --Dropdown_menu-margin-y: 0;
 
     display: flex;
-    height: var(--x-navbar-height);
+    height: var(--o-navbar-height);
     min-width: min-content;
     padding-top: $x-navbar-padding-v;
     padding-bottom: $x-navbar-padding-v;
@@ -122,10 +122,10 @@
             margin-right: -.5em;
             border: 0;
             padding: ($x-navbar-badge-padding * .5) $x-navbar-badge-padding;
-            background-color: var(--x-navbar-badge-bg, #{$x-navbar-badge-bg});
+            background-color: var(--o-navbar-badge-bg, #{$x-navbar-badge-bg});
             font-size: $x-navbar-badge-size;
-            color: var(--x-navbar-badge-color, $x-navbar-badge-color);
-            text-shadow: var(--x-navbar-badge-text-shadow, #{$x-navbar-badge-text-shadow});
+            color: var(--o-navbar-badge-color, $x-navbar-badge-color);
+            text-shadow: var(--o-navbar-badge-text-shadow, #{$x-navbar-badge-text-shadow});
             transform: translate(-0.6em, -30%);
         }
     }

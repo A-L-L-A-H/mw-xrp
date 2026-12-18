@@ -114,6 +114,16 @@ const listeners = new Set();
 let shellInstalled = false;
 
 /**
+ * The listener that puts the standalone class back on the body.
+ *
+ * It is kept so that it can be taken off the bus it was put on: the
+ * client is created again when the session is renewed, and each
+ * re-creation would otherwise leave another listener behind.
+ */
+let readyListener = null;
+let readyBus = null;
+
+/**
  * Tell the listeners that the state has changed.
  *
  * The listeners are copied before they are called, because one of them
@@ -276,7 +286,13 @@ function registerServiceWorker() {
     return navigator.serviceWorker
         .register(SERVICE_WORKER_URL, { scope: SERVICE_WORKER_SCOPE })
         .then(() => undefined)
-        .catch(() => undefined);
+        .catch((error) => {
+            // The registration failing is not fatal: the application
+            // works without it, it just cannot be started offline. But
+            // it is worth saying, because a silent failure looks like
+            // the feature working when it does not.
+            console.warn("the service worker could not be registered", error);
+        });
 }
 
 /**
@@ -378,7 +394,7 @@ export class PwaInstallButton extends Component {
      * @returns {string}
      */
     get label() {
-        return "Install XRP as an application";
+        return "Pasang XRP sebagai aplikasi";
     }
 
     /**
@@ -410,17 +426,24 @@ export class PwaInstallButton extends Component {
     }
 }
 
+// The root of the template is always drawn and the condition sits
+// inside it. A root that is itself conditional produces no node at all
+// when the condition is false, and a component whose first render
+// produces nothing never runs its effects — so the button could never
+// come back once the browser had said no.
 PwaInstallButton.template = xml`
-    <button
-        t-if="isVisible"
-        type="button"
-        class="btn btn-link x_xrp_pwa_install"
-        t-att-title="label"
-        t-att-aria-label="label"
-        t-on-click="onClick"
-    >
-        <i class="fa fa-download"/>
-    </button>
+    <span class="xrp-pwa-install-root">
+        <button
+            t-if="isVisible"
+            type="button"
+            class="btn btn-link xrp_pwa_install"
+            t-att-title="label"
+            t-att-aria-label="label"
+            t-on-click="() => this.onClick()"
+        >
+            <i class="fa fa-download"/>
+        </button>
+    </span>
 `;
 PwaInstallButton.props = [];
 
@@ -471,12 +494,22 @@ export function registerPwa(env) {
     // The body class is put on the body, but the body of the web client
     // is replaced when the session changes. The class is put back on it
     // then, so that the styles still apply.
+    //
+    // The listener is taken off the bus it was put on before another one
+    // is put on. The client is re-created when the session changes, and
+    // each re-creation would otherwise leave another listener behind —
+    // and the bus outlives the client.
     if (env && env.bus) {
-        env.bus.addEventListener("WEB_CLIENT_READY", () => {
+        if (readyListener && readyBus) {
+            readyBus.removeEventListener("WEB_CLIENT_READY", readyListener);
+        }
+        readyBus = env.bus;
+        readyListener = () => {
             pwaState.standalone = detectStandalone();
             applyStandaloneClass();
             notify();
-        });
+        };
+        env.bus.addEventListener("WEB_CLIENT_READY", readyListener);
     }
 }
 

@@ -55,7 +55,7 @@ export function archParseBoolean(str, trueIfEmpty = false) {
  */
 function getViewClass(type) {
     const isValidType = Boolean(type) && registry.category("views").contains(type);
-    return isValidType && `o_${type}_view`;
+    return isValidType && `x_${type}_view`;
 }
 
 /**

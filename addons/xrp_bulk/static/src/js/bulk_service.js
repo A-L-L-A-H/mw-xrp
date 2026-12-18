@@ -23,7 +23,7 @@ export const BULK_EVENT = "XRP_BULK_CHANGED";
  * @property {string} id
  * @property {string} name
  * @property {string} model the model it applies to, or "*" for any
- * @property {(ids: number[]) => Promise<any>} onRecord
+ * @property {(ids: number[], model?: string|null) => Promise<any>} onRecord
  * @property {boolean} [primary] the one action that is emphasised
  */
 
@@ -254,10 +254,18 @@ class BulkService {
             return undefined;
         }
         const ids = [...this.state.ids];
+        const model = this.state.model;
         this.state.busy = true;
         this.announce();
         try {
-            return await action.onRecord(ids);
+            // The model is handed to the action as well as the ids. An
+            // action that is for any model at all — the one that reads
+            // the fields of the model and decides what it can do — needs
+            // to know which model it is working on, and the ids alone do
+            // not say. An action that only cares about the ids ignores
+            // the second argument, so nothing that was written before
+            // this breaks.
+            return await action.onRecord(ids, model);
         } finally {
             // The busy flag is cleared even when the action failed: a
             // sheet that stays locked after a failure is a sheet that

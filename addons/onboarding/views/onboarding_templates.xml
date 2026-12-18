@@ -35,7 +35,7 @@
                     </div>
                     <div class="modal-footer justify-content-start">
                         <a type="action" class="btn btn-primary me-1" data-bs-dismiss="modal"
-                            data-x-hide-banner="true" t-att-data-model="close_model" t-att-data-method="close_method"
+                            data-o-hide-banner="true" t-att-data-model="close_model" t-att-data-method="close_method"
                         >
                             Get them out of my sight!
                         </a>

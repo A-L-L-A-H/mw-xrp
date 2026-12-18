@@ -96,12 +96,12 @@ $x-onboarding-step-width: map-get($container-max-widths, 'lg') / 4 !default;
         &[data-step-state="not_done"] {
             .x_onboarding_step_content_info {
                 animation: x_onboarding_zoomIn ($x-onboarding-base-time * 1.5) both;
-                animation-delay: var(--x-onboarding-animation-delay, 0);
+                animation-delay: var(--o-onboarding-animation-delay, 0);
             }
 
             .x_onboarding_step_action {
                 animation: x_onboarding_slideInUp ($x-onboarding-base-time * 2) both;
-                animation-delay: var(--x-onboarding-animation-delay, 0);
+                animation-delay: var(--o-onboarding-animation-delay, 0);
             }
         }
 

@@ -33,8 +33,13 @@ class PresenceService {
 
     /**
      * The service is given the environment when the client starts it.
+     *
+     * The environment is kept as well as the bus and the rpc: the bus
+     * service is read out of the environment's services, and a service
+     * that is not in the environment cannot be found.
      */
     start(env) {
+        this.env = env || null;
         this.bus = env ? env.bus : null;
         this.rpc = env && env.services ? env.services.rpc : null;
         return this;

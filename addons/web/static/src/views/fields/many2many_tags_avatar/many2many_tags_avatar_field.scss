@@ -56,11 +56,11 @@
         }
     }
     .x-autocomplete .x-autocomplete--input.x_input {
-        border: 1px solid var(--x-input-border-color);
+        border: 1px solid var(--o-input-border-color);
         border-width: 0 0 1px 0;
         margin-bottom: .5rem;
         padding-bottom: 0.25rem;
-        background-color: var(--x-input-background-color, transparent);
+        background-color: var(--o-input-background-color, transparent);
     }
     &.x_field_widget.x_field_many2many_tags_avatar .x_field_many2many_selection .x-autocomplete {
         height: inherit;

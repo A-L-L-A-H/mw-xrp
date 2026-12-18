@@ -1,0 +1,476 @@
+//
+// XRP — tempel spreadsheet ke daftar.
+//
+// Panel konfirmasi: sebuah panel di tengah layar, di atas tirai yang
+// gelap, seperti palet perintah. Rambut tipis, radius 3px, dan gerak
+// 150–200ms.
+//
+// Setiap berkas SCSS dikompilasi sendiri oleh libsass: variabel dari
+// berkas lain tidak terlihat di sini. Jadi setiap token didefinisikan
+// di dalam berkas ini.
+//
+// Warna diambil dari palet produk: kanvas #f7f9f8,Raised #ffffff,
+// sunken #eff3f2, teks #161d1c, garis #e2e8e7, aksen #0e7c66. Mode
+// gelap memakai kelas body.f_dark_mode.
+//
+
+$xrp-sheet-z: 2060;
+
+$xrp-sheet-bg: #ffffff;
+$xrp-sheet-fg: #161d1c;
+$xrp-sheet-muted: #6f7d7c;
+$xrp-sheet-faint: #9aa6a5;
+$xrp-sheet-line: #e2e8e7;
+$xrp-sheet-line-strong: #cbd4d3;
+$xrp-sheet-sunken: #eff3f2;
+$xrp-sheet-canvas: #f7f9f8;
+$xrp-sheet-accent: #0e7c66;
+$xrp-sheet-accent-soft: #eaf5f2;
+$xrp-sheet-accent-line: #97d4c4;
+$xrp-sheet-danger: #b3261e;
+$xrp-sheet-danger-soft: #fdecea;
+$xrp-sheet-scrim: rgba(22, 29, 28, .32);
+$xrp-sheet-shadow: 0 24px 64px rgba(16, 24, 22, .18), 0 2px 8px rgba(16, 24, 22, .08);
+
+$xrp-sheet-dark-bg: #1c2522;
+$xrp-sheet-dark-fg: #e8edec;
+$xrp-sheet-dark-muted: #9aa6a5;
+$xrp-sheet-dark-faint: #6f7d7c;
+$xrp-sheet-dark-line: #28312f;
+$xrp-sheet-dark-line-strong: #3c4847;
+$xrp-sheet-dark-sunken: #131a18;
+$xrp-sheet-dark-canvas: #101614;
+$xrp-sheet-dark-accent: #5cbba5;
+$xrp-sheet-dark-accent-soft: #122a25;
+$xrp-sheet-dark-accent-line: #2ea18a;
+$xrp-sheet-dark-danger: #f2b8b5;
+$xrp-sheet-dark-danger-soft: #3b1f1e;
+$xrp-sheet-dark-scrim: rgba(0, 0, 0, .55);
+$xrp-sheet-dark-shadow: 0 24px 64px rgba(0, 0, 0, .5), 0 2px 8px rgba(0, 0, 0, .35);
+
+$xrp-sheet-radius: 3px;
+$xrp-sheet-radius-sm: 2px;
+$xrp-sheet-space: 4px;
+$xrp-sheet-space-2: 8px;
+$xrp-sheet-space-3: 12px;
+$xrp-sheet-space-4: 16px;
+$xrp-sheet-space-6: 24px;
+
+$xrp-sheet-font: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$xrp-sheet-mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+$xrp-sheet-move: 160ms cubic-bezier(.16, 1, .3, 1);
+
+// ── Akar ──────────────────────────────────────────────────────────────
+
+.xrp-sheet-root {
+    position: relative;
+    z-index: $xrp-sheet-z;
+}
+
+.xrp-sheet-scrim {
+    position: fixed;
+    inset: 0;
+    background: $xrp-sheet-scrim;
+    backdrop-filter: blur(2px);
+    animation: xrp-sheet-fade $xrp-sheet-move;
+}
+
+@keyframes xrp-sheet-fade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+// ── Panel ─────────────────────────────────────────────────────────────
+
+.xrp-sheet-panel {
+    position: fixed;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 720px;
+    max-width: calc(100vw - 32px);
+    max-height: 76vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: $xrp-sheet-bg;
+    color: $xrp-sheet-fg;
+    border: 1px solid $xrp-sheet-line;
+    border-radius: $xrp-sheet-radius;
+    box-shadow: $xrp-sheet-shadow;
+    font-family: $xrp-sheet-font;
+    font-size: 14px;
+    animation: xrp-sheet-in $xrp-sheet-move;
+}
+
+@keyframes xrp-sheet-in {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-8px) scale(.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0) scale(1);
+    }
+}
+
+// ── Kepala ────────────────────────────────────────────────────────────
+
+.xrp-sheet-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $xrp-sheet-space-3;
+    padding: $xrp-sheet-space-3 $xrp-sheet-space-4;
+    border-bottom: 1px solid $xrp-sheet-line;
+}
+
+.xrp-sheet-title {
+    display: flex;
+    align-items: center;
+    gap: $xrp-sheet-space-2;
+    font-size: 14px;
+    font-weight: 600;
+    color: $xrp-sheet-fg;
+}
+
+.xrp-sheet-icon {
+    color: $xrp-sheet-accent;
+    font-size: 14px;
+}
+
+.xrp-sheet-close {
+    border: 0;
+    background: transparent;
+    color: $xrp-sheet-muted;
+    cursor: pointer;
+    padding: $xrp-sheet-space;
+    border-radius: $xrp-sheet-radius-sm;
+    line-height: 1;
+    transition: background $xrp-sheet-move, color $xrp-sheet-move;
+
+    &:hover {
+        background: $xrp-sheet-sunken;
+        color: $xrp-sheet-fg;
+    }
+}
+
+// ── Badan ─────────────────────────────────────────────────────────────
+
+.xrp-sheet-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: $xrp-sheet-space-4;
+    display: flex;
+    flex-direction: column;
+    gap: $xrp-sheet-space-4;
+    overscroll-behavior: contain;
+}
+
+.xrp-sheet-lead {
+    font-size: 15px;
+    font-weight: 600;
+    color: $xrp-sheet-fg;
+}
+
+.xrp-sheet-rule {
+    display: flex;
+    align-items: baseline;
+    gap: $xrp-sheet-space-2;
+    padding: $xrp-sheet-space-2 $xrp-sheet-space-3;
+    background: $xrp-sheet-canvas;
+    border: 1px solid $xrp-sheet-line;
+    border-radius: $xrp-sheet-radius;
+    color: $xrp-sheet-muted;
+    font-size: 13px;
+}
+
+.xrp-sheet-rule-icon {
+    color: $xrp-sheet-accent;
+    font-size: 12px;
+}
+
+.xrp-sheet-block {
+    display: flex;
+    flex-direction: column;
+    gap: $xrp-sheet-space-2;
+}
+
+.xrp-sheet-block-title {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: $xrp-sheet-faint;
+}
+
+.xrp-sheet-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $xrp-sheet-space;
+}
+
+.xrp-sheet-chip {
+    display: inline-flex;
+    align-items: baseline;
+    gap: $xrp-sheet-space;
+    padding: 3px $xrp-sheet-space-2;
+    background: $xrp-sheet-accent-soft;
+    border: 1px solid $xrp-sheet-accent-line;
+    border-radius: $xrp-sheet-radius;
+    color: $xrp-sheet-accent;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.xrp-sheet-chip-muted {
+    background: $xrp-sheet-sunken;
+    border-color: $xrp-sheet-line-strong;
+    color: $xrp-sheet-muted;
+    font-weight: 400;
+}
+
+.xrp-sheet-chip-reason {
+    color: $xrp-sheet-faint;
+    font-size: 11px;
+}
+
+// ── Pratinjau ─────────────────────────────────────────────────────────
+
+.xrp-sheet-preview {
+    border: 1px solid $xrp-sheet-line;
+    border-radius: $xrp-sheet-radius;
+    overflow: auto;
+    max-height: 240px;
+}
+
+.xrp-sheet-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.xrp-sheet-table th {
+    position: sticky;
+    top: 0;
+    text-align: left;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+    color: $xrp-sheet-muted;
+    background: $xrp-sheet-canvas;
+    padding: $xrp-sheet-space-2 $xrp-sheet-space-3;
+    border-bottom: 1px solid $xrp-sheet-line;
+    white-space: nowrap;
+}
+
+.xrp-sheet-table td {
+    padding: 6px $xrp-sheet-space-3;
+    border-bottom: 1px solid $xrp-sheet-line;
+    color: $xrp-sheet-fg;
+    white-space: nowrap;
+    max-width: 240px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.xrp-sheet-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.xrp-sheet-more {
+    font-size: 12px;
+    color: $xrp-sheet-faint;
+}
+
+// ── Galat ─────────────────────────────────────────────────────────────
+
+.xrp-sheet-error {
+    display: flex;
+    align-items: flex-start;
+    gap: $xrp-sheet-space-2;
+    padding: $xrp-sheet-space-2 $xrp-sheet-space-3;
+    background: $xrp-sheet-danger-soft;
+    border: 1px solid $xrp-sheet-danger;
+    border-radius: $xrp-sheet-radius;
+    color: $xrp-sheet-danger;
+    font-size: 13px;
+
+    i {
+        margin-top: 2px;
+    }
+}
+
+// ── Kaki ──────────────────────────────────────────────────────────────
+
+.xrp-sheet-foot {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $xrp-sheet-space-2;
+    padding: $xrp-sheet-space-3 $xrp-sheet-space-4;
+    border-top: 1px solid $xrp-sheet-line;
+    background: $xrp-sheet-canvas;
+}
+
+.xrp-sheet-btn {
+    font-family: $xrp-sheet-font;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px $xrp-sheet-space-4;
+    border-radius: $xrp-sheet-radius;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background $xrp-sheet-move, border-color $xrp-sheet-move, color $xrp-sheet-move;
+
+    &:disabled {
+        opacity: .5;
+        cursor: not-allowed;
+    }
+}
+
+.xrp-sheet-btn-quiet {
+    background: transparent;
+    border-color: $xrp-sheet-line-strong;
+    color: $xrp-sheet-muted;
+
+    &:hover:not(:disabled) {
+        background: $xrp-sheet-sunken;
+        color: $xrp-sheet-fg;
+    }
+}
+
+.xrp-sheet-btn-primary {
+    background: $xrp-sheet-accent;
+    border-color: $xrp-sheet-accent;
+    color: #ffffff;
+
+    &:hover:not(:disabled) {
+        background: #0b6353;
+        border-color: #0b6353;
+    }
+}
+
+// ── Mode gelap ────────────────────────────────────────────────────────
+
+body.f_dark_mode {
+    .xrp-sheet-scrim {
+        background: $xrp-sheet-dark-scrim;
+    }
+
+    .xrp-sheet-panel {
+        background: $xrp-sheet-dark-bg;
+        color: $xrp-sheet-dark-fg;
+        border-color: $xrp-sheet-dark-line;
+        box-shadow: $xrp-sheet-dark-shadow;
+    }
+
+    .xrp-sheet-title {
+        color: $xrp-sheet-dark-fg;
+    }
+
+    .xrp-sheet-icon {
+        color: $xrp-sheet-dark-accent;
+    }
+
+    .xrp-sheet-close {
+        color: $xrp-sheet-dark-muted;
+
+        &:hover {
+            background: $xrp-sheet-dark-sunken;
+            color: $xrp-sheet-dark-fg;
+        }
+    }
+
+    .xrp-sheet-lead {
+        color: $xrp-sheet-dark-fg;
+    }
+
+    .xrp-sheet-rule {
+        background: $xrp-sheet-dark-canvas;
+        border-color: $xrp-sheet-dark-line;
+        color: $xrp-sheet-dark-muted;
+    }
+
+    .xrp-sheet-rule-icon {
+        color: $xrp-sheet-dark-accent;
+    }
+
+    .xrp-sheet-block-title {
+        color: $xrp-sheet-dark-faint;
+    }
+
+    .xrp-sheet-chip {
+        background: $xrp-sheet-dark-accent-soft;
+        border-color: $xrp-sheet-dark-accent-line;
+        color: $xrp-sheet-dark-accent;
+    }
+
+    .xrp-sheet-chip-muted {
+        background: $xrp-sheet-dark-sunken;
+        border-color: $xrp-sheet-dark-line-strong;
+        color: $xrp-sheet-dark-muted;
+    }
+
+    .xrp-sheet-chip-reason {
+        color: $xrp-sheet-dark-faint;
+    }
+
+    .xrp-sheet-preview {
+        border-color: $xrp-sheet-dark-line;
+    }
+
+    .xrp-sheet-table th {
+        color: $xrp-sheet-dark-muted;
+        background: $xrp-sheet-dark-canvas;
+        border-bottom-color: $xrp-sheet-dark-line;
+    }
+
+    .xrp-sheet-table td {
+        color: $xrp-sheet-dark-fg;
+        border-bottom-color: $xrp-sheet-dark-line;
+    }
+
+    .xrp-sheet-more {
+        color: $xrp-sheet-dark-faint;
+    }
+
+    .xrp-sheet-error {
+        background: $xrp-sheet-dark-danger-soft;
+        border-color: $xrp-sheet-dark-danger;
+        color: $xrp-sheet-dark-danger;
+    }
+
+    .xrp-sheet-foot {
+        border-top-color: $xrp-sheet-dark-line;
+        background: $xrp-sheet-dark-canvas;
+    }
+
+    .xrp-sheet-btn-quiet {
+        border-color: $xrp-sheet-dark-line-strong;
+        color: $xrp-sheet-dark-muted;
+
+        &:hover:not(:disabled) {
+            background: $xrp-sheet-dark-sunken;
+            color: $xrp-sheet-dark-fg;
+        }
+    }
+
+    .xrp-sheet-btn-primary {
+        background: $xrp-sheet-dark-accent;
+        border-color: $xrp-sheet-dark-accent;
+        color: #0b100f;
+
+        &:hover:not(:disabled) {
+            background: #2ea18a;
+            border-color: #2ea18a;
+        }
+    }
+}

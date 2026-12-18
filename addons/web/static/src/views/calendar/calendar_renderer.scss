@@ -1,12 +1,12 @@
 .x_calendar_renderer {
-    --x-circle-padding: calc(#{map-get($spacers, 1 )} / 2);
-    --x-cw-border-color: #{$border-color};
+    --o-circle-padding: calc(#{map-get($spacers, 1 )} / 2);
+    --o-cw-border-color: #{$border-color};
 
     background-color: $x-view-background-color;
     grid-area: cal;
 
     @include media-breakpoint-down(lg) {
-        border-top: 1px solid var(--x-cw-border-color);
+        border-top: 1px solid var(--o-cw-border-color);
     }
 
     .fc-event {
@@ -26,21 +26,21 @@
             color: $body-color;
 
             &:not(.x_event_dot) .fc-bg {
-                --x-bg-opacity: .35;
+                --o-bg-opacity: .35;
             }
         }
 
         &.fc-mirror, &.fc-dragging {
-            --x-bg-opacity: .25;
+            --o-bg-opacity: .25;
             border-color: rgba($x-action, .5);
 
             .fc-bg {
-                background-color: rgba($x-action, var(--x-bg-opacity));
+                background-color: rgba($x-action, var(--o-bg-opacity));
             }
         }
 
         &.fc-mirror {
-            background-color: rgba($x-action, var(--x-bg-opacity));
+            background-color: rgba($x-action, var(--o-bg-opacity));
         }
 
         &.x_past_event::after{
@@ -48,7 +48,7 @@
             @include x-position-absolute(0, 0, 0, 0);
             display: block;
             z-index: 3;
-            background-color: rgba($x-view-background-color, var(--x-overlay-opacity));
+            background-color: rgba($x-view-background-color, var(--o-overlay-opacity));
         }
 
         &:not(.x_event_dot):not(.fc-dragging).x_cw_custom_highlight {
@@ -74,15 +74,15 @@
         }
 
         &:not(.x_event_dot) {
-            --x-overlay-opacity: .5;
+            --o-overlay-opacity: .5;
 
             &.x_event_hatched {
-                --x-bg-opacity: .5;
+                --o-bg-opacity: .5;
             }
         }
 
         &.x_event_dot {
-            --x-overlay-opacity: .25;
+            --o-overlay-opacity: .25;
 
             display: flex;
             align-items: center;
@@ -97,7 +97,7 @@
             }
 
             &:hover {
-                --x-bg-opacity: 1;
+                --o-bg-opacity: 1;
             }
 
             &.x_event_hatched:before {
@@ -120,11 +120,11 @@
         // ========================================================
 
         th, td {
-            border-color: var(--x-cw-border-color);
+            border-color: var(--o-cw-border-color);
         }
 
         .fc-time-grid .fc-slats .fc-minor td {
-            border-top-color: var(--x-cw-border-color);
+            border-top-color: var(--o-cw-border-color);
         }
 
         .fc-body > tr > .fc-widget-content {
@@ -229,7 +229,7 @@
         .fc-timeGridDay-view,
         .fc-timeGridWeek-view {
             .fc-head-container {
-                border-bottom: 1px solid var(--x-cw-border-color);
+                border-bottom: 1px solid var(--o-cw-border-color);
             }
             .fc-day-header {
                 > span {
@@ -238,12 +238,12 @@
                 }
 
                 &.fc-today {
-                    --x-cw-color: #{color-contrast($x-cw-color-today-accent)};
-                    --x-cw-bg: #{$x-cw-color-today-accent};
+                    --o-cw-color: #{color-contrast($x-cw-color-today-accent)};
+                    --o-cw-bg: #{$x-cw-color-today-accent};
 
                     .x_cw_day_number {
                         position:relative;
-                        color: var(--x-cw-color);
+                        color: var(--o-cw-color);
 
                         &:before {
                             content: '';
@@ -252,7 +252,7 @@
                             z-index: -1;
                             width: 100%;
                             border-radius: $border-radius-pill;
-                            background: var(--x-cw-bg);
+                            background: var(--o-cw-bg);
                             aspect-ratio: 1;
                             color: $x-view-background-color;
                         }
@@ -322,7 +322,7 @@
             // Create a 'pseudo-border' for the first row. The actual border
             // is hidden because of border-collapse settings.
             .fc-slats tr:first-child td.fc-widget-content:last-child {
-                box-shadow: inset 0 1px 0 var(--x-cw-border-color);
+                box-shadow: inset 0 1px 0 var(--o-cw-border-color);
             }
 
             .fc-day.fc-widget-content.fc-today:not(.x_calendar_disabled) {
@@ -330,7 +330,7 @@
             }
 
             .fc-event {
-                --x-bg-opacity: .25;
+                --o-bg-opacity: .25;
 
                 // Prevent events with similar color to visually overlap each other
                 &:not(.x_event_allday):not(.x_homework_event) {
@@ -373,8 +373,8 @@
 
         .fc-dayGridMonth-view {
             .fc-content-skeleton {
-                --x-cw-circle-padding: calc(#{map-get($spacers, 1 )} / 2);
-                --x-cw-color: var(--body-color);
+                --o-cw-circle-padding: calc(#{map-get($spacers, 1 )} / 2);
+                --o-cw-color: var(--body-color);
 
                 height: 100%;
                 padding-bottom: 0;
@@ -409,20 +409,20 @@
                     .fc-day-number {
                         position: relative;
                         float: none !important;
-                        color: var(--x-cw-color);
+                        color: var(--o-cw-color);
 
 
                         &:before {
                             content:"";
                             z-index: -1;
-                            @include x_position-absolute($top: calc(#{var(--x-circle-padding)} * -1), $left: 50%);
+                            @include x_position-absolute($top: calc(#{var(--o-circle-padding)} * -1), $left: 50%);
                             transform: translateX(-50%);
                             display: none;
                             aspect-ratio: 1/1;
                             height: 100%;
                             border-radius: 100%;
-                            background: var(--x-cw-bg, none);
-                            padding: var(--x-circle-padding);
+                            background: var(--o-cw-bg, none);
+                            padding: var(--o-circle-padding);
                         }
                     }
 
@@ -435,8 +435,8 @@
                     }
 
                     &.fc-today {
-                        --x-cw-color: #{color-contrast($x-cw-color-today-accent)};
-                        --x-cw-bg: #{$x-cw-color-today-accent};
+                        --o-cw-color: #{color-contrast($x-cw-color-today-accent)};
+                        --o-cw-bg: #{$x-cw-color-today-accent};
                         padding-top: map-get($spacers, 1)/2;
 
                         .fc-day-number:before {
@@ -504,8 +504,8 @@
                     &:hover > .fc-day-number {
                         $-bg: mix($x-view-background-color, $x-action, 75%);
 
-                        --x-cw-color: #{color-contrast($-bg)};
-                        --x-cw-bg: #{$-bg};
+                        --o-cw-color: #{color-contrast($-bg)};
+                        --o-cw-bg: #{$-bg};
 
                         &:before {
                             display: block;
@@ -630,8 +630,8 @@
 
     .x_calendar_renderer .fc-view {
         .x_calendar_color_#{$i - 1} {
-            --x-event-bg: #{$color};
-            --x-event-bg--subtle-rgb: #{to-rgb($color-subtle)};
+            --o-event-bg: #{$color};
+            --o-event-bg--subtle-rgb: #{to-rgb($color-subtle)};
 
             &.fc-bgevent, &:not(.x_event_dot) .fc-bg {
                 background-color: $color-subtle;
@@ -660,10 +660,10 @@
             }
 
             &.x_event_dot {
-                background-color: rgba(var(--x-event-bg--subtle-rgb), var(--x-bg-opacity));
+                background-color: rgba(var(--o-event-bg--subtle-rgb), var(--o-bg-opacity));
 
                 &:where(:not(.x_event_hatched)):before {
-                    color: var(--x-event-bg, #{$info});
+                    color: var(--o-event-bg, #{$info});
                 }
             }
         }

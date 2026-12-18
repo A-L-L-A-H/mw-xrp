@@ -30,9 +30,9 @@
     // Correctly align sub dropdowns items with its parent's
     .x-dropdown > .x-dropdown--menu {
       // the value comes from bootstrap's ".dropdown-menu" padding and border style
-      --x-dropdown--submenu-margin: calc(-.5rem - 1px);
-      margin-top: var(--x-dropdown--submenu-margin);
-      margin-bottom: var(--x-dropdown--submenu-margin);
+      --o-dropdown--submenu-margin: calc(-.5rem - 1px);
+      margin-top: var(--o-dropdown--submenu-margin);
+      margin-bottom: var(--o-dropdown--submenu-margin);
     }
   }
   /*!rtl:begin:ignore*/

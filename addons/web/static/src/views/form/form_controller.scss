@@ -189,7 +189,7 @@
     }
 
     &:not(.x_field_highlight) .x_field_widget:not(.x_field_invalid):not(.x_field_highlight) .x_input:not(:hover):not(:focus) {
-        --x-input-border-color: transparent;
+        --o-input-border-color: transparent;
     }
 
     .x_datepicker {

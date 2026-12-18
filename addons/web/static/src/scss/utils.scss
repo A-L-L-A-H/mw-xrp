@@ -117,28 +117,28 @@
 // ------------------------------------------------------------------
 // Caret
 // ------------------------------------------------------------------
-@mixin x-caret-down($caret-width: $caret-width, $caret-color: var(--x-caret-color, currentColor)) {
+@mixin x-caret-down($caret-width: $caret-width, $caret-color: var(--o-caret-color, currentColor)) {
     @include utils-caret-boilerplate;
     border-bottom: 0;
     border-left: $caret-width solid transparent;
     border-right: $caret-width solid transparent;
     border-top: $caret-width solid $caret-color;
 }
-@mixin x-caret-up($caret-width: $caret-width, $caret-color: var(--x-input-border-color, currentColor)) {
+@mixin x-caret-up($caret-width: $caret-width, $caret-color: var(--o-input-border-color, currentColor)) {
     @include utils-caret-boilerplate;
     border-bottom: $caret-width solid $caret-color;
     border-left: $caret-width solid transparent;
     border-right: $caret-width solid transparent;
     border-top: 0;
 }
-@mixin x-caret-left($caret-width: $caret-width, $caret-color: var(--x-input-border-color, currentColor)) {
+@mixin x-caret-left($caret-width: $caret-width, $caret-color: var(--o-input-border-color, currentColor)) {
     @include utils-caret-boilerplate;
     border-bottom: $caret-width solid transparent;
     border-left: 0;
     border-right: $caret-width solid $caret-color;
     border-top: $caret-width solid transparent;
 }
-@mixin x-caret-right($caret-width: $caret-width, $caret-color: var(--x-input-border-color, currentColor)) {
+@mixin x-caret-right($caret-width: $caret-width, $caret-color: var(--o-input-border-color, currentColor)) {
     @include utils-caret-boilerplate;
     border-bottom: $caret-width solid transparent;
     border-left: $caret-width solid $caret-color;

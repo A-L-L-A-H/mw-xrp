@@ -3245,7 +3245,7 @@ var SnippetsMenu = Widget.extend({
         const $vAlignOption = $html.find("#row_valign_snippet_option");
         $vAlignOption[0].dataset.js = "vAlignment";
 
-        // Replace the "src" attribute of iframes with "data-x-src-on-drop" to
+        // Replace the "src" attribute of iframes with "data-o-src-on-drop" to
         // prevent the iframes from loading in the snippet menu. This is a fix
         // in stable that is no longer needed in later versions, where the
         // snippets' HTML code is no longer rendered in the snippet menu.
@@ -3562,7 +3562,7 @@ var SnippetsMenu = Widget.extend({
 
                 // The iframes must be loaded when the drag-and-drop starts and not when the snippet
                 // menu is loaded.
-                const iframeEls = $toInsert[0].querySelectorAll("iframe[data-x-src-on-drop]");
+                const iframeEls = $toInsert[0].querySelectorAll("iframe[data-o-src-on-drop]");
                 for (const iframeEl of iframeEls) {
                     iframeEl.setAttribute("src", iframeEl.dataset.oSrcOnDrop);
                     delete iframeEl.dataset.oSrcOnDrop;

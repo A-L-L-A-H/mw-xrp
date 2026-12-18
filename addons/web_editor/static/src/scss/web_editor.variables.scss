@@ -450,11 +450,11 @@ $x-color-extras-nesting-selector: '&, .x_colored_level &';
 // a basic xrp palette in sass-map format. The palette will be generated using
 // the safest readability values possible.
 @function x-make-palette($-primary, $-secondary: null, $-overrides-map: null) {
-    $-x-color-2: $-secondary or increase-contrast(desaturate(mix(complement($-primary), #FFFFFF, 80%), 20%), $-primary);
+    $-o-color-2: $-secondary or increase-contrast(desaturate(mix(complement($-primary), #FFFFFF, 80%), 20%), $-primary);
 
     $-palette: (
         'x-color-1': $-primary,
-        'x-color-2': $-x-color-2,
+        'x-color-2': $-o-color-2,
         'x-color-3': change-color(#F5F0F0, $hue: hue($-primary), $saturation: min(saturation($-primary), saturation(#F5F0F0))),
         'x-color-4': #FFFFFF,
         'x-color-5': change-color(#2e1414, $hue: hue($-primary), $saturation: min(saturation($-primary), saturation(#2e1414))),

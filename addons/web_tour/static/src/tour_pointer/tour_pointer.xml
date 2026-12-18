@@ -6,7 +6,7 @@
             t-ref="pointer"
             t-attf-class="
                 x_tour_pointer
-                o_{{ position }}
+                x_{{ position }}
                 {{ isOpen ? 'x_open' : (props.bounce ? 'x_bouncing' : '') }}
                 {{ props.pointerState.onClick ? 'cursor-pointer' : '' }}
             "

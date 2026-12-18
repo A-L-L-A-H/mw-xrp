@@ -35,7 +35,7 @@
     --KanbanColumn__highlight-background: #{tint-color($x-action, 90%)};
     --KanbanColumn__highlight-border: #{$x-action};
 
-    --x-view-nocontent-zindex: 1;
+    --o-view-nocontent-zindex: 1;
 
     // ----------------------------------------------------------------------------
     // Inner components contextual adaptations
@@ -568,7 +568,7 @@
         .x_column_quick_create,
         .x_kanban_group:not(.x_column_folded) .x_kanban_header_title {
             // Makes them come on top of the "no-content" background gradient.
-            z-index: calc(var(--x-view-nocontent-zindex) + 1);
+            z-index: calc(var(--o-view-nocontent-zindex) + 1);
         }
     }
 

@@ -38,7 +38,7 @@
                                         <img t-attf-src='/rating/static/src/img/rating_#{rate_name}.svg'
                                              t-att-alt="rate_name_value"
                                              t-att-title="rate_name_value"
-                                             t-attf-class="o_{{rate_name_value.lower()}}"/>
+                                             t-attf-class="x_{{rate_name_value.lower()}}"/>
                                     </label>
                                 </t>
                             </div>

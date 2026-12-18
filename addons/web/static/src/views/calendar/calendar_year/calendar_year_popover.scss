@@ -2,26 +2,26 @@
     margin-top: 2px;
 
     &[class*="x_calendar_color_"] {
-        --x-bg-opacity: 1;
+        --o-bg-opacity: 1;
 
         border-radius: $border-radius;
-        border-color: var(--x-cw-popover-color, #{$info});
+        border-color: var(--o-cw-popover-color, #{$info});
         padding: 0 map-get($spacers, 1);
-        background: RGBA(var(--x-cw-popover-color--subtle, #{to-rgb($info)}), var(--x-bg-opacity));
+        background: RGBA(var(--o-cw-popover-color--subtle, #{to-rgb($info)}), var(--o-bg-opacity));
         font-weight: $font-weight-normal;
 
         &:hover {
-            --x-bg-opacity: .5 !important;
+            --o-bg-opacity: .5 !important;
         }
 
         &.x_event_dot {
-            --x-bg-opacity: 0;
+            --o-bg-opacity: 0;
 
             &:before {
                 margin-right: map-get($spacers, 1);
                 font-family: FontAwesome;
                 font-size: $x-font-size-base-smaller;
-                color: var(--x-cw-popover-color, #{$info});
+                color: var(--o-cw-popover-color, #{$info});
                 content: '\f111';
             }
 
@@ -33,8 +33,8 @@
         $color-subtle: mix($x-white, $color, 55%);
 
         &.x_calendar_color_#{$i - 1} {
-            --x-cw-popover-color: #{$color};
-            --x-cw-popover-color--subtle: #{$color-subtle};
+            --o-cw-popover-color: #{$color};
+            --o-cw-popover-color--subtle: #{$color-subtle};
 
             color: color-contrast($color-subtle);
         }

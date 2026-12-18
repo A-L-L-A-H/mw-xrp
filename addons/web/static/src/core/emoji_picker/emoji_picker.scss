@@ -4,16 +4,16 @@
 }
 
 .x-EmojiPicker {
-    --x-emoji-picker-active: #{$gray-200};
+    --o-emoji-picker-active: #{$gray-200};
     .x-active {
-        background-color: var(--x-emoji-picker-active) !important;
+        background-color: var(--o-emoji-picker-active) !important;
     }
 
     .x-Emoji {
         width: 30px;
         font-size: 0.8rem;
         &:hover {
-            background-color: var(--x-emoji-picker-active) !important;
+            background-color: var(--o-emoji-picker-active) !important;
         }
     }
 

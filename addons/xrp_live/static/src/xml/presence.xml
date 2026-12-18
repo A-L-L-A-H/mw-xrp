@@ -5,18 +5,44 @@
     The strip says who else has the record open. It is only there when
     there is somebody else: a strip that is always there is a strip that
     nobody reads.
+
+    The root is always rendered and the condition sits inside it. A root
+    that is itself conditional produces no node at all when the
+    condition is false, and a component whose first render produces
+    nothing never runs its effects — so the strip would never come back.
 -->
 <templates id="template" xml:space="preserve">
 
     <t t-name="xrp_live.PresenceStrip">
-        <div class="xrp-presence" t-if="state.count > 1">
-            <span class="xrp-presence-dots">
-                <i class="fa fa-user"/>
-            </span>
-            <span class="xrp-presence-text">
-                <t t-esc="state.count - 1"/> orang lain sedang membuka
-            </span>
+        <div class="xrp-presence-root">
+            <div class="xrp-presence" t-if="state.count > 1">
+                <span class="xrp-presence-dots">
+                    <i class="fa fa-user"/>
+                </span>
+                <span class="xrp-presence-text">
+                    <t t-esc="state.count - 1"/> orang lain sedang membuka
+                </span>
+            </div>
         </div>
+    </t>
+
+    <!--
+        The strip is put into the control panel of the form, beside the
+        other things that are said about the record.
+
+        The form's own template is extended rather than replaced: a
+        replacement would be a second template that nothing binds to,
+        and the strip would never be drawn.
+    -->
+    <t t-name="xrp_live.FormView" t-inherit="web.FormView" t-inherit-mode="extension">
+        <xpath expr="//t[@t-set-slot='control-panel-status-indicator']" position="replace">
+            <t t-set-slot="control-panel-status-indicator">
+                <t t-if="canEdit">
+                    <FormStatusIndicator model="model" discard.bind="discard" save.bind="saveButtonClicked"/>
+                </t>
+                <PresenceStrip model="model.root.resModel" id="model.root.resId"/>
+            </t>
+        </xpath>
     </t>
 
 </templates>

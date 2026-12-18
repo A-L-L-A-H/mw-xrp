@@ -1,7 +1,10 @@
 # Copyright 2026 A-L-L-A-H
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 
+from datetime import timedelta
+
 from xrp import api, fields, models
+from xrp.http import request
 
 
 class Presence(models.Model):
@@ -122,7 +125,7 @@ class Presence(models.Model):
         at the record. Without this the count would only ever grow, and
         a count that only grows is a number nobody believes.
         """
-        limit = fields.Datetime.now() - __import__("datetime").timedelta(minutes=2)
+        limit = fields.Datetime.now() - timedelta(minutes=2)
         self.sudo().search([("last_seen", "<", limit)]).unlink()
 
     @api.model
@@ -131,8 +134,19 @@ class Presence(models.Model):
 
         The session's own identifier is what tells them apart, and it is
         already on the request.
+
+        The request comes from the module that serves the page, not from
+        the environment's context: the context carries the caller's
+        choices, and the request is not one of them. Reading the context
+        would find nothing, and a key that is different every time would
+        make every announcement a new presence — a count that only
+        grows, and a presence that is never released.
         """
-        request = self.env.context.get("request")
-        if request is not None and getattr(request, "session", None):
-            return request.session.sid or request.session.id
-        return str(self.env.user.id) + "-" + str(fields.Datetime.now())
+        session = getattr(request, "session", None)
+        if session is not None:
+            sid = session.sid or session.id
+            if sid:
+                return str(sid)
+        # Outside a request there is no session to tell apart: the
+        # environment's user is the best thing there is.
+        return "user-%s" % self.env.user.id

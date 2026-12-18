@@ -115,7 +115,7 @@ addCommandSource("records", {
         // quick even against a large table.
         const models = [
             { model: "res.partner", name: "Contacts" },
-            { model: "sale.order", name: "Sales orders" },
+            { model: "sale.order", name: "Pesanan penjualan" },
             { model: "account.move", name: "Invoices" },
             { model: "product.product", name: "Products" },
             { model: "project.task", name: "Tasks" },

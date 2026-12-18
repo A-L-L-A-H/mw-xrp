@@ -4,9 +4,9 @@
 }
 
 .x-discuss-GifPicker {
-    --x-gif-picker-active: #{$gray-200};
+    --o-gif-picker-active: #{$gray-200};
     .x-active {
-        background-color: var(--x-gif-picker-active) !important;
+        background-color: var(--o-gif-picker-active) !important;
     }
 }
 

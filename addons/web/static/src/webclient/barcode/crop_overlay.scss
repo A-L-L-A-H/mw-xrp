@@ -18,7 +18,7 @@
         &::after {
             height: 100%;
             width: 100%;
-            clip-path: inset(var(--x-crop-y, 0px) var(--x-crop-x, 0px));
+            clip-path: inset(var(--o-crop-y, 0px) var(--o-crop-x, 0px));
             background-color: white;
         }
     }
@@ -28,18 +28,18 @@
 
         &::after {
             position: absolute;
-            inset: var(--x-crop-y, 0px) var(--x-crop-x, 0px);
+            inset: var(--o-crop-y, 0px) var(--o-crop-x, 0px);
             border: 1px solid black;
         }
     }
 
     .x_crop_icon {
-        --x-crop-icon-width: 20px;
-        --x-crop-icon-height: 20px;
+        --o-crop-icon-width: 20px;
+        --o-crop-icon-height: 20px;
         position: absolute;
-        width: var(--x-crop-icon-width);
-        height: var(--x-crop-icon-height);
-        left: calc(var(--x-crop-icon-x, 0px) - (var(--x-crop-icon-width) / 2));
-        top: calc(var(--x-crop-icon-y, 0px) - (var(--x-crop-icon-height) / 2));
+        width: var(--o-crop-icon-width);
+        height: var(--o-crop-icon-height);
+        left: calc(var(--o-crop-icon-x, 0px) - (var(--o-crop-icon-width) / 2));
+        top: calc(var(--o-crop-icon-y, 0px) - (var(--o-crop-icon-height) / 2));
     }
 }

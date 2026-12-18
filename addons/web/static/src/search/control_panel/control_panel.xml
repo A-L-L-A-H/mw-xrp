@@ -61,7 +61,7 @@
                         <nav class="x_cp_switch_buttons d-print-none d-none d-xl-inline-flex btn-group">
                             <t t-foreach="env.config.viewSwitcherEntries" t-as="view" t-key="view.type">
                                 <button class="btn btn-secondary x_switch_view "
-                                    t-attf-class="o_{{view.type}} {{view.active ? 'active' : ''}}"
+                                    t-attf-class="x_{{view.type}} {{view.active ? 'active' : ''}}"
                                     t-att-data-tooltip="view.name"
                                     t-on-click="() => this.onViewClicked(view.type)"
                                 >

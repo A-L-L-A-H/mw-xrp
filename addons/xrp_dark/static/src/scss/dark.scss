@@ -57,8 +57,12 @@ $xrp-dark-info: #6fa8d6;
 // here carry the same weight so that they win, and the selectors are
 // qualified by the body so that they are more specific rather than
 // merely later.
+//
+// The qualifier is the dark mode's own class. Without it the palette
+// would be published on every body, light or dark, and the light mode
+// would be the dark mode wearing another name.
 
-body {
+body.f_dark_mode {
     --xrp-canvas: #{$xrp-dark-canvas};
     --xrp-raised: #{$xrp-dark-raised};
     --xrp-sunken: #{$xrp-dark-sunken};

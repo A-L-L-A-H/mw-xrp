@@ -164,7 +164,7 @@
                 <nav t-if="props.views.length gt 1" class="btn-group x_cp_switch_buttons" role="toolbar" aria-label="View switcher">
                     <t t-set="collapse_switchview" />
                     <button class="btn btn-link btn-sm mobile_search_btn" data-toggle="dropdown" aria-expanded="false">
-                        <span t-attf-class="fa fa-2x x_switch_view o_{{ env.view.type }} {{ props.views.filter(view => view.type === env.view.type)[0].icon }}" />
+                        <span t-attf-class="fa fa-2x x_switch_view x_{{ env.view.type }} {{ props.views.filter(view => view.type === env.view.type)[0].icon }}" />
                     </button>
                     <ul class="dropdown-menu dropdown-menu-right list-inline">
                         <li t-foreach="props.views" t-as="view" t-key="view.type">

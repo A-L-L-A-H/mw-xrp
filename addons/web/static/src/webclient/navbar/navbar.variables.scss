@@ -39,7 +39,7 @@ $x-navbar-badge-text-shadow: 1px 1px 0 rgba($x-black, .3) !default;
     display: flex;
     align-items: center;
     width: auto;
-    height: calc(var(--x-navbar-height) - #{$x-navbar-padding-v * 2});
+    height: calc(var(--o-navbar-height) - #{$x-navbar-padding-v * 2});
     border-radius: $x-navbar-entry-border-radius;
     user-select: none;
     background: transparent;
@@ -58,5 +58,5 @@ $x-navbar-badge-text-shadow: 1px 1px 0 rgba($x-black, .3) !default;
     padding: 0;
     padding-left: var(--NavBar-entry-padding-left, #{$x-navbar-entry-padding-h});
     padding-right: var(--NavBar-entry-padding-right, #{$x-navbar-entry-padding-h});
-    line-height: calc(var(--x-navbar-height) - #{$x-navbar-padding-v * 2});
+    line-height: calc(var(--o-navbar-height) - #{$x-navbar-padding-v * 2});
 }

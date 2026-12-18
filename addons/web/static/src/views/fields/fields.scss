@@ -7,7 +7,7 @@
 // by mobile detection, in several specific places such as spreadsheet or
 // knowledge sidebars, settings view, kanban quick create (not a form view), etc.)
 .x_field_highlight .x_field_widget .x_input, .x_field_highlight.x_field_widget .x_input {
-    border-color: var(--x-input-border-color);
+    border-color: var(--o-input-border-color);
 }
 
 // field decoration classes (e.g. text-danger) are set on the field root node,
@@ -48,10 +48,10 @@
 //------------------------------------------------------------------------------
 
 .x_input {
-    border:$input-border-width solid var(--x-input-border-color);
+    border:$input-border-width solid var(--o-input-border-color);
     border-width: 0 0 $input-border-width 0;
     padding: $x-input-padding-y $x-input-padding-x;
-    background-color: var(--x-input-background-color, #{$input-bg});
+    background-color: var(--o-input-background-color, #{$input-bg});
 
     // -- Nested x_input(s)
     .x_input {

@@ -6,7 +6,7 @@
             <div t-if="show" class="x-open border" t-on-mousedown.prevent="">
                 <div t-if="props.isLoading" class="x-mail-NavigableList-item">
                     <a href="#" class="d-flex align-items-center w-100 py-2 px-4 gap-1">
-                        <i class="fa fa-spin fa-circle-x-notch"/>
+                        <i class="fa fa-spin fa-circle-o-notch"/>
                         <t t-esc="props.placeholder"/>
                     </a>
                 </div>

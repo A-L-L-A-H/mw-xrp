@@ -1731,7 +1731,7 @@ const ColorpickerUserValueWidget = SelectUserValueWidget.extend({
         this.colorPreviewEl.style.removeProperty('background-image');
         const prefix = this.options.dataAttributes.colorPrefix || 'bg';
         if (this._ccValue) {
-            this.colorPreviewEl.style.backgroundColor = `var(--we-cp-x-cc${this._ccValue}-${prefix.replace(/-/, '')})`;
+            this.colorPreviewEl.style.backgroundColor = `var(--we-cp-o-cc${this._ccValue}-${prefix.replace(/-/, '')})`;
         }
         if (this._value) {
             if (isCSSColor(this._value)) {
@@ -7245,7 +7245,7 @@ registry.ImageTools = ImageHandlerOption.extend({
         const img = this._getImg();
         const computedStyles = window.getComputedStyle(img);
         const displayWidth = parseFloat(computedStyles.getPropertyValue('width'));
-        const gutterWidth = parseFloat(computedStyles.getPropertyValue('--x-grid-gutter-width')) || 30;
+        const gutterWidth = parseFloat(computedStyles.getPropertyValue('--o-grid-gutter-width')) || 30;
 
         // For the logos we don't want to suggest a width too small.
         if (this.$target[0].closest('nav')) {
@@ -7256,7 +7256,7 @@ registry.ImageTools = ImageHandlerOption.extend({
         // (which is where our bootstrap columns fallback to full container
         // width since we only use col-lg-* in XRP).
         } else if (img.closest('.container, .x_container_small')) {
-            const mdContainerMaxWidth = parseFloat(computedStyles.getPropertyValue('--x-md-container-max-width')) || 720;
+            const mdContainerMaxWidth = parseFloat(computedStyles.getPropertyValue('--o-md-container-max-width')) || 720;
             const mdContainerInnerWidth = mdContainerMaxWidth - gutterWidth;
             return Math.round(clamp(displayWidth, mdContainerInnerWidth, this.MAX_SUGGESTED_WIDTH));
         // If the image is displayed in a container-fluid, it might also get
@@ -8350,7 +8350,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
 
         // Inventory shape URLs per class.
         const style = window.getComputedStyle(this.$target[0]);
-        const palette = [1, 2, 3, 4, 5].map(n => style.getPropertyValue(`--x-cc${n}-bg`)).join();
+        const palette = [1, 2, 3, 4, 5].map(n => style.getPropertyValue(`--o-cc${n}-bg`)).join();
         if (palette !== this._lastShapePalette) {
             this._lastShapePalette = palette;
             this._shapeBackgroundImagePerClass = {};
@@ -8381,7 +8381,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
 
             const {shape} = btn.dataset;
             const shapeEl = btnContent.querySelector('.x_we_shape');
-            const shapeClassName = `o_${shape.replace(/\//g, '_')}`;
+            const shapeClassName = `x_${shape.replace(/\//g, '_')}`;
             shapeEl.classList.add(shapeClassName);
             // Match current palette.
             const shapeBackgroundImage = this._shapeBackgroundImagePerClass[`.x_we_shape.${shapeClassName}`];
@@ -8438,7 +8438,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
     _createShapeContainer(shape) {
         const shapeContainer = this._insertShapeContainer(document.createElement('div'));
         this.$target[0].style.position = 'relative';
-        shapeContainer.className = `x_we_shape o_${shape.replace(/\//g, '_')}`;
+        shapeContainer.className = `x_we_shape x_${shape.replace(/\//g, '_')}`;
         return shapeContainer;
     },
     /**

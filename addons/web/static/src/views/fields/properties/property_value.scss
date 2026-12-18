@@ -42,7 +42,7 @@ input.x_field_property_input[type=number] {
 
 .x_field_property_many2many_value:not(.readonly):hover,
 .x_field_property_many2many_value:not(.readonly):focus-within {
-    border-bottom: 1px solid var(--x-input-border-color);
+    border-bottom: 1px solid var(--o-input-border-color);
 }
 
 .x_field_property_many2many_value.avatar .x_tag{

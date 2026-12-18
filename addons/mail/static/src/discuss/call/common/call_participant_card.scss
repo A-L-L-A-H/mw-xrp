@@ -32,7 +32,7 @@
 }
 
 .x-discuss-CallParticipantCard-avatar:not(.x-minimized) {
-    background-color: var(--x-discuss-CallParticipantCard-avatarBgColor, #{$x-gray-700});
+    background-color: var(--o-discuss-CallParticipantCard-avatarBgColor, #{$x-gray-700});
 }
 
 .x-discuss-CallParticipantCard-avatar img {

@@ -1,9 +1,9 @@
 .x-mail-AutoresizeInput {
-    --x-input-border-color: transparent;
+    --o-input-border-color: transparent;
 
     &:not([disabled]) {
         &:hover, &:focus {
-            --x-input-border-color: #{$border-color};
+            --o-input-border-color: #{$border-color};
         }
     }
 }

@@ -152,7 +152,7 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
         .x_colorpicker_section {
             &.x_custom_gradient_editor{
                 .x_custom_gradient_btn{
-                    border: 1px solid var(--x-we-toolbar-border);
+                    border: 1px solid var(--o-we-toolbar-border);
                 }
             }
 
@@ -210,16 +210,16 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
     align-items: stretch;
     min-height: $x-we-toolbar-height;
     padding: 0 $x-we-sidebar-content-field-control-item-spacing;
-    background-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
-    color: var(--x-we-toolbar-color-text, #{$x-we-toolbar-color-text});
+    background-color: var(--o-we-toolbar-bg, #{$x-we-toolbar-bg});
+    color: var(--o-we-toolbar-color-text, #{$x-we-toolbar-color-text});
     font-family: $x-we-font-family;
 
     &.toolbar-bottom:before {
-        border-bottom-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
+        border-bottom-color: var(--o-we-toolbar-bg, #{$x-we-toolbar-bg});
     }
 
     &:not(.toolbar-bottom):before {
-        border-top-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
+        border-top-color: var(--o-we-toolbar-bg, #{$x-we-toolbar-bg});
     }
 
     &.noarrow::before {
@@ -231,7 +231,7 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
             content: "";
             width: $x-we-toolbar-entries-border-width;
             margin-right: calc(#{$x-we-toolbar-entries-gap} - #{$x-we-toolbar-entries-border-width});
-            background: var(--x-we-toolbar-border, #{$x-we-toolbar-border});
+            background: var(--o-we-toolbar-border, #{$x-we-toolbar-border});
             transform: scaleY(.6)
         }
     }
@@ -239,16 +239,16 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
     // Main layout of buttons
     .btn, .dropdown-item {
         padding: ($x-we-toolbar-entries-padding * .5) $x-we-toolbar-entries-padding;
-        color: var(--x-we-toolbar-color-clickable, #{$x-we-toolbar-color-clickable});
+        color: var(--o-we-toolbar-color-clickable, #{$x-we-toolbar-color-clickable});
 
         &:hover:not(.active) {
-            color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
+            color: var(--o-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
             background-color: transparent;
         }
 
         &.active {
-            background: var(--x-we-toolbar-bg-active, #{$x-we-toolbar-bg-active});
-            box-shadow: inset 0 0 3px RGBA(var(--x-we-toolbar-bg-active, #{$x-we-toolbar-bg-active}), .5);
+            background: var(--o-we-toolbar-bg-active, #{$x-we-toolbar-bg-active});
+            box-shadow: inset 0 0 3px RGBA(var(--o-we-toolbar-bg-active, #{$x-we-toolbar-bg-active}), .5);
         }
     }
 
@@ -259,7 +259,7 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
         font-weight: 400;
 
         &.active {
-            color: var(--x-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
+            color: var(--o-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
         }
     }
 
@@ -273,7 +273,7 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
 
     .show > .btn {
         &, &:hover, &:focus {
-            color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
+            color: var(--o-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
         }
     }
 
@@ -288,8 +288,8 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
         padding: 0;
         max-height: none;
         overflow: visible;
-        border-top: 1px solid var(--x-we-toolbar-border, #{$x-we-toolbar-border});
-        background-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
+        border-top: 1px solid var(--o-we-toolbar-border, #{$x-we-toolbar-border});
+        background-color: var(--o-we-toolbar-bg, #{$x-we-toolbar-bg});
         box-shadow: $box-shadow;
         @include border-top-radius(0);
         @include border-bottom-radius($x-we-item-border-radius);
@@ -321,7 +321,7 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
 
         &.active {
             & > * , &:hover, &:focus {
-                color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
+                color: var(--o-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
 
                 &:before {
                     top: 0;
@@ -360,15 +360,15 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
             border: 0;
             padding: $btn-padding-y-sm $btn-padding-x-sm;
             background: transparent;
-            color: var(--x-we-toolbar-color-clickable, #{$x-we-toolbar-color-clickable});
+            color: var(--o-we-toolbar-color-clickable, #{$x-we-toolbar-color-clickable});
 
             &:hover {
-                color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
+                color: var(--o-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
             }
 
             &.active {
-                box-shadow: inset 0 ($border-width * -1) 0 var(--x-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
-                color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
+                box-shadow: inset 0 ($border-width * -1) 0 var(--o-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
+                color: var(--o-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
             }
 
             &.x_colorpicker_reset {
@@ -386,7 +386,7 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
     }
 
     .colorpicker {
-        background: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
+        background: var(--o-we-toolbar-bg, #{$x-we-toolbar-bg});
         box-shadow: $box-shadow;
     }
 
@@ -413,7 +413,7 @@ $x-we-zindex: $x-we-overlay-zindex + 1 !default;
         border-radius: 0;
 
         &.active {
-            background: var(--x-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
+            background: var(--o-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
         }
     }
 }
@@ -504,7 +504,7 @@ body .modal {
         }
 
         .x_link_dialog_preview {
-            border-left: var(--x-link-dialog-preview-border, #{$border-width} solid #{$border-color});
+            border-left: var(--o-link-dialog-preview-border, #{$border-width} solid #{$border-color});
         }
     }
 }

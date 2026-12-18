@@ -102,12 +102,12 @@
 //    different from the ones in the '$theme-colors' map. We achieve this by
 //    creating a temporary map that overrides uncompliant colors with
 //    '$x-theme-text-colors' ones.
-$-x-theme-text-colors: map-merge($theme-colors, $x-theme-text-colors);
+$-o-theme-text-colors: map-merge($theme-colors, $x-theme-text-colors);
 
 // 2. Use different colors for links and buttons when in conjunction with
 //    'text-x' classes to keep consistency with previous versions of Bootstrap.
 //    To do so we pass the values through the 'text-emphasis-variant' mixin.
-@each $-name, $-value in $-x-theme-text-colors {
+@each $-name, $-value in $-o-theme-text-colors {
     @include text-emphasis-variant(".text-#{$-name}", $-value);
 }
 
@@ -119,7 +119,7 @@ $-x-theme-text-colors: map-merge($theme-colors, $x-theme-text-colors);
 .btn-link {
     font-weight: $btn-font-weight;
 
-    @each $-name, $-color in $-x-theme-text-colors{
+    @each $-name, $-color in $-o-theme-text-colors{
         &.btn-#{$-name}, &.text-#{$-name} {
             @include x-btn-link-variant($x-gray-600!important, x-text-color($-name) or $-color!important);
         }
@@ -127,7 +127,7 @@ $-x-theme-text-colors: map-merge($theme-colors, $x-theme-text-colors);
 }
 
 // 3. Cleanup temporary map
-$-x-theme-text-colors: null;
+$-o-theme-text-colors: null;
 
 // 'bg-x' classes
 // ----------------------------------------------------------------------------
@@ -190,8 +190,8 @@ $-x-theme-text-colors: null;
 //    don't specifically assign colors here, we just extend placeholder
 //    selectors. To control opacity we act on the '--X-opacity' Bootstrap
 //    default CSS variables.
-$-x-grayscale-opacities: map-remove($x-opacities, 0, 100);
-@each $-name, $-value in $-x-grayscale-opacities {
+$-o-grayscale-opacities: map-remove($x-opacities, 0, 100);
+@each $-name, $-value in $-o-grayscale-opacities {
     .bg-white-#{$-name} {
         --bg-opacity: #{$-value};
         @extend %-bg-white;
@@ -203,7 +203,7 @@ $-x-grayscale-opacities: map-remove($x-opacities, 0, 100);
     }
 }
 
-@each $-name, $-value in $-x-grayscale-opacities {
+@each $-name, $-value in $-o-grayscale-opacities {
     .text-white-#{$-name} {
         --text-opacity: #{$-value};
         @extend %-text-white;
@@ -216,7 +216,7 @@ $-x-grayscale-opacities: map-remove($x-opacities, 0, 100);
 }
 
 // 3. Cleanup temporary map
-$-x-grayscale-opacities: null;
+$-o-grayscale-opacities: null;
 
 
 // XRP custom text/bg colors classes generation
@@ -225,16 +225,16 @@ $-x-grayscale-opacities: null;
 // 1. Extend xrp's custom colors maps adding Bootstrap's grays.
 //    Note: the card-body rule below needs those grays utilities to be defined
 //    before, so that the related x-bg-color text-muted rules work.
-$-x-text-colors-custom: map-merge($x-text-colors-custom, $x-grays);
-$-x-bg-colors-custom: map-merge($x-bg-colors-custom, $x-grays);
+$-o-text-colors-custom: map-merge($x-text-colors-custom, $x-grays);
+$-o-bg-colors-custom: map-merge($x-bg-colors-custom, $x-grays);
 
 // 2. Generate custom 'text-x' contextual classes
-@each $-name, $-color in $-x-text-colors-custom {
+@each $-name, $-color in $-o-text-colors-custom {
     @include text-emphasis-variant(".text-#{$-name}", $-color);
 }
 
 // 3. Generate custom 'bg-x' and 'text-bg-x' contextual classes
-@each $-name, $-color in map-merge($-x-bg-colors-custom, $x-grays) {
+@each $-name, $-color in map-merge($-o-bg-colors-custom, $x-grays) {
     .bg-#{$-name}, .text-bg-#{$-name}  {
         @include x-print-color($-color, background-color, bg-opacity);
     }
@@ -245,8 +245,8 @@ $-x-bg-colors-custom: map-merge($x-bg-colors-custom, $x-grays);
 }
 
 // 4. Cleanup temporary maps
-$-x-text-colors-custom: null;
-$-x-bg-colors-custom: null;
+$-o-text-colors-custom: null;
+$-o-bg-colors-custom: null;
 
 // 5. Adapt the behaviour of .btn-link buttons when in conjuction with the custom
 //    contextual classes (eg. text-action). 'muted' is set as default text color,

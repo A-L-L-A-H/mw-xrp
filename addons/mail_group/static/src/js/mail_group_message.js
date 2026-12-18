@@ -22,7 +22,7 @@ publicWidget.registry.MailGroupMessage = publicWidget.Widget.extend({
         // By default hide the mention of the previous email for which we reply
         // And add a button "Read more" to show the mention of the parent email
         const body = this.$el.find('.card-body').first();
-        const quoted = body.find('*[data-x-mail-quote]');
+        const quoted = body.find('*[data-o-mail-quote]');
         const readMore = $('<button class="btn btn-light btn-sm ms-1"/>').text('. . .');
         quoted.first().before(readMore);
         readMore.on('click', () => {

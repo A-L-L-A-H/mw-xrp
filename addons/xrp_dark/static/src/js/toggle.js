@@ -45,7 +45,7 @@ export class ThemeToggle extends Component {
      * @returns {string}
      */
     get label() {
-        return this.isDark ? "Switch to light mode" : "Switch to dark mode";
+        return this.isDark ? "Beralih ke mode terang" : "Beralih ke mode gelap";
     }
 
     /**

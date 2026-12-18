@@ -3,12 +3,12 @@
 }
 
 .x-discuss-badge {
-    --x-discuss-badge-bg: #{$x-success}; // sync with --x-navbar-badge-bg
+    --o-discuss-badge-bg: #{$x-success}; // sync with --o-navbar-badge-bg
     color: white !important;
-    background-color: var(--x-discuss-badge-bg) !important;
+    background-color: var(--o-discuss-badge-bg) !important;
 
     &.x-muted {
-        --x-discuss-badge-bg: #{$gray-400};
+        --o-discuss-badge-bg: #{$gray-400};
     }
 }
 

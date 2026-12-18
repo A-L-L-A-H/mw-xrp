@@ -27,20 +27,20 @@
 .x_calendar_renderer .fc-event {
     &:not(.x_event_dot) {
         &.x_attendee_status_active {
-            --x-bg-opacity: 1;
+            --o-bg-opacity: 1;
         }
 
         &.x_attendee_status_tentative {
-            --x-bg-opacity: .5;
+            --o-bg-opacity: .5;
         }
 
         &.x_attendee_status_alone,
         &.x_attendee_status_needsAction {
-            --x-bg-opacity: .5;
+            --o-bg-opacity: .5;
         }
 
         &.x_attendee_status_declined {
-            --x-bg-opacity: 0;
+            --o-bg-opacity: 0;
         }
     }
 

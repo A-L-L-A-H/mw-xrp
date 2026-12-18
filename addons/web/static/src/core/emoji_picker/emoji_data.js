@@ -13810,14 +13810,14 @@ const emojisData6 = `{
         "` + _t("celebration") + `",
         "` + _t("halloween") + `",
         "` + _t("jack") + `",
-        "` + _t("jack-x-lantern") + `",
+        "` + _t("jack-o-lantern") + `",
         "` + _t("lantern") + `",
         "` + _t("Halloween") + `",
         "` + _t("jack-o’-lantern") + `"
     ],
-    "name": "` + _t("jack-x-lantern") + `",
+    "name": "` + _t("jack-o-lantern") + `",
     "shortcodes": [
-        ":jack-x-lantern:"
+        ":jack-o-lantern:"
     ]
 },
 {

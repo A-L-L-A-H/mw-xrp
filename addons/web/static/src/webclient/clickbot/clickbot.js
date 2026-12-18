@@ -365,14 +365,14 @@ async function testViews() {
         // timeout to avoid click debounce
         browser.setTimeout(function () {
             const target = document.querySelector(
-                `nav.x_cp_switch_buttons > button.x_switch_view.o_${viewType}`
+                `nav.x_cp_switch_buttons > button.x_switch_view.x_${viewType}`
             );
             if (target) {
                 triggerClick(target, `${viewType} view switcher`);
             }
         }, 250);
         await waitForCondition(() => {
-            return document.querySelector(`.x_switch_view.o_${viewType}.active`) !== null;
+            return document.querySelector(`.x_switch_view.x_${viewType}.active`) !== null;
         });
         await testStudio();
         await testFilters();

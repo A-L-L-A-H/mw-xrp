@@ -668,7 +668,7 @@ pre {
         // colors for all components of x_cc and use them here. That way there
         // would be way less CSS rules and more advantages. For now, this only
         // exposes the background color which is needed in some snippets.
-        --x-cc-bg: #{$-bg-color};
+        --o-cc-bg: #{$-bg-color};
 
         #{$x-color-extras-nesting-selector} {
             // Headings

@@ -10,7 +10,7 @@
 .x_model_field_selector_popover {
     width: 265px;
     background-color: $dropdown-bg;
-    --x-input-background-color: #{$dropdown-bg};
+    --o-input-background-color: #{$dropdown-bg};
 
     &:focus {
         outline: none;
