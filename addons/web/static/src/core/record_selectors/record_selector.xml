@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
 
     <t t-name="web.RecordSelector" >
-        <div class="o_input d-flex flex-wrap gap-1 o_record_selector">
+        <div class="x_input d-flex flex-wrap gap-1 x_record_selector">
             <RecordAutocomplete
                 resModel="props.resModel"
                 value="displayName"
@@ -15,7 +15,7 @@
                 getIds="() => []"
                 update.bind="update"
             />
-            <span class="o_dropdown_button"/>
+            <span class="x_dropdown_button"/>
         </div>
     </t>
 

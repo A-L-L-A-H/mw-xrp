@@ -54,8 +54,8 @@ $rtl-fa-classes: (
     'fa-chevron-left',
     'fa-arrow-right',
     'fa-arrow-left',
-    'fa-hand-o-right',
-    'fa-hand-o-left',
+    'fa-hand-x-right',
+    'fa-hand-x-left',
     'fa-arrow-circle-right',
     'fa-arrow-circle-left',
     'fa-caret-right',
@@ -74,17 +74,17 @@ $rtl-fa-classes: (
     'fa-long-arrow-left',
     'fa-toggle-right',
     'fa-toggle-left',
-    'fa-caret-square-o-right',
-    'fa-arrow-circle-o-left',
-    'fa-arrow-circle-o-right',
-    'fa-caret-square-o-left'
+    'fa-caret-square-x-right',
+    'fa-arrow-circle-x-left',
+    'fa-arrow-circle-x-right',
+    'fa-caret-square-x-left'
 );
 
 // This is rtl language specific fix
 // It will override the font awesome symbols and flip them 180 degree
 
 @each $class in $rtl-fa-classes {
-    .o_rtl .fa.#{$class} {
+    .x_rtl .fa.#{$class} {
         @extend %rtl-transform;
     }
 }

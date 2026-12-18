@@ -14,7 +14,7 @@ function makeBarcodeInput() {
     inputEl.setAttribute("style", "position:fixed;top:50%;transform:translateY(-50%);z-index:-1;opacity:0");
     inputEl.setAttribute("autocomplete", "off");
     inputEl.setAttribute("inputmode", "none"); // magic! prevent native keyboard from popping
-    inputEl.classList.add("o-barcode-input");
+    inputEl.classList.add("x-barcode-input");
     inputEl.setAttribute('name', 'barcode');
     return inputEl;
 }

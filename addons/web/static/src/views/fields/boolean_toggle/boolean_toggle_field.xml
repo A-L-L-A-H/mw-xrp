@@ -3,7 +3,7 @@
 
     <t t-name="web.BooleanToggleField" t-inherit="web.BooleanField" t-inherit-mode="primary">
         <xpath expr="//CheckBox" position="attributes">
-            <attribute name="className">'o_field_boolean o_boolean_toggle form-switch'</attribute>
+            <attribute name="className">'x_field_boolean x_boolean_toggle form-switch'</attribute>
         </xpath>
         <xpath expr="//CheckBox" position="inside">
             &#8203; <!-- Zero width space needed to set height -->

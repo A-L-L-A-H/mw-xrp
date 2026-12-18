@@ -10,8 +10,8 @@
                 <field name="has_work_entries" invisible="1"/>
                 <button invisible="not has_work_entries" type="object" class="oe_stat_button" id="open_work_entries"
                     icon="fa-calendar" name="action_open_work_entries">
-                    <div class="o_stat_info">
-                            <span class="o_stat_text">
+                    <div class="x_stat_info">
+                            <span class="x_stat_text">
                             Work Entries
                             </span>
                         </div>

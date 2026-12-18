@@ -1,5 +1,5 @@
-:root .o_hidden {
-    // Add `:root` as parent selector to increase '.o_hidden' hierarchy.
+:root .x_hidden {
+    // Add `:root` as parent selector to increase '.x_hidden' hierarchy.
     // The aim is to ensure that it overrides any bootstrap default layout
     // class (eg. d-flex).
     // TODO: After migrating to BTS5 review how layout/visibility classes
@@ -7,31 +7,31 @@
     display: none!important;
 }
 
-.o_disabled {
+.x_disabled {
     pointer-events: none;
-    opacity: $o-opacity-disabled;
+    opacity: $x-opacity-disabled;
 }
 
-.o_text_overflow {
-    @include o-text-overflow;
+.x_text_overflow {
+    @include x-text-overflow;
 }
 
 .dropdown-menu {
-    max-height: $o-dropdown-max-height;
+    max-height: $x-dropdown-max-height;
     overflow: auto;
     background-clip: border-box;
 }
 .dropdown-toggle {
     white-space: nowrap;
 
-    &.o-no-caret {
+    &.x-no-caret {
         &::before, &::after {
             content: normal;
         }
     }
 }
 
-.o_catch_attention {
+.x_catch_attention {
     position: relative;
     z-index: 1;
     animation: catchAttention 200ms ease 0s infinite normal;
@@ -47,7 +47,7 @@
 // @param {color}  --treeEntry--beforeAfter-color - Lines color
 // @param {color}  --treeEntry--beforeAfter-left - Lines left position
 // ----------------------------------------------------------------------------
-.o_treeEntry {
+.x_treeEntry {
     $-padding-h: var(--treeEntry-padding-h, #{map-get($spacers, 4)});
     $-padding-v: var(--treeEntry-padding-v, #{map-get($spacers, 2)});
 
@@ -104,10 +104,10 @@
     }
 }
 
-span.o_force_ltr {
+span.x_force_ltr {
     display: inline;
 }
-.o_force_ltr {
+.x_force_ltr {
     unicode-bidi: embed; // ensure element has level of embedding for direction
     /*rtl:ignore*/
     direction: ltr;
@@ -118,41 +118,41 @@ span.o_force_ltr {
 [type="url"],
 [type="email"],
 [type="number"],
-.o_force_ltr {
+.x_force_ltr {
   text-align: end !important;
 }
 */
 
 // To fill the available space while keeping aspect ratio (crop).
 // Assuming the important part of the image is its center.
-.o_object_fit_cover {
+.x_object_fit_cover {
     object-fit: cover;
 }
 
-.o_object_fit_contain {
+.x_object_fit_contain {
     object-fit: contain;
 }
 
-.o_image_24_cover {
+.x_image_24_cover {
     width: 24px;
     height: 24px;
     object-fit: cover;
 }
 
-.o_image_40_cover {
+.x_image_40_cover {
     width: 40px;
     height: 40px;
     object-fit: cover;
 }
 
-.o_image_64_cover {
+.x_image_64_cover {
     width: 64px;
     height: 64px;
     object-fit: cover;
 }
 
 // Keep ratio but avoid cropping (so part of the background becomes visible).
-.o_image_64_contain {
+.x_image_64_contain {
     width: 64px;
     height: 64px;
     object-fit: contain;
@@ -160,7 +160,7 @@ span.o_force_ltr {
 
 // When having a square is not necessary, the image will take less space if any
 // of its width or height is smaller than 64px.
-.o_image_64_max {
+.x_image_64_max {
     max-width: 64px;
     max-height: 64px;
 }

@@ -5,7 +5,7 @@ class PurchaseAdditionalTourSteps {
         return [
             {
                 auto: true, // Useless final step to trigger congratulation message
-                trigger: ".o_purchase_order",
+                trigger: ".x_purchase_order",
             },
         ];
     }

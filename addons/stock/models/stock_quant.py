@@ -431,7 +431,7 @@ class StockQuant(models.Model):
             'context': ctx,
             'domain': [('location_id.usage', 'in', ['internal', 'transit'])],
             'help': """
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     {}
                 </p>
                 <p>
@@ -1336,7 +1336,7 @@ class StockQuant(models.Model):
             'context': ctx,
             'domain': domain,
             'help': """
-                <p class="o_view_nocontent_empty_folder">{}</p>
+                <p class="x_view_nocontent_empty_folder">{}</p>
                 <p>{}</p>
                 """.format(_('No Stock On Hand'),
                            _('This analysis gives you an overview of the current stock level of your products.')),

@@ -29,7 +29,7 @@
                        role="button"
                        target="new"
                     >
-                        <i class="oi oi-fw o_button_icon oi-arrow-right"/>
+                        <i class="oi oi-fw x_button_icon oi-arrow-right"/>
                         Enable recurring payments on Razorpay
                     </a>
                 </div>

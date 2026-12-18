@@ -1,7 +1,7 @@
 /** @xrp-module */
 
 export const CommandResult = {
-    Success: "Success", // should be imported from o-spreadsheet instead of redefined here
+    Success: "Success", // should be imported from x-spreadsheet instead of redefined here
     FilterNotFound: "FilterNotFound",
     InvalidFilterMove: "InvalidFilterMove",
     DuplicatedFilterLabel: "DuplicatedFilterLabel",

@@ -78,12 +78,12 @@
         <field name="domain">[('holiday_type','=','employee')]</field>
         <field name="context">{'search_default_group_type': 1}</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 No data yet!
             </p>
         </field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_empty_folder">
+            <p class="x_view_nocontent_empty_folder">
                 No data to display
             </p>
         </field>

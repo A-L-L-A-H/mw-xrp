@@ -1,7 +1,7 @@
 // Variables
-$o-cw-popup-avatar-size: 16px;
+$x-cw-popup-avatar-size: 16px;
 
-.o_cw_popover {
+.x_cw_popover {
     width: 448px;
     z-index: $zindex-modal - 1;
     font-size: $font-size-base;
@@ -18,22 +18,22 @@ $o-cw-popup-avatar-size: 16px;
         background: none;
     }
 
-    .o_footer_shrink {
+    .x_footer_shrink {
         padding-top: 0px;
         padding-bottom: 0px;
     }
-    .o_cw_popover_close {
+    .x_cw_popover_close {
         cursor: pointer;
     }
 
-    .o_calendar_avatars {
+    .x_calendar_avatars {
         line-height: 1;
     }
 
-    .o_calendar_avatars img {
+    .x_calendar_avatars img {
         margin-right: 0.4rem;
-        width: $o-cw-popup-avatar-size;
-        height: $o-cw-popup-avatar-size;
+        width: $x-cw-popup-avatar-size;
+        height: $x-cw-popup-avatar-size;
         border-radius: 100%;
     }
 
@@ -42,11 +42,11 @@ $o-cw-popup-avatar-size: 16px;
         border: none;
     }
 
-    .o_cw_popover_field .o_field_widget {
-        @include o-text-overflow(block);
+    .x_cw_popover_field .x_field_widget {
+        @include x-text-overflow(block);
     }
 
-    .o_cw_popover_fields_secondary {
+    .x_cw_popover_fields_secondary {
         max-height: 170px; // Fallback for old browsers
         max-height: 25vh;
         overflow: auto;
@@ -63,7 +63,7 @@ $o-cw-popup-avatar-size: 16px;
 
     .fc-rtl & {
         text-align: right;
-        .o_calendar_avatars {
+        .x_calendar_avatars {
             > div {
                 justify-content: flex-end;
             }
@@ -79,11 +79,11 @@ $o-cw-popup-avatar-size: 16px;
     }
 }
 
-@for $i from 1 through length($o-colors-complete) {
-    $color: nth($o-colors-complete, $i);
-    $color-subtle: mix($o-white, $color, 55%);
+@for $i from 1 through length($x-colors-complete) {
+    $color: nth($x-colors-complete, $i);
+    $color-subtle: mix($x-white, $color, 55%);
 
-    .modal.o_technical_modal.o_modal_full .modal-dialog .modal-content.o_calendar_color_#{$i - 1} {
+    .modal.x_technical_modal.x_modal_full .modal-dialog .modal-content.x_calendar_color_#{$i - 1} {
         .modal-header {
             background-color: $color-subtle;
 
@@ -93,7 +93,7 @@ $o-cw-popup-avatar-size: 16px;
         }
     }
 
-    .o_cw_popover.o_calendar_color_#{$i - 1} {
+    .x_cw_popover.x_calendar_color_#{$i - 1} {
         .card-header,
         .card-header .popover-header {
             background-color: lighten($color-subtle, 10%);

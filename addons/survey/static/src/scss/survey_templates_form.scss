@@ -4,7 +4,7 @@
   only for this.
   TODO: SmartPeople Fixme - cleaner solution? be my guest!
  **********************************************************/
-div.o_frontend_to_backend_nav {
+div.x_frontend_to_backend_nav {
     display: none !important;
 }
 
@@ -18,7 +18,7 @@ $dynamic-text-color: if(lightness($body-bg) > 50%, $gray-900, $gray-100);
 // When changing the background from one section to another, the overlay will become opaque to simulate a fade out of
 // the background image. This ensure a smooth transition from one background to another, likewise the question
 // transition.
-.o_survey_background {
+.x_survey_background {
     height: 100%;
     overflow: auto;
     transition: box-shadow 0.3s ease-in-out;
@@ -29,38 +29,38 @@ $dynamic-text-color: if(lightness($body-bg) > 50%, $gray-900, $gray-100);
         opacity: 0.7;
         color: $dynamic-text-color !important;
     }
-    &.o_survey_background_shadow {
+    &.x_survey_background_shadow {
         box-shadow: inset 0 0 0 10000px rgba(255,255,255,.7);
         color: $gray-900 !important;
         .text-muted {
             color: $gray-900 !important;
         }
     }
-    &.o_survey_background_transition {
+    &.x_survey_background_transition {
         box-shadow: inset 0 0 0 10000px rgba(255,255,255,1);
     }
 }
 
-.o_survey_wrap {
+.x_survey_wrap {
     min-height: 100%;
 }
 
 // Safari(v 7.1+) specific fix (min-height given above doesn't work with safari)
 // see https://stackoverflow.com/a/25975282 for info on safari specific css
-_::-webkit-full-page-media, _:future, :root .o_survey_wrap {
+_::-webkit-full-page-media, _:future, :root .x_survey_wrap {
     min-height: 90vh;
 }
 
-.o_survey_progress_wrapper {
+.x_survey_progress_wrapper {
     min-width: 7rem;
     max-width: 11rem;
 
-    .o_survey_progress {
+    .x_survey_progress {
         height:0.5em;
     }
 }
 
-.o_survey_navigation_wrapper .o_survey_navigation_submit {
+.x_survey_navigation_wrapper .x_survey_navigation_submit {
     cursor: pointer;
 
     &:disabled {
@@ -72,16 +72,16 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
     }
 }
 
-.o_survey_timer {
+.x_survey_timer {
     min-height: 1.2rem;
 }
 
-.o_survey_brand_message {
+.x_survey_brand_message {
     background-color: rgba(255,255,255,0.7);
 }
 
-.o_survey_form, .o_survey_print, .o_survey_session_manage, .o_survey_quick_access {
-    .o_survey_question_error {
+.x_survey_form, .x_survey_print, .x_survey_session_manage, .x_survey_quick_access {
+    .x_survey_question_error {
         height: 0px;
         transition: height .5s ease;
         line-height: 4rem;
@@ -91,18 +91,18 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
     }
 
     fieldset[disabled] {
-        .o_survey_question_text_box,
-        .o_survey_question_date,
-        .o_survey_question_datetime,
-        .o_survey_question_numerical_box {
+        .x_survey_question_text_box,
+        .x_survey_question_date,
+        .x_survey_question_datetime,
+        .x_survey_question_numerical_box {
             padding-left: 0px;
         }
     }
 
-    .o_survey_question_text_box,
-    .o_survey_question_date,
-    .o_survey_question_datetime,
-    .o_survey_question_numerical_box {
+    .x_survey_question_text_box,
+    .x_survey_question_date,
+    .x_survey_question_datetime,
+    .x_survey_question_numerical_box {
         border: 0px;
         border-bottom: 1px solid $primary;
         &:disabled {
@@ -113,17 +113,17 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         &:focus {
             box-shadow: none;
         }
-        .o_survey_background_shadow & {
+        .x_survey_background_shadow & {
             color: $gray-900 !important;
         }
     }
 
-    div.bg-danger, div.bg-success, div.o_survey_question_skipped {
-        .o_survey_question_char_box,
-        .o_survey_question_date,
-        .o_survey_question_datetime,
-        .o_survey_question_numerical_box,
-        .o_survey_question_text_box {
+    div.bg-danger, div.bg-success, div.x_survey_question_skipped {
+        .x_survey_question_char_box,
+        .x_survey_question_date,
+        .x_survey_question_datetime,
+        .x_survey_question_numerical_box,
+        .x_survey_question_text_box {
             border: 0;
             color: $white !important;
             font-weight: $font-weight-bold;
@@ -131,7 +131,7 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         }
     }
 
-    .o_survey_choice_btn {
+    .x_survey_choice_btn {
         transition: background-color 0.3s ease;
         flex: 1 0 300px;
         color: $primary;
@@ -144,10 +144,10 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
             font-size: large;
         }
 
-        &.o_survey_selected i.fa-circle-thin,
-        &.o_survey_selected i.fa-square-o,
-        &:not(.o_survey_selected) i.fa-check-circle,
-        &:not(.o_survey_selected) i.fa-check-square {
+        &.x_survey_selected i.fa-circle-thin,
+        &.x_survey_selected i.fa-square-o,
+        &:not(.x_survey_selected) i.fa-check-circle,
+        &:not(.x_survey_selected) i.fa-check-square {
             display: none;
         }
     }
@@ -156,17 +156,17 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         font-weight: 300;
     }
 
-    .o_survey_question_matrix {
+    .x_survey_question_matrix {
         td {
             min-width: 100px;
             i {
                 font-size: 22px;
                 display: none;
-                &.o_survey_matrix_empty_checkbox {
+                &.x_survey_matrix_empty_checkbox {
                     display: inline;
                 }
             }
-            .o_survey_choice_key {
+            .x_survey_choice_key {
                 left: 10px;
                 right: auto;
                 top: 12px;
@@ -175,10 +175,10 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
                 }
             }
 
-            &.o_survey_selected {
+            &.x_survey_selected {
                 i {
                     display: inline;
-                    &.o_survey_matrix_empty_checkbox {
+                    &.x_survey_matrix_empty_checkbox {
                         display: none;
                     }
                 }
@@ -203,8 +203,8 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
     }
 }
 
-.o_survey_quick_access {
-    .o_survey_error {
+.x_survey_quick_access {
+    .x_survey_error {
         min-height: 2rem;
     }
     #session_code {
@@ -212,8 +212,8 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
     }
 }
 
-.o_survey_form, .o_survey_session_manage {
-    .o_survey_question_matrix {
+.x_survey_form, .x_survey_session_manage {
+    .x_survey_question_matrix {
         th {
             background-color: $primary;
         }
@@ -227,27 +227,27 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
                     Form Specific Style
  **********************************************************/
 
-.o_survey_form {
+.x_survey_form {
     min-height: 25rem;
 
-    .o_survey_choice_btn {
+    .x_survey_choice_btn {
         cursor: pointer;
         background-color: rgba($primary, 0.1);
         box-shadow: $primary 0px 0px 0px 1px;
 
-        &.o_survey_selected {
+        &.x_survey_selected {
             box-shadow: $primary 0px 0px 0px 2px;
         }
 
         &:hover {
             background-color: rgba($primary, 0.3);
-            .o_survey_choice_key span.o_survey_key {
+            .x_survey_choice_key span.x_survey_key {
                 opacity: 1;
             }
         }
     }
 
-    .o_survey_choice_img img {
+    .x_survey_choice_img img {
         max-width: 95%;
         max-height: 60vh;
         cursor: zoom-in;
@@ -257,14 +257,14 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         }
     }
 
-    .o_survey_choice_key {
+    .x_survey_choice_key {
         width: 25px;
         height: 25px;
         border: 1px solid $primary;
         span {
             font-size: smaller;
             top: -1px;
-            &.o_survey_key {
+            &.x_survey_key {
                 right: 21px;
                 border: 1px solid $primary;
                 border-right: 0px;
@@ -279,10 +279,10 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         }
     }
 
-    .o_survey_question_matrix td:hover {
+    .x_survey_question_matrix td:hover {
         background-color: rgba($primary, 0.5);
         cursor: pointer;
-        .o_survey_choice_key span.o_survey_key {
+        .x_survey_choice_key span.x_survey_key {
             opacity: 1;
         }
     }
@@ -292,7 +292,7 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
                 Survey Session Specific Style
  **********************************************************/
 
-.o_survey_session_manage {
+.x_survey_session_manage {
     h1 {
         font-size: 3rem;
     }
@@ -301,14 +301,14 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         font-size: 2.5rem;
     }
 
-    .o_survey_session_navigation {
+    .x_survey_session_navigation {
         position: fixed;
         padding: 1rem;
         top: calc(50% - 0.5rem);
         cursor: pointer;
         max-width: 10%;
 
-        &.o_survey_session_navigation_next {
+        &.x_survey_session_navigation_next {
             right: 1rem;
             border: 2px solid #35979c;
             border-radius: 5px;
@@ -318,16 +318,16 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
             }
         }
 
-        &.o_survey_session_navigation_previous {
+        &.x_survey_session_navigation_previous {
             left: 1rem;
         }
     }
 
-    .o_survey_manage_fontsize_14 {
+    .x_survey_manage_fontsize_14 {
         font-size: 1.4rem;
     }
 
-    .o_survey_question_header {
+    .x_survey_question_header {
         top: 1em;
         > div {
             width: 400px;
@@ -344,8 +344,8 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         }
     }
 
-    .o_survey_session_manage_container {
-        .o_survey_choice_key {
+    .x_survey_session_manage_container {
+        .x_survey_choice_key {
             display: none;
         }
 
@@ -353,15 +353,15 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
             padding-top: 5rem !important;
         }
 
-        .o_survey_session_results {
+        .x_survey_session_results {
             display: flex; // here and not d-flex because we need to be able to fade-out
 
             .mb-6 {
                 margin-bottom: 6rem;
             }
 
-            .o_survey_session_text_answer {
-                .o_survey_session_text_answer_container {
+            .x_survey_session_text_answer {
+                .x_survey_session_text_answer_container {
                     border: solid 1.6px;
                     border-radius: 0.6rem;
                     font-size: 1.4rem;
@@ -377,56 +377,56 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
             }
         }
 
-        .o_survey_session_leaderboard {
+        .x_survey_session_leaderboard {
             display: flex; // here and not d-flex because we need to be able to fade-out
-            .o_survey_leaderboard_buttons {
+            .x_survey_leaderboard_buttons {
                 line-height: 4rem;
                 font-variant: small-caps;
             }
         }
     }
 
-    .o_survey_session_copy {
+    .x_survey_session_copy {
         cursor: pointer;
     }
 }
 
-.o_survey_session_leaderboard {
+.x_survey_session_leaderboard {
     font-size: 1.4rem;
 
-    .o_survey_session_leaderboard_container {
+    .x_survey_session_leaderboard_container {
         height: calc(2.8rem * 15);
     }
 
-    .o_survey_session_leaderboard_item {
+    .x_survey_session_leaderboard_item {
         line-height: 2.4rem;
         width: 100%;
         transition: top ease-in-out .3s;
 
-        .o_survey_session_leaderboard_score {
+        .x_survey_session_leaderboard_score {
             width: 6.5rem;
             padding-top: .2rem;
             height: 2.8rem;
         }
 
-        .o_survey_session_leaderboard_bar, .o_survey_session_leaderboard_bar_question {
+        .x_survey_session_leaderboard_bar, .x_survey_session_leaderboard_bar_question {
             height: 2.8rem;
         }
 
-        .o_survey_session_leaderboard_bar {
+        .x_survey_session_leaderboard_bar {
             min-width: 3rem;
             background-color: #007A77;
             z-index: 2;
         }
 
-        .o_survey_session_leaderboard_bar_question_score {
+        .x_survey_session_leaderboard_bar_question_score {
             top: .2rem;
             right: .5rem;
             width: 20rem;
             z-index: 1;
         }
 
-        .o_survey_session_leaderboard_name {
+        .x_survey_session_leaderboard_name {
             padding-top: .2rem;
             width: 7.5rem;
             overflow: hidden;
@@ -440,8 +440,8 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
                    Print Specific Style
  **********************************************************/
 
-.o_survey_print {
-    .o_survey_choice_btn {
+.x_survey_print {
+    .x_survey_choice_btn {
         background-color: $gray-500;
         border-color: transparent;
         cursor: default;
@@ -452,7 +452,7 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
             opacity: 0.6;
         }
 
-        &.o_survey_selected {
+        &.x_survey_selected {
             background-color: $gray-600;
             opacity: 1;
         }
@@ -461,7 +461,7 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
         }
     }
 
-    .o_survey_question_matrix {
+    .x_survey_question_matrix {
         th {
             /* important needed to force override bg-primary set on th in the template */
             background-color: $gray-600 !important;
@@ -472,20 +472,20 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
                 cursor: default;
             }
         }
-        i.fa-check-square, i.fa-check-circle, i.o_survey_matrix_empty_checkbox {
+        i.fa-check-square, i.fa-check-circle, i.x_survey_matrix_empty_checkbox {
             color: $gray-600;
         }
     }
 
-    .o_survey_question_skipped {
+    .x_survey_question_skipped {
         background-color: darken($warning, 10%);
     }
 
-    .o_survey_choice_question_skipped {
+    .x_survey_choice_question_skipped {
         color: darken($warning, 10%);
     }
 
-    .o_survey_choice_img img {
+    .x_survey_choice_img img {
         cursor: default;
         &:hover {
             box-shadow: none;
@@ -499,14 +499,14 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
     to indicate that the user can close it by clicking out.
  **********************************************************/
 
-.o_survey_img_zoom_modal {
+.x_survey_img_zoom_modal {
     cursor: pointer;
-    .o_survey_img_zoom_dialog {
+    .x_survey_img_zoom_dialog {
         background-color: rgba(0,0,0,0.65);
         @include media-breakpoint-down(sm) {
             height: 80% !important;
         }
-        .o_survey_img_zoom_body {
+        .x_survey_img_zoom_body {
             font-size: 1.5rem;
             img {
                 max-width: 90%;
@@ -514,14 +514,14 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
                 max-height: 90%;
                 object-fit: contain;
             }
-            .o_survey_img_zoom_close_btn {
+            .x_survey_img_zoom_close_btn {
                 right: 12px;
                 top: 12px;
                 z-index: 1;
             }
-            .o_survey_img_zoom_controls_wrapper {
+            .x_survey_img_zoom_controls_wrapper {
                 bottom: 5%;
-                .o_survey_img_zoom_in_btn, .o_survey_img_zoom_out_btn {
+                .x_survey_img_zoom_in_btn, .x_survey_img_zoom_out_btn {
                     background-color: rgba(0,0,0,0.65);
                     &:hover .fa {
                         color: grey;
@@ -534,7 +534,7 @@ _::-webkit-full-page-media, _:future, :root .o_survey_wrap {
 
 // Avoid shifting (due to scroll bar) when opening the image zoom widget
 .modal-open {
-    .o_survey_background {
+    .x_survey_background {
         overflow: auto !important;
     }
  }

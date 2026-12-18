@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
 
     <t t-name="stock.ForecastedWarehouseFilter">
-        <Dropdown t-if="displayWarehouseFilter" menuClass="o_filter_menu"
+        <Dropdown t-if="displayWarehouseFilter" menuClass="x_filter_menu"
         class="'btn-group'" togglerClass="'btn btn-secondary'">
             <t t-set-slot="toggler">
                 <span class="fa fa-home"/> Warehouse: <t t-out="activeWarehouse.name"/>

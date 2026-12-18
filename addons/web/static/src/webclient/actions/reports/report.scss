@@ -1,6 +1,6 @@
-$o-default-report-font: 'Lato' !default;
-$o-default-report-primary-color: rgb(0, 0, 0) !default;
-$o-default-report-secondary-color: rgb(0, 0, 0) !default;
+$x-default-report-font: 'Lato' !default;
+$x-default-report-primary-color: rgb(0, 0, 0) !default;
+$x-default-report-secondary-color: rgb(0, 0, 0) !default;
 
 // wkhtmltopdf doesn't support CSS custom properties (--name-stuff)
 // It doesn't support CSS's rgba function
@@ -40,7 +40,7 @@ html, body {
 body {
     color: #000 !important;
     word-wrap: break-word;
-    font-family: $o-default-report-font;
+    font-family: $x-default-report-font;
 }
 
 h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
@@ -77,10 +77,10 @@ p, span, strong, em {
     line-height: 1.5;
 }
 
-span.o_force_ltr {
+span.x_force_ltr {
     display: inline;
 }
-.o_force_ltr, .o_field_phone {
+.x_force_ltr, .x_field_phone {
     unicode-bidi: embed; // ensure element has level of embedding for direction
     /*rtl:ignore*/
     direction: ltr;
@@ -112,13 +112,13 @@ span.o_force_ltr {
     display: none;
 }
 
-.o_bold {
+.x_bold {
     font-weight: bolder;
 }
-.o_italic {
+.x_italic {
     font-style: italic;
 }
-.o_underline {
+.x_underline {
     text-decoration: underline;
 }
 
@@ -127,12 +127,12 @@ div#total {
     page-break-inside: avoid;
     table {
         tr {
-            &.o_subtotal,
-            &.o_total {
+            &.x_subtotal,
+            &.x_total {
                 td {
                     border-top: 1px solid black !important;
                 }
-                &.o_border_bottom {
+                &.x_border_bottom {
                     td {
                         border-bottom: 1px solid black !important;
                     }
@@ -149,7 +149,7 @@ table {
         }
     }
     thead {
-        &.o_black_border {
+        &.x_black_border {
             tr {
                 th {
                     border-bottom: 2px solid black !important;
@@ -171,7 +171,7 @@ ol {
 }
 
 /* Checklist */
-ul.o_checklist {
+ul.x_checklist {
     > li {
         list-style: none;
         position: relative;
@@ -188,7 +188,7 @@ ul.o_checklist {
             border: 1px solid;
             cursor: pointer;
         }
-        &.o_checked:after {
+        &.x_checked:after {
             content: "✓";
             transition: opacity .5s;
             position: absolute;
@@ -272,7 +272,7 @@ li.oe-nested {
     display: block;
 }
 
-.o_portal_address {
+.x_portal_address {
     span[itemprop="telephone"] {
         white-space: nowrap;
         display: inline-block;

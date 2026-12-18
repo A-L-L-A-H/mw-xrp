@@ -14,7 +14,7 @@ export class ActionDialog extends Dialog {
             () => {
                 if (this.modalRef.el.querySelector(".modal-footer").childElementCount > 1) {
                     const defaultButton = this.modalRef.el.querySelector(
-                        ".modal-footer button.o-default-button"
+                        ".modal-footer button.x-default-button"
                     );
                     defaultButton.classList.add("d-none");
                 }

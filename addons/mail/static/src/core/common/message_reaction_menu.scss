@@ -1,15 +1,15 @@
-.o-mail-MessageReactionMenu-avatar {
-    width: $o-mail-Avatar-size;
-    height: $o-mail-Avatar-size;
+.x-mail-MessageReactionMenu-avatar {
+    width: $x-mail-Avatar-size;
+    height: $x-mail-Avatar-size;
 }
 
-.o-mail-MessageReactionMenu {
+.x-mail-MessageReactionMenu {
     > .modal-body {
         padding: 0;
     }
 }
 
-.o-mail-MessageReactionMenu-persona:not(.o-isDeviceSmall) {
+.x-mail-MessageReactionMenu-persona:not(.x-isDeviceSmall) {
     &:not(:hover) button.fa-trash {
         opacity: 0;
     }

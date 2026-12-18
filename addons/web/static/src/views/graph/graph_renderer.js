@@ -95,7 +95,7 @@ export class GraphRenderer extends Component {
             }
             const tr = document.createElement("tr");
             const td = document.createElement("td");
-            tr.classList.add("o_show_more", "text-center", "fw-bold");
+            tr.classList.add("x_show_more", "text-center", "fw-bold");
             td.setAttribute("colspan", "2");
             td.innerText = _t("...");
             tr.appendChild(td);
@@ -634,7 +634,7 @@ export class GraphRenderer extends Component {
         }
         const viewContentTop = this.canvasRef.el.getBoundingClientRect().top;
         const legendTooltip = Object.assign(document.createElement("div"), {
-            className: "o_tooltip_legend popover p-3 pe-none",
+            className: "x_tooltip_legend popover p-3 pe-none",
             innerText: fullText,
         });
         legendTooltip.style.top = `${ev.clientY - viewContentTop}px`;

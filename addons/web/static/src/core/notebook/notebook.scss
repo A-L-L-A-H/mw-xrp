@@ -1,4 +1,4 @@
-.o_notebook {
+.x_notebook {
     --notebook-margin-x: 0;
     --notebook-padding-x: 0;
     --notebook-link-border-color: transparent;
@@ -6,7 +6,7 @@
     --notebook-link-border-color-hover: #{$gray-200};
     --notebook-link-border-color-active-accent: #{$border-color};
 
-    .o_notebook_headers {
+    .x_notebook_headers {
         margin: 0 var(--notebook-margin-x, 0);
         overflow-x: auto;
 
@@ -19,7 +19,7 @@
 
     .nav {
         padding: 0 var(--notebook-padding-x, 0);
-        background-color: $o-view-background-color;
+        background-color: $x-view-background-color;
     }
 
     .nav-item {
@@ -41,7 +41,7 @@
             &, &:hover, &:focus, &:active {
                 border-color: var(--notebook-link-border-color-active);
                 border-top-color: var(--notebook-link-border-color-active-accent, var(--notebook-link-border-color-active));
-                border-bottom-color: $o-view-background-color;
+                border-bottom-color: $x-view-background-color;
             }
         }
 
@@ -55,7 +55,7 @@
     }
 
     &.vertical {
-        .o_notebook_headers {
+        .x_notebook_headers {
             overflow-x: visible;
         }
 
@@ -79,17 +79,17 @@
                 &, &:hover, &:focus, &:active {
                     border-color: var(--notebook-link-border-color-active);
                     border-left-color: var(--notebook-link-border-color-active-accent, var(--notebook-link-border-color-active));
-                    border-right-color: $o-view-background-color;
+                    border-right-color: $x-view-background-color;
                 }
             }
         }
     }
 
     @include media-breakpoint-down(lg) {
-        .o_notebook_content .oe-toolbar {
-            @include o-position-sticky($top: 0px);
-            margin-left: var(--notebook-margin-x, $o-horizontal-padding);
-            margin-right: var(--notebook-margin-x, $o-horizontal-padding);
+        .x_notebook_content .oe-toolbar {
+            @include x-position-sticky($top: 0px);
+            margin-left: var(--notebook-margin-x, $x-horizontal-padding);
+            margin-right: var(--notebook-margin-x, $x-horizontal-padding);
             width: auto;
         }
     }

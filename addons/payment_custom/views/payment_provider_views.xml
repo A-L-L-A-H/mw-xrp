@@ -24,7 +24,7 @@
                 <attribute name="invisible">code == 'custom'</attribute>
             </group>
             <field name="pending_msg" position="after">
-                <div class="o_row" colspan="2"
+                <div class="x_row" colspan="2"
                      invisible="custom_mode != 'wire_transfer'">
                     <button string=" Reload Pending Message"
                             type="object"

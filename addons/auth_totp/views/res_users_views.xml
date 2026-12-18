@@ -23,22 +23,22 @@
                     <field name="totp_enabled" invisible="1"/>
                     <!-- For own user, allow to activate the two-factor Authentication -->
                     <div>
-                        <div class="o_horizontal_separator d-flex align-items-center mt-2 mb-4 text-uppercase fw-bolder small">Two-factor Authentication
+                        <div class="x_horizontal_separator d-flex align-items-center mt-2 mb-4 text-uppercase fw-bolder small">Two-factor Authentication
                                 <div invisible="totp_enabled">
                                     <button invisible="id == uid" name="action_totp_enable_wizard"
-                                            disabled="1" type="object" class="fa fa-toggle-off o_auth_2fa_btn disabled" aria-label="Enable 2FA"></button>
+                                            disabled="1" type="object" class="fa fa-toggle-off x_auth_2fa_btn disabled" aria-label="Enable 2FA"></button>
                                             <button invisible="id != uid" name="action_totp_enable_wizard"
-                                            type="object" class="fa fa-toggle-off o_auth_2fa_btn disabled pe-auto" aria-label="Enable 2FA"></button>
+                                            type="object" class="fa fa-toggle-off x_auth_2fa_btn disabled pe-auto" aria-label="Enable 2FA"></button>
                                 </div>
                                 <button invisible="not totp_enabled" name="action_totp_disable" type="object"
-                                class="fa fa-toggle-on o_auth_2fa_btn text-primary enabled" aria-label="Disable 2FA"></button>
+                                class="fa fa-toggle-on x_auth_2fa_btn text-primary enabled" aria-label="Disable 2FA"></button>
                             </div>
                             <span invisible="totp_enabled" class="text-muted">
                                 Two-factor Authentication ("2FA") is a system of double authentication.
                                 The first one is done with your password and the second one with a code you get from a dedicated mobile app.
                                 Popular ones include Authy, Google Authenticator or the Microsoft Authenticator.
                                 <a href="https://www.flectrahq.com/documentation/17.0/applications/general/auth/2fa.html" title="Learn More" target="_blank">
-                                    <i title="Documentation" class="fa fa-fw o_button_icon fa-info-circle"></i>
+                                    <i title="Documentation" class="fa fa-fw x_button_icon fa-info-circle"></i>
                                     Learn More
                                 </a>
                                 </span>
@@ -71,11 +71,11 @@
             <group name="auth" position="after">
                 <field name="totp_enabled" invisible="1"/>
                 <div>
-                    <div class="o_horizontal_separator mt-2 mb-4 text-uppercase fw-bolder small">Two-factor Authentication
+                    <div class="x_horizontal_separator mt-2 mb-4 text-uppercase fw-bolder small">Two-factor Authentication
                         <button invisible="totp_enabled" name="action_totp_enable_wizard"
-                            type="object" class="fa fa-toggle-off o_auth_2fa_btn" aria-label="Enable 2FA"/>
+                            type="object" class="fa fa-toggle-off x_auth_2fa_btn" aria-label="Enable 2FA"/>
                         <button invisible="not totp_enabled" name="action_totp_disable"
-                            type="object" class="fa fa-toggle-on o_auth_2fa_btn text-primary" aria-label="Disable 2FA"/>
+                            type="object" class="fa fa-toggle-on x_auth_2fa_btn text-primary" aria-label="Disable 2FA"/>
                     </div>
                     <span invisible="not totp_enabled" class="text-muted">Your account is protected!</span>
                     <span invisible="totp_enabled" class="text-muted">
@@ -83,7 +83,7 @@
                         The first one is done with your password and the second one with a code you get from a dedicated mobile app.
                         Popular ones include Authy, Google Authenticator or the Microsoft Authenticator.
                         <a href="https://www.flectrahq.com/documentation/17.0/applications/general/auth/2fa.html" title="Learn More" target="_blank">
-                            <i title="Documentation" class="fa fa-fw o_button_icon fa-info-circle"></i>
+                            <i title="Documentation" class="fa fa-fw x_button_icon fa-info-circle"></i>
                             Learn More
                         </a>
                     </span>

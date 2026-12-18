@@ -99,21 +99,21 @@ export class ColorPalette extends Component {
             const $el = $(this.el);
             this.$ = $el.find.bind($el);
 
-            $el.on('click', '.o_we_color_btn', this._onColorButtonClick.bind(this));
-            $el.on('mouseenter', '.o_we_color_btn', this._onColorButtonEnter.bind(this));
-            $el.on('mouseleave', '.o_we_color_btn', this._onColorButtonLeave.bind(this));
+            $el.on('click', '.x_we_color_btn', this._onColorButtonClick.bind(this));
+            $el.on('mouseenter', '.x_we_color_btn', this._onColorButtonEnter.bind(this));
+            $el.on('mouseleave', '.x_we_color_btn', this._onColorButtonLeave.bind(this));
 
-            $el.on('click', '.o_custom_gradient_editor .o_custom_gradient_btn', this._onGradientCustomButtonClick.bind(this));
-            $el.on('click', '.o_custom_gradient_editor', this._onPanelClick.bind(this));
-            $el.on('change', '.o_custom_gradient_editor input[type="text"]', this._onGradientInputChange.bind(this));
-            $el.on('keypress', '.o_custom_gradient_editor input[type="text"]', this._onGradientInputKeyPress.bind(this));
-            $el.on('click', '.o_custom_gradient_editor we-button:not(.o_remove_color)', this._onGradientButtonClick.bind(this));
-            $el.on('mouseenter', '.o_custom_gradient_editor we-button:not(.o_remove_color)', this._onGradientButtonEnter.bind(this));
-            $el.on('mouseleave', '.o_custom_gradient_editor we-button:not(.o_remove_color)', this._onGradientButtonLeave.bind(this));
+            $el.on('click', '.x_custom_gradient_editor .x_custom_gradient_btn', this._onGradientCustomButtonClick.bind(this));
+            $el.on('click', '.x_custom_gradient_editor', this._onPanelClick.bind(this));
+            $el.on('change', '.x_custom_gradient_editor input[type="text"]', this._onGradientInputChange.bind(this));
+            $el.on('keypress', '.x_custom_gradient_editor input[type="text"]', this._onGradientInputKeyPress.bind(this));
+            $el.on('click', '.x_custom_gradient_editor we-button:not(.x_remove_color)', this._onGradientButtonClick.bind(this));
+            $el.on('mouseenter', '.x_custom_gradient_editor we-button:not(.x_remove_color)', this._onGradientButtonEnter.bind(this));
+            $el.on('mouseleave', '.x_custom_gradient_editor we-button:not(.x_remove_color)', this._onGradientButtonLeave.bind(this));
 
-            $el.on('click', '.o_custom_gradient_scale', this._onGradientPreviewClick.bind(this));
+            $el.on('click', '.x_custom_gradient_scale', this._onGradientPreviewClick.bind(this));
             // Note: _onGradientSliderClick on slider is attached at slider creation.
-            $el.on('click', '.o_custom_gradient_editor .o_remove_color', this._onGradientDeleteClick.bind(this));
+            $el.on('click', '.x_custom_gradient_editor .x_remove_color', this._onGradientDeleteClick.bind(this));
 
             await this.start();
         });
@@ -170,7 +170,7 @@ export class ColorPalette extends Component {
      * @override
      */
     async start() {
-        const switchPaneButtons = this.el.querySelectorAll('.o_we_colorpicker_switch_pane_btn');
+        const switchPaneButtons = this.el.querySelectorAll('.x_we_colorpicker_switch_pane_btn');
 
         let colorpickerEl;
         if (this.colorpickerTemplate) {
@@ -178,17 +178,17 @@ export class ColorPalette extends Component {
         } else {
             colorpickerEl = document.createElement("colorpicker");
             const sectionEl = document.createElement('DIV');
-            sectionEl.classList.add('o_colorpicker_section');
+            sectionEl.classList.add('x_colorpicker_section');
             sectionEl.dataset.name = 'common';
             colorpickerEl.appendChild(sectionEl);
         }
-        colorpickerEl.querySelectorAll('button').forEach(el => el.classList.add('o_we_color_btn'));
+        colorpickerEl.querySelectorAll('button').forEach(el => el.classList.add('x_we_color_btn'));
 
         // Populate tabs based on the tabs configuration indicated in this.tabs
         this.tabs.forEach((tab, index) => {
             // Append pickers to section
-            let sectionEl = this.el.querySelector(`.o_colorpicker_sections[data-color-tab="${tab.id}"]`);
-            const container = sectionEl.querySelector('.o_colorpicker_section_container');
+            let sectionEl = this.el.querySelector(`.x_colorpicker_sections[data-color-tab="${tab.id}"]`);
+            const container = sectionEl.querySelector('.x_colorpicker_section_container');
             if (container) {
                 sectionEl = container;
             }
@@ -201,7 +201,7 @@ export class ColorPalette extends Component {
                         break;
                     case 'custom':
                         pickerEl = document.createElement('DIV');
-                        pickerEl.classList.add("o_colorpicker_section");
+                        pickerEl.classList.add("x_colorpicker_section");
                         pickerEl.dataset.name = 'custom';
                         break;
                     default:
@@ -245,19 +245,19 @@ export class ColorPalette extends Component {
         if (this.pickers['custom_gradient']) {
             const editor = this.pickers['custom_gradient'];
             this.gradientEditorParts = {
-                'customButton': editor.querySelector('.o_custom_gradient_btn'),
-                'customContent': editor.querySelector('.o_color_picker_inputs'),
+                'customButton': editor.querySelector('.x_custom_gradient_btn'),
+                'customContent': editor.querySelector('.x_color_picker_inputs'),
                 'linearButton': editor.querySelector('we-button[data-gradient-type="linear-gradient"]'),
-                'angleRow': editor.querySelector('.o_angle_row'),
+                'angleRow': editor.querySelector('.x_angle_row'),
                 'angle': editor.querySelector('input[data-name="angle"]'),
                 'radialButton': editor.querySelector('we-button[data-gradient-type="radial-gradient"]'),
-                'positionRow': editor.querySelector('.o_position_row'),
+                'positionRow': editor.querySelector('.x_position_row'),
                 'positionX': editor.querySelector('input[data-name="positionX"]'),
                 'positionY': editor.querySelector('input[data-name="positionY"]'),
-                'sizeRow': editor.querySelector('.o_size_row'),
-                'scale': editor.querySelector('.o_custom_gradient_scale div'),
-                'sliders': editor.querySelector('.o_slider_multi'),
-                'deleteButton': editor.querySelector('.o_remove_color'),
+                'sizeRow': editor.querySelector('.x_size_row'),
+                'scale': editor.querySelector('.x_custom_gradient_scale div'),
+                'sliders': editor.querySelector('.x_slider_multi'),
+                'deleteButton': editor.querySelector('.x_remove_color'),
             };
             const gradient = weUtils.isColorGradient(this.props.selectedColor) && this.props.selectedColor;
             this._selectGradient(gradient);
@@ -286,7 +286,7 @@ export class ColorPalette extends Component {
             this.$('[data-name]:has([data-color="' + this.props.excludeSectionOf + '"])').addClass('d-none');
         }
 
-        this.el.querySelectorAll('.o_colorpicker_section').forEach(elem => {
+        this.el.querySelectorAll('.x_colorpicker_section').forEach(elem => {
             $(elem).prepend('<div>' + (elem.dataset.display || '') + '</div>');
         });
 
@@ -298,7 +298,7 @@ export class ColorPalette extends Component {
                 }
                 const $div = $('<div/>', {class: 'clearfix'}).appendTo(this.pickers['common']);
                 colorRow.forEach(color => {
-                    $div.append(this._createColorButton(color, ['o_common_color']));
+                    $div.append(this._createColorButton(color, ['x_common_color']));
                 });
             });
         }
@@ -371,7 +371,7 @@ export class ColorPalette extends Component {
         if (this.props.excluded.includes('custom')) {
             return;
         }
-        this.el.querySelectorAll('.o_custom_color').forEach(el => el.remove());
+        this.el.querySelectorAll('.x_custom_color').forEach(el => el.remove());
         const existingColors = new Set(Object.keys(this.colorToColorNames));
         for (const color of this.props.getCustomColors()) {
             this._addCustomColor(existingColors, color);
@@ -417,7 +417,7 @@ export class ColorPalette extends Component {
      * @returns {jQuery}
      */
     _addCustomColorButton(color, classes = []) {
-        classes.push('o_custom_color');
+        classes.push('x_custom_color');
         const $button = this._createColorButton(color, classes);
         return $button.appendTo(this.pickers['custom']);
     }
@@ -430,7 +430,7 @@ export class ColorPalette extends Component {
      */
     _createColorButton(color, classes) {
         return $('<button/>', {
-            class: 'o_we_color_btn ' + classes.join(' '),
+            class: 'x_we_color_btn ' + classes.join(' '),
             style: 'background-color:' + color + ';',
         });
     }
@@ -560,7 +560,7 @@ export class ColorPalette extends Component {
             editor.positionY.value = position[2];
         }
         this._updateGradientVisibility(isLinear);
-        this._activateGradientSlider($lastSlider || $(this.pickers['custom_gradient'].querySelector('.o_slider_multi input')));
+        this._activateGradientSlider($lastSlider || $(this.pickers['custom_gradient'].querySelector('.x_slider_multi input')));
     }
     /**
      * Adjusts the visibility of the gradient editor elements.
@@ -685,7 +685,7 @@ export class ColorPalette extends Component {
             colors.push(`${colorText} ${position}%`);
         }
 
-        const type = $picker.find('.o_type_row we-button.active').data('gradientType');
+        const type = $picker.find('.x_type_row we-button.active').data('gradientType');
         const isLinear = type === 'linear-gradient';
         let typeParam;
         if (isLinear) {
@@ -694,7 +694,7 @@ export class ColorPalette extends Component {
         } else {
             const positionX = editor.positionX.value || 50;
             const positionY = editor.positionY.value || 50;
-            const size = $picker.find('.o_size_row we-button.active').data('gradientSize');
+            const size = $picker.find('.x_size_row we-button.active').data('gradientSize');
             typeParam = `circle ${size} at ${positionX}% ${positionY}%`;
         }
 
@@ -737,7 +737,7 @@ export class ColorPalette extends Component {
             // no opacity, hence they should be searched by removing
             // opacity of 0.6 (which was applied by default) from
             // the selected color.
-            const isCommonColor = buttonEl.classList.contains('o_common_color');
+            const isCommonColor = buttonEl.classList.contains('x_common_color');
             const selectedColor = isCommonColor ? this._opacifyColor(this.selectedColor) : this.selectedColor;
             buttonEl.classList.toggle('selected', value
                 && (this.selectedCC === value || weUtils.areCssValuesEqual(selectedColor, value)));
@@ -760,11 +760,11 @@ export class ColorPalette extends Component {
      * @param {HTMLElement} buttonEl
      */
     _selectTabFromButton(buttonEl) {
-        this.el.querySelectorAll('.o_we_colorpicker_switch_pane_btn').forEach(el => {
+        this.el.querySelectorAll('.x_we_colorpicker_switch_pane_btn').forEach(el => {
             el.classList.remove('active');
         });
         buttonEl.classList.add('active');
-        this.el.querySelectorAll('.o_colorpicker_sections').forEach(el => {
+        this.el.querySelectorAll('.x_colorpicker_sections').forEach(el => {
             el.classList.toggle('d-none', el.dataset.colorTab !== buttonEl.dataset.target);
         });
         this.props.onColorpaletteTabChange(buttonEl.dataset.target);
@@ -792,7 +792,7 @@ export class ColorPalette extends Component {
      */
     _updateColorToColornames() {
         this.colorToColorNames = {};
-        this.el.querySelectorAll('button[data-color]:not(.o_custom_gradient_btn)').forEach(elem => {
+        this.el.querySelectorAll('button[data-color]:not(.x_custom_gradient_btn)').forEach(elem => {
             const colorName = elem.dataset.color;
             if (weUtils.isColorGradient(colorName)) {
                 return;
@@ -800,7 +800,7 @@ export class ColorPalette extends Component {
             const $color = $(elem);
             const isCCName = weUtils.isColorCombinationName(colorName);
             if (isCCName) {
-                $color.find('.o_we_cc_preview_wrapper').addClass(`o_cc o_cc${colorName}`);
+                $color.find('.x_we_cc_preview_wrapper').addClass(`x_cc x_cc${colorName}`);
             } else if (weUtils.EDITOR_COLOR_CSS_VARIABLES.includes(colorName)) {
                 elem.style.backgroundColor = `var(--we-cp-${colorName})`;
             } else {
@@ -1043,20 +1043,20 @@ export class ColorPalette extends Component {
      */
     _onGradientDeleteClick(ev) {
         ev.stopPropagation();
-        const $activeSlider = $(this.pickers['custom_gradient'].querySelector('.o_slider_multi input.active'));
+        const $activeSlider = $(this.pickers['custom_gradient'].querySelector('.x_slider_multi input.active'));
         $activeSlider.off();
         $activeSlider.remove();
         this.gradientEditorParts.deleteButton.classList.add('d-none');
         this.gradientEditorParts.deleteButton.classList.remove('active');
         this._updateGradient();
-        this._activateGradientSlider($(this.pickers['custom_gradient'].querySelector('.o_slider_multi input')));
+        this._activateGradientSlider($(this.pickers['custom_gradient'].querySelector('.x_slider_multi input')));
     }
     /**
      * @private
      * @param {Event} ev
      */
     _onColorpickerClick(ev) {
-        if (ev.target.matches(".o_colorpicker_section, .o_colorpicker_sections")) {
+        if (ev.target.matches(".x_colorpicker_section, .x_colorpicker_sections")) {
             ev.stopPropagation();
         }
     }

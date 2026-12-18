@@ -34,7 +34,7 @@ export function useSurveyLoadSampleHook(selector) {
             }
             const handler = (ev) => {
                 if (!isLoadingSample) {
-                    const surveyMethod = ev.currentTarget.closest('.o_survey_sample_container').getAttribute('action');
+                    const surveyMethod = ev.currentTarget.closest('.x_survey_sample_container').getAttribute('action');
                     loadSample(surveyMethod);
                 }
             }
@@ -56,7 +56,7 @@ export class SurveyListRenderer extends ListRenderer {
         super.setup();
 
         if (this.canCreate) {
-            useSurveyLoadSampleHook('.o_survey_load_sample');
+            useSurveyLoadSampleHook('.x_survey_load_sample');
         }
     }
 };
@@ -71,7 +71,7 @@ export class SurveyKanbanRenderer extends KanbanRenderer {
         super.setup();
         this.canCreate = this.props.archInfo.activeActions.create;
         if (this.canCreate) {
-            useSurveyLoadSampleHook('.o_survey_load_sample');
+            useSurveyLoadSampleHook('.x_survey_load_sample');
         }
     }
 };

@@ -1,7 +1,7 @@
 /** @xrp-module */
 
 import { SEE_RECORD_LIST, SEE_RECORD_LIST_VISIBLE } from "@spreadsheet/list/list_actions";
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 const { clickableCellRegistry } = spreadsheet.registries;
 

@@ -21,12 +21,12 @@ var PortalSidebar = publicWidget.Widget.extend({
 
     /**
      * Set the due/delay information according to the given date
-     * like : <span class="o_portal_sidebar_timeago" t-att-datetime="invoice.date_due"/>
+     * like : <span class="x_portal_sidebar_timeago" t-att-datetime="invoice.date_due"/>
      *
      * @private
      */
     _setDelayLabel: function () {
-        var $sidebarTimeago = this.$el.find('.o_portal_sidebar_timeago').toArray();
+        var $sidebarTimeago = this.$el.find('.x_portal_sidebar_timeago').toArray();
         $sidebarTimeago.forEach((el) => {
             var dateTime = deserializeDateTime($(el).attr('datetime')),
                 today = DateTime.now().startOf('day'),

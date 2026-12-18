@@ -27,8 +27,8 @@
                         name="action_view_stock_valuation_layers"
                         class="oe_stat_button" icon="fa-dollar" groups="base.group_no_one"
                         invisible="not show_valuation" >
-                        <div class="o_stat_info">
-                            <span class="o_stat_text">Valuation</span>
+                        <div class="x_stat_info">
+                            <span class="x_stat_text">Valuation</span>
                         </div>
                     </button>
                     <button class="oe_stat_button" type="object"
@@ -36,8 +36,8 @@
                         icon="fa-bar-chart-o"
                         invisible="not analytic_distribution or state in ['draft', 'cancel']"
                         groups="analytic.group_analytic_accounting">
-                        <div class="o_stat_info">
-                            <span class="o_stat_text">Analytic Account</span>
+                        <div class="x_stat_info">
+                            <span class="x_stat_text">Analytic Account</span>
                         </div>
                     </button>
                 </t>

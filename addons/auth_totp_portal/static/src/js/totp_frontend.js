@@ -36,7 +36,7 @@ function fromField(f, record) {
         // Field
         const secretSpan = document.createElement('span');
         secretSpan.setAttribute('name', 'secret');
-        secretSpan.setAttribute('class', 'o_field_copy_url');
+        secretSpan.setAttribute('class', 'x_field_copy_url');
         secretSpan.textContent = record['secret'];
 
         // Copy Button
@@ -46,14 +46,14 @@ function fromField(f, record) {
         copySpanText.textContent = _t(' Copy');
 
         const copyButton = document.createElement('button');
-        copyButton.setAttribute('class', 'btn btn-sm btn-primary o_clipboard_button o_btn_char_copy py-0 px-2');
+        copyButton.setAttribute('class', 'btn btn-sm btn-primary x_clipboard_button x_btn_char_copy py-0 px-2');
 
         copyButton.appendChild(copySpanIcon);
         copyButton.appendChild(copySpanText);
 
         // CopyClipboard Div
         const secretDiv = document.createElement('div');
-        secretDiv.setAttribute('class', 'o_field_copy d-flex justify-content-center align-items-center');
+        secretDiv.setAttribute('class', 'x_field_copy d-flex justify-content-center align-items-center');
         secretDiv.appendChild(secretSpan);
         secretDiv.appendChild(copyButton);
 

@@ -8,8 +8,8 @@
         <t t-else="">
             <div t-ref="div">
                 <textarea
-                    class="o_input"
-                    t-att-class="{'o_field_translate': isTranslatable}"
+                    class="x_input"
+                    t-att-class="{'x_field_translate': isTranslatable}"
                     t-att-id="props.id"
                     t-att-placeholder="props.placeholder"
                     t-att-rows="rowCount"

@@ -1,4 +1,4 @@
-.o_barcode_mobile_container {
+.x_barcode_mobile_container {
     position: relative;
     display: inline-block;
     font-family: 'Lato', sans-serif;
@@ -7,19 +7,19 @@
     line-height: 1.5;
     color: #fff;
 
-    img, .o_mobile_barcode {
+    img, .x_mobile_barcode {
         width: 115px;
         height: 60px;
     }
 
-    .o_mobile_barcode {
+    .x_mobile_barcode {
         width: 100%;
         bottom: 0;
         position: absolute;
         opacity: 0.75;
         padding-top: 5px;
 
-        .o_barcode_mobile_camera {
+        .x_barcode_mobile_camera {
             margin: 5px;
             font-size: 1em;
         }
@@ -29,7 +29,7 @@
         }
     }
 
-    .o_barcode_laser {
+    .x_barcode_laser {
         // avoid dependencies to web file in pos
         position: absolute;
         top: 50%;
@@ -40,10 +40,10 @@
         height: 5px;
         background: rgba(red, 0.6);
         box-shadow: 0 1px 10px 1px rgba(red, 0.8);
-        animation: o_barcode_scanner_intro 1s cubic-bezier(0.6, -0.28, 0.735, 0.045) 0.4s;
+        animation: x_barcode_scanner_intro 1s cubic-bezier(0.6, -0.28, 0.735, 0.045) 0.4s;
     }
 
-    @keyframes o_barcode_scanner_intro {
+    @keyframes x_barcode_scanner_intro {
         25% {
             top: 75%;
         }
@@ -59,7 +59,7 @@
     }
 }
 @media screen and (max-width: 576px) {
-    .o_event_barcode_bg.o_home_menu_background {
+    .x_event_barcode_bg.x_home_menu_background {
         background: white;
         height: 100%;
     }

@@ -223,11 +223,11 @@ export class FormCompiler extends ViewCompiler {
             ? `d-flex {{ __comp__.uiService.size < ${SIZES.XXL} ? "flex-column" : "flex-nowrap h-100" }}`
             : "d-block";
         const stateClasses =
-            "{{ __comp__.props.record.dirty ? 'o_form_dirty' : !__comp__.props.record.isNew ? 'o_form_saved' : '' }}";
+            "{{ __comp__.props.record.dirty ? 'x_form_dirty' : !__comp__.props.record.isNew ? 'x_form_saved' : '' }}";
         const form = createElement("div", {
-            class: "o_form_renderer",
+            class: "x_form_renderer",
             "t-att-class": "__comp__.props.class",
-            "t-attf-class": `{{__comp__.props.record.isInEdition ? 'o_form_editable' : 'o_form_readonly'}} ${displayClasses} ${stateClasses}`,
+            "t-attf-class": `{{__comp__.props.record.isInEdition ? 'x_form_editable' : 'x_form_readonly'}} ${displayClasses} ${stateClasses}`,
         });
         if (!sheetNode) {
             for (const child of el.childNodes) {
@@ -237,7 +237,7 @@ export class FormCompiler extends ViewCompiler {
                     append(form, this.compileNode(child, params));
                 }
             }
-            form.classList.add("o_form_nosheet");
+            form.classList.add("x_form_nosheet");
         } else {
             let compiledList = [];
             for (const child of el.childNodes) {
@@ -335,14 +335,14 @@ export class FormCompiler extends ViewCompiler {
                     mainSlot.setAttribute("subType", "'item_component'");
                 }
             } else {
-                // TODO: When every apps will be revamp, we could remove the condition using 'o_td_label' in favor of 'o_wrap_label'
+                // TODO: When every apps will be revamp, we could remove the condition using 'x_td_label' in favor of 'x_wrap_label'
                 if (
-                    child.classList.contains("o_wrap_label") ||
-                    child.classList.contains("o_td_label") ||
+                    child.classList.contains("x_wrap_label") ||
+                    child.classList.contains("x_td_label") ||
                     getTag(child, true) === "label"
                 ) {
                     mainSlot.setAttribute("subType", "'label'");
-                    child.classList.remove("o_wrap_label");
+                    child.classList.remove("x_wrap_label");
                 }
                 slotContent = this.compileNode(child, { ...params, currentSlot: mainSlot }, false);
             }
@@ -414,7 +414,7 @@ export class FormCompiler extends ViewCompiler {
     compileHeader(el, params) {
         const statusBar = createElement("div");
         statusBar.className =
-            "o_form_statusbar position-relative d-flex justify-content-between mb-0 mb-md-2 pb-2 pb-md-0";
+            "x_form_statusbar position-relative d-flex justify-content-between mb-0 mb-md-2 pb-2 pb-md-0";
         const buttons = [];
         const others = [];
         for (const child of el.childNodes) {
@@ -650,10 +650,10 @@ export class FormCompiler extends ViewCompiler {
      */
     compileSheet(el, params) {
         const sheetBG = createElement("div");
-        sheetBG.className = "o_form_sheet_bg";
+        sheetBG.className = "x_form_sheet_bg";
 
         const sheetFG = createElement("div");
-        sheetFG.className = "o_form_sheet position-relative";
+        sheetFG.className = "x_form_sheet position-relative";
 
         append(sheetBG, sheetFG);
         for (const child of el.childNodes) {

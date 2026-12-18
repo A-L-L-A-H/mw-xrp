@@ -30,7 +30,7 @@
                 <hr/>
                 <group name="input_fields">
                     <label for="amount_to_capture" class="oe_inline"/>
-                    <div class="o_row">
+                    <div class="x_row">
                         <field name="amount_to_capture"
                                class="oe_inline"
                                readonly="support_partial_capture == 'full_only'"/>

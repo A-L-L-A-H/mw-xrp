@@ -15,21 +15,21 @@
                             </group>
                             <group id="action">
                                 <!-- Override invisible="1" when inheriting -->
-                                <div class="o_td_label" id="activities_label" invisible="1">
-                                    <span class="o_form_label o_hr_form_label cursor-default">Close Activities</span>
+                                <div class="x_td_label" id="activities_label" invisible="1">
+                                    <span class="x_form_label x_hr_form_label cursor-default">Close Activities</span>
                                 </div>
                                 <!-- Override invisible="1" when inheriting -->
                                 <div class="column" id="activities" invisible="1">
                                 </div>
-                                <div class="o_td_label" id="label_info">
-                                    <span class="o_form_label o_hr_form_label cursor-default">HR Info</span>
+                                <div class="x_td_label" id="label_info">
+                                    <span class="x_form_label x_hr_form_label cursor-default">HR Info</span>
                                 </div>
                                 <div class="column" id="info"/>
                             </group>
                         </group>
                         <group>
                             <div id="detailed_reason" colspan="2">
-                                <span class="o_form_label o_hr_form_label cursor-default">Detailed Reason</span>
+                                <span class="x_form_label x_hr_form_label cursor-default">Detailed Reason</span>
                                 <field name="departure_description" placeholder="Give more details about the reason of archiving the employee."/>
                             </div>
                         </group>

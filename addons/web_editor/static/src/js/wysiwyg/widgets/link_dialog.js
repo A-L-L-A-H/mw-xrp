@@ -33,11 +33,11 @@ export class LinkDialog extends Link {
      */
     start() {
         super.start();
-        this.buttonOptsCollapseEl = this.linkComponentWrapperRef.el.querySelector('#o_link_dialog_button_opts_collapse');
+        this.buttonOptsCollapseEl = this.linkComponentWrapperRef.el.querySelector('#x_link_dialog_button_opts_collapse');
         this.$styleInputs = this.$el.find('input.link-style');
         this.$styleInputs.prop('checked', false).filter('[value=""]').prop('checked', true);
         if (this.initialNewWindow) {
-            this.$el.find('we-button.o_we_checkbox_wrapper').toggleClass('active', true);
+            this.$el.find('we-button.x_we_checkbox_wrapper').toggleClass('active', true);
         }
     }
 
@@ -52,7 +52,7 @@ export class LinkDialog extends Link {
         var data = this._getData();
         if (data === null) {
             var $url = this.$el.find('input[name="url"]');
-            $url.closest('.o_url_input').addClass('o_has_error').find('.form-control, .form-select').addClass('is-invalid');
+            $url.closest('.x_url_input').addClass('x_has_error').find('.form-control, .form-select').addClass('is-invalid');
             $url.focus();
             return;
         }
@@ -91,7 +91,7 @@ export class LinkDialog extends Link {
         const attrs = {
             target: '_blank',
             href: data.url && data.url.length ? data.url : '#',
-            class: `${data.classes.replace(/float-\w+/, '')} o_btn_preview`,
+            class: `${data.classes.replace(/float-\w+/, '')} x_btn_preview`,
         };
 
         const $linkPreview = this.$el.find("#link-preview");
@@ -102,7 +102,7 @@ export class LinkDialog extends Link {
      * @override
      */
     _doStripDomain() {
-        return this.$el.find('#o_link_dialog_url_strip_domain').prop('checked');
+        return this.$el.find('#x_link_dialog_url_strip_domain').prop('checked');
     }
     /**
      * @override
@@ -184,7 +184,7 @@ export class LinkDialog extends Link {
      */
     _onURLInput() {
         super._onURLInput(...arguments);
-        this.$el.find('#o_link_dialog_url_input').closest('.o_url_input').removeClass('o_has_error').find('.form-control, .form-select').removeClass('is-invalid');
+        this.$el.find('#x_link_dialog_url_input').closest('.x_url_input').removeClass('x_has_error').find('.form-control, .form-select').removeClass('is-invalid');
         this._adaptPreview();
     }
 }

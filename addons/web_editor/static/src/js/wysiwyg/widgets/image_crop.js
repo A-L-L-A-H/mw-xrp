@@ -149,12 +149,12 @@ export class ImageCrop extends Component {
             )
             return this._closeCropper();
         }
-        const $cropperWrapper = this.$('.o_we_cropper_wrapper');
+        const $cropperWrapper = this.$('.x_we_cropper_wrapper');
 
         await this._scrollToInvisibleImage();
         // Replacing the src with the original's so that the layout is correct.
         await loadImage(this.originalSrc, this.media);
-        this.$cropperImage = this.$('.o_we_cropper_img');
+        this.$cropperImage = this.$('.x_we_cropper_img');
         const cropperImage = this.$cropperImage[0];
         [cropperImage.style.width, cropperImage.style.height] = [this.$media.width() + 'px', this.$media.height() + 'px'];
         
@@ -192,7 +192,7 @@ export class ImageCrop extends Component {
      */
     async _save(cropped = true) {
         // Mark the media for later creation of cropped attachment
-        this.media.classList.add('o_modified_image_to_save');
+        this.media.classList.add('x_modified_image_to_save');
 
         [...cropperDataFields, 'aspectRatio'].forEach(attr => {
             delete this.media.dataset[attr];
@@ -203,7 +203,7 @@ export class ImageCrop extends Component {
         });
         delete this.media.dataset.resizeWidth;
         this.initialSrc = await applyModifications(this.media, {forceModification: true, mimetype: this.mimetype});
-        this.media.classList.toggle('o_we_image_cropped', cropped);
+        this.media.classList.toggle('x_we_image_cropped', cropped);
         this.$media.trigger('image_cropped');
         this._closeCropper();
     }

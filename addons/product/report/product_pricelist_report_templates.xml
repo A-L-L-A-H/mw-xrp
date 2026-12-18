@@ -8,7 +8,7 @@
                 <div class="col-12">
                     <h2 t-if="is_html_type">
                         Pricelist:
-                        <a href="#" class="o_action" data-model="product.pricelist" t-att-data-res-id="pricelist.id">
+                        <a href="#" class="x_action" data-model="product.pricelist" t-att-data-res-id="pricelist.id">
                             <span t-field="pricelist.display_name">Gold Member Pricelist</span>
                         </a>
                     </h2>
@@ -35,7 +35,7 @@
                             <t t-foreach="products" t-as="product">
                                 <tr>
                                     <td t-att-class="is_product_tmpl and 'fw-bold' or None">
-                                        <a t-if="is_html_type" href="#" class="o_action" t-att-data-model="is_product_tmpl and 'product.template' or 'product.product'" t-att-data-res-id="product['id']">
+                                        <a t-if="is_html_type" href="#" class="x_action" t-att-data-model="is_product_tmpl and 'product.template' or 'product.product'" t-att-data-res-id="product['id']">
                                             <span t-out="product['name']">Virtual Interior Design</span>
                                         </a>
                                         <span t-else="" t-out="product['name']">Acme Widget</span>
@@ -50,7 +50,7 @@
                                 <t t-if="is_product_tmpl and 'variants' in product">
                                     <tr t-foreach="product['variants']" t-as="variant">
                                         <td>
-                                            <a t-if="is_html_type" href="#" class="o_action ms-4" data-model="product.product" t-att-data-res-id="variant['id']">
+                                            <a t-if="is_html_type" href="#" class="x_action ms-4" data-model="product.product" t-att-data-res-id="variant['id']">
                                                 <span t-out="variant['name']">Acme Widget - Blue</span>
                                             </a>
                                             <span t-else="" class="ms-4" t-out="variant['name']">Acme Widget - Blue</span>

@@ -3,15 +3,15 @@
 
     <t t-name="discuss.ChannelInvitation">
         <ActionPanel title="title">
-            <div t-att-class="{ 'o-discuss-ChannelInvitation-has-size-constraints': props.hasSizeConstraints }">
+            <div t-att-class="{ 'x-discuss-ChannelInvitation-has-size-constraints': props.hasSizeConstraints }">
                 <t t-if="store.user">
-                    <input class="o-discuss-ChannelInvitation-search border form-control" t-ref="input" placeholder="Type the name of a person" t-on-input="onInput"/>
+                    <input class="x-discuss-ChannelInvitation-search border form-control" t-ref="input" placeholder="Type the name of a person" t-on-input="onInput"/>
                     <div class="d-flex flex-column mx-0 py-2 overflow-auto">
                         <t t-foreach="state.selectablePartners" t-as="selectablePartner" t-key="selectablePartner.id">
-                            <div class="o-discuss-ChannelInvitation-selectable o_object_fit_cover d-flex align-items-center px-3 py-1 btn" t-on-click="() => this.onClickSelectablePartner(selectablePartner)">
+                            <div class="x-discuss-ChannelInvitation-selectable x_object_fit_cover d-flex align-items-center px-3 py-1 btn" t-on-click="() => this.onClickSelectablePartner(selectablePartner)">
                                 <div class="d-flex align-items-center p-2">
-                                    <div class="o-discuss-ChannelInvitation-avatar position-relative d-flex flex-shrink-0">
-                                        <img class="w-100 h-100 rounded o_object_fit_cover"
+                                    <div class="x-discuss-ChannelInvitation-avatar position-relative d-flex flex-shrink-0">
+                                        <img class="w-100 h-100 rounded x_object_fit_cover"
                                             t-att-src="threadService.avatarUrl(selectablePartner, props.thread)"/>
                                         <ImStatus persona="selectablePartner" className="'position-absolute top-100 start-100 translate-middle bg-view mt-n1 ms-n1'"/>
                                     </div>
@@ -33,7 +33,7 @@
                     </div>
                     <div t-if="state.selectedPartners.length > 0" class="mt-3">
                         <h4>Selected users:</h4>
-                        <div class="o-discuss-ChannelInvitation-selectedList d-flex flex-wrap gap-1 overflow-auto">
+                        <div class="x-discuss-ChannelInvitation-selectedList d-flex flex-wrap gap-1 overflow-auto">
                             <t t-foreach="state.selectedPartners" t-as="selectedPartner" t-key="selectedPartner.id">
                                 <button class="btn btn-secondary" t-on-click="() => this.onClickSelectedPartner(selectedPartner)">
                                     <t t-esc="selectedPartner.name"/> <i class="fa fa-times"/>

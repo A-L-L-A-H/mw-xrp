@@ -2,8 +2,8 @@
 <xrp>
     <data>
         <template id="certification_report_view_general">
-            <!-- Style classes to be applied to '#o_survey_certification': [no class](purple), gold, blue -->
-            <div id="o_survey_certification" t-att-data-oe-model="user_input._name" t-att-data-oe-id="user_input.id" 
+            <!-- Style classes to be applied to '#x_survey_certification': [no class](purple), gold, blue -->
+            <div id="x_survey_certification" t-att-data-oe-model="user_input._name" t-att-data-oe-id="user_input.id" 
                 t-attf-class="#{'article certification-wrapper ' + layout_template + ' ' + layout_color}">
                 <div class="certification">
                     <div class="certification-seal" t-if="user_input.scoring_success and layout_template == 'modern'"/>

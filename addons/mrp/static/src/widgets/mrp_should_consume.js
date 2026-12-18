@@ -27,10 +27,10 @@ export class MrpShouldConsumeOwl extends FloatField {
     _renderPrefix() {
         if (this.displayShouldConsume && this.inputSpanRef.el) {
             this.inputSpanRef.el.classList.add(
-                "o_quick_editable",
-                "o_field_widget",
-                "o_field_number",
-                "o_field_float"
+                "x_quick_editable",
+                "x_field_widget",
+                "x_field_number",
+                "x_field_float"
             );
         }
     }

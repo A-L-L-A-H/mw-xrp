@@ -52,8 +52,8 @@
             <xpath expr="//t[@t-name='kanban-menu']" position="inside">
                 <div class="container" t-if="record.code.raw_value == 'repair_operation'">
                         <div class="row">
-                            <div class="col-6 o_kanban_card_manage_section o_kanban_manage_view" name="picking_left_manage_pane">
-                                <h5 role="menuitem" class="o_kanban_card_manage_title">
+                            <div class="col-6 x_kanban_card_manage_section x_kanban_manage_view" name="picking_left_manage_pane">
+                                <h5 role="menuitem" class="x_kanban_card_manage_title">
                                     <span>Orders</span>
                                 </h5>
                                 <div role="menuitem">
@@ -63,14 +63,14 @@
                                     <a name="get_repair_stock_picking_action_picking_type" context="{'search_default_ready': 1}" type="object">Ready</a>
                                 </div>
                             </div>
-                            <div class="col-6 o_kanban_card_manage_section o_kanban_manage_new">
-                                <h5 role="menuitem" class="o_kanban_card_manage_title">
+                            <div class="col-6 x_kanban_card_manage_section x_kanban_manage_new">
+                                <h5 role="menuitem" class="x_kanban_card_manage_title">
                                     <a name="%(action_repair_order_form)d" type="action" context="{'default_picking_type_id': id}">New</a>
                                 </h5>
                             </div>
                         </div>
 
-                        <div t-if="widget.editable" class="o_kanban_card_manage_settings row">
+                        <div t-if="widget.editable" class="x_kanban_card_manage_settings row">
                             <div role="menuitem" aria-haspopup="true" class="col-8">
                                 <ul role="menu" class="oe_kanban_colorpicker" data-field="color"/>
                             </div>
@@ -83,31 +83,31 @@
             <xpath expr='//div[@name="stock_picking"]' position="after">
                 <div t-if="record.code.raw_value == 'repair_operation'" t-attf-class="#{!selection_mode ? kanban_color(record.color.raw_value) : ''}">
                     <div>
-                        <div t-attf-class="o_kanban_card_header">
-                            <div class="o_kanban_card_header_title">
-                                <div class="o_primary" t-if="!selection_mode">
+                        <div t-attf-class="x_kanban_card_header">
+                            <div class="x_kanban_card_header_title">
+                                <div class="x_primary" t-if="!selection_mode">
                                     <a type="object" name="get_repair_stock_picking_action_picking_type">
                                         <field name="name"/>
                                     </a>
                                 </div>
-                                <span class="o_primary" t-if="selection_mode">
+                                <span class="x_primary" t-if="selection_mode">
                                     <field name="name"/>
                                 </span>
-                                <div class="o_secondary">
-                                    <field class="o_secondary"  name="warehouse_id" readonly="1" groups="stock.group_stock_multi_warehouses"/>
+                                <div class="x_secondary">
+                                    <field class="x_secondary"  name="warehouse_id" readonly="1" groups="stock.group_stock_multi_warehouses"/>
                                 </div>
                             </div>
                         </div>
-                        <div class="container o_kanban_card_content" t-if="!selection_mode">
+                        <div class="container x_kanban_card_content" t-if="!selection_mode">
                             <div class="row">
-                                <div class="col-6 o_kanban_primary_left">
+                                <div class="col-6 x_kanban_primary_left">
                                     <button class="btn btn-primary" name="get_repair_stock_picking_action_picking_type" context="{'search_default_ready': 1}" type="object">
                                         <span>
                                             <t t-esc="record.count_repair_ready.value"/> To Process
                                         </span>
                                     </button>
                                 </div>
-                                <div class="col-6 o_kanban_primary_right">
+                                <div class="col-6 x_kanban_primary_right">
                                     <div t-if="record.count_repair_confirmed.raw_value > 0" class="row">
                                         <div class="col-12">
                                             <a name="get_repair_stock_picking_action_picking_type" context="{'search_default_filter_confirmed': 1}" type="object">

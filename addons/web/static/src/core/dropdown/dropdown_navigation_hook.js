@@ -25,12 +25,12 @@ const ACTIVE_MENU_ELEMENT_CLASS = "focus";
 const MENU_ELEMENTS_SELECTORS = [
     ":scope > .dropdown-item",
     ":scope > .dropdown",
-    ":scope > .o_accordion > .dropdown-item",
-    ":scope > .o_accordion > .o_accordion_values > .dropdown-item",
-    ":scope > .o_dropdown_container > .dropdown-item",
-    ":scope > .o_dropdown_container > .dropdown",
-    ":scope > .o_dropdown_container > .o_accordion > .dropdown-item",
-    ":scope > .o_dropdown_container > .o_accordion > .o_accordion_values > .dropdown-item",
+    ":scope > .x_accordion > .dropdown-item",
+    ":scope > .x_accordion > .x_accordion_values > .dropdown-item",
+    ":scope > .x_dropdown_container > .dropdown-item",
+    ":scope > .x_dropdown_container > .dropdown",
+    ":scope > .x_dropdown_container > .x_accordion > .dropdown-item",
+    ":scope > .x_dropdown_container > .x_accordion > .x_accordion_values > .dropdown-item",
 ];
 const NEXT_ACTIVE_INDEX_FNS = {
     FIRST: () => 0,

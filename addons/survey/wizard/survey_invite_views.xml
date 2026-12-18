@@ -5,7 +5,7 @@
             <field name="name">survey.invite.view.form</field>
             <field name="model">survey.invite</field>
             <field name="arch" type="xml">
-                <form string="Compose Email" class="o_mail_composer_form">
+                <form string="Compose Email" class="x_mail_composer_form">
                     <group col="1">
                         <group col="2">
                             <field name="author_id" invisible="1"/>
@@ -16,7 +16,7 @@
                             <field name="existing_mode" widget="radio" invisible="1" />
                             <field name="lang" invisible="1"/>
                             <field name="render_model" invisible="1"/>
-                            <label class="o_survey_label_survey_start_url" for="survey_start_url" string="Survey Link"
+                            <label class="x_survey_label_survey_start_url" for="survey_start_url" string="Survey Link"
                                  invisible="survey_access_mode != 'public'"/>
                             <field name="survey_start_url" nolabel="1" widget="CopyClipboardChar"
                                  readonly="1"

@@ -11,22 +11,22 @@
                             <button class="oe_stat_button" name="action_open_related_taxes"
                                     type="object" icon="fa-bars"
                                     invisible="related_taxes_amount == 0">
-                                <div class="o_stat_info">
-                                    <span class="o_stat_value">
+                                <div class="x_stat_info">
+                                    <span class="x_stat_value">
                                         <field name="related_taxes_amount"/>
                                     </span>
-                                    <span class="o_stat_text">
+                                    <span class="x_stat_text">
                                         Taxes
                                     </span>
                                 </div>
                             </button>
                             <button class="oe_stat_button" name="account.action_move_line_select"
                                     type="action" icon="fa-bars">
-                                <div class="o_stat_info">
-                                    <span class="o_stat_value">
+                                <div class="x_stat_info">
+                                    <span class="x_stat_value">
                                         <field name="current_balance"/>
                                     </span>
-                                    <span class="o_stat_text">
+                                    <span class="x_stat_text">
                                         Balance
                                     </span>
                                 </div>
@@ -111,7 +111,7 @@
             <field name="name">account.account.kanban</field>
             <field name="model">account.account</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile">
+                <kanban class="x_kanban_mobile">
                     <field name="name"/>
                     <field name="code"/>
                     <field name="account_type"/>
@@ -171,7 +171,7 @@
             <field name="search_view_id" ref="view_account_search"/>
             <field name="view_id" ref="view_account_list"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Add a new account
               </p><p>
                 An account is part of a ledger allowing your company

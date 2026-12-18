@@ -23,7 +23,7 @@ patch(ControlPanel.prototype, {
 //        }
 //    },
     _onWindowClick(event) {
-        if (this.state.showViewSwitcherButtons && !event.target.closest('.o_cp_switch_buttons')) {
+        if (this.state.showViewSwitcherButtons && !event.target.closest('.x_cp_switch_buttons')) {
             this.state.showViewSwitcherButtons = false;
         }
     },
@@ -50,7 +50,7 @@ patch(DropdownItem.prototype, {
         }
     },
     _onWindowClick(event) {
-        if (this.state.showViewSwitcherButtons && !event.target.closest('.o_cp_switch_buttons')) {
+        if (this.state.showViewSwitcherButtons && !event.target.closest('.x_cp_switch_buttons')) {
             this.state.showViewSwitcherButtons = false;
         }
     },

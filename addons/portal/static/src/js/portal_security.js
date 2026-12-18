@@ -8,7 +8,7 @@ import { InputConfirmationDialog } from './components/input_confirmation_dialog/
 import { _t } from "@web/core/l10n/translation";
 
 publicWidget.registry.NewAPIKeyButton = publicWidget.Widget.extend({
-    selector: '.o_portal_new_api_key',
+    selector: '.x_portal_new_api_key',
     events: {
         click: '_onClick'
     },
@@ -60,7 +60,7 @@ publicWidget.registry.NewAPIKeyButton = publicWidget.Widget.extend({
 });
 
 publicWidget.registry.RemoveAPIKeyButton = publicWidget.Widget.extend({
-    selector: '.o_portal_remove_api_key',
+    selector: '.x_portal_remove_api_key',
     events: {
         click: '_onClick'
     },
@@ -83,7 +83,7 @@ publicWidget.registry.RemoveAPIKeyButton = publicWidget.Widget.extend({
 });
 
 publicWidget.registry.portalSecurity = publicWidget.Widget.extend({
-    selector: '.o_portal_security_body',
+    selector: '.x_portal_security_body',
 
     /**
      * @override

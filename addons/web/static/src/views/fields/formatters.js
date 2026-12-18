@@ -55,7 +55,7 @@ export function formatBinary(value) {
  */
 export function formatBoolean(value) {
     return markup(`
-        <div class="o-checkbox d-inline-block me-2">
+        <div class="x-checkbox d-inline-block me-2">
             <input id="boolean_checkbox" type="checkbox" class="form-check-input" disabled ${
                 value ? "checked" : ""
             }/>

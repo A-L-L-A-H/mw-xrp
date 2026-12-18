@@ -1628,7 +1628,7 @@ class GroupsView(models.Model):
                     xml4.append(E.group(*left_group))
                     xml4.append(E.group(*right_group))
 
-            xml4.append({'class': "o_label_nowrap"})
+            xml4.append({'class': "x_label_nowrap"})
             user_type_invisible = f'{user_type_field_name} != {group_employee.id}' if user_type_field_name else ''
 
             for xml_cat in sorted(xml_by_category.keys(), key=lambda it: it[0]):

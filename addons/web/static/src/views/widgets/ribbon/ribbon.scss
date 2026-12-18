@@ -21,7 +21,7 @@
         color: $white;
         font-size: var(--Ribbon-font-size, var(--Ribbon-font-size-default));
         line-height: var(--Ribbon-height, var(--Ribbon-height-default));
-        font-weight: $o-font-weight-bold;
+        font-weight: $x-font-weight-bold;
         font-family: 'Lato', sans-serif;
         text-shadow: 0 1px 1px rgba(0, 0, 0, .2);
         text-transform: uppercase;
@@ -30,10 +30,10 @@
         user-select: none;
         transform-origin: left bottom;
         pointer-events: none;
-        &.o_small {
+        &.x_small {
             font-size: $font-size-sm
         }
-        &.o_medium {
+        &.x_medium {
             font-size: $font-size-base;
         }
     }
@@ -60,13 +60,13 @@
 // after ribbon widget there can be field widgets or oe_title which may
 // have widgets on right end, add margin-right so ribbon not overlap on it
 .ribbon {
-    &:not(.o_invisible_modifier) {
-        ~ .oe_title, ~ .o_field_widget {
+    &:not(.x_invisible_modifier) {
+        ~ .oe_title, ~ .x_field_widget {
             margin-right: 100px;
         }
     }
 }
 
-.o_form_sheet .ribbon {
+.x_form_sheet .ribbon {
    --Ribbon-z-index: 1;
 }

@@ -1,7 +1,7 @@
 /** @xrp-module */
 
 import { _t } from "@web/core/l10n/translation";
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 const { EvaluationError, CellErrorLevel } = spreadsheet.helpers;
 

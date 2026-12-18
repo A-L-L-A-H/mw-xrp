@@ -97,7 +97,7 @@
             <field name="model">stock.move</field>
             <field name="priority">10</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile">
+                <kanban class="x_kanban_mobile">
                     <field name="product_id"/>
                     <field name="show_details_visible"/>
                     <field name="product_uom_qty"/>
@@ -112,12 +112,12 @@
                     <templates>
                         <t t-name="kanban-box">
                             <div t-attf-class="oe_kanban_global_click">
-                                <div class="o_kanban_record_top">
-                                    <div class="o_kanban_record_headings">
-                                        <strong class="o_kanban_record_title"><span><field name="product_id" readonly="state == 'done'"/></span></strong>
+                                <div class="x_kanban_record_top">
+                                    <div class="x_kanban_record_headings">
+                                        <strong class="x_kanban_record_title"><span><field name="product_id" readonly="state == 'done'"/></span></strong>
                                     </div>
                                 </div>
-                                <div class="o_kanban_record_body">
+                                <div class="x_kanban_record_body">
                                     <div invisible="not is_inventory">
                                         <span>Initial Demand <field name="product_uom_qty" readonly="state == 'done'"/></span><br/>
                                         <span>Quantity <field name="quantity"/></span>
@@ -167,7 +167,7 @@
                         <group>
                             <field name="product_id" readonly="id or move_line_ids"/>
                             <label for="product_uom_qty"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <span><field name="product_uom_qty" readonly="state != 'draft'" nolabel="1"/></span>
                                 <span><field name="product_uom" groups="uom.group_uom" readonly="state != 'draft'" nolabel="1" options="{'no_open': True}"/></span>
                             </div>
@@ -308,12 +308,12 @@
                                 <field name="product_id" readonly="state == 'done'"/>
                                 <field name="product_uom_category_id" invisible="1"/>
                                 <label for="product_uom_qty"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="product_uom_qty" readonly="state == 'done'"/>
                                     <field name="product_uom" options="{'no_open': True, 'no_create': True}" groups="uom.group_uom"/>
                                 </div>
                                 <field name="name" invisible="1"/>
-                                <div class="o_td_label">
+                                <div class="x_td_label">
                                     <label for="date" string="Date Scheduled" invisible="state == 'done'"/>
                                     <label for="date" string="Date Processing" invisible="state != 'done'"/>
                                 </div>
@@ -396,7 +396,7 @@
                 'pivot_measures': ['product_uom_qty', '__count__'],
                 }</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 No stock move found
               </p><p>
                 This menu gives you the full traceability of inventory

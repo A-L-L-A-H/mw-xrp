@@ -9,11 +9,11 @@ $font-size-base: 1em;
 ///     The base font-size
 /// @return {number}
 ///    `$-px-value` converted in rem units
-@function o-to-em($-px-value, $-base: 16) {
+@function x-to-em($-px-value, $-base: 16) {
     @return ($-px-value / $-base) * 1em;
 }
 
-$o-font-size-base: o-to-em(14) !default;
-$o-font-size-base-touch: o-to-em(16) !default;
-$o-font-size-base-small: o-to-em(13) !default;
-$o-font-size-base-smaller: o-to-em(12) !default;
+$x-font-size-base: x-to-em(14) !default;
+$x-font-size-base-touch: x-to-em(16) !default;
+$x-font-size-base-small: x-to-em(13) !default;
+$x-font-size-base-smaller: x-to-em(12) !default;

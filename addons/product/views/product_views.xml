@@ -23,14 +23,14 @@
                                icon="fa-list-ul"
                                groups="product.group_product_pricelist"
                                type="object">
-                               <div class="o_field_widget o_stat_info">
-                                    <span class="o_stat_value">
+                               <div class="x_field_widget x_stat_info">
+                                    <span class="x_stat_value">
                                         <field name="pricelist_item_count"/>
                                     </span>
-                                    <span class="o_stat_text" invisible="pricelist_item_count == 1">
+                                    <span class="x_stat_text" invisible="pricelist_item_count == 1">
                                         Extra Prices
                                     </span>
-                                    <span class="o_stat_text" invisible="pricelist_item_count != 1">
+                                    <span class="x_stat_text" invisible="pricelist_item_count != 1">
                                         Extra Price
                                     </span>
                                </div>
@@ -76,7 +76,7 @@
                                 </group>
                                 <group name="group_standard_price">
                                     <label for="list_price"/>
-                                    <div name="pricing" class="o_row">
+                                    <div name="pricing" class="x_row">
                                       <field name="list_price" class="oe_inline" widget='monetary'
                                         options="{'currency_field': 'currency_id', 'field_digits': True}"/>
                                     </div>
@@ -129,12 +129,12 @@
                             <group name="inventory">
                                 <group name="group_lots_and_weight" string="Logistics" invisible="type not in ['product', 'consu']">
                                     <label for="weight" invisible="product_variant_count &gt; 1 and not is_product_variant"/>
-                                    <div class="o_row" name="weight" invisible="product_variant_count &gt; 1 and not is_product_variant">
+                                    <div class="x_row" name="weight" invisible="product_variant_count &gt; 1 and not is_product_variant">
                                         <field name="weight" class="oe_inline"/>
                                         <field name="weight_uom_name"/>
                                     </div>
                                     <label for="volume" invisible="product_variant_count &gt; 1 and not is_product_variant"/>
-                                    <div class="o_row" name="volume" invisible="product_variant_count &gt; 1 and not is_product_variant">
+                                    <div class="x_row" name="volume" invisible="product_variant_count &gt; 1 and not is_product_variant">
                                         <field name="volume" string="Volume" class="oe_inline"/>
                                         <field name="volume_uom_name"/>
                                     </div>
@@ -202,7 +202,7 @@
         <field name="view_mode">kanban,tree,form</field>
         <field name="context">{}</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 Create a new product
             </p>
         </field>
@@ -231,7 +231,7 @@
             <field name="search_view_id" ref="product_search_form_view"/>
             <field name="view_id" eval="False"/> <!-- Force empty -->
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new product variant
               </p><p>
                 You must define a product for everything you sell or purchase,
@@ -275,11 +275,11 @@
                             <group name="pricing" string="Pricing">
                                 <field name="product_variant_count" invisible="1"/>
                                 <label for="lst_price" string="Sales Price"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="lst_price" class="oe_inline" widget='monetary' options="{'currency_field': 'currency_id', 'field_digits': True}" readonly="product_variant_count &gt; 1"/>
                                 </div>
                                 <label for="standard_price"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="standard_price" widget='monetary' class="oe_inline" options="{'currency_field': 'cost_currency_id'}"/>
                                 </div>
                                 <field name="currency_id" invisible='1'/>
@@ -289,12 +289,12 @@
                         <group>
                             <group name="weight" string="Logistics" invisible="type not in ['product', 'consu']">
                                 <label for="volume"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="volume" class="oe_inline"/>
                                     <span><field name="volume_uom_name"/></span>
                                 </div>
                                 <label for="weight"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="weight" class="oe_inline"/>
                                     <span><field name="weight_uom_name"/></span>
                                 </div>
@@ -327,7 +327,7 @@
                           (0, 0, {'view_mode': 'form', 'view_id': ref('product_variant_easy_edit_view')}),
                           (0, 0, {'view_mode': 'kanban'})]"/>
              <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new product variant
               </p><p>
                 You must define a product for everything you sell or purchase,
@@ -455,20 +455,20 @@
                     <templates>
                         <t t-name="kanban-box">
                             <div class="oe_kanban_card oe_kanban_global_click">
-                                <div class="o_kanban_image me-1">
-                                    <img t-att-src="kanban_image('product.product', 'image_128', record.id.raw_value)" alt="Product" class="o_image_64_contain"/>
+                                <div class="x_kanban_image me-1">
+                                    <img t-att-src="kanban_image('product.product', 'image_128', record.id.raw_value)" alt="Product" class="x_image_64_contain"/>
                                 </div>
                                 <div class="oe_kanban_details">
-                                    <div class="o_kanban_record_top mb-0">
-                                        <div class="o_kanban_record_headings">
-                                            <strong class="o_kanban_record_title">
+                                    <div class="x_kanban_record_top mb-0">
+                                        <div class="x_kanban_record_headings">
+                                            <strong class="x_kanban_record_title">
                                                 <field name="name"/>
                                             </strong>
                                         </div>
                                         <field name="priority" widget="priority"/>
                                     </div>
                                     <t t-if="record.default_code.value">[<field name="default_code"/>]</t>
-                                    <div class="o_kanban_tags_section">
+                                    <div class="x_kanban_tags_section">
                                         <field name="product_template_variant_value_ids" groups="product.group_product_variant" widget="many2many_tags" options="{'color_field': 'color'}"/>
                                     </div>
                                     <div name="product_lst_price" class="mt-1">
@@ -494,8 +494,8 @@
                         <div t-name="activity-box">
                             <img t-att-src="activity_image('product.product', 'image_128', record.id.raw_value)" role="img" t-att-title="record.id.value" t-att-alt="record.id.value"/>
                             <div class="ms-2">
-                                <field name="name" display="full" class="o_text_block"/>
-                                <div t-if="record.default_code.value" class="o_text_block text-muted">
+                                <field name="name" display="full" class="x_text_block"/>
+                                <div t-if="record.default_code.value" class="x_text_block text-muted">
                                     [<field name="default_code"/>]
                                 </div>
                             </div>
@@ -513,7 +513,7 @@
             <field name="view_id" ref="product_product_tree_view"/>
             <field name="search_view_id" ref="product_search_form_view"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new product variant
               </p><p>
                 You must define a product for everything you sell, whether it's a physical product,
@@ -551,23 +551,23 @@ action = {
                 <field name="default_code" invisible="1"/>
                 <templates>
                     <t t-name="kanban-menu">
-                        <div class="o_product_catalog_cancel_global_click">
+                        <div class="x_product_catalog_cancel_global_click">
                             <a role="menuitem" type="edit" class="dropdown-item border-top-0">Edit</a>
                         </div>
                     </t>
                     <t t-name="kanban-box">
                         <div class="d-flex flex-grow-1">
-                            <div class="o_kanban_image">
+                            <div class="x_kanban_image">
                                 <img t-att-src="kanban_image('product.product', 'image_128', record.id.raw_value)"
                                      alt="Product"/>
                             </div>
                             <div class="oe_kanban_details p-2 d-flex">
-                                <div class="o_kanban_record_top flex-column m-0"
+                                <div class="x_kanban_record_top flex-column m-0"
                                      t-attf-id="product-{{record.id.raw_value}}">
                                     <div class="d-flex">
                                         <field style="margin-top: 2px;" class="me-1" name="priority" widget="priority"/>
                                         <h4 class="text-reset">
-                                            <strong class="o_kanban_record_title"><field name="name"/></strong>
+                                            <strong class="x_kanban_record_title"><field name="name"/></strong>
                                         </h4>
                                     </div>
                                     <div t-if="record.default_code.value">
@@ -575,7 +575,7 @@ action = {
                                     </div>
                                     <!-- Used by @web/product/js/product_catalog/order_line to
                                          show the price using a t-portal. -->
-                                    <div name="o_kanban_price"
+                                    <div name="x_kanban_price"
                                          t-attf-id="product-{{record.id.raw_value}}-price"
                                          class="d-flex flex-column"/>
                                     <field name="product_template_attribute_value_ids"

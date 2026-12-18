@@ -17,7 +17,7 @@ import { escape } from "@web/core/utils/strings";
  */
 export function formatText(message) {
     message = escape(message);
-    message = message.replaceAll(EMOJI_REGEX, "<span class='o_mail_emoji'>$&</span>");
+    message = message.replaceAll(EMOJI_REGEX, "<span class='x_mail_emoji'>$&</span>");
     message = message.replace(/(?:\r\n|\r|\n)/g, "<br>");
     return message;
 }

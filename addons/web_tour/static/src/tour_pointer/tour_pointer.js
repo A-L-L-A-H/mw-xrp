@@ -121,7 +121,7 @@ export class TourPointer extends Component {
                             return;
                         }
                         const wouldOverflow = window.innerWidth - x - width / 2 < dimensions?.width;
-                        pointer.classList.toggle("o_expand_left", wouldOverflow);
+                        pointer.classList.toggle("x_expand_left", wouldOverflow);
                     }
                     lastAnchor = anchor;
                     pointer.style.bottom = "";

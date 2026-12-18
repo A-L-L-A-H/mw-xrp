@@ -7,7 +7,7 @@
             <field name="inherit_id" ref="project.project_project_view_form_simplified"/>
             <field name="priority">24</field>
             <field name="arch" type="xml">
-                <xpath expr="//div[hasclass('o_settings_container')]" position="inside">
+                <xpath expr="//div[hasclass('x_settings_container')]" position="inside">
                     <setting string="Timesheets" help="Log time on tasks">
                         <field name="allow_timesheets"/>
                     </setting>
@@ -58,12 +58,12 @@
                     <field name="encode_uom_in_days" invisible="1"/>
                     <field name="allocated_hours" invisible="1"/>
                 </field>
-                <xpath expr="//div[hasclass('o_kanban_manage_view')]" position="inside">
+                <xpath expr="//div[hasclass('x_kanban_manage_view')]" position="inside">
                     <div role="menuitem" t-if="record.allow_timesheets.raw_value" groups="hr_timesheet.group_hr_timesheet_user">
                         <a name="action_project_timesheets" type="object">Timesheets</a>
                     </div>
                 </xpath>
-                <xpath expr="//div[hasclass('o_project_kanban_boxes')]" position="after">
+                <xpath expr="//div[hasclass('x_project_kanban_boxes')]" position="after">
                     <t t-set="badgeColor" t-value="'border-success'"/>
                     <t t-set="badgeColor" t-value="'border-danger'" t-if="record.remaining_hours.raw_value &lt; 0"/>
                     <t t-set="title" t-value="'Remaining days'" t-if="record.encode_uom_in_days.raw_value"/>

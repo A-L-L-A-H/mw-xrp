@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 import { CommandResult } from "@spreadsheet/o_spreadsheet/cancelled_reason";
 
 const { UIPlugin } = spreadsheet;

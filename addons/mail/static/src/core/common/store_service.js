@@ -183,7 +183,7 @@ export class Store extends BaseStore {
     handleClickOnLink(ev, thread) {
         const model = ev.target.dataset.oeModel;
         const id = Number(ev.target.dataset.oeId);
-        if (ev.target.closest(".o_channel_redirect") && model && id) {
+        if (ev.target.closest(".x_channel_redirect") && model && id) {
             ev.preventDefault();
             const thread = this.Thread.insert({ model, id });
             if (!thread.is_pinned) {
@@ -194,7 +194,7 @@ export class Store extends BaseStore {
             }
             this.env.services["mail.thread"].open(thread);
             return true;
-        } else if (ev.target.closest(".o_mail_redirect") && id) {
+        } else if (ev.target.closest(".x_mail_redirect") && id) {
             ev.preventDefault();
             this.env.services["mail.thread"].openChat({ partnerId: id });
             return true;

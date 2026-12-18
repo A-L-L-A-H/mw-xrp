@@ -1,12 +1,12 @@
-.o_mg_subscribe_btn {
+.x_mg_subscribe_btn {
     width: 120px;
 }
 
-.o_mg_page_description {
+.x_mg_page_description {
     background-image: url(/mail_group/static/src/img/mail_group_portal.jpg);
 }
 
-.o_mg_ribbon {
+.x_mg_ribbon {
     right: 0;
     width: 120px;
     height: 120px;
@@ -29,16 +29,16 @@
     }
 }
 
-.o_mg_message *[data-o-mail-quote]:not(.visible)  {
+.x_mg_message *[data-x-mail-quote]:not(.visible)  {
     // Hide the quotation of the parent email in the body
     // The "visible" class with be toggled in JS
     display: none!important;
 }
 
-.o_mg_attachment {
+.x_mg_attachment {
     width: 120px;
 }
 
-.o_mg_message {
+.x_mg_message {
     min-width: 250px;
 }

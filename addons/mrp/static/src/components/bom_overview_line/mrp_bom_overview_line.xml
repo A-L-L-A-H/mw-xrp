@@ -5,7 +5,7 @@
         <td name="td_mrp_bom">
             <div class="text-truncate" t-attf-style="margin-left: {{ marginMultiplicator * 20 }}px">
                 <t t-if="data.level > 0 &amp;&amp; hasComponents">
-                    <button t-on-click="() => this.props.toggleFolded(identifier)" class="o_mrp_bom_unfoldable btn btn-light p-0" t-attf-aria-label="{{ props.isFolded ? 'Unfold' : 'Fold' }}" t-attf-title="{{ props.isFolded ? 'Unfold' : 'Fold' }}" style="margin-right: 1px">
+                    <button t-on-click="() => this.props.toggleFolded(identifier)" class="x_mrp_bom_unfoldable btn btn-light p-0" t-attf-aria-label="{{ props.isFolded ? 'Unfold' : 'Fold' }}" t-attf-title="{{ props.isFolded ? 'Unfold' : 'Fold' }}" style="margin-right: 1px">
                         <i t-attf-class="fa fa-fw fa-caret-{{ props.isFolded ? 'right' : 'down' }}" role="img"/>
                     </button>
                 </t>
@@ -32,7 +32,7 @@
         <td t-if="showAvailabilities" class="text-center">
             <t t-if="data.hasOwnProperty('availability_state')">
                 <span t-attf-class="{{availabilityColorClass}}" t-esc="data.availability_display"/>
-                <a href="#" role="button" t-on-click.prevent="goToForecast" title="Forecast Report" t-attf-class="fa fa-fw fa-area-chart o_mrp_bom_forecast ms-1 {{availabilityColorClass}}"/>
+                <a href="#" role="button" t-on-click.prevent="goToForecast" title="Forecast Report" t-attf-class="fa fa-fw fa-area-chart x_mrp_bom_forecast ms-1 {{availabilityColorClass}}"/>
             </t>
         </td>
         <td t-if="showLeadTimes" class="text-end">
@@ -50,7 +50,7 @@
         </td>
         <td t-if="showAttachments" class="text-center">
             <span t-if="!!data.attachment_ids &amp;&amp; data.attachment_ids.length > 0">
-                <a href="#" role="button" t-on-click.prevent="goToAttachment" class="fa fa-fw o_button_icon fa-files-o"/>
+                <a href="#" role="button" t-on-click.prevent="goToAttachment" class="fa fa-fw x_button_icon fa-files-o"/>
             </span>
         </td>
     </tr>

@@ -21,7 +21,7 @@ export class OnboardingBanner extends Component {
             },
         });
         this.transition = useTransition({
-            name: "o-vertical-slide",
+            name: "x-vertical-slide",
             initialVisibility: true,
             leaveDuration: 400,
         });
@@ -66,5 +66,5 @@ export class OnboardingBanner extends Component {
     }
 }
 
-OnboardingBanner.template = xml`<div t-if="transition.shouldMount" t-attf-class="o_onboarding_container w-100 {{transition.className}}" t-ref="onboardingContainer" t-on-click="handleActionLinks" t-out="bannerHTML"/>`;
+OnboardingBanner.template = xml`<div t-if="transition.shouldMount" t-attf-class="x_onboarding_container w-100 {{transition.className}}" t-ref="onboardingContainer" t-on-click="handleActionLinks" t-out="bannerHTML"/>`;
 OnboardingBanner.props = {};

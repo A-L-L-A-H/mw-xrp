@@ -193,7 +193,7 @@ export class KanbanController extends Component {
     get className() {
         if (this.env.isSmall && this.model.root.isGrouped) {
             const classList = (this.props.className || "").split(" ");
-            classList.push("o_action_delegate_scroll");
+            classList.push("x_action_delegate_scroll");
             return classList.join(" ");
         }
         return this.props.className;
@@ -288,7 +288,7 @@ export class KanbanController extends Component {
     async onUpdatedPager() {}
 
     scrollTop() {
-        this.rootRef.el.querySelector(".o_content").scrollTo({ top: 0 });
+        this.rootRef.el.querySelector(".x_content").scrollTo({ top: 0 });
     }
 
     isQuickCreateField(field) {

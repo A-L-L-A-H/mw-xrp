@@ -197,7 +197,7 @@ function _buildCollapseElement(title, options) {
     const children = options && options.childNodes || [];
     if (titleEl) {
         titleEl.remove();
-        titleEl.classList.add('o_we_collapse_toggler');
+        titleEl.classList.add('x_we_collapse_toggler');
         children.unshift(titleEl);
     }
     let i = 0;
@@ -209,7 +209,7 @@ function _buildCollapseElement(title, options) {
     }
 
     const togglerEl = document.createElement('we-toggler');
-    togglerEl.classList.add('o_we_collapse_toggler');
+    togglerEl.classList.add('x_we_collapse_toggler');
     groupEl.appendChild(togglerEl);
 
     const containerEl = document.createElement('div');
@@ -267,7 +267,7 @@ const NULL_ID = '__NULL__';
  * user values.
  */
 const UserValueWidget = Widget.extend({
-    className: 'o_we_user_value_widget',
+    className: 'x_we_user_value_widget',
     custom_events: {
         'user_value_update': '_onUserValueNotification',
     },
@@ -320,7 +320,7 @@ const UserValueWidget = Widget.extend({
     async start() {
         await this._super(...arguments);
 
-        if (this.el.classList.contains('o_we_img_animate')) {
+        if (this.el.classList.contains('x_we_img_animate')) {
             const buildImgExtensionSwitcher = (from, to) => {
                 const regex = new RegExp(`${from}$`, 'i');
                 return ev => {
@@ -361,7 +361,7 @@ const UserValueWidget = Widget.extend({
             // and just be ignored.
             return;
         }
-        if (!this.el.classList.contains('o_we_widget_opened')) {
+        if (!this.el.classList.contains('x_we_widget_opened')) {
             // Small optimization: it would normally not matter asking to
             // remove a class of an element if it does not already have it but
             // in this case we do more: we trigger_up an event and ask to close
@@ -372,7 +372,7 @@ const UserValueWidget = Widget.extend({
             return;
         }
         this.trigger_up('user_value_widget_closing');
-        this.el.classList.remove('o_we_widget_opened');
+        this.el.classList.remove('x_we_widget_opened');
         this._userValueWidgets.forEach(widget => widget.close());
     },
     /**
@@ -510,7 +510,7 @@ const UserValueWidget = Widget.extend({
                 && (this.el === focusEl || this.el.contains(focusEl))) {
             return true;
         }
-        return this.el.classList.contains('o_we_preview');
+        return this.el.classList.contains('x_we_preview');
     },
     /**
      * Loads option method names and option method parameters.
@@ -599,9 +599,9 @@ const UserValueWidget = Widget.extend({
             // an inverted state)... but if, for example, a modal opens before
             // handling that non-preview, a 'reset' will be thrown thus removing
             // the preview class. So we force it in non-preview too.
-            data.prepare = () => this.el.classList.add('o_we_preview');
+            data.prepare = () => this.el.classList.add('x_we_preview');
         } else if (previewMode === 'reset') {
-            data.prepare = () => this.el.classList.remove('o_we_preview');
+            data.prepare = () => this.el.classList.remove('x_we_preview');
         }
 
         this.trigger_up('user_value_update', data);
@@ -611,7 +611,7 @@ const UserValueWidget = Widget.extend({
      */
     open() {
         this.trigger_up('user_value_widget_opening');
-        this.el.classList.add('o_we_widget_opened');
+        this.el.classList.add('x_we_widget_opened');
     },
     /**
      * Adds the given widget to the known list of user value sub-widgets (useful
@@ -637,7 +637,7 @@ const UserValueWidget = Widget.extend({
      */
     async setValue(value, methodName) {
         this._value = value;
-        this.el.classList.remove('o_we_preview');
+        this.el.classList.remove('x_we_preview');
     },
     /**
      * @param {boolean} show
@@ -773,7 +773,7 @@ const ButtonUserValueWidget = UserValueWidget.extend({
     _makeDescriptive() {
         const $el = this._super(...arguments);
         if (this.illustrationEl) {
-            $el[0].classList.add('o_we_icon_button');
+            $el[0].classList.add('x_we_icon_button');
         }
         if (this.activeImgEl) {
             this.containerEl.appendChild(this.activeImgEl);
@@ -862,7 +862,7 @@ const ButtonUserValueWidget = UserValueWidget.extend({
 });
 
 const CheckboxUserValueWidget = ButtonUserValueWidget.extend({
-    className: (ButtonUserValueWidget.prototype.className || '') + ' o_we_checkbox_wrapper',
+    className: (ButtonUserValueWidget.prototype.className || '') + ' x_we_checkbox_wrapper',
 
     /**
      * @override
@@ -1017,13 +1017,13 @@ const SelectUserValueWidget = BaseSelectionUserValueWidget.extend({
             this.iconEl.classList.add('fa', 'fa-fw', icon);
         }
         if (this.iconEl) {
-            this.el.classList.add('o_we_icon_select');
+            this.el.classList.add('x_we_icon_select');
             this.menuTogglerEl.appendChild(this.iconEl);
         }
         this.containerEl.insertBefore(this.menuTogglerEl, this.menuEl);
 
         const dropdownCaretEl = document.createElement('span');
-        dropdownCaretEl.classList.add('o_we_dropdown_caret');
+        dropdownCaretEl.classList.add('x_we_dropdown_caret');
         this.containerEl.appendChild(dropdownCaretEl);
     },
 
@@ -1036,7 +1036,7 @@ const SelectUserValueWidget = BaseSelectionUserValueWidget.extend({
      */
     close: function () {
         this._super(...arguments);
-        this.el.classList.remove("o_we_select_dropdown_up");
+        this.el.classList.remove("x_we_select_dropdown_up");
         if (this.menuTogglerEl) {
             this.menuTogglerEl.classList.remove('active');
         }
@@ -1086,7 +1086,7 @@ const SelectUserValueWidget = BaseSelectionUserValueWidget.extend({
                 this.menuTogglerItemEl = document.createElement('img');
                 this.menuTogglerItemEl.src = imgSrc;
             } else {
-                const fakeImgEl = activeWidget.el.querySelector('.o_we_fake_img_item');
+                const fakeImgEl = activeWidget.el.querySelector('.x_we_fake_img_item');
                 if (fakeImgEl) {
                     this.menuTogglerItemEl = fakeImgEl.cloneNode(true);
                 }
@@ -1131,12 +1131,12 @@ const SelectUserValueWidget = BaseSelectionUserValueWidget.extend({
      * @private
      */
     _adjustDropdownPosition() {
-        const customizePanelEl = this.menuEl.closest(".o_we_customize_panel");
+        const customizePanelEl = this.menuEl.closest(".x_we_customize_panel");
         if (!customizePanelEl) {
             return;
         }
 
-        this.el.classList.remove("o_we_select_dropdown_up");
+        this.el.classList.remove("x_we_select_dropdown_up");
         const customizePanelElCoords = customizePanelEl.getBoundingClientRect();
         let dropdownMenuElCoords = this.menuEl.getBoundingClientRect();
 
@@ -1146,12 +1146,12 @@ const SelectUserValueWidget = BaseSelectionUserValueWidget.extend({
         // If after opening, the dropdown list overflows the customization
         // panel at the bottom, opens the dropdown above the selector.
         if ((dropdownMenuElCoords.bottom + dropdownMenuMargin) > customizePanelElCoords.bottom) {
-            this.el.classList.add("o_we_select_dropdown_up");
+            this.el.classList.add("x_we_select_dropdown_up");
             dropdownMenuElCoords = this.menuEl.getBoundingClientRect();
             // If there is no available space above it either, then we open
             // it below the selector.
             if (dropdownMenuElCoords.top < customizePanelElCoords.top) {
-                this.el.classList.remove("o_we_select_dropdown_up");
+                this.el.classList.remove("x_we_select_dropdown_up");
             }
         }
     },
@@ -1335,7 +1335,7 @@ const InputUserValueWidget = UnitUserValueWidget.extend({
             unitEl.textContent = unitText;
             this.containerEl.appendChild(unitEl);
             if (unitText.length > 3) {
-                this.el.classList.add('o_we_large');
+                this.el.classList.add('x_we_large');
             }
         }
     },
@@ -1570,7 +1570,7 @@ const MultiUserValueWidget = UserValueWidget.extend({
 });
 
 const ColorpickerUserValueWidget = SelectUserValueWidget.extend({
-    className: (SelectUserValueWidget.prototype.className || '') + ' o_we_so_color_palette',
+    className: (SelectUserValueWidget.prototype.className || '') + ' x_we_so_color_palette',
 
     /**
      * @override
@@ -1583,11 +1583,11 @@ const ColorpickerUserValueWidget = SelectUserValueWidget.extend({
 
         // Build the select element with a custom span to hold the color preview
         this.colorPreviewEl = document.createElement('span');
-        this.colorPreviewEl.classList.add('o_we_color_preview');
+        this.colorPreviewEl.classList.add('x_we_color_preview');
         // todo: This div should be removed whenever possible (like when
         // converting the uservaluewidget to owl).
         this.colorPaletteEl = document.createElement('div');
-        this.colorPaletteEl.classList.add('o_we_color_palette_wrapper');
+        this.colorPaletteEl.classList.add('x_we_color_palette_wrapper');
         this.colorPaletteEl.style.display = 'contents';
         this.colorPaletteColorNames = [];
         this.options.childNodes = [this.colorPaletteEl];
@@ -1731,7 +1731,7 @@ const ColorpickerUserValueWidget = SelectUserValueWidget.extend({
         this.colorPreviewEl.style.removeProperty('background-image');
         const prefix = this.options.dataAttributes.colorPrefix || 'bg';
         if (this._ccValue) {
-            this.colorPreviewEl.style.backgroundColor = `var(--we-cp-o-cc${this._ccValue}-${prefix.replace(/-/, '')})`;
+            this.colorPreviewEl.style.backgroundColor = `var(--we-cp-x-cc${this._ccValue}-${prefix.replace(/-/, '')})`;
         }
         if (this._value) {
             if (isCSSColor(this._value)) {
@@ -1851,7 +1851,7 @@ const ColorpickerUserValueWidget = SelectUserValueWidget.extend({
         // the template.
         const colorNames = ["1", "2", "3", "4", "5"];
         const template = new DOMParser().parseFromString(colorpickerTemplate, "text/html");
-        template.querySelectorAll("button[data-color]:not(.o_custom_gradient_btn)").forEach(el => {
+        template.querySelectorAll("button[data-color]:not(.x_custom_gradient_btn)").forEach(el => {
             const colorName = el.dataset.color;
             if (!weUtils.isColorGradient(colorName)) {
                 colorNames.push(colorName);
@@ -1935,7 +1935,7 @@ const MediapickerUserValueWidget = UserValueWidget.extend({
             iconEl.classList.add('fa', 'fa-fw', 'fa-camera');
             $(this.containerEl).prepend(iconEl);
         } else {
-            this.el.classList.add('o_we_no_toggle', 'o_we_bg_success');
+            this.el.classList.add('x_we_no_toggle', 'x_we_bg_success');
             this.containerEl.textContent = _t("Replace");
         }
     },
@@ -1956,7 +1956,7 @@ const MediapickerUserValueWidget = UserValueWidget.extend({
      */
     _openDialog(el, {images = false, videos = false, save}) {
         el.src = this._value;
-        const $editable = this.$target.closest('.o_editable');
+        const $editable = this.$target.closest('.x_editable');
         this.call("dialog", "add", MediaDialog, {
             noImages: !images,
             noVideos: !videos,
@@ -2061,7 +2061,7 @@ const DatetimePickerUserValueWidget = InputUserValueWidget.extend({
     start: async function () {
         await this._super(...arguments);
 
-        this.el.classList.add('o_we_large');
+        this.el.classList.add('x_we_large');
         this.inputEl.classList.add('datetimepicker-input', 'mx-0', 'text-start');
 
         this.picker = this.call("datetime_picker", "create", {
@@ -2148,11 +2148,11 @@ const DatePickerUserValueWidget = DatetimePickerUserValueWidget.extend({
 const ListUserValueWidget = UserValueWidget.extend({
     tagName: 'we-list',
     events: {
-        'click we-button.o_we_select_remove_option': '_onRemoveItemClick',
-        'click we-button.o_we_list_add_optional': '_onAddCustomItemClick',
-        'click we-button.o_we_list_add_existing': '_onAddExistingItemClick',
-        'click we-select.o_we_user_value_widget.o_we_add_list_item': '_onAddItemSelectClick',
-        'click we-button.o_we_checkbox_wrapper': '_onAddItemCheckboxClick',
+        'click we-button.x_we_select_remove_option': '_onRemoveItemClick',
+        'click we-button.x_we_list_add_optional': '_onAddCustomItemClick',
+        'click we-button.x_we_list_add_existing': '_onAddExistingItemClick',
+        'click we-select.x_we_user_value_widget.x_we_add_list_item': '_onAddItemSelectClick',
+        'click we-button.x_we_checkbox_wrapper': '_onAddItemCheckboxClick',
         'input table input': '_onListItemBlurInput',
         'blur table input': '_onListItemBlurInput',
         'mousedown': '_onWeListMousedown',
@@ -2185,10 +2185,10 @@ const ListUserValueWidget = UserValueWidget.extend({
         }
         this.listTable = document.createElement('table');
         const tableWrapper = document.createElement('div');
-        tableWrapper.classList.add('o_we_table_wrapper');
+        tableWrapper.classList.add('x_we_table_wrapper');
         tableWrapper.appendChild(this.listTable);
         this.containerEl.appendChild(tableWrapper);
-        this.el.classList.add('o_we_fw');
+        this.el.classList.add('x_we_fw');
         this._makeListItemsSortable();
         if (this.createWidget) {
             return this.createWidget.appendTo(this.containerEl);
@@ -2240,11 +2240,11 @@ const ListUserValueWidget = UserValueWidget.extend({
             if (this.isCustom) {
                 this.addItemButton = document.createElement('we-button');
                 this.addItemButton.textContent = this.addItemTitle;
-                this.addItemButton.classList.add('o_we_list_add_optional');
+                this.addItemButton.classList.add('x_we_list_add_optional');
             } else {
                 // TODO use a real select widget ?
                 this.addItemButton = document.createElement('we-select');
-                this.addItemButton.classList.add('o_we_user_value_widget', 'o_we_add_list_item');
+                this.addItemButton.classList.add('x_we_user_value_widget', 'x_we_add_list_item');
                 const divEl = document.createElement('div');
                 this.addItemButton.appendChild(divEl);
                 const togglerEl = document.createElement('we-toggler');
@@ -2296,7 +2296,7 @@ const ListUserValueWidget = UserValueWidget.extend({
         const trEl = document.createElement('tr');
         if (!this.el.dataset.unsortable) {
             const draggableEl = document.createElement('we-button');
-            draggableEl.classList.add('o_we_drag_handle', 'o_we_link', 'fa', 'fa-fw', 'fa-arrows');
+            draggableEl.classList.add('x_we_drag_handle', 'x_we_link', 'fa', 'fa-fw', 'fa-arrows');
             draggableEl.dataset.noPreview = 'true';
             const draggableTdEl = document.createElement('td');
             draggableTdEl.appendChild(draggableEl);
@@ -2322,12 +2322,12 @@ const ListUserValueWidget = UserValueWidget.extend({
         }
         inputEl.disabled = !this.isCustom;
         const inputTdEl = document.createElement('td');
-        inputTdEl.classList.add('o_we_list_record_name');
+        inputTdEl.classList.add('x_we_list_record_name');
         inputTdEl.appendChild(inputEl);
         trEl.appendChild(inputTdEl);
         if (this.hasDefault) {
             const checkboxEl = document.createElement('we-button');
-            checkboxEl.classList.add('o_we_user_value_widget', 'o_we_checkbox_wrapper');
+            checkboxEl.classList.add('x_we_user_value_widget', 'x_we_checkbox_wrapper');
             if (this.selected.includes(id) || recordDataSelected) {
                 checkboxEl.classList.add('active');
             }
@@ -2345,7 +2345,7 @@ const ListUserValueWidget = UserValueWidget.extend({
         if (!recordData || !recordData.undeletable) {
             const buttonTdEl = document.createElement('td');
             const buttonEl = document.createElement('we-button');
-            buttonEl.classList.add('o_we_select_remove_option', 'o_we_link', 'o_we_text_danger', 'fa', 'fa-fw', 'fa-minus');
+            buttonEl.classList.add('x_we_select_remove_option', 'x_we_link', 'x_we_text_danger', 'fa', 'fa-fw', 'fa-minus');
             buttonEl.dataset.removeOption = id;
             buttonTdEl.appendChild(buttonEl);
             trEl.appendChild(buttonTdEl);
@@ -2372,7 +2372,7 @@ const ListUserValueWidget = UserValueWidget.extend({
                 ref: { el: this.listTable },
                 elements: "tr",
                 followingElementClasses: ["opacity-50"],
-                handle: ".o_we_drag_handle",
+                handle: ".x_we_drag_handle",
                 onDrop: () => this._notifyCurrentState(),
                 applyChangeOnDrop: true,
             },
@@ -2385,7 +2385,7 @@ const ListUserValueWidget = UserValueWidget.extend({
     _notifyCurrentState(preview = false) {
         const isIdModeName = this.el.dataset.idMode === "name" || !this.isCustom;
         const trimmed = (str) => str.trim().replace(/\s+/g, " ");
-        const values = [...this.listTable.querySelectorAll('.o_we_list_record_name input')].map(el => {
+        const values = [...this.listTable.querySelectorAll('.x_we_list_record_name input')].map(el => {
             const id = trimmed(isIdModeName ? el.name : el.value);
             return Object.assign({
                 id: /^-?[0-9]{1,15}$/.test(id) ? parseInt(id) : id,
@@ -2394,7 +2394,7 @@ const ListUserValueWidget = UserValueWidget.extend({
             }, el.dataset);
         });
         if (this.hasDefault) {
-            const checkboxes = [...this.listTable.querySelectorAll('we-button.o_we_checkbox_wrapper.active')];
+            const checkboxes = [...this.listTable.querySelectorAll('we-button.x_we_checkbox_wrapper.active')];
             this.selected = checkboxes.map(el => {
                 const input = el.parentElement.previousSibling.firstChild;
                 const id = trimmed(isIdModeName ? input.name : input.value);
@@ -2426,7 +2426,7 @@ const ListUserValueWidget = UserValueWidget.extend({
         this.records.forEach(el => {
             if (!currentValues.find(v => v.id === el.id)) {
                 const option = document.createElement('we-button');
-                option.classList.add('o_we_list_add_existing');
+                option.classList.add('x_we_list_add_existing');
                 option.dataset.addOption = el.id;
                 option.dataset.noPreview = 'true';
                 const divEl = document.createElement('div');
@@ -2483,7 +2483,7 @@ const ListUserValueWidget = UserValueWidget.extend({
     _onAddItemCheckboxClick: function (ev) {
         const isActive = ev.currentTarget.classList.contains('active');
         if (this.hasDefault === 'unique') {
-            this.listTable.querySelectorAll('we-button.o_we_checkbox_wrapper.active').forEach(el => el.classList.remove('active'));
+            this.listTable.querySelectorAll('we-button.x_we_checkbox_wrapper.active').forEach(el => el.classList.remove('active'));
         }
         ev.currentTarget.classList.toggle('active', !isActive);
         this._notifyCurrentState();
@@ -2576,7 +2576,7 @@ const RangeUserValueWidget = UnitUserValueWidget.extend({
         this.displayValue = this.el.dataset.displayRangeValue;
         if (min > max) {
             [min, max] = [max, min];
-            this.input.classList.add('o_we_inverted_range');
+            this.input.classList.add('x_we_inverted_range');
         }
         this._setInputAttributes(min, max, step);
         this.containerEl.appendChild(this.input);
@@ -2660,10 +2660,10 @@ const RangeUserValueWidget = UnitUserValueWidget.extend({
 });
 
 const SelectPagerUserValueWidget = SelectUserValueWidget.extend({
-    className: (SelectUserValueWidget.prototype.className || '') + ' o_we_select_pager',
+    className: (SelectUserValueWidget.prototype.className || '') + ' x_we_select_pager',
     events: Object.assign({}, SelectUserValueWidget.prototype.events, {
-        'click .o_pager_nav_btn': '_onClickScrollPage',
-        'click .o_pager_nav_angle': '_onClickCloseMenu',
+        'click .x_pager_nav_btn': '_onClickScrollPage',
+        'click .x_pager_nav_angle': '_onClickCloseMenu',
     }),
     /**
      * @override
@@ -2672,10 +2672,10 @@ const SelectPagerUserValueWidget = SelectUserValueWidget.extend({
         const _super = this._super.bind(this);
 
         await _super(...arguments);
-        this.menuEl.classList.add('o_we_has_pager', 'position-fixed', 'top-0', 'end-0', 'z-index-1', 'rounded-0');
-        this.menuTogglerEl.classList.add('o_we_toggler_pager');
+        this.menuEl.classList.add('x_we_has_pager', 'position-fixed', 'top-0', 'end-0', 'z-index-1', 'rounded-0');
+        this.menuTogglerEl.classList.add('x_we_toggler_pager');
 
-        this.pagerContainerEl = this.el.querySelector('.o_pager_container');
+        this.pagerContainerEl = this.el.querySelector('.x_pager_container');
         this.__onScroll = throttleForAnimation(this._onScroll.bind(this));
         this.pagerContainerEl.addEventListener('scroll', this.__onScroll);
     },
@@ -2704,7 +2704,7 @@ const SelectPagerUserValueWidget = SelectUserValueWidget.extend({
      * @override
      */
     _shouldIgnoreClick(ev) {
-        return !!ev.target.closest('.o_pager_nav') || this._super(...arguments);
+        return !!ev.target.closest('.x_pager_nav') || this._super(...arguments);
     },
 
     //--------------------------------------------------------------------------
@@ -2721,7 +2721,7 @@ const SelectPagerUserValueWidget = SelectUserValueWidget.extend({
         const attribute = navButtonEl.dataset.scrollTo;
         const destinationOffset = this.menuEl.querySelector('.' + attribute).offsetTop;
 
-        const pagerNavEl = this.menuEl.querySelector('.o_pager_nav');
+        const pagerNavEl = this.menuEl.querySelector('.x_pager_nav');
         this.pagerContainerEl.scrollTop = destinationOffset - pagerNavEl.offsetHeight;
     },
     /**
@@ -2751,11 +2751,11 @@ const SelectPagerUserValueWidget = SelectUserValueWidget.extend({
 });
 
 const Many2oneUserValueWidget = SelectUserValueWidget.extend({
-    className: (SelectUserValueWidget.prototype.className || '') + ' o_we_many2one',
+    className: (SelectUserValueWidget.prototype.className || '') + ' x_we_many2one',
     events: Object.assign({}, SelectUserValueWidget.prototype.events, {
-        'input .o_we_m2o_search input': '_onSearchInput',
-        'keydown .o_we_m2o_search input': '_onSearchKeydown',
-        'click .o_we_m2o_search_more': '_onSearchMoreClick',
+        'input .x_we_m2o_search input': '_onSearchInput',
+        'keydown .x_we_m2o_search input': '_onSearchKeydown',
+        'click .x_we_m2o_search_more': '_onSearchMoreClick',
     }),
     // Data-attributes that will be read into `this.options` on init and not
     // transfered to inner buttons.
@@ -2807,18 +2807,18 @@ const Many2oneUserValueWidget = SelectUserValueWidget.extend({
         this.inputEl = document.createElement('input');
         this.inputEl.setAttribute('placeholder', _t("Search for records..."));
         const searchEl = document.createElement('div');
-        searchEl.classList.add('o_we_m2o_search');
+        searchEl.classList.add('x_we_m2o_search');
         searchEl.appendChild(this.inputEl);
         this.menuEl.appendChild(searchEl);
 
         this.searchMore = document.createElement('div');
-        this.searchMore.classList.add('o_we_m2o_search_more');
+        this.searchMore.classList.add('x_we_m2o_search_more');
         this.searchMore.textContent = _t("Search more...");
         this.searchMore.title = _t("Search to show more records");
 
         if (this.options.createMethod) {
             this.createInput = new InputUserValueWidget(this, undefined, {
-                classes: ['o_we_large'],
+                classes: ['x_we_large'],
                 dataAttributes: { noPreview: 'true' },
             }, this.$target);
             this.createButton = new ButtonUserValueWidget(this, undefined, {
@@ -2839,7 +2839,7 @@ const Many2oneUserValueWidget = SelectUserValueWidget.extend({
             this.registerSubWidget(this.createInput);
             this.registerSubWidget(this.createButton);
             this.createWidget = _buildRowElement('', {
-                classes: ['o_we_full_row', 'o_we_m2o_create', 'p-1'],
+                classes: ['x_we_full_row', 'x_we_m2o_create', 'p-1'],
                 childNodes: [this.createInput.el, this.createButton.el],
             });
         }
@@ -3042,7 +3042,7 @@ const Many2oneUserValueWidget = SelectUserValueWidget.extend({
      */
     _onClick(ev) {
         // Prevent dropdown from closing if you click on the search or has_more
-        if (ev.target.closest('.o_we_m2o_search_more, .o_we_m2o_search, .o_we_m2o_create') &&
+        if (ev.target.closest('.x_we_m2o_search_more, .x_we_m2o_search, .x_we_m2o_create') &&
                 !ev.target.closest('we-button')) {
             ev.stopPropagation();
             return;
@@ -3173,7 +3173,7 @@ const Many2manyUserValueWidget = UserValueWidget.extend({
      * @override
      */
     async start() {
-        this.el.classList.add('o_we_m2m');
+        this.el.classList.add('x_we_m2m');
         const m2oDataAttributes = Object.entries(this.options.dataAttributes).filter(([attrName]) => {
             return Many2oneUserValueWidget.prototype.configAttributes.includes(attrName);
         });
@@ -3288,7 +3288,7 @@ const userValueWidgetsRegistry = {
 const SnippetOptionWidget = Widget.extend({
     tagName: 'we-customizeblock-option',
     events: {
-        'click .o_we_collapse_toggler': '_onCollapseTogglerClick',
+        'click .x_we_collapse_toggler': '_onCollapseTogglerClick',
     },
     custom_events: {
         'user_value_update': '_onUserValueUpdate',
@@ -3569,8 +3569,8 @@ const SnippetOptionWidget = Widget.extend({
         // property has an effect or not. Also, changing a css property via the
         // editor should not show any transition as previews would not be done
         // immediately, which is not good for the user experience.
-        this.$target[0].classList.add('o_we_force_no_transition');
-        const _restoreTransitions = () => this.$target[0].classList.remove('o_we_force_no_transition');
+        this.$target[0].classList.add('x_we_force_no_transition');
+        const _restoreTransitions = () => this.$target[0].classList.remove('x_we_force_no_transition');
 
         if (params.cssProperty === 'background-color') {
             this.$target.trigger('background-color-event', previewMode);
@@ -3729,7 +3729,7 @@ const SnippetOptionWidget = Widget.extend({
             this.$target[0].classList.remove(...classes);
 
             if (widgetValue) {
-                this.$target[0].classList.add('o_cc', `o_cc${widgetValue}`);
+                this.$target[0].classList.add('x_cc', `x_cc${widgetValue}`);
             }
         }
     },
@@ -3918,7 +3918,7 @@ const SnippetOptionWidget = Widget.extend({
         // TODO improve this, this is hackish to rely on DOM structure here.
         // Layouting elements should be handled as widgets or other.
         for (const el of this.$el.find('we-row')) {
-            const $userValueWidget = $(el).find('> div > .o_we_user_value_widget');
+            const $userValueWidget = $(el).find('> div > .x_we_user_value_widget');
             el.classList.toggle('d-none', $userValueWidget.length && !$userValueWidget.not('.d-none').length);
         }
         for (const el of this.$el.find('we-collapse')) {
@@ -3928,7 +3928,7 @@ const SnippetOptionWidget = Widget.extend({
             if (hasNoVisibleElInCollapseMenu) {
                 this._toggleCollapseEl(el, false);
             }
-            el.querySelector('.o_we_collapse_toggler').classList.toggle('d-none', hasNoVisibleElInCollapseMenu);
+            el.querySelector('.x_we_collapse_toggler').classList.toggle('d-none', hasNoVisibleElInCollapseMenu);
         }
     },
 
@@ -4036,8 +4036,8 @@ const SnippetOptionWidget = Widget.extend({
                 // Disable all transitions for the duration of the style check
                 // as we want to know the final value of a property to properly
                 // update the UI.
-                this.$target[0].classList.add('o_we_force_no_transition');
-                const _restoreTransitions = () => this.$target[0].classList.remove('o_we_force_no_transition');
+                this.$target[0].classList.add('x_we_force_no_transition');
+                const _restoreTransitions = () => this.$target[0].classList.remove('x_we_force_no_transition');
 
                 const styles = window.getComputedStyle(this.$target[0]);
 
@@ -4087,7 +4087,7 @@ const SnippetOptionWidget = Widget.extend({
 
                 if (params.cssProperty === 'background-color' && params.withCombinations) {
                     if (usedCC) {
-                        const ccValue = weUtils.getCSSVariableValue(`o-cc${usedCC}-bg`).trim();
+                        const ccValue = weUtils.getCSSVariableValue(`x-cc${usedCC}-bg`).trim();
                         if (weUtils.areCssValuesEqual(value, ccValue)) {
                             // Prevent to consider that a color is used as CC
                             // override in case that color is the same as the
@@ -4382,7 +4382,7 @@ const SnippetOptionWidget = Widget.extend({
      */
     _toggleCollapseEl(collapseEl, show) {
         collapseEl.classList.toggle('active', show);
-        collapseEl.querySelector('we-toggler.o_we_collapse_toggler').classList.toggle('active', show);
+        collapseEl.querySelector('we-toggler.x_we_collapse_toggler').classList.toggle('active', show);
     },
 
     //--------------------------------------------------------------------------
@@ -4578,7 +4578,7 @@ registry.sizing = SnippetOptionWidget.extend({
         let isMobile = weUtils.isMobileView(this.$target[0]);
         const isRtl = this.options.direction === "rtl";
 
-        this.$handles = this.$overlay.find('.o_handle');
+        this.$handles = this.$overlay.find('.x_handle');
 
         let resizeValues = this._getSize();
         this.$handles.on('mousedown', function (ev) {
@@ -4629,7 +4629,7 @@ registry.sizing = SnippetOptionWidget.extend({
             // Don't call the normal resize methods if we are in a grid and
             // vice-versa.
             const isGrid = Object.keys(resizeValues).length === 4;
-            const isGridHandle = $handle[0].classList.contains('o_grid_handle');
+            const isGridHandle = $handle[0].classList.contains('x_grid_handle');
             if (isGrid && !isGridHandle || !isGrid && isGridHandle) {
                 return;
             }
@@ -4658,7 +4658,7 @@ registry.sizing = SnippetOptionWidget.extend({
             // front of the other elements.
             const rowEl = self.$target[0].parentNode;
             let backgroundGridEl;
-            if (rowEl.classList.contains("o_grid_mode") && !isMobile) {
+            if (rowEl.classList.contains("x_grid_mode") && !isMobile) {
                 self.options.wysiwyg.xrpEditor.observerUnactive('displayBackgroundGrid');
                 backgroundGridEl = gridUtils._addBackgroundGrid(rowEl, 0);
                 gridUtils._setElementToMaxZindex(backgroundGridEl, rowEl);
@@ -4699,7 +4699,7 @@ registry.sizing = SnippetOptionWidget.extend({
             const cursor = $handle.css('cursor') + '-important';
             const $iframeWindow = $(this.ownerDocument.defaultView);
             $iframeWindow[0].document.body.classList.add(cursor);
-            self.$overlay.removeClass('o_handlers_idle');
+            self.$overlay.removeClass('x_handlers_idle');
 
             const bodyMouseMove = function (ev) {
                 ev.preventDefault();
@@ -4745,20 +4745,20 @@ registry.sizing = SnippetOptionWidget.extend({
 
                 if (changeTotal) {
                     self.trigger_up('cover_update');
-                    $handle.addClass('o_active');
+                    $handle.addClass('x_active');
                 }
             };
             const bodyMouseUp = function () {
                 $iframeWindow.off("mousemove", bodyMouseMove);
                 $iframeWindow.off("mouseup", bodyMouseUp);
                 $iframeWindow[0].document.body.classList.remove(cursor);
-                self.$overlay.addClass('o_handlers_idle');
-                $handle.removeClass('o_active');
+                self.$overlay.addClass('x_handlers_idle');
+                $handle.removeClass('x_active');
 
                 // If we are in grid mode, removes the background grid.
                 // Also sync the col-* class with the g-col-* class so the
                 // toggle to normal mode and the mobile view are well done.
-                if (rowEl.classList.contains("o_grid_mode") && !isMobile) {
+                if (rowEl.classList.contains("x_grid_mode") && !isMobile) {
                     self.options.wysiwyg.xrpEditor.observerUnactive('displayBackgroundGrid');
                     backgroundGridEl.remove();
                     self.options.wysiwyg.xrpEditor.observerActive('displayBackgroundGrid');
@@ -4797,8 +4797,8 @@ registry.sizing = SnippetOptionWidget.extend({
         for (const [key, value] of Object.entries(resizeValues)) {
             this.$handles.filter('.' + key).toggleClass('readonly', !value);
         }
-        if (!isMobile && this.$target[0].classList.contains("o_grid_item")) {
-            this.$handles.filter('.o_grid_handle').toggleClass('readonly', false);
+        if (!isMobile && this.$target[0].classList.contains("x_grid_item")) {
+            this.$handles.filter('.x_grid_handle').toggleClass('readonly', false);
         }
 
         return def;
@@ -4831,13 +4831,13 @@ registry.sizing = SnippetOptionWidget.extend({
         await this._super(...arguments);
 
         const isMobileView = weUtils.isMobileView(this.$target[0]);
-        const isGridOn = this.$target[0].classList.contains("o_grid_item");
+        const isGridOn = this.$target[0].classList.contains("x_grid_item");
         const isGrid = !isMobileView && isGridOn;
         if (this.$target[0].parentNode && this.$target[0].parentNode.classList.contains('row')) {
             // Hiding/showing the correct resize handles if we are in grid mode
             // or not.
             for (const handleEl of this.$handles) {
-                const isGridHandle = handleEl.classList.contains('o_grid_handle');
+                const isGridHandle = handleEl.classList.contains('x_grid_handle');
                 handleEl.classList.toggle('d-none', isGrid ^ isGridHandle);
                 // Disabling the vertical resize if we are in mobile view.
                 const isVerticalSizing = handleEl.matches('.n, .s');
@@ -4846,11 +4846,11 @@ registry.sizing = SnippetOptionWidget.extend({
 
             // Hiding the move handle in mobile view so we can't drag the
             // columns.
-            const moveHandleEl = this.$overlay[0].querySelector('.o_move_handle');
+            const moveHandleEl = this.$overlay[0].querySelector('.x_move_handle');
             moveHandleEl.classList.toggle('d-none', isMobileView);
 
             // Show/hide the buttons to send back/front a grid item.
-            const bringFrontBackEls = this.$overlay[0].querySelectorAll('.o_front_back');
+            const bringFrontBackEls = this.$overlay[0].querySelectorAll('.x_front_back');
             bringFrontBackEls.forEach(button => button.classList.toggle("d-none", !isGrid));
         }
     },
@@ -4893,7 +4893,7 @@ registry.sizing = SnippetOptionWidget.extend({
 
         // Adapt the resize handles according to the classes and dimensions
         var resizeValues = this._getSize();
-        var $handles = this.$overlay.find('.o_handle');
+        var $handles = this.$overlay.find('.x_handle');
         for (const [direction, resizeValue] of Object.entries(resizeValues)) {
             var classes = resizeValue[0];
             var values = resizeValue[1];
@@ -4911,12 +4911,12 @@ registry.sizing = SnippetOptionWidget.extend({
                 }
             });
 
-            $handle.toggleClass('o_handle_start', current === 0);
-            $handle.toggleClass('o_handle_end', current === classes.length - 1);
+            $handle.toggleClass('x_handle_start', current === 0);
+            $handle.toggleClass('x_handle_end', current === classes.length - 1);
         }
 
         // Adapt the handles to fit top and bottom sizes
-        this.$overlay.find('.o_handle:not(.o_grid_handle)').filter(".n, .s").toArray().forEach(handle => {
+        this.$overlay.find('.x_handle:not(.x_grid_handle)').filter(".n, .s").toArray().forEach(handle => {
             var $handle = $(handle);
             var direction = $handle.hasClass('n') ? 'top' : 'bottom';
             $handle.outerHeight(self.$target.css('padding-' + direction));
@@ -5134,7 +5134,7 @@ registry['sizing_grid'] = registry.sizing.extend({
             // Updating the grid height.
             const rowEl = this.$target[0].parentNode;
             const rowCount = parseInt(rowEl.dataset.rowCount);
-            const backgroundGridEl = rowEl.querySelector('.o_we_background_grid');
+            const backgroundGridEl = rowEl.querySelector('.x_we_background_grid');
             const backgroundGridRowEnd = parseInt(backgroundGridEl.style.gridRowEnd);
             let rowMove = 0;
             if (this.$target[0].style.gridRowEnd > rowEnd && this.$target[0].style.gridRowEnd > rowCount + 1) {
@@ -5355,7 +5355,7 @@ registry.layout_column = SnippetOptionWidget.extend(ColumnLayoutMixin, {
     async selectLayout(previewMode, widgetValue, params) {
         if (widgetValue === "grid") {
             const rowEl = this.$target[0].querySelector('.row');
-            if (!rowEl || !rowEl.classList.contains('o_grid_mode')) { // Prevent toggling grid mode twice.
+            if (!rowEl || !rowEl.classList.contains('x_grid_mode')) { // Prevent toggling grid mode twice.
                 gridUtils._toggleGridMode(this.$target[0]);
                 this.trigger_up('activate_snippet', {$snippet: this.$target});
             }
@@ -5363,7 +5363,7 @@ registry.layout_column = SnippetOptionWidget.extend(ColumnLayoutMixin, {
             // Toggle normal mode only if grid mode was activated (as it's in
             // normal mode by default).
             const rowEl = this.$target[0].querySelector('.row');
-            if (rowEl && rowEl.classList.contains('o_grid_mode')) {
+            if (rowEl && rowEl.classList.contains('x_grid_mode')) {
                 this._toggleNormalMode(rowEl);
                 this.trigger_up('activate_snippet', {$snippet: this.$target});
             }
@@ -5395,12 +5395,12 @@ registry.layout_column = SnippetOptionWidget.extend(ColumnLayoutMixin, {
 
         // Create the new column.
         const newColumnEl = document.createElement('div');
-        newColumnEl.classList.add('o_grid_item');
+        newColumnEl.classList.add('x_grid_item');
         let numberColumns, numberRows;
 
         if (elementType === 'image') {
             // Set the columns properties.
-            newColumnEl.classList.add('col-lg-6', 'g-col-lg-6', 'g-height-6', 'o_grid_item_image');
+            newColumnEl.classList.add('col-lg-6', 'g-col-lg-6', 'g-height-6', 'x_grid_item_image');
             numberColumns = 6;
             numberRows = 6;
 
@@ -5419,7 +5419,7 @@ registry.layout_column = SnippetOptionWidget.extend(ColumnLayoutMixin, {
 
             // Create default text content.
             const pEl = document.createElement('p');
-            pEl.classList.add('o_default_snippet_text');
+            pEl.classList.add('x_default_snippet_text');
             pEl.textContent = _t("Write something...");
 
             newColumnEl.appendChild(pEl);
@@ -5479,7 +5479,7 @@ registry.layout_column = SnippetOptionWidget.extend(ColumnLayoutMixin, {
             // Add an animated grid preview.
             this.options.wysiwyg.xrpEditor.observerUnactive("addGridPreview");
             this.gridPreviewEl = gridUtils._addBackgroundGrid(rowEl, 0);
-            this.gridPreviewEl.classList.add("o_we_grid_preview");
+            this.gridPreviewEl.classList.add("x_we_grid_preview");
             gridUtils._setElementToMaxZindex(this.gridPreviewEl, rowEl);
             this.options.wysiwyg.xrpEditor.observerActive("addGridPreview");
             this.removeGridPreview = this._removeGridPreview.bind(this);
@@ -5501,7 +5501,7 @@ registry.layout_column = SnippetOptionWidget.extend(ColumnLayoutMixin, {
             return this._getNbColumns(columnEls, isMobile);
         } else if (methodName === 'selectLayout') {
             const rowEl = this.$target[0].querySelector('.row');
-            if (rowEl && rowEl.classList.contains('o_grid_mode')) {
+            if (rowEl && rowEl.classList.contains('x_grid_mode')) {
                 return "grid";
             } else {
                 return 'normal';
@@ -5607,7 +5607,7 @@ registry.layout_column = SnippetOptionWidget.extend(ColumnLayoutMixin, {
      */
     async _toggleNormalMode(rowEl) {
         // Removing the grid class
-        rowEl.classList.remove('o_grid_mode');
+        rowEl.classList.remove('x_grid_mode');
         const columnEls = rowEl.children;
         // Removing the grid previews (if any).
         await new Promise(resolve => {
@@ -5679,7 +5679,7 @@ registry.GridColumns = SnippetOptionWidget.extend({
             // Highlight the padding when changing it, by adding a pseudo-
             // element with an animated colored border inside the grid item.
             this.options.wysiwyg.xrpEditor.observerUnactive("addPaddingPreview");
-            this.$target[0].classList.add("o_we_padding_highlight");
+            this.$target[0].classList.add("x_we_padding_highlight");
             this.options.wysiwyg.xrpEditor.observerActive("addPaddingPreview");
             this.removePaddingPreview = this._removePaddingPreview.bind(this);
             this.$target[0].addEventListener("animationend", this.removePaddingPreview);
@@ -5695,7 +5695,7 @@ registry.GridColumns = SnippetOptionWidget.extend({
      */
     _computeWidgetVisibility(widgetName, params) {
         if (["grid_padding_y_opt", "grid_padding_x_opt"].includes(widgetName)) {
-            return this.$target[0].parentElement.classList.contains("o_grid_mode");
+            return this.$target[0].parentElement.classList.contains("x_grid_mode");
         }
         return this._super(...arguments);
     },
@@ -5708,7 +5708,7 @@ registry.GridColumns = SnippetOptionWidget.extend({
     _removePaddingPreview() {
         this.options.wysiwyg.xrpEditor.observerUnactive("removePaddingPreview");
         this.$target[0].removeEventListener("animationend", this.removePaddingPreview);
-        this.$target[0].classList.remove("o_we_padding_highlight");
+        this.$target[0].classList.remove("x_we_padding_highlight");
         delete this.removePaddingPreview;
         this.options.wysiwyg.xrpEditor.observerActive("removePaddingPreview");
     },
@@ -5741,7 +5741,7 @@ registry.SnippetMove = SnippetOptionWidget.extend(ColumnLayoutMixin, {
      */
     start: function () {
         var $buttons = this.$el.find('we-button');
-        var $overlayArea = this.$overlay.find('.o_overlay_move_options');
+        var $overlayArea = this.$overlay.find('.x_overlay_move_options');
         // Putting the arrows side by side.
         $overlayArea.prepend($buttons[1]);
         $overlayArea.prepend($buttons[0]);
@@ -5917,7 +5917,7 @@ registry.SnippetMove = SnippetOptionWidget.extend(ColumnLayoutMixin, {
             // The arrows are not displayed if the target is in a grid and if
             // not in mobile view.
             const isMobileView = weUtils.isMobileView(this.$target[0]);
-            if (!isMobileView && this.$target[0].classList.contains("o_grid_item")) {
+            if (!isMobileView && this.$target[0].classList.contains("x_grid_item")) {
                 return false;
             }
             // On mobile, items' reordering is independent from desktop inside
@@ -6215,7 +6215,7 @@ const ImageHandlerOption = SnippetOptionWidget.extend({
     async start() {
         await this._super(...arguments);
         const weightEl = document.createElement('span');
-        weightEl.classList.add('o_we_image_weight', 'o_we_tag', 'd-none');
+        weightEl.classList.add('x_we_image_weight', 'x_we_tag', 'd-none');
         weightEl.title = _t("Size");
         this.$weight = $(weightEl);
         // Perform the loading of the image info synchronously in order to
@@ -6366,7 +6366,7 @@ const ImageHandlerOption = SnippetOptionWidget.extend({
         }
         const $select = $(uiFragment).find('we-select[data-name=format_select_opt]');
         (await this._computeAvailableFormats()).forEach(([value, [label, targetFormat]]) => {
-            $select.append(`<we-button data-select-format="${Math.round(value)} ${targetFormat}" class="o_we_badge_at_end">${label} <span class="badge rounded-pill text-bg-dark">${targetFormat.split('/')[1]}</span></we-button>`);
+            $select.append(`<we-button data-select-format="${Math.round(value)} ${targetFormat}" class="x_we_badge_at_end">${label} <span class="badge rounded-pill text-bg-dark">${targetFormat.split('/')[1]}</span></we-button>`);
         });
 
         // TODO: remove in saas-18.4 since XML is static and will be up to date
@@ -6461,7 +6461,7 @@ const ImageHandlerOption = SnippetOptionWidget.extend({
         this._filesize = getDataURLBinarySize(dataURL) / 1024;
 
         if (update) {
-            img.classList.add('o_modified_image_to_save');
+            img.classList.add('x_modified_image_to_save');
             const loadedImg = await loadImage(dataURL, img);
             this._applyImage(loadedImg);
             // Also apply to carousel thumbnail if applicable.
@@ -6589,7 +6589,7 @@ const ImageHandlerOption = SnippetOptionWidget.extend({
  */
 const _addAnimatedShapeLabel = function addAnimatedShapeLabel(containerEl, labelIsDimension = false) {
     const labelEl = document.createElement('span');
-    labelEl.classList.add('o_we_shape_animated_label');
+    labelEl.classList.add('x_we_shape_animated_label');
     let labelStr = _t("Animated");
     const spanEl = document.createElement('span');
     if (labelIsDimension) {
@@ -6794,7 +6794,7 @@ registry.ImageTools = ImageHandlerOption.extend({
                         delete img.dataset.hoverEffectColor;
                         delete img.dataset.hoverEffectStrokeWidth;
                         delete img.dataset.hoverEffectIntensity;
-                        img.classList.remove("o_animate_on_hover");
+                        img.classList.remove("x_animate_on_hover");
                     }
                 }
             }
@@ -6813,7 +6813,7 @@ registry.ImageTools = ImageHandlerOption.extend({
             // Also apply to carousel thumbnail if applicable.
             weUtils.forwardToThumbnail(img);
         }
-        img.classList.add('o_modified_image_to_save');
+        img.classList.add('x_modified_image_to_save');
     },
     /**
      * Handles color assignment on the shape. Widget is a color picker.
@@ -6826,9 +6826,9 @@ registry.ImageTools = ImageHandlerOption.extend({
         const newColorId = parseInt(params.colorId);
         const oldColors = img.dataset.shapeColors.split(';');
         const newColors = oldColors.slice(0);
-        newColors[newColorId] = this._getCSSColorValue(widgetValue === '' ? `o-color-${(newColorId + 1)}` : widgetValue);
+        newColors[newColorId] = this._getCSSColorValue(widgetValue === '' ? `x-color-${(newColorId + 1)}` : widgetValue);
         await this._applyShapeAndColors(true, newColors);
-        img.classList.add('o_modified_image_to_save');
+        img.classList.add('x_modified_image_to_save');
     },
     /**
      * Flips the image shape horizontally.
@@ -6902,8 +6902,8 @@ registry.ImageTools = ImageHandlerOption.extend({
         }
         await this._reapplyCurrentShape();
         // TODO in master, adapt the '_reapplyCurrentShape()' method to add the
-        // 'o_modified_image_to_save' class on the image.
-        imgEl.classList.add("o_modified_image_to_save");
+        // 'x_modified_image_to_save' class on the image.
+        imgEl.classList.add("x_modified_image_to_save");
         // When the hover effects are first activated from the "animationMode"
         // function of the "WebsiteAnimate" class, the history was paused to
         // avoid recording intermediate steps. That's why we unpause it here.
@@ -6919,7 +6919,7 @@ registry.ImageTools = ImageHandlerOption.extend({
         await this._super(...arguments);
         if (["hoverEffectIntensity", "hoverEffectStrokeWidth"].includes(params.attributeName)) {
             await this._reapplyCurrentShape();
-            this._getImg().classList.add("o_modified_image_to_save");
+            this._getImg().classList.add("x_modified_image_to_save");
         }
     },
     /**
@@ -6936,7 +6936,7 @@ registry.ImageTools = ImageHandlerOption.extend({
             defaultColor = "primary";
         }
         img.dataset.hoverEffectColor = this._getCSSColorValue(widgetValue || defaultColor);
-        img.classList.add("o_modified_image_to_save");
+        img.classList.add("x_modified_image_to_save");
         await this._reapplyCurrentShape();
     },
 
@@ -6991,7 +6991,7 @@ registry.ImageTools = ImageHandlerOption.extend({
                 : this._originalHoverEffectColorLabel;
         }
         // Move the "hover effects" options to the 'websiteAnimate' options.
-        const hoverEffectsOptionsEl = this.$el[0].querySelector("#o_hover_effects_options");
+        const hoverEffectsOptionsEl = this.$el[0].querySelector("#x_hover_effects_options");
         const animationEffectWidget = this._requestUserValueWidgets("animation_effect_opt")[0];
         if (hoverEffectsOptionsEl && animationEffectWidget) {
             animationEffectWidget.getParent().$el[0].append(hoverEffectsOptionsEl);
@@ -7024,7 +7024,7 @@ registry.ImageTools = ImageHandlerOption.extend({
 ￼    * @private
 ￼    */
     _isCropped() {
-        return this.$target.hasClass('o_we_image_cropped');
+        return this.$target.hasClass('x_we_image_cropped');
     },
     /**
      * Determines if the quality of the image can be adjusted.
@@ -7105,7 +7105,7 @@ registry.ImageTools = ImageHandlerOption.extend({
         if (!newColors) {
             // If we do not have newColors, we still replace the default
             // shape's colors by the current palette's
-            newColors = oldColors.map((color, i) => color !== null ? this._getCSSColorValue(`o-color-${(i + 1)}`) : null);
+            newColors = oldColors.map((color, i) => color !== null ? this._getCSSColorValue(`x-color-${(i + 1)}`) : null);
         }
         newColors.forEach((color, i) => shape = shape.replace(new RegExp(oldColors[i], 'g'), this._getCSSColorValue(color)));
         await this._writeShape(shape);
@@ -7245,7 +7245,7 @@ registry.ImageTools = ImageHandlerOption.extend({
         const img = this._getImg();
         const computedStyles = window.getComputedStyle(img);
         const displayWidth = parseFloat(computedStyles.getPropertyValue('width'));
-        const gutterWidth = parseFloat(computedStyles.getPropertyValue('--o-grid-gutter-width')) || 30;
+        const gutterWidth = parseFloat(computedStyles.getPropertyValue('--x-grid-gutter-width')) || 30;
 
         // For the logos we don't want to suggest a width too small.
         if (this.$target[0].closest('nav')) {
@@ -7255,8 +7255,8 @@ registry.ImageTools = ImageHandlerOption.extend({
         // it is smaller than the size of the container on the md breapoint
         // (which is where our bootstrap columns fallback to full container
         // width since we only use col-lg-* in XRP).
-        } else if (img.closest('.container, .o_container_small')) {
-            const mdContainerMaxWidth = parseFloat(computedStyles.getPropertyValue('--o-md-container-max-width')) || 720;
+        } else if (img.closest('.container, .x_container_small')) {
+            const mdContainerMaxWidth = parseFloat(computedStyles.getPropertyValue('--x-md-container-max-width')) || 720;
             const mdContainerInnerWidth = mdContainerMaxWidth - gutterWidth;
             return Math.round(clamp(displayWidth, mdContainerInnerWidth, this.MAX_SUGGESTED_WIDTH));
         // If the image is displayed in a container-fluid, it might also get
@@ -7325,7 +7325,7 @@ registry.ImageTools = ImageHandlerOption.extend({
         }
         if (params.optionsPossibleValues.setImgShapeHoverEffect) {
             const imgEl = this._getImg();
-            return imgEl.classList.contains("o_animate_on_hover") && this._canHaveHoverEffect();
+            return imgEl.classList.contains("x_animate_on_hover") && this._canHaveHoverEffect();
         }
         // If "Description" or "Tooltip" options.
         if (["alt", "title"].includes(params.attributeName)) {
@@ -7510,7 +7510,7 @@ registry.ImageTools = ImageHandlerOption.extend({
                 delete img.dataset.hoverEffectColor;
                 delete img.dataset.hoverEffectStrokeWidth;
                 delete img.dataset.hoverEffectIntensity;
-                img.classList.remove("o_animate_on_hover");
+                img.classList.remove("x_animate_on_hover");
                 return;
             }
             if (img.dataset.mimetype !== "image/svg+xml") {
@@ -7558,7 +7558,7 @@ registry.ImageTools = ImageHandlerOption.extend({
             delete imgEl.dataset.shapeFlip;
         }
         await this._applyShapeAndColors(true, imgEl.dataset.shapeColors?.split(";"));
-        imgEl.classList.add("o_modified_image_to_save");
+        imgEl.classList.add("x_modified_image_to_save");
     },
     /**
      * Rotates the image shape 90 degrees.
@@ -7576,7 +7576,7 @@ registry.ImageTools = ImageHandlerOption.extend({
             delete imgEl.dataset.shapeRotate;
         }
         await this._applyShapeAndColors(true, imgEl.dataset.shapeColors?.split(";"));
-        imgEl.classList.add("o_modified_image_to_save");
+        imgEl.classList.add("x_modified_image_to_save");
     },
     /**
      * Checks if the shape is in the "devices" category.
@@ -7769,7 +7769,7 @@ registry.ImageTools = ImageHandlerOption.extend({
         // images when previewing the options. This is done here because if it
         // was done in one of the widget methods, the animation would be
         // canceled when "_refreshPublicWidgets" is executed in the "_super"
-        if (widget.$el[0].closest("#o_hover_effects_options")) {
+        if (widget.$el[0].closest("#x_hover_effects_options")) {
             const hasSetImgShapeHoverEffectMethod = widget.getMethodsNames().includes("setImgShapeHoverEffect");
             // We trigger the animation when preview mode is "false", except for
             // the "setImgShapeHoverEffect" option, where we trigger it when
@@ -7906,7 +7906,7 @@ registry.BackgroundOptimize = ImageHandlerOption.extend({
         this.$target.css('background-image', combined);
         // Apply modification on the DOM HTML element that is currently being
         // modified.
-        this.$target[0].classList.add("o_modified_image_to_save");
+        this.$target[0].classList.add("x_modified_image_to_save");
         // First delete the data attributes relative to the image background
         // from the target as a data attribute could have been be removed (ex:
         // glFilter).
@@ -7957,8 +7957,8 @@ registry.BackgroundToggler = SnippetOptionWidget.extend({
             // remove background size to avoid repeating gradient
             const targetEl = this.$target[0];
             targetEl.style.removeProperty("background-size");
-            targetEl.classList.remove("o_bg_img_opt_repeat");
-            this.$target.find('> .o_we_bg_filter').remove();
+            targetEl.classList.remove("x_bg_img_opt_repeat");
+            this.$target.find('> .x_we_bg_filter').remove();
             // TODO: use setWidgetValue instead of calling background directly when possible
             const [bgImageWidget] = this._requestUserValueWidgets('bg_image_opt');
             const bgImageOpt = bgImageWidget.getParent();
@@ -7987,7 +7987,7 @@ registry.BackgroundToggler = SnippetOptionWidget.extend({
      */
     async selectFilterColor(previewMode, widgetValue, params) {
         // Find the filter element.
-        let filterEl = this.$target[0].querySelector(':scope > .o_we_bg_filter');
+        let filterEl = this.$target[0].querySelector(':scope > .x_we_bg_filter');
 
         // If the filter would be transparent, remove it / don't create it.
         const rgba = widgetValue && convertCSSColorToRgba(widgetValue);
@@ -8001,7 +8001,7 @@ registry.BackgroundToggler = SnippetOptionWidget.extend({
         // Create the filter if necessary.
         if (!filterEl) {
             filterEl = document.createElement('div');
-            filterEl.classList.add('o_we_bg_filter');
+            filterEl.classList.add('x_we_bg_filter');
             const lastBackgroundEl = this._getLastPreFilterLayerElement();
             if (lastBackgroundEl) {
                 $(lastBackgroundEl).after(filterEl);
@@ -8036,7 +8036,7 @@ registry.BackgroundToggler = SnippetOptionWidget.extend({
                 return !!shapeOption._computeWidgetState('shape', shapeWidget.getMethodsParams('shape'));
             }
             case 'selectFilterColor': {
-                const filterEl = this.$target[0].querySelector(':scope > .o_we_bg_filter');
+                const filterEl = this.$target[0].querySelector(':scope > .x_we_bg_filter');
                 if (!filterEl) {
                     return '';
                 }
@@ -8139,7 +8139,7 @@ registry.BackgroundImage = SnippetOptionWidget.extend({
         // background-image and the dataset information relative to this image
         // from the old target to the new one.
         const oldBgURL = getBgImageURL(this.$target);
-        const isModifiedImage = this.$target[0].classList.contains("o_modified_image_to_save");
+        const isModifiedImage = this.$target[0].classList.contains("x_modified_image_to_save");
         const filteredOldDataset = Object.entries(this.$target[0].dataset).filter(([key]) => {
             return isBackgroundImageAttribute(key);
         });
@@ -8148,9 +8148,9 @@ registry.BackgroundImage = SnippetOptionWidget.extend({
         filteredOldDataset.forEach(([key]) => {
             delete this.$target[0].dataset[key];
         });
-        // It is important to delete ".o_modified_image_to_save" from the old
+        // It is important to delete ".x_modified_image_to_save" from the old
         // target as its image source will be deleted.
-        this.$target[0].classList.remove("o_modified_image_to_save");
+        this.$target[0].classList.remove("x_modified_image_to_save");
         this._setBackground('');
         this._super(...arguments);
         if (oldBgURL) {
@@ -8158,7 +8158,7 @@ registry.BackgroundImage = SnippetOptionWidget.extend({
             filteredOldDataset.forEach(([key, value]) => {
                 this.$target[0].dataset[key] = value;
             });
-            this.$target[0].classList.toggle("o_modified_image_to_save", isModifiedImage);
+            this.$target[0].classList.toggle("x_modified_image_to_save", isModifiedImage);
         }
 
         // TODO should be automatic for all options as equal to the start method
@@ -8202,14 +8202,14 @@ registry.BackgroundImage = SnippetOptionWidget.extend({
         const parts = backgroundImageCssToParts(this.$target.css('background-image'));
         if (backgroundURL) {
             parts.url = `url('${backgroundURL}')`;
-            this.$target.addClass('oe_img_bg o_bg_img_center o_bg_img_origin_border_box');
+            this.$target.addClass('oe_img_bg x_bg_img_center x_bg_img_origin_border_box');
         } else {
             delete parts.url;
             this.$target[0].classList.remove(
                 "oe_img_bg",
-                "o_bg_img_center",
-                "o_bg_img_origin_border_box",
-                "o_modified_image_to_save",
+                "x_bg_img_center",
+                "x_bg_img_origin_border_box",
+                "x_modified_image_to_save",
             );
         }
         const combined = backgroundImagePartsToCss(parts);
@@ -8238,7 +8238,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
     onBuilt() {
         // Flip classes should no longer be used but are still present in some
         // theme snippets.
-        if (this.$target[0].querySelector('.o_we_flip_x, .o_we_flip_y')) {
+        if (this.$target[0].querySelector('.x_we_flip_x, .x_we_flip_y')) {
             this._handlePreviewState(false, () => {
                 return {flip: this._getShapeData().flip};
             });
@@ -8325,12 +8325,12 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
             }
             case 'flipX': {
                 // Compat: flip classes are no longer used but may be present in client db
-                const hasFlipClass = this.$target.find('> .o_we_shape.o_we_flip_x').length !== 0;
+                const hasFlipClass = this.$target.find('> .x_we_shape.x_we_flip_x').length !== 0;
                 return hasFlipClass || this._getShapeData().flip.includes('x');
             }
             case 'flipY': {
                 // Compat: flip classes are no longer used but may be present in client db
-                const hasFlipClass = this.$target.find('> .o_we_shape.o_we_flip_y').length !== 0;
+                const hasFlipClass = this.$target.find('> .x_we_shape.x_we_flip_y').length !== 0;
                 return hasFlipClass || this._getShapeData().flip.includes('y');
             }
             case 'showOnMobile': {
@@ -8350,7 +8350,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
 
         // Inventory shape URLs per class.
         const style = window.getComputedStyle(this.$target[0]);
-        const palette = [1, 2, 3, 4, 5].map(n => style.getPropertyValue(`--o-cc${n}-bg`)).join();
+        const palette = [1, 2, 3, 4, 5].map(n => style.getPropertyValue(`--x-cc${n}-bg`)).join();
         if (palette !== this._lastShapePalette) {
             this._lastShapePalette = palette;
             this._shapeBackgroundImagePerClass = {};
@@ -8361,7 +8361,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
                     continue;
                 }
                 for (const rule of [...styleSheet.cssRules]) {
-                    if (rule.selectorText && rule.selectorText.startsWith(".o_we_shape.")) {
+                    if (rule.selectorText && rule.selectorText.startsWith(".x_we_shape.")) {
                         this._shapeBackgroundImagePerClass[rule.selectorText] = rule.style.backgroundImage;
                     }
                 }
@@ -8370,9 +8370,9 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
 
         uiFragment.querySelectorAll('we-select-pager we-button[data-shape]').forEach(btn => {
             const btnContent = document.createElement('div');
-            btnContent.classList.add('o_we_shape_btn_content', 'position-relative', 'border-dark');
+            btnContent.classList.add('x_we_shape_btn_content', 'position-relative', 'border-dark');
             const btnContentInnerDiv = document.createElement('div');
-            btnContentInnerDiv.classList.add('o_we_shape');
+            btnContentInnerDiv.classList.add('x_we_shape');
             btnContent.appendChild(btnContentInnerDiv);
 
             if (btn.dataset.animated) {
@@ -8380,11 +8380,11 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
             }
 
             const {shape} = btn.dataset;
-            const shapeEl = btnContent.querySelector('.o_we_shape');
+            const shapeEl = btnContent.querySelector('.x_we_shape');
             const shapeClassName = `o_${shape.replace(/\//g, '_')}`;
             shapeEl.classList.add(shapeClassName);
             // Match current palette.
-            const shapeBackgroundImage = this._shapeBackgroundImagePerClass[`.o_we_shape.${shapeClassName}`];
+            const shapeBackgroundImage = this._shapeBackgroundImagePerClass[`.x_we_shape.${shapeClassName}`];
             shapeEl.style.setProperty("background-image", shapeBackgroundImage);
             btn.append(btnContent);
         });
@@ -8416,7 +8416,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
     _insertShapeContainer(newContainer) {
         const target = this.$target[0];
 
-        const shapeContainer = target.querySelector(':scope > .o_we_shape');
+        const shapeContainer = target.querySelector(':scope > .x_we_shape');
         if (shapeContainer) {
             this._removeShapeEl(shapeContainer);
         }
@@ -8438,7 +8438,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
     _createShapeContainer(shape) {
         const shapeContainer = this._insertShapeContainer(document.createElement('div'));
         this.$target[0].style.position = 'relative';
-        shapeContainer.className = `o_we_shape o_${shape.replace(/\//g, '_')}`;
+        shapeContainer.className = `x_we_shape o_${shape.replace(/\//g, '_')}`;
         return shapeContainer;
     },
     /**
@@ -8462,7 +8462,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
             return;
         } else {
             if (previewMode === true) {
-                const shapeContainer = target.querySelector(':scope > .o_we_shape');
+                const shapeContainer = target.querySelector(':scope > .x_we_shape');
                 this.prevShapeContainer = shapeContainer && shapeContainer.cloneNode(true);
                 this.prevShape = target.dataset.oeShapeData;
             }
@@ -8481,7 +8481,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
         // correct background shape
         const json = target.dataset.oeShapeData;
         const {shape, colors, flip = [], animated = 'false', showOnMobile} = json ? JSON.parse(json) : {};
-        let shapeContainer = target.querySelector(':scope > .o_we_shape');
+        let shapeContainer = target.querySelector(':scope > .x_we_shape');
         if (!shape) {
             return this._insertShapeContainer(null);
         }
@@ -8490,9 +8490,9 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
             shapeContainer = this._createShapeContainer(shape);
         }
         // Compat: remove old flip classes as flipping is now done inside the svg
-        shapeContainer.classList.remove('o_we_flip_x', 'o_we_flip_y');
+        shapeContainer.classList.remove('x_we_flip_x', 'x_we_flip_y');
 
-        shapeContainer.classList.toggle('o_we_animated', animated === 'true');
+        shapeContainer.classList.toggle('x_we_animated', animated === 'true');
 
         if (colors || flip.length) {
             // Custom colors/flip, overwrite shape that is set by the class
@@ -8513,7 +8513,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
             $(shapeContainer).css('background-image', '');
             $(shapeContainer).css('background-position', '');
         }
-        shapeContainer.classList.toggle('o_shape_show_mobile', !!showOnMobile);
+        shapeContainer.classList.toggle('x_shape_show_mobile', !!showOnMobile);
         if (previewMode === false) {
             this.prevShapeContainer = shapeContainer.cloneNode(true);
             this.prevShape = target.dataset.oeShapeData;
@@ -8551,7 +8551,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
      * @private
      */
     _getLastPreShapeLayerElement() {
-        const $filterEl = this.$target.find('> .o_we_bg_filter');
+        const $filterEl = this.$target.find('> .x_we_bg_filter');
         if ($filterEl.length) {
             return $filterEl[0];
         }
@@ -8602,7 +8602,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
      *   the shape data.
      */
     _getDefaultColors($target = this.$target) {
-        const $shapeContainer = $target.find('> .o_we_shape')
+        const $shapeContainer = $target.find('> .x_we_shape')
             .clone()
             .addClass('d-none')
             // Needs to be in document for bg-image class to take effect
@@ -8624,7 +8624,7 @@ registry.BackgroundShape = SnippetOptionWidget.extend({
      * @param {String} shapeId identifier of the shape
      */
     _getShapeDefaultColors(shapeId) {
-        const $shapeContainer = this.$el.find(".o_we_bg_shape_menu we-button[data-shape='" + shapeId + "'] div.o_we_shape");
+        const $shapeContainer = this.$el.find(".x_we_bg_shape_menu we-button[data-shape='" + shapeId + "'] div.x_we_shape");
         const shapeContainer = $shapeContainer[0];
         const shapeSrc = shapeContainer && getBgImageURL(shapeContainer);
         const url = new URL(shapeSrc, window.location.origin);
@@ -8736,7 +8736,7 @@ registry.BackgroundPosition = SnippetOptionWidget.extend({
      * @see this.selectClass for params
      */
     backgroundType: function (previewMode, widgetValue, params) {
-        this.$target.toggleClass('o_bg_img_opt_repeat', widgetValue === 'repeat-pattern');
+        this.$target.toggleClass('x_bg_img_opt_repeat', widgetValue === 'repeat-pattern');
         this.$target.css('background-position', '');
         // Set image size to "100px" for repeating, and "cover" for gradient.
         // Ensures gradient doesn’t repeat while image does.
@@ -8787,7 +8787,7 @@ registry.BackgroundPosition = SnippetOptionWidget.extend({
     selectStyle: function (previewMode, widgetValue, params) {
         if (params.cssProperty === "background-size") {
             const targetEl = this.$target[0];
-            if (!targetEl.classList.contains("o_bg_img_opt_repeat")) {
+            if (!targetEl.classList.contains("x_bg_img_opt_repeat")) {
                 // Disable the option when the image is in cover mode, otherwise
                 // the background-size: auto style may be forced.
                 return;
@@ -8841,14 +8841,14 @@ registry.BackgroundPosition = SnippetOptionWidget.extend({
      */
     _initOverlay: function () {
         this.$backgroundOverlay = $(renderToElement('web_editor.background_position_overlay'));
-        this.$overlayContent = this.$backgroundOverlay.find('.o_we_overlay_content');
-        this.$overlayBackground = this.$overlayContent.find('.o_overlay_background');
+        this.$overlayContent = this.$backgroundOverlay.find('.x_we_overlay_content');
+        this.$overlayBackground = this.$overlayContent.find('.x_overlay_background');
 
-        this.$backgroundOverlay.on('click', '.o_btn_apply', () => {
+        this.$backgroundOverlay.on('click', '.x_btn_apply', () => {
             this.$target.css('background-position', this.$bgDragger.css('background-position'));
             this._toggleBgOverlay(false);
         });
-        this.$backgroundOverlay.on('click', '.o_btn_discard', () => {
+        this.$backgroundOverlay.on('click', '.x_btn_discard', () => {
             this._toggleBgOverlay(false);
         });
 
@@ -8881,7 +8881,7 @@ registry.BackgroundPosition = SnippetOptionWidget.extend({
         });
 
         const topPos = Math.max(0, $(window).scrollTop() - this.$target.offset().top);
-        this.$overlayContent.find('.o_we_overlay_buttons').css('top', `${topPos}px`);
+        this.$overlayContent.find('.x_we_overlay_buttons').css('top', `${topPos}px`);
     },
     /**
      * Toggles the overlay's display and renders a background clone inside of it.
@@ -8916,7 +8916,7 @@ registry.BackgroundPosition = SnippetOptionWidget.extend({
         // Create empty clone of $target with same display size, make it draggable and give it a tooltip.
         this.$bgDragger = this.$target.clone().empty();
         // Prevent clone from being seen as editor if target is editor (eg. background on root tag)
-        this.$bgDragger.removeClass('o_editable');
+        this.$bgDragger.removeClass('x_editable');
         // Some CSS child selector rules will not be applied since the clone has a different container from $target.
         // The background-attachment property should be the same in both $target & $bgDragger, this will keep the
         // preview more "wysiwyg" instead of getting different result when bg position saved (e.g. parallax snippet)
@@ -8986,11 +8986,11 @@ registry.BackgroundPosition = SnippetOptionWidget.extend({
      */
     _onDragBackgroundStart: function (ev) {
         ev.preventDefault();
-        this.$bgDragger.addClass('o_we_grabbing');
+        this.$bgDragger.addClass('x_we_grabbing');
         const $document = $(this.$target[0].ownerDocument);
         $document.on('mousemove.bgposition', this._onDragBackgroundMove.bind(this));
         $document.one('mouseup', () => {
-            this.$bgDragger.removeClass('o_we_grabbing');
+            this.$bgDragger.removeClass('x_we_grabbing');
             $document.off('mousemove.bgposition');
         });
     },
@@ -9030,7 +9030,7 @@ registry.BackgroundPosition = SnippetOptionWidget.extend({
      * @private
      */
     _onDocumentClicked: function (ev) {
-        if (!$(ev.target).closest('.o_we_background_position_overlay').length) {
+        if (!$(ev.target).closest('.x_we_background_position_overlay').length) {
             this._toggleBgOverlay(false);
         }
     },
@@ -9071,7 +9071,7 @@ registry.ColoredLevelBackground = registry.BackgroundToggler.extend({
      */
     _markColorLevel: function () {
         this.options.wysiwyg.xrpEditor.observerUnactive('_markColorLevel');
-        this.$target.addClass('o_colored_level');
+        this.$target.addClass('x_colored_level');
         this.options.wysiwyg.xrpEditor.observerActive('_markColorLevel');
     },
 });
@@ -9081,7 +9081,7 @@ registry.ContainerWidth = SnippetOptionWidget.extend({
      * @override
      */
     cleanForSave: function () {
-        this.$target.removeClass('o_container_preview');
+        this.$target.removeClass('x_container_preview');
     },
 
     //--------------------------------------------------------------------------
@@ -9094,9 +9094,9 @@ registry.ContainerWidth = SnippetOptionWidget.extend({
     selectClass: async function (previewMode, widgetValue, params) {
         await this._super(...arguments);
         if (previewMode === 'reset') {
-            this.$target.removeClass('o_container_preview');
+            this.$target.removeClass('x_container_preview');
         } else if (previewMode) {
-            this.$target.addClass('o_container_preview');
+            this.$target.addClass('x_container_preview');
         }
         this.trigger_up('option_update', {
             optionName: 'StepsConnector',
@@ -9280,7 +9280,7 @@ registry.VersionControl = SnippetOptionWidget.extend({
         const alertEl = this.$el[0].querySelector("we-alert");
         const optionsSectionEl = this.$overlay.data("$optionsSection")[0];
         alertEl.remove();
-        optionsSectionEl.classList.remove("o_we_outdated_block_options");
+        optionsSectionEl.classList.remove("x_we_outdated_block_options");
         // Preventing the alert to reappear at each render.
         controlledSnippets.add(this.$target[0].dataset.snippet);
     },
@@ -9306,7 +9306,7 @@ registry.VersionControl = SnippetOptionWidget.extend({
                     uiFragment.prepend(renderToElement("web_editor.outdated_block_message"));
                     // Hide the other options, to only have the alert displayed.
                     const optionsSectionEl = this.$overlay.data("$optionsSection")[0];
-                    optionsSectionEl.classList.add("o_we_outdated_block_options");
+                    optionsSectionEl.classList.add("x_we_outdated_block_options");
                 }
             },
         });
@@ -9353,13 +9353,13 @@ registry.SnippetSave = SnippetOptionWidget.extend({
                                 : _t("Custom Button");
                             const targetCopyEl = this.$target[0].cloneNode(true);
                             targetCopyEl.classList.add('s_custom_snippet');
-                            // when cloning the snippets which has o_snippet_invisible, o_snippet_mobile_invisible or
-                            // o_snippet_desktop_invisible class will be hidden because of d-none class added on it,
+                            // when cloning the snippets which has x_snippet_invisible, x_snippet_mobile_invisible or
+                            // x_snippet_desktop_invisible class will be hidden because of d-none class added on it,
                             // so we needs to remove `d-none` explicity in such case from the target.
                             const isTargetHidden = [
-                                "o_snippet_invisible",
-                                "o_snippet_mobile_invisible",
-                                "o_snippet_desktop_invisible"
+                                "x_snippet_invisible",
+                                "x_snippet_mobile_invisible",
+                                "x_snippet_desktop_invisible"
                             ].some(className => this.$target[0].classList.contains(className));
                             if (isTargetHidden) {
                                 targetCopyEl.classList.remove("d-none");
@@ -9367,7 +9367,7 @@ registry.SnippetSave = SnippetOptionWidget.extend({
                             delete targetCopyEl.dataset.name;
                             if (isButton) {
                                 targetCopyEl.classList.remove("mb-2");
-                                targetCopyEl.classList.add("o_snippet_drop_in_only", "s_custom_button");
+                                targetCopyEl.classList.add("x_snippet_drop_in_only", "s_custom_button");
                             }
                             // By the time onSuccess is called after request_save, the
                             // current widget has been destroyed and is orphaned, so this._rpc

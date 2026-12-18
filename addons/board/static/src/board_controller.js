@@ -23,10 +23,10 @@ export class BoardController extends Component {
             const mainRef = useRef("main");
             useSortable({
                 ref: mainRef,
-                elements: ".o-dashboard-action",
-                handle: ".o-dashboard-action-header",
+                elements: ".x-dashboard-action",
+                handle: ".x-dashboard-action-header",
                 cursor: "move",
-                groups: ".o-dashboard-column",
+                groups: ".x-dashboard-column",
                 connectGroups: true,
                 onDrop: ({ element, previous, parent }) => {
                     const fromColIdx = parseInt(element.parentElement.dataset.idx, 10);

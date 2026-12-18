@@ -38,13 +38,13 @@ export class SectionAndNoteListRenderer extends ListRenderer {
 
     getRowClass(record) {
         const existingClasses = super.getRowClass(record);
-        return `${existingClasses} o_is_${record.data.display_type}`;
+        return `${existingClasses} x_is_${record.data.display_type}`;
     }
 
     getCellClass(column, record) {
         const classNames = super.getCellClass(column, record);
         if (this.isSectionOrNote(record) && column.widget !== "handle" && column.name !== this.titleField) {
-            return `${classNames} o_hidden`;
+            return `${classNames} x_hidden`;
         }
         return classNames;
     }
@@ -96,12 +96,12 @@ export class ListSectionAndNoteText extends SectionAndNoteText {
 export const sectionAndNoteFieldOne2Many = {
     ...x2ManyField,
     component: SectionAndNoteFieldOne2Many,
-    additionalClasses: [...x2ManyField.additionalClasses || [], "o_field_one2many"],
+    additionalClasses: [...x2ManyField.additionalClasses || [], "x_field_one2many"],
 };
 
 export const sectionAndNoteText = {
     component: SectionAndNoteText,
-    additionalClasses: ["o_field_text"],
+    additionalClasses: ["x_field_text"],
 };
 
 export const listSectionAndNoteText = {

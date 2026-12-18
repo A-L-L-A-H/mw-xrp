@@ -1,5 +1,5 @@
-.o_kanban_project_tasks .o_kanban_renderer {
-    .oe_kanban_bottom_right > div.o_field_many2many_avatar_user[name="user_ids"] {
+.x_kanban_project_tasks .x_kanban_renderer {
+    .oe_kanban_bottom_right > div.x_field_many2many_avatar_user[name="user_ids"] {
         margin-left: 6px;
     }
 
@@ -10,11 +10,11 @@
         font-size: 16px;
     }
 
-    .o_kanban_header .o_column_progress .bg-success-done {
+    .x_kanban_header .x_column_progress .bg-success-done {
         --bs-bg-opacity: 1;
         background-color: rgba(25, 135, 84, var(--bs-bg-opacity)) !important;
     }
-    .o_kanban_group {
-        @include o-kanban-css-filter(success-done, rgba(25, 135, 84, 1));
+    .x_kanban_group {
+        @include x-kanban-css-filter(success-done, rgba(25, 135, 84, 1));
     }
 }

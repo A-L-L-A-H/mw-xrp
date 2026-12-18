@@ -1,29 +1,29 @@
-.o-spreadsheet {
+.x-spreadsheet {
     height: 100%;
 
     .fa {
         font-family: FontAwesome;
     }
 
-    .o-selection input {
+    .x-selection input {
         display: initial;
     }
 }
 
-.o-sidePanel {
-    .o-input{
+.x-sidePanel {
+    .x-input{
         background-origin: content-box;
     }
 
-    .o-sidePanelButtons .o-button {
+    .x-sidePanelButtons .x-button {
         color: #666;
 
-        &.o_global_filter_save {
-            color: $o-brand-primary;
-            border-color: $o-brand-primary;
+        &.x_global_filter_save {
+            color: $x-brand-primary;
+            border-color: $x-brand-primary;
         }
 
-        &.o_delete_element {
+        &.x_delete_element {
             color: #fff;
             background-color: map-get($theme-colors, "danger");
             border-color: map-get($theme-colors, "danger");

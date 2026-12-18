@@ -795,7 +795,7 @@ class Project(models.Model):
             'views': [(self.env.ref('project.project_milestone_view_tree').id, 'tree')],
             'view_mode': 'tree',
             'help': _("""
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No milestones found. Let's create one!
                 </p><p>
                     Track major progress points that must be reached to achieve success.

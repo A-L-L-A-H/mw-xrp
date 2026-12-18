@@ -1,21 +1,21 @@
-.o_field_property_definition {
+.x_field_property_definition {
     max-height: 70vh;
     overflow-y: auto;
 
-    .o_modal_container {
+    .x_modal_container {
         @include media-breakpoint-up(sm) {
-            min-width: calc(#{$o-form-view-sheet-max-width} / 3);
+            min-width: calc(#{$x-form-view-sheet-max-width} / 3);
         }
-        max-width: calc(#{$o-form-view-sheet-max-width} / 2);
+        max-width: calc(#{$x-form-view-sheet-max-width} / 2);
     }
 
-    .o_field_property_definition_type {
+    .x_field_property_definition_type {
         img {
             width: 20px;
             height: 20px;
         }
 
-        .o_input_dropdown {
+        .x_input_dropdown {
             input {
                 background-repeat: no-repeat;
                 background-size: contain;
@@ -27,19 +27,19 @@
         }
     }
 
-    .o_field_property_definition_kanban,
-    .o_field_property_definition_value {
+    .x_field_property_definition_kanban,
+    .x_field_property_definition_value {
         .form-check-input {
             margin-left: map-get($spacers, 1);
         }
     }
 
-    .o_domain_selector_debug_container {
+    .x_domain_selector_debug_container {
         width: 100%;
         display: inline-block !important;
     }
 
-    .o-checkbox {
+    .x-checkbox {
         padding-left: 0 !important;
 
         input {
@@ -48,17 +48,17 @@
     }
 }
 
-.o_field_property_definition {
-    .o_input_dropdown {
-        .o_properties_external_button,
-        .o_dropdown_button {
+.x_field_property_definition {
+    .x_input_dropdown {
+        .x_properties_external_button,
+        .x_dropdown_button {
             display: none;
         }
 
         &:hover,
         &:focus-within {
-            .o_properties_external_button,
-            .o_dropdown_button {
+            .x_properties_external_button,
+            .x_dropdown_button {
                 display: block;
             }
         }

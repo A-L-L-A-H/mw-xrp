@@ -18,10 +18,10 @@
 
     .ui-menu-item {
         > a {
-            @include o-hover-text-color($dropdown-link-color, $dropdown-link-hover-color);
+            @include x-hover-text-color($dropdown-link-color, $dropdown-link-hover-color);
 
             &.dropdown-item {
-                padding: $o-dropdown-vpadding $o-dropdown-hpadding;
+                padding: $x-dropdown-vpadding $x-dropdown-hpadding;
             }
             &.ui-state-active {
                 margin: 0;
@@ -32,11 +32,11 @@
             }
         }
 
-        &.o_m2o_dropdown_option, &.o_m2o_start_typing, &.o_m2o_no_result {
-            text-indent: $o-dropdown-hpadding * .5;
+        &.x_m2o_dropdown_option, &.x_m2o_start_typing, &.x_m2o_no_result {
+            text-indent: $x-dropdown-hpadding * .5;
         }
 
-        &.o_m2o_dropdown_option > a {
+        &.x_m2o_dropdown_option > a {
             color: $link-color;
 
             &.ui-state-active {
@@ -44,7 +44,7 @@
             }
         }
 
-        &.o_m2o_start_typing, &.o_m2o_no_result {
+        &.x_m2o_start_typing, &.x_m2o_no_result {
             font-style: italic;
             cursor: default;
             a.ui-menu-item-wrapper, a.ui-state-active, a.ui-state-active:hover {
@@ -52,7 +52,7 @@
             }
         }
 
-        &.o_m2o_start_typing > a.ui-state-active {
+        &.x_m2o_start_typing > a.ui-state-active {
             color: $dropdown-link-color;
         }
     }

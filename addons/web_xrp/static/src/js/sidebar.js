@@ -51,7 +51,7 @@ export class SideBar extends Component{
         }
 
         function updateSlideButton(e) {
-            var btn = $('.o-menu-slide');
+            var btn = $('.x-menu-slide');
             if (window.matchMedia('(max-device-width: 1024px)').matches) {
                 btn.hide();
             } else {
@@ -117,7 +117,7 @@ export class SideBar extends Component{
         }
 
         // Hide second level submenus
-        this.$secondary_menus.find('.oe_menu_toggler').siblings('.oe_secondary_submenu').addClass('o_hidden');
+        this.$secondary_menus.find('.oe_menu_toggler').siblings('.oe_secondary_submenu').addClass('x_hidden');
         if (self.current_menu) {
             self.open_menu(self.current_menu);
         }
@@ -154,7 +154,7 @@ export class SideBar extends Component{
         if ($secondary_menu_parents.length > 1) {
             setTimeout(function () {
                 $secondary_menu_toggler.addClass('oe_menu_opened');
-                $clicked_menu.closest('ul').removeClass('o_hidden');
+                $clicked_menu.closest('ul').removeClass('x_hidden');
             }, 2000);
         }
     }
@@ -171,7 +171,7 @@ export class SideBar extends Component{
         $active_entry.removeClass('active');
         $chevron_down.removeClass('fa-chevron-down').addClass('fa-chevron-right');
         $secondary_menu_link.removeClass('oe_menu_opened');
-        $secondary_menu_container.addClass('o_hidden');
+        $secondary_menu_container.addClass('x_hidden');
     }
 
     open_menu(id) {
@@ -210,14 +210,14 @@ export class SideBar extends Component{
         }
 
         // Hide/Show the leftbar menu depending of the presence of sub-items
-        this.$secondary_menus.toggleClass('o_hidden', !$sub_menu.children().length);
+        this.$secondary_menus.toggleClass('x_hidden', !$sub_menu.children().length);
 
         // Activate current menu item and show parents
         this.$secondary_menus.find('.active').removeClass('active');
         if ($main_menu !== $clicked_menu) {
-            $clicked_menu.parents().removeClass('o_hidden');
+            $clicked_menu.parents().removeClass('x_hidden');
             if ($clicked_menu.is('.oe_menu_toggler')) {
-                $clicked_menu.toggleClass('oe_menu_opened').siblings('.oe_secondary_submenu:first').toggleClass('o_hidden');
+                $clicked_menu.toggleClass('oe_menu_opened').siblings('.oe_secondary_submenu:first').toggleClass('x_hidden');
             } else {
                 $clicked_menu.parent().addClass('active');
             }

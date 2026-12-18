@@ -3,7 +3,7 @@
         <field name="name">account.journal.dashboard.kanban</field>
         <field name="model">account.journal</field>
         <field name="arch" type="xml">
-            <kanban create="false" class="o_kanban_dashboard o_account_kanban" banner_route="/onboarding/account_dashboard" js_class="account_dashboard_kanban">
+            <kanban create="false" class="x_kanban_dashboard x_account_kanban" banner_route="/onboarding/account_dashboard" js_class="account_dashboard_kanban">
                 <field name="id"/>
                 <field name="name"/>
                 <field name="type"/>
@@ -19,13 +19,13 @@
                             <t t-value="JSON.parse(record.kanban_dashboard.raw_value)" t-set="dashboard"/>
                             <t t-value="record.type.raw_value" t-set="journal_type"/>
                             <t t-call="JournalTop"/>
-                            <div t-att-class="'container o_kanban_card_content' + (dashboard.is_sample_data ? ' o_sample_data' : '')">
+                            <div t-att-class="'container x_kanban_card_content' + (dashboard.is_sample_data ? ' o_sample_data' : '')">
                                 <div class="row">
                                     <t t-if="(journal_type == 'bank' || journal_type == 'cash')" t-call="JournalBodyBankCash"/>
                                     <t t-if="journal_type == 'sale' || journal_type == 'purchase'" t-call="JournalBodySalePurchase"/>
                                     <t t-if="journal_type == 'general'" t-call="JournalMiscelaneous"/>
-                                    <div class="col-12 col-sm-5 mb-3 mb-sm-0 o_kanban_primary_left"/>
-                                    <div class="col-12 col-sm-7 o_kanban_primary_right">
+                                    <div class="col-12 col-sm-5 mb-3 mb-sm-0 x_kanban_primary_left"/>
+                                    <div class="col-12 col-sm-7 x_kanban_primary_right">
                                         <t t-call="HasSequenceHoles"/>
                                     </div>
                                 </div>
@@ -37,15 +37,15 @@
                     </t>
 
                     <t t-name="JournalTop">
-                        <div t-attf-class="o_kanban_card_header">
-                            <div class="o_kanban_card_header_title">
-                                <div class="o_primary">
+                        <div t-attf-class="x_kanban_card_header">
+                            <div class="x_kanban_card_header_title">
+                                <div class="x_primary">
                                     <a type="object" name="open_action"><field name="name"/></a>
                                     <t t-if="dashboard.show_company">
                                         <span groups="base.group_multi_company" class="small">- <field name="company_id"/></span>
                                     </t>
                                 </div>
-                                <div class="o_secondary" t-att-title="dashboard.title" t-if="journal_type == 'purchase' &amp;&amp; record.alias_domain_id.raw_value">
+                                <div class="x_secondary" t-att-title="dashboard.title" t-if="journal_type == 'purchase' &amp;&amp; record.alias_domain_id.raw_value">
                                     <field name="alias_id"/>
                                 </div>
                             </div>
@@ -68,8 +68,8 @@
                         <div class="container">
                             <!-- For bank and cash -->
                             <div t-if="journal_type == 'bank' || journal_type == 'cash'" class="row" id="bank_and_cash_container">
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_view">
-                                    <h5 id="card_action_view_menus" class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_view">
+                                    <h5 id="card_action_view_menus" class="x_kanban_card_manage_title">
                                         <span role="separator">View</span>
                                     </h5>
                                     <div id="action_card_statements">
@@ -81,8 +81,8 @@
                                     </div>
                                 </div>
 
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_new" groups="account.group_account_user">
-                                    <h5 class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_new" groups="account.group_account_user">
+                                    <h5 class="x_kanban_card_manage_title">
                                         <span role="separator">New</span>
                                     </h5>
                                     <div t-if="journal_type == 'bank'" name="bank_new_actions">
@@ -100,8 +100,8 @@
 
                             <!-- For purchase and sale -->
                             <div t-if="journal_type == 'purchase' || journal_type == 'sale'" class="row">
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_view">
-                                    <h5 class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_view">
+                                    <h5 class="x_kanban_card_manage_title">
                                         <span>View</span>
                                     </h5>
                                     <div>
@@ -117,8 +117,8 @@
                                     </div>
                                 </div>
 
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_new" groups="account.group_account_invoice">
-                                    <h5 class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_new" groups="account.group_account_invoice">
+                                    <h5 class="x_kanban_card_manage_title">
                                         <span>New</span>
                                     </h5>
                                     <div>
@@ -138,8 +138,8 @@
                                     </div>
                                 </div>
 
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_reports">
-                                    <h5 class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_reports">
+                                    <h5 class="x_kanban_card_manage_title">
                                         <span>Reporting</span>
                                     </h5>
                                     <div>
@@ -151,8 +151,8 @@
 
                             <!-- For general and situation -->
                             <div t-if="journal_type == 'general' || journal_type == 'situation'" class="row">
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_view">
-                                    <h5 class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_view">
+                                    <h5 class="x_kanban_card_manage_title">
                                         <span>View</span>
                                     </h5>
                                     <div>
@@ -166,8 +166,8 @@
                                     </div>
                                 </div>
 
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_new" groups="account.group_account_user">
-                                    <h5 class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_new" groups="account.group_account_user">
+                                    <h5 class="x_kanban_card_manage_title">
                                         <span>New</span>
                                     </h5>
                                     <div>
@@ -175,8 +175,8 @@
                                     </div>
                                 </div>
 
-                                <div class="col-4 o_kanban_card_manage_section o_kanban_manage_operations">
-                                    <h5 class="o_kanban_card_manage_title">
+                                <div class="col-4 x_kanban_card_manage_section x_kanban_manage_operations">
+                                    <h5 class="x_kanban_card_manage_title">
                                         <span>Operations</span>
                                     </h5>
                                     <div>
@@ -185,13 +185,13 @@
                                 </div>
                             </div>
 
-                            <div t-if="widget.editable" class="o_kanban_card_manage_settings row">
+                            <div t-if="widget.editable" class="x_kanban_card_manage_settings row">
                                 <div class="col-8">
                                     <ul class="oe_kanban_colorpicker" data-field="color"/>
                                 </div>
                             </div>
 
-                            <div groups="account.group_account_manager" class="row o_kanban_card_manage_settings">
+                            <div groups="account.group_account_manager" class="row x_kanban_card_manage_settings">
                                 <field name="show_on_dashboard" widget="boolean_favorite" class="col-6"/>
                                 <div class="col-6 text-end">
                                     <a class="dropdown-item" t-if="widget.editable" type="edit">Configuration</a>
@@ -201,12 +201,12 @@
                     </t>
 
                     <t t-name="JournalMiscelaneous">
-                        <div class="col-12 col-sm-4 mb-3 mb-sm-0 o_kanban_primary_left">
+                        <div class="col-12 col-sm-4 mb-3 mb-sm-0 x_kanban_primary_left">
                             <button id="new_misc_entry_button" type="object" name="action_create_new" class="btn btn-primary" groups="account.group_account_invoice">
                                 <span>New Entry</span>
                             </button>
                         </div>
-                        <div class="col-12 col-sm-8 o_kanban_primary_right">
+                        <div class="col-12 col-sm-8 x_kanban_primary_right">
                             <field name="json_activity_data" widget="kanban_vat_activity"/>
                             <t t-if="dashboard.number_to_check > 0">
                                 <div class="row">
@@ -214,7 +214,7 @@
                                         <a type="object" name="open_action" context="{'action_name': 'action_move_journal_line', 'search_default_to_check': True}"><t t-out="dashboard.number_to_check"/> to check</a>
                                     </div>
                                     <div class="col-auto text-end">
-                                        <span class="o_kanban_monetary"><t t-out="dashboard.to_check_balance"/></span>
+                                        <span class="x_kanban_monetary"><t t-out="dashboard.to_check_balance"/></span>
                                     </div>
                                 </div>
                             </t>
@@ -225,7 +225,7 @@
                         <!-- On the left, display :
                             - A button corresponding to the bank_statements_source, if it wasn't configured, a button for each of them
                             - If there are statements to reconcile, a link to reconcile them -->
-                        <div id="dashboard_bank_cash_left" class="col-12 col-sm-5 mb-3 mb-sm-0 o_kanban_primary_left">
+                        <div id="dashboard_bank_cash_left" class="col-12 col-sm-5 mb-3 mb-sm-0 x_kanban_primary_left">
                             <t t-if="journal_type == 'bank'">
                                 <t t-if="['undefined', 'online_sync'].includes(dashboard.bank_statements_source)">
                                     <button name="action_configure_bank_journal" type="object" class="btn btn-primary" groups="account.group_account_invoice">Connect</button>
@@ -245,13 +245,13 @@
                             </t>
                         </div>
                         <!-- On the right, show other common informations/actions -->
-                        <div id="dashboard_bank_cash_right" class="col-12 col-sm-7 o_kanban_primary_right">
+                        <div id="dashboard_bank_cash_right" class="col-12 col-sm-7 x_kanban_primary_right">
                             <div class="row" t-if="dashboard.nb_lines_bank_account_balance > 0">
                                 <div id="dashboard_bank_cash_balance" class="col overflow-hidden text-start">
                                     <span>Balance</span>
                                 </div>
                                 <div class="col-auto text-end">
-                                    <span class="o_kanban_monetary"><t t-out="dashboard.account_balance"/></span>
+                                    <span class="x_kanban_monetary"><t t-out="dashboard.account_balance"/></span>
                                 </div>
                             </div>
                             <t t-if="dashboard.has_at_least_one_statement and dashboard.account_balance != dashboard.last_balance">
@@ -260,7 +260,7 @@
                                         <span title="Latest Statement">Last Statement</span>
                                     </div>
                                     <div class="col-auto text-end">
-                                        <span class="o_kanban_monetary"><t t-out="dashboard.last_balance"/></span>
+                                        <span class="x_kanban_monetary"><t t-out="dashboard.last_balance"/></span>
                                     </div>
                                 </div>
                             </t>
@@ -283,9 +283,9 @@
                         </div>
                     </t>
                     <t t-name="JournalBodySalePurchase" id="account.JournalBodySalePurchase">
-                        <div class="col-12 col-sm-5 mb-3 mb-sm-0 o_kanban_primary_left">
+                        <div class="col-12 col-sm-5 mb-3 mb-sm-0 x_kanban_primary_left">
                             <t t-if="journal_type == 'sale'">
-                                <button type="object" name="action_create_new" class="btn btn-primary o_invoice_new" groups="account.group_account_invoice">
+                                <button type="object" name="action_create_new" class="btn btn-primary x_invoice_new" groups="account.group_account_invoice">
                                     <span>New Invoice</span>
                                 </button>
                             </t>
@@ -298,10 +298,10 @@
                                         <span>Upload</span>
                                     </button>
                                 </t>
-                                <a type="object" name="action_create_new" class="o_invoice_new" groups="account.group_account_invoice">Create Manually</a>
+                                <a type="object" name="action_create_new" class="x_invoice_new" groups="account.group_account_invoice">Create Manually</a>
                             </t>
                         </div>
-                        <div class="col-12 col-sm-7 o_kanban_primary_right">
+                        <div class="col-12 col-sm-7 x_kanban_primary_right">
                             <div class="row" t-if="dashboard.number_draft">
                                 <div class="col overflow-hidden text-start">
                                     <a t-if="journal_type == 'sale'" type="object" name="open_action" context="{'search_default_draft': '1'}">
@@ -312,7 +312,7 @@
                                     </a>
                                 </div>
                                 <div class="col-auto text-end">
-                                    <span class="o_kanban_monetary"><t t-out="dashboard.sum_draft"/></span>
+                                    <span class="x_kanban_monetary"><t t-out="dashboard.sum_draft"/></span>
                                 </div>
                             </div>
                             <div class="row" t-if="dashboard.number_waiting">
@@ -327,7 +327,7 @@
                                     </a>
                                 </div>
                                 <div class="col-auto text-end">
-                                    <span class="o_kanban_monetary"><t t-out="dashboard.sum_waiting"/></span>
+                                    <span class="x_kanban_monetary"><t t-out="dashboard.sum_waiting"/></span>
                                 </div>
                             </div>
                             <div class="row" t-if="dashboard.number_late">
@@ -341,7 +341,7 @@
                                     </a>
                                 </div>
                                 <div class="col-auto text-end">
-                                    <span class="o_kanban_monetary"><t t-out="dashboard.sum_late"/></span>
+                                    <span class="x_kanban_monetary"><t t-out="dashboard.sum_late"/></span>
                                 </div>
                             </div>
                             <t t-if="dashboard.number_to_check > 0">
@@ -350,7 +350,7 @@
                                         <a type="object" name="open_action" context="{'search_default_to_check': True}"><t t-out="dashboard.number_to_check"/> to check</a>
                                     </div>
                                     <div class="col-auto text-end">
-                                        <span class="o_kanban_monetary"><t t-out="dashboard.to_check_balance"/></span>
+                                        <span class="x_kanban_monetary"><t t-out="dashboard.to_check_balance"/></span>
                                     </div>
                                 </div>
                             </t>
@@ -373,7 +373,7 @@
         <field name="context">{'search_default_dashboard':1}</field>
         <field name="domain">[]</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_neutral_face">
+            <p class="x_view_nocontent_neutral_face">
                 This is the accounting dashboard
             </p><p>
                 If you have not installed a chart of account, please install one first.<br/>

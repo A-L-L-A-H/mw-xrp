@@ -1205,7 +1205,7 @@ const emojisData1 = `{
     "category": "Smileys & Emotion",
     "codepoints": "😳",
     "emoticons": [
-        "o_o"
+        "x_o"
     ],
     "keywords": [
         "` + _t("dazed") + `",
@@ -13810,14 +13810,14 @@ const emojisData6 = `{
         "` + _t("celebration") + `",
         "` + _t("halloween") + `",
         "` + _t("jack") + `",
-        "` + _t("jack-o-lantern") + `",
+        "` + _t("jack-x-lantern") + `",
         "` + _t("lantern") + `",
         "` + _t("Halloween") + `",
         "` + _t("jack-o’-lantern") + `"
     ],
-    "name": "` + _t("jack-o-lantern") + `",
+    "name": "` + _t("jack-x-lantern") + `",
     "shortcodes": [
-        ":jack-o-lantern:"
+        ":jack-x-lantern:"
     ]
 },
 {

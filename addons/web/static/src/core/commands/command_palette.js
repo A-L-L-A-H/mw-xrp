@@ -260,7 +260,7 @@ export class CommandPalette extends Component {
         }
         this.selectCommand(nextIndex);
 
-        const command = this.listboxRef.el.querySelector(`#o_command_${nextIndex}`);
+        const command = this.listboxRef.el.querySelector(`#x_command_${nextIndex}`);
         scrollTo(command, { scrollable: this.listboxRef.el });
     }
 

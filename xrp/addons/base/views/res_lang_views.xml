@@ -45,8 +45,8 @@
                                 type="action"
                                 class="oe_stat_button"
                                 icon="fa-refresh">
-                                <div class="o_field_widget o_stat_info">
-                                    <span class="o_stat_text">Activate and Translate</span>
+                                <div class="x_field_widget x_stat_info">
+                                    <span class="x_stat_text">Activate and Translate</span>
                                 </div>
                             </button>
                         </div>
@@ -76,7 +76,7 @@
                         <div class="row">
                             <div class="col-md-8 row">
                                 <div class="col-12">
-                                    <div class="o_horizontal_separator mb-3 mt-4 text-uppercase fw-bolder small">Legends for supported Date and Time Formats</div>
+                                    <div class="x_horizontal_separator mb-3 mt-4 text-uppercase fw-bolder small">Legends for supported Date and Time Formats</div>
                                 </div>
                                 <div class="col-sm">
                                     <div>%a - Abbreviated day of the week.</div>
@@ -99,7 +99,7 @@
                                 </div>
                             </div>
                             <div class="col-md-4 text-info">
-                                <div class="o_horizontal_separator mb-3 mt-4 text-uppercase fw-bolder small">Examples</div>
+                                <div class="x_horizontal_separator mb-3 mt-4 text-uppercase fw-bolder small">Examples</div>
                                 <div>1. %b, %B         ==> Dec, December</div>
                                 <div>2. %a ,%A         ==> Fri, Friday</div>
                                 <div>3. %y, %Y         ==> 08, 2008</div>

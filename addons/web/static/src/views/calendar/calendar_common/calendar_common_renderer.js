@@ -175,14 +175,14 @@ export class CalendarCommonRenderer extends Component {
         this.popover.open(
             target,
             this.getPopoverProps(record),
-            `o_cw_popover o_calendar_color_${typeof color === "number" ? color : 0}`
+            `x_cw_popover x_calendar_color_${typeof color === "number" ? color : 0}`
         );
     }
     updateSize() {
         let headerHeight = 0;
         if (!this.env.isSmall) {
             headerHeight =
-                document.querySelector(".o_calendar_header")?.getBoundingClientRect()?.height ?? 0;
+                document.querySelector(".x_calendar_header")?.getBoundingClientRect()?.height ?? 0;
         }
         const height = window.innerHeight - this.fc.el.getBoundingClientRect().top - headerHeight;
         this.fc.el.style.height = `${height}px`;
@@ -191,7 +191,7 @@ export class CalendarCommonRenderer extends Component {
 
     onClick(info) {
         this.openPopover(info.el, this.props.model.records[info.event.id]);
-        this.highlightEvent(info.event, "o_cw_custom_highlight");
+        this.highlightEvent(info.event, "x_cw_custom_highlight");
     }
     onDateClick(info) {
         if (info?.jsEvent?.defaultPrevented) {
@@ -202,7 +202,7 @@ export class CalendarCommonRenderer extends Component {
     onDayRender(info) {
         const date = luxon.DateTime.fromJSDate(info.date).toISODate();
         if (this.props.model.unusualDays.includes(date)) {
-            info.el.classList.add("o_calendar_disabled");
+            info.el.classList.add("x_calendar_disabled");
         }
     }
     onDblClick(info) {
@@ -214,7 +214,7 @@ export class CalendarCommonRenderer extends Component {
     onEventRender(info) {
         const { el, event } = info;
         el.dataset.eventId = event.id;
-        el.classList.add("o_event");
+        el.classList.add("x_event");
         const record = this.props.model.records[event.id];
 
         if (record) {
@@ -232,28 +232,28 @@ export class CalendarCommonRenderer extends Component {
             if (typeof color === "string") {
                 el.style.backgroundColor = color;
             } else if (typeof color === "number") {
-                el.classList.add(`o_calendar_color_${color}`);
+                el.classList.add(`x_calendar_color_${color}`);
             } else {
-                el.classList.add("o_calendar_color_0");
+                el.classList.add("x_calendar_color_0");
             }
 
             if (record.isHatched) {
-                el.classList.add("o_event_hatched");
+                el.classList.add("x_event_hatched");
             }
             if (record.isStriked) {
-                el.classList.add("o_event_striked");
+                el.classList.add("x_event_striked");
             }
             if (record.duration <= 0.25) {
-                el.classList.add("o_event_oneliner");
+                el.classList.add("x_event_oneliner");
             }
             if (DateTime.now() >= record.end) {
-                el.classList.add("o_past_event");
+                el.classList.add("x_past_event");
             }
 
             if (!record.isAllDay && !record.isTimeHidden && record.isMonth) {
-                el.classList.add("o_event_dot");
+                el.classList.add("x_event_dot");
             } else if (record.isAllDay) {
-                el.classList.add("o_event_allday");
+                el.classList.add("x_event_allday");
             }
 
             if (!el.classList.contains("fc-bg")) {
@@ -311,22 +311,22 @@ export class CalendarCommonRenderer extends Component {
         return res;
     }
     onEventMouseEnter(info) {
-        this.highlightEvent(info.event, "o_cw_custom_highlight");
+        this.highlightEvent(info.event, "x_cw_custom_highlight");
     }
     onEventMouseLeave(info) {
         if (!info.event.id) {
             return;
         }
-        this.unhighlightEvent(info.event, "o_cw_custom_highlight");
+        this.unhighlightEvent(info.event, "x_cw_custom_highlight");
     }
     onEventDragStart(info) {
         info.el.classList.add(info.view.type);
         this.fc.api.unselect();
-        this.highlightEvent(info.event, "o_cw_custom_highlight");
+        this.highlightEvent(info.event, "x_cw_custom_highlight");
     }
     onEventResizeStart(info) {
         this.fc.api.unselect();
-        this.highlightEvent(info.event, "o_cw_custom_highlight");
+        this.highlightEvent(info.event, "x_cw_custom_highlight");
     }
     onEventLimitClick() {
         this.fc.api.unselect();

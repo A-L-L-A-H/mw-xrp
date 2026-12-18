@@ -37,7 +37,7 @@ class MailGatewayAllowed(models.Model):
         LOOP_THRESHOLD = int(get_param('mail.gateway.loop.threshold', 20))
 
         return Markup(_('''
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 Add addresses to the Allowed List
             </p><p>
                 To protect you from spam and reply loops, XRP automatically blocks emails

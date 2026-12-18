@@ -13,7 +13,7 @@ registry.category("web_tour.tours").add('survey_tour', {
     steps: () => [
     ...stepUtils.goToAppSteps('survey.menu_surveys', markup(_t("Ready to change the way you <b>gather data</b>?"))),
 {
-    trigger: '.btn-outline-primary.o_survey_load_sample',
+    trigger: '.btn-outline-primary.x_survey_load_sample',
     content: markup(_t("Load a <b>sample Survey</b> to get started quickly.")),
     position: 'left',
 }, {
@@ -40,7 +40,7 @@ registry.category("web_tour.tours").add('survey_tour', {
     content: _t("Now that you are done, submit your form."),
     position: 'bottom',
 }, {
-    trigger: '.o_survey_review a',
+    trigger: '.x_survey_review a',
     content: _t("Let's have a look at your answers!"),
     position: 'bottom',
 }, {

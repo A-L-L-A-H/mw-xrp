@@ -7,7 +7,7 @@
             <form string="Accrual Level">
                 <sheet>
                     <group name="accrue" col="1" width="800px">
-                        <div class="o_td_label">
+                        <div class="x_td_label">
                             <label for="added_value" string="Employee accrue"/>
                         </div>
                         <div>
@@ -61,18 +61,18 @@
                         </div>
                     </group>
                     <group name="milestone">
-                        <div class="o_td_label">
+                        <div class="x_td_label">
                             <label for="start_count" string="Milestone reached"/>
                         </div>
                         <div>
                             <field name="start_count" style="width: 2rem"/>
                             <field name="start_type" style="width: 4.75rem"/> after allocation start date
                         </div>
-                        <div class="o_td_label">
+                        <div class="x_td_label">
                             <label for="action_with_unused_accruals" string="Carry over"/>
                         </div>
                         <div>
-                            <field name="action_with_unused_accruals" class="o_light_label" style="font-weight: 0" widget="radio"/><br/>
+                            <field name="action_with_unused_accruals" class="x_light_label" style="font-weight: 0" widget="radio"/><br/>
                             <div invisible="action_with_unused_accruals != 'maximum'">
                                 <label for="postpone_max_days" string="Up to"/>
                                 <field name="postpone_max_days" style="width: 3rem"/>
@@ -130,15 +130,15 @@
                     </group>
                     <span class="oe_grey" invisible="1">
                     </span>
-                    <div class="o_hr_holidays_hierarchy">
-                        <div class="o_hr_holidays_title">Rules</div>
-                        <div class="o_hr_holidays_hierarchy_readonly" invisible="level_ids">
+                    <div class="x_hr_holidays_hierarchy">
+                        <div class="x_hr_holidays_title">Rules</div>
+                        <div class="x_hr_holidays_hierarchy_readonly" invisible="level_ids">
                             <p>
                                 No rule has been set up for this accrual plan.
                             </p>
                         </div>
                         <field name="level_ids" mode="kanban" nolabel="1"
-                            class="o_hr_holidays_plan_level_container"
+                            class="x_hr_holidays_plan_level_container"
                             widget="accrual_levels_one2many"
                             add-label="New Milestone"
                             >
@@ -163,8 +163,8 @@
                                 <field name="cap_accrued_time"/>
                                 <templates>
                                     <div t-name="kanban-box" class="border-0 bg-transparent">
-                                        <div class="o_hr_holidays_body oe_kanban_global_click">
-                                            <div class="o_hr_holidays_timeline text-center">
+                                        <div class="x_hr_holidays_body oe_kanban_global_click">
+                                            <div class="x_hr_holidays_timeline text-center">
                                                 <t t-if="record.start_count.raw_value > 0">
                                                     after <t t-esc="record.start_count.value"/> <t t-esc="record.start_type.value"/>
                                                 </t>
@@ -183,7 +183,7 @@
                                         </div>
                                     </div>
                                     <t t-name="level_content">
-                                        <div class="o_hr_holidays_card">
+                                        <div class="x_hr_holidays_card">
                                             <div class="content container" style="width: 560px;">
                                                 <div class="row w-100">
                                                     <div class="pe-0 me-0" style="width: 6rem;">

@@ -8,7 +8,7 @@
                 <tree string="Work Location">
                     <field name="active" column_invisible="True" />
                     <field name="name" />
-                    <field class="o_homework_icon_types d-flex flex-wrap" name="location_type"
+                    <field class="x_homework_icon_types d-flex flex-wrap" name="location_type"
                            widget="hr_homeworking_radio_image" options="{'horizontal': true}"/>
                     <field name="company_id" groups="base.group_multi_company" />
                 </tree>
@@ -25,7 +25,7 @@
                                 <field name="active" invisible="1" />
                                 <field name="name" />
                                 <field name="address_id" />
-                                <field class="o_homework_icon_types d-flex flex-wrap" name="location_type"
+                                <field class="x_homework_icon_types d-flex flex-wrap" name="location_type"
                                        widget="hr_homeworking_radio_image" options="{'horizontal': true}"/>
                             </group>
                             <group>
@@ -42,7 +42,7 @@
             <field name="res_model">hr.work.location</field>
             <field name="view_mode">tree,form</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Create a new work location
                 </p>
             </field>

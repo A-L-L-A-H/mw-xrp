@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
     <t t-name="mail.ActivityListPopoverItem">
-        <div class="o-mail-ActivityListPopoverItem d-flex flex-column border-bottom py-2">
+        <div class="x-mail-ActivityListPopoverItem d-flex flex-column border-bottom py-2">
             <div class="overflow-auto d-flex align-items-baseline ms-3 me-1">
                 <i t-if="props.activity.icon" class="fa small me-2" t-attf-class="{{ props.activity.icon }}" role="img"/>
                 <t t-if="props.activity.summary">
@@ -10,7 +10,7 @@
                 <t t-if="!props.activity.summary and props.activity.activity_type_id">
                     <b class="text-900 me-2 text-truncate flex-grow-1" t-esc="props.activity.activity_type_id[1]"/>
                 </t>
-                <button t-if="hasEditButton" class="o-mail-ActivityListPopoverItem-editbtn btn btn-sm btn-success btn-link" t-on-click="onClickEditActivityButton">
+                <button t-if="hasEditButton" class="x-mail-ActivityListPopoverItem-editbtn btn btn-sm btn-success btn-link" t-on-click="onClickEditActivityButton">
                     <i class="fa fa-pencil"/>
                 </button>
                 <t t-if="props.activity.can_write">
@@ -21,7 +21,7 @@
                             </button>
                         </t>
                     </FileUploader>
-                    <button t-if="hasMarkDoneButton" class="o-mail-ActivityListPopoverItem-markAsDone btn btn-sm btn-success btn-link" title="Mark as done" aria-label="Mark as done" t-on-click="onClickMarkAsDone">
+                    <button t-if="hasMarkDoneButton" class="x-mail-ActivityListPopoverItem-markAsDone btn btn-sm btn-success btn-link" title="Mark as done" aria-label="Mark as done" t-on-click="onClickMarkAsDone">
                         <i class="fa fa-check-circle"/>
                     </button>
                 </t>

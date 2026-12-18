@@ -19,12 +19,12 @@ const nextPageTooltips = {
 };
 
 publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPreloadImageMixin, {
-    selector: '.o_survey_session_manage',
+    selector: '.x_survey_session_manage',
     events: {
-        'click .o_survey_session_copy': '_onCopySessionLink',
-        'click .o_survey_session_navigation_next, .o_survey_session_start': '_onNext',
-        'click .o_survey_session_navigation_previous': '_onBack',
-        'click .o_survey_session_close': '_onEndSessionClick',
+        'click .x_survey_session_copy': '_onCopySessionLink',
+        'click .x_survey_session_navigation_next, .x_survey_session_start': '_onNext',
+        'click .x_survey_session_navigation_previous': '_onBack',
+        'click .x_survey_session_close': '_onEndSessionClick',
     },
 
     init() {
@@ -68,7 +68,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
             // Background Management
             self.refreshBackground = self.$el.data('refreshBackground');
             // Copy link tooltip
-            self.$('.o_survey_session_copy').tooltip({delay: 0, title: 'Click to copy link', placement: 'right'});
+            self.$('.x_survey_session_copy').tooltip({delay: 0, title: 'Click to copy link', placement: 'right'});
 
             var isRpcCall = self.$el.data('isRpcCall');
             if (!isRpcCall) {
@@ -101,7 +101,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
     _onCopySessionLink: async function (ev) {
         ev.preventDefault();
 
-        var $clipboardBtn = this.$('.o_survey_session_copy');
+        var $clipboardBtn = this.$('.x_survey_session_copy');
         $clipboardBtn.tooltip('dispose');
 
         $clipboardBtn.popover({
@@ -113,7 +113,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
             }
         });
 
-        await browser.navigator.clipboard.writeText(this.$('.o_survey_session_copy_url').val());
+        await browser.navigator.clipboard.writeText(this.$('.x_survey_session_copy_url').val());
         $clipboardBtn.popover('show');
         setTimeout(() => $clipboardBtn.popover('dispose'), 800);
     },
@@ -165,7 +165,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
         } else if (['leaderboard', 'leaderboardFinal'].includes(screenToDisplay)
                    && !['leaderboard', 'leaderboardFinal'].includes(this.currentScreen)) {
             if (this.isLastQuestion) {
-                this.$('.o_survey_session_navigation_next').addClass('d-none');
+                this.$('.x_survey_session_navigation_next').addClass('d-none');
             }
             this.leaderBoard.showLeaderboard(true, this.isScoredQuestion);
         } else if (!this.isLastQuestion || !this.sessionShowLeaderboard) {
@@ -332,7 +332,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
         });
 
         if (this.refreshBackground) {
-            $('div.o_survey_background').addClass('o_survey_background_transition');
+            $('div.x_survey_background').addClass('x_survey_background_transition');
         }
 
         // avoid refreshing results while transitioning
@@ -361,10 +361,10 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
     },
 
     _displaySessionClosedPage:function () {
-        this.$('.o_survey_question_header').addClass('invisible');
-        this.$('.o_survey_session_results, .o_survey_session_navigation_previous, .o_survey_session_navigation_next')
+        this.$('.x_survey_question_header').addClass('invisible');
+        this.$('.x_survey_session_results, .x_survey_session_navigation_previous, .x_survey_session_navigation_next')
             .addClass('d-none');
-        this.$('.o_survey_session_description_done').removeClass('d-none');
+        this.$('.x_survey_session_description_done').removeClass('d-none');
     },
 
     /**
@@ -400,20 +400,20 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
             // Display last screen if leaderboard activated
             this.isLastQuestion = true;
             this._setupLeaderboard().then(function () {
-                self.$('.o_survey_session_leaderboard_title').text(_t('Final Leaderboard'));
-                self.$('.o_survey_session_navigation_next').addClass('d-none');
-                self.$('.o_survey_leaderboard_buttons').removeClass('d-none');
+                self.$('.x_survey_session_leaderboard_title').text(_t('Final Leaderboard'));
+                self.$('.x_survey_session_navigation_next').addClass('d-none');
+                self.$('.x_survey_leaderboard_buttons').removeClass('d-none');
                 self.leaderBoard.showLeaderboard(false, false);
             });
         } else {
-            self.$('.o_survey_session_close').first().click();
+            self.$('.x_survey_session_close').first().click();
             self._displaySessionClosedPage();
         }
 
         // Background Management
         if (this.refreshBackground) {
-            $('div.o_survey_background').css("background-image", "url(" + this.nextQuestion.background_image_url + ")");
-            $('div.o_survey_background').removeClass('o_survey_background_transition');
+            $('div.x_survey_background').css("background-image", "url(" + this.nextQuestion.background_image_url + ")");
+            $('div.x_survey_background').removeClass('x_survey_background_transition');
         }
     },
 
@@ -425,7 +425,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
      */
     _startTimer: function () {
         var self = this;
-        var $timer = this.$('.o_survey_timer');
+        var $timer = this.$('.x_survey_timer');
 
         if ($timer.length) {
             var timeLimitMinutes = this.$el.data('timeLimitMinutes');
@@ -437,7 +437,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
             this.surveyTimerWidget.attachTo($timer);
             this.surveyTimerWidget.on('time_up', this, function () {
                 if (self.currentScreen === 'question' && this.isScoredQuestion) {
-                    self.$('.o_survey_session_navigation_next').click();
+                    self.$('.x_survey_session_navigation_next').click();
                 }
             });
         }
@@ -472,8 +472,8 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
 
                 if (self.attendeesCount && self.attendeesCount > 0) {
                     var answerCount = Math.min(questionResults.answer_count, self.attendeesCount);
-                    self.$('.o_survey_session_answer_count').text(answerCount);
-                    self.$('.progress-bar.o_survey_session_progress_small span').text(
+                    self.$('.x_survey_session_answer_count').text(answerCount);
+                    self.$('.progress-bar.x_survey_session_progress_small span').text(
                         `${answerCount} / ${self.attendeesCount}`
                     );
                 }
@@ -500,7 +500,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
             ['session_answer_count'],
         ).then(function (result) {
             if (result && result.length === 1){
-                self.$('.o_survey_session_attendees_count').text(
+                self.$('.x_survey_session_attendees_count').text(
                     result[0].session_answer_count
                 );
             }
@@ -536,7 +536,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
                 showInputs: this.showInputs
             });
 
-            return this.resultsChart.attachTo(this.$('.o_survey_session_chart'));
+            return this.resultsChart.attachTo(this.$('.x_survey_session_chart'));
         } else {
             return Promise.resolve();
         }
@@ -557,10 +557,10 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
         if (this.isScoredQuestion || this.isLastQuestion) {
             this.leaderBoard = new SurveySessionLeaderBoard(this, {
                 surveyAccessToken: this.surveyAccessToken,
-                sessionResults: this.$('.o_survey_session_results')
+                sessionResults: this.$('.x_survey_session_results')
             });
 
-            return this.leaderBoard.attachTo(this.$('.o_survey_session_leaderboard'));
+            return this.leaderBoard.attachTo(this.$('.x_survey_session_leaderboard'));
         } else {
             return Promise.resolve();
         }
@@ -583,7 +583,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
                 questionType: this.$el.data('questionType')
             });
 
-            return this.textAnswers.attachTo(this.$('.o_survey_session_text_answers_container'));
+            return this.textAnswers.attachTo(this.$('.x_survey_session_text_answers_container'));
         } else {
             return Promise.resolve();
         }
@@ -623,7 +623,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
             this.currentScreen = 'question';
         }
 
-        this.$('.o_survey_session_navigation_previous').toggleClass('d-none', !!this.isFirstQuestion);
+        this.$('.x_survey_session_navigation_previous').toggleClass('d-none', !!this.isFirstQuestion);
 
         this._setShowInputs(this.currentScreen === 'userInputs');
         this._updateNextScreenTooltip();
@@ -680,7 +680,7 @@ publicWidget.registry.SurveySessionManage = publicWidget.Widget.extend(SurveyPre
             }
             tooltip = nextPageTooltips[nextScreen];
         }
-        const sessionNavigationNextEl = this.el.querySelector('.o_survey_session_navigation_next_label');
+        const sessionNavigationNextEl = this.el.querySelector('.x_survey_session_navigation_next_label');
         if (sessionNavigationNextEl && tooltip) {
             sessionNavigationNextEl.textContent = tooltip;
         }

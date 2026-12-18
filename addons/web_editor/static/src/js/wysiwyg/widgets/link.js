@@ -105,7 +105,7 @@ export class Link extends Component {
 
         this._updateOptionsUI();
 
-        this.$el[0].querySelector('#o_link_dialog_label_input').value = this.state.originalText;
+        this.$el[0].querySelector('#x_link_dialog_label_input').value = this.state.originalText;
         this._setUrl({ shouldFocus: this.props.shouldFocusUrl });
     }
     /**
@@ -170,7 +170,7 @@ export class Link extends Component {
             target: data.isNewWindow ? '_blank' : '',
         });
         if (typeof data.classes === "string") {
-            data.classes = data.classes.replace(/o_default_snippet_text/, '');
+            data.classes = data.classes.replace(/x_default_snippet_text/, '');
             attrs.class = `${data.classes}`;
         }
         if (data.rel) {
@@ -496,7 +496,7 @@ export class Link extends Component {
                 do {
                     contentWrapperEl = child || contentWrapperEl;
                     child = [...contentWrapperEl.children].find(
-                        (element) => !element.hasAttribute("data-o-link-zws")
+                        (element) => !element.hasAttribute("data-x-link-zws")
                     );
                 } while (child?.innerText.replaceAll('\u200B', '').replaceAll('\uFEFF', '').trim() === text);
                 contentWrapperEl.innerText = linkInfos.content;
@@ -545,7 +545,7 @@ export class Link extends Component {
             let $node = this.$link;
             while ($node.length && !$node.is('body')) {
                 const className = $node.attr('class') || '';
-                const m = className.match(/\b(o_cc\d+)\b/g);
+                const m = className.match(/\b(x_cc\d+)\b/g);
                 if (m) {
                     this.colorCombinationClass = m[0];
                     break;
@@ -586,8 +586,8 @@ export class Link extends Component {
             .replace(allBtnShapes, " ")
             .replace(btnMarginBottom, " ");
         this.state.className += ' ' + keptClasses.join(' ');
-        // 'o_submit' class will force anchor to be handled as a button in linkdialog.
-        if (/(?:s_website_form_send|o_submit)/.test(this.state.className)) {
+        // 'x_submit' class will force anchor to be handled as a button in linkdialog.
+        if (/(?:s_website_form_send|x_submit)/.test(this.state.className)) {
             this.state.isButton = true;
         }
     }
@@ -646,7 +646,7 @@ export class Link extends Component {
      * @private
      */
     __onURLInput() {
-        const inputValue = this.$el[0].querySelector('#o_link_dialog_url_input').value;
+        const inputValue = this.$el[0].querySelector('#x_link_dialog_url_input').value;
         this.state.url = this._deduceUrl(inputValue, this.linkEl) || inputValue;
         this._onURLInput(...arguments);
     }
@@ -655,11 +655,11 @@ export class Link extends Component {
      */
     _onURLInput() {
         this._savedURLInputOnDestroy = true;
-        var $linkUrlInput = this.$el.find('#o_link_dialog_url_input');
+        var $linkUrlInput = this.$el.find('#x_link_dialog_url_input');
         let value = $linkUrlInput.val();
         let isLink = !EMAIL_REGEX.test(value) && !PHONE_REGEX.test(value);
         this._getIsNewWindowFormRow().toggleClass('d-none', !isLink);
-        this.$el.find('.o_strip_domain').toggleClass('d-none', value.indexOf(window.location.origin) !== 0);
+        this.$el.find('.x_strip_domain').toggleClass('d-none', value.indexOf(window.location.origin) !== 0);
     }
     /**
      * @private

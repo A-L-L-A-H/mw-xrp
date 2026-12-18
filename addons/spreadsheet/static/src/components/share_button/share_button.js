@@ -8,7 +8,7 @@ import { Dropdown } from "@web/core/dropdown/dropdown";
 import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 import { CopyButton } from "@web/views/fields/copy_clipboard/copy_button";
 import { waitForDataLoaded, freezeXRPData } from "@spreadsheet/helpers/model";
-import { Model } from "@xrp/o-spreadsheet";
+import { Model } from "@xrp/x-spreadsheet";
 
 /**
  * Share button to share a spreadsheet

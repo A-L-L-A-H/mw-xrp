@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
     <t t-name="ImportDataContent">
-        <div class="o_import_data_content flex-grow-1 overflow-auto border-start">
+        <div class="x_import_data_content flex-grow-1 overflow-auto border-start">
             <div t-if="props.previewError" class="border-bottom p-2">
                 <div class="alert alert-danger mb-0">
                     <p>
@@ -42,14 +42,14 @@
                     <t t-foreach="props.columns" t-as="column" t-key="`${column_index}-${column.id}`">
                         <tr class="border-bottom align-middle">
                             <td>
-                                <div class="o_import_file_column_cell d-flex flex-column user-select-none">
+                                <div class="x_import_file_column_cell d-flex flex-column user-select-none">
                                     <span class="fw-bold text-truncate">
                                         <span class="text-truncate" t-if="column.name" t-esc="column.name" />
                                         <span t-else="">Untitled</span>
                                     </span>
                                     <span
                                         t-if="props.options.has_headers"
-                                        class="o_import_preview fst-italic small pe-2"
+                                        class="x_import_preview fst-italic small pe-2"
                                         data-tooltip-template="ImportDataContent.tooltip"
                                         t-att-data-tooltip-info="getTooltip(column)"
                                         data-tooltip-position="right"
@@ -68,8 +68,8 @@
                                 >
                                     <t t-if="column.fieldInfo">
                                         <i
-                                            class="o_import_field_icon border-end"
-                                            t-att-class="'position-absolute d-inline-block o_import_field_icon_' + column.fieldInfo.type"
+                                            class="x_import_field_icon border-end"
+                                            t-att-class="'position-absolute d-inline-block x_import_field_icon_' + column.fieldInfo.type"
                                             data-tooltip-template="web.FieldTooltip"
                                             t-att-data-tooltip-info="getTooltipDetails(column.fieldInfo)"
                                         ></i>

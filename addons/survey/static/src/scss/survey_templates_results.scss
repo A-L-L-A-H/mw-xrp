@@ -16,35 +16,35 @@
         size: portrait; // force paper orientation to portrait
         margin: auto 0; // force default left/rigth margins so elements (e.g.: graphs) are centered in the page
     }
-    .o_frontend_to_backend_nav {
+    .x_frontend_to_backend_nav {
         display: none !important;
     }
-    .o_survey_brand_message {
+    .x_survey_brand_message {
         border: none !important;
     }
-    .o_survey_result {
+    .x_survey_result {
         // force to print background-images to render the leaderboard bar
         -webkit-print-color-adjust: exact !important; /* Chrome, Safari */
         print-color-adjust: exact !important; /*Firefox*/
         canvas {
             margin-bottom: 2rem;
         }
-        .o_survey_question_page {
+        .x_survey_question_page {
             page-break-inside: avoid;
         }
-        .o_survey_results_question_wrapper {
-            .o_survey_results_question_header, .o_survey_question_description {
+        .x_survey_results_question_wrapper {
+            .x_survey_results_question_header, .x_survey_question_description {
                 page-break-inside: avoid;
                 page-break-after: avoid;
             }
         }
-        .o_survey_results_question_wrapper:has(button.collapsed) {
+        .x_survey_results_question_wrapper:has(button.collapsed) {
             display: none;
         }
-        .o_survey_results_question_wrapper:has(div.collapsed) {
+        .x_survey_results_question_wrapper:has(div.collapsed) {
             display: none !important;
         }
-        .o_survey_user_responses_table_wrapper {
+        .x_survey_user_responses_table_wrapper {
             height: auto !important;
         }
         table {
@@ -64,12 +64,12 @@
     }
 }
 
-.o_survey_results_topbar {
+.x_survey_results_topbar {
 
     .nav-item.dropdown a {
         min-width: 13em;
     }
-    .o_survey_results_topbar_dropdown_filters {
+    .x_survey_results_topbar_dropdown_filters {
         // Dropdown adapted from event templates to get a coherent styling
         .dropdown-toggle {
             text-align: left;
@@ -97,7 +97,7 @@
             }
         }
     }
-    .o_survey_results_topbar_answer_filters {
+    .x_survey_results_topbar_answer_filters {
         .btn.filter-remove-answer {
             border-color: #DEE2E6;
             background-color: transparent;
@@ -108,7 +108,7 @@
             }
         }
     }
-    .o_survey_results_topbar_clear_filters {
+    .x_survey_results_topbar_clear_filters {
         cursor: pointer;
 
         &:hover {
@@ -117,8 +117,8 @@
     }
 }
 
-.o_survey_results_question {
-    .o_survey_results_question_header {
+.x_survey_results_question {
+    .x_survey_results_question_header {
         div[aria-expanded="true"] i.fa-caret-right {
             display: none;
         }
@@ -126,7 +126,7 @@
             display: none;
         }
     }
-    .o_survey_results_question_pill {
+    .x_survey_results_question_pill {
         .only_right_radius {
             border-radius: 0 2em 2em 0;
         }
@@ -134,18 +134,18 @@
             border-radius: 2em 0 0 2em;
         }
     }
-    .o_survey_answer_image{
+    .x_survey_answer_image{
         cursor: zoom-in;
         &:hover {
             box-sizing: border-box;
             box-shadow: 0 0 5px 2px grey;
         }
     }
-    .o_survey_answer i {
+    .x_survey_answer i {
         padding:3px;
         cursor:pointer;
 
-        &.o_survey_answer_matrix_whitespace {
+        &.x_survey_answer_matrix_whitespace {
             padding-right:18px;
             cursor:default;
         }
@@ -160,7 +160,7 @@
     }
     table {
         font-size: 1rem;
-        &.o_survey_results_table_indexed {
+        &.x_survey_results_table_indexed {
             td:first-child {
                 width: 7%;
             }
@@ -168,7 +168,7 @@
     }
 }
 
-.o_survey_no_answers::before {
+.x_survey_no_answers::before {
     width: 120px;
     height: 80px;
     background: transparent url(/web/static/img/empty_folder.svg) no-repeat center;
@@ -181,6 +181,6 @@
     z-index: 1;
 }
 
-.o_survey_user_responses_table_wrapper {
+.x_survey_user_responses_table_wrapper {
     overflow: auto;
 }

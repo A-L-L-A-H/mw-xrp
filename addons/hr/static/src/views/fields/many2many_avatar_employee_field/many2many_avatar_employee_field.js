@@ -19,7 +19,7 @@ export const many2ManyTagsAvatarEmployeeField = {
     component: Many2ManyTagsAvatarEmployeeField,
     additionalClasses: [
         ...many2ManyTagsAvatarUserField.additionalClasses,
-        "o_field_many2many_avatar_user",
+        "x_field_many2many_avatar_user",
     ],
     extractProps: (fieldInfo, dynamicInfo) => ({
         ...many2ManyTagsAvatarUserField.extractProps(fieldInfo, dynamicInfo),
@@ -39,7 +39,7 @@ export const kanbanMany2ManyTagsAvatarEmployeeField = {
     component: KanbanMany2ManyTagsAvatarEmployeeField,
     additionalClasses: [
         ...kanbanMany2ManyTagsAvatarUserField.additionalClasses,
-        "o_field_many2many_avatar_user",
+        "x_field_many2many_avatar_user",
     ],
     extractProps: (fieldInfo, dynamicInfo) => ({
         ...kanbanMany2ManyTagsAvatarUserField.extractProps(fieldInfo, dynamicInfo),
@@ -54,7 +54,7 @@ export const listMany2ManyTagsAvatarEmployeeField = {
     ...listMany2ManyTagsAvatarUserField,
     additionalClasses: [
         ...listMany2ManyTagsAvatarUserField.additionalClasses,
-        "o_field_many2many_avatar_user",
+        "x_field_many2many_avatar_user",
     ],
 };
 registry

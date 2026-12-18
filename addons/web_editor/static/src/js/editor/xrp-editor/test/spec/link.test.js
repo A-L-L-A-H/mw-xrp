@@ -740,7 +740,7 @@ describe('Link', () => {
                     await clickOnLink(editor);
                     await deleteBackward(editor);
                 },
-                contentAfterEdit: '<p>a\ufeff<a href="#/" class="o_link_in_selection">\ufeff[]\ufeff</a>\ufeffc</p>',
+                contentAfterEdit: '<p>a\ufeff<a href="#/" class="x_link_in_selection">\ufeff[]\ufeff</a>\ufeffc</p>',
                 contentAfter: '<p>a[]c</p>',
             });
         });
@@ -794,7 +794,7 @@ describe('Link', () => {
             it('should zwnbsp-pad simple text link (2)', async () => {
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>a<a href="#/">[]bc</a>d</p>',
-                    contentBeforeEdit: '<p>a\ufeff<a href="#/" class="o_link_in_selection">\ufeff[]bc\ufeff</a>\ufeffd</p>',
+                    contentBeforeEdit: '<p>a\ufeff<a href="#/" class="x_link_in_selection">\ufeff[]bc\ufeff</a>\ufeffd</p>',
                     stepFunction: async editor => {
                         removeZwnbsp(editor);
                         const a = editor.editable.querySelector('a');
@@ -802,13 +802,13 @@ describe('Link', () => {
                         await nextTick();
                         editor.sanitize(); // insert the zwnbsp again
                     },
-                    contentAfterEdit: '<p>a\ufeff<a href="#/" class="o_link_in_selection">[]\ufeffbc\ufeff</a>\ufeffd</p>',
+                    contentAfterEdit: '<p>a\ufeff<a href="#/" class="x_link_in_selection">[]\ufeffbc\ufeff</a>\ufeffd</p>',
                 });
             });
             it('should zwnbsp-pad simple text link (3)', async () => {
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>a<a href="#/">b[]</a>d</p>',
-                    contentBeforeEdit: '<p>a\ufeff<a href="#/" class="o_link_in_selection">\ufeffb[]\ufeff</a>\ufeffd</p>',
+                    contentBeforeEdit: '<p>a\ufeff<a href="#/" class="x_link_in_selection">\ufeffb[]\ufeff</a>\ufeffd</p>',
                     stepFunction: async editor => {
                         const a = editor.editable.querySelector('a');
                         // Insert an extra character as a text node so we can set
@@ -820,13 +820,13 @@ describe('Link', () => {
                         await nextTick();
                         editor.sanitize(); // insert the zwnbsp again
                     },
-                    contentAfterEdit: '<p>a\ufeff<a href="#/" class="o_link_in_selection">\ufeffb[]c\ufeff</a>\ufeffd</p>',
+                    contentAfterEdit: '<p>a\ufeff<a href="#/" class="x_link_in_selection">\ufeffb[]c\ufeff</a>\ufeffd</p>',
                 });
             });
             it('should zwnbsp-pad simple text link (4)', async () => {
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>a<a href="#/">bc[]</a>d</p>',
-                    contentBeforeEdit: '<p>a\ufeff<a href="#/" class="o_link_in_selection">\ufeffbc[]\ufeff</a>\ufeffd</p>',
+                    contentBeforeEdit: '<p>a\ufeff<a href="#/" class="x_link_in_selection">\ufeffbc[]\ufeff</a>\ufeffd</p>',
                     stepFunction: async editor => {
                         removeZwnbsp(editor);
                         const a = editor.editable.querySelector('a');
@@ -834,7 +834,7 @@ describe('Link', () => {
                         await nextTick();
                         editor.sanitize(); // insert the zwnbsp again
                     },
-                    contentAfterEdit: '<p>a\ufeff<a href="#/" class="o_link_in_selection">\ufeffbc\ufeff[]</a>\ufeffd</p>',
+                    contentAfterEdit: '<p>a\ufeff<a href="#/" class="x_link_in_selection">\ufeffbc\ufeff[]</a>\ufeffd</p>',
                 });
             });
             it('should zwnbsp-pad simple text link (5)', async () => {
@@ -989,9 +989,9 @@ describe('Link', () => {
         it('should remove an empty link on save', async () => {
             await testEditor(BasicEditor, {
                 contentBefore: '<p>a<a href="exist">b[]</a>c</p>',
-                contentBeforeEdit: '<p>a\ufeff<a href="exist" class="o_link_in_selection">\ufeffb[]\ufeff</a>\ufeffc</p>',
+                contentBeforeEdit: '<p>a\ufeff<a href="exist" class="x_link_in_selection">\ufeffb[]\ufeff</a>\ufeffc</p>',
                 stepFunction: deleteBackward,
-                contentAfterEdit: '<p>a\ufeff<a href="exist" class="o_link_in_selection">\ufeff[]\ufeff</a>\ufeffc</p>',
+                contentAfterEdit: '<p>a\ufeff<a href="exist" class="x_link_in_selection">\ufeff[]\ufeff</a>\ufeffc</p>',
                 contentAfter: '<p>a[]c</p>',
             });
             await testEditor(BasicEditor, {
@@ -1011,10 +1011,10 @@ describe('Link', () => {
         });
         it('should not remove a document link on save', async () => {
             await testEditor(BasicEditor, {
-                contentBefore: '<p>a<a href="exist" class="o_image" title="file.js.map" data-mimetype="text/plain"></a>b</p>',
-                contentBeforeEdit: '<p>a<a href="exist" class="o_image" title="file.js.map" data-mimetype="text/plain" contenteditable="false"></a>b</p>',
-                contentAfterEdit: '<p>a<a href="exist" class="o_image" title="file.js.map" data-mimetype="text/plain" contenteditable="false"></a>b</p>',
-                contentAfter: '<p>a<a href="exist" class="o_image" title="file.js.map" data-mimetype="text/plain"></a>b</p>',
+                contentBefore: '<p>a<a href="exist" class="x_image" title="file.js.map" data-mimetype="text/plain"></a>b</p>',
+                contentBeforeEdit: '<p>a<a href="exist" class="x_image" title="file.js.map" data-mimetype="text/plain" contenteditable="false"></a>b</p>',
+                contentAfterEdit: '<p>a<a href="exist" class="x_image" title="file.js.map" data-mimetype="text/plain" contenteditable="false"></a>b</p>',
+                contentAfter: '<p>a<a href="exist" class="x_image" title="file.js.map" data-mimetype="text/plain"></a>b</p>',
             });
         });
         it('should not remove a link containing a pictogram on save', async () => {

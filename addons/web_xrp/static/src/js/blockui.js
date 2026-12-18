@@ -13,9 +13,9 @@ patch(BlockUI.prototype, {
 });
 
 BlockUI.template = xml`
-    <div t-att-class="state.blockUI ? 'o_blockUI fixed-top d-flex justify-content-center align-items-center flex-column vh-100 bg-black-50' : ''">
+    <div t-att-class="state.blockUI ? 'x_blockUI fixed-top d-flex justify-content-center align-items-center flex-column vh-100 bg-black-50' : ''">
       <t t-if="state.blockUI">
-        <div t-if="preloader_option == 'style_one'" class="o_spinner mb-4">
+        <div t-if="preloader_option == 'style_one'" class="x_spinner mb-4">
             <img src="/web/static/img/spin.svg" alt="Loading..."/>
         </div>
         <div t-if="preloader_option == 'style_two'" class="mb-4 preloader2">
@@ -105,7 +105,7 @@ BlockUI.template = xml`
             <div class="loader-inner"></div>
             <div class="loader-inner"></div>
         </div>
-        <div class="o_message text-center px-4">
+        <div class="x_message text-center px-4">
             <t t-esc="state.line1"/> <br/>
             <t t-esc="state.line2"/>
         </div>

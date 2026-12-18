@@ -3,7 +3,7 @@
         <!-- External page : thanks message -->
         <template id="rating_external_page_view" name="Thanks for your Feedback">
             <t t-call="web.frontend_layout">
-                <div class="o_rating_page_thank_you d-flex flex-column justify-content-center">
+                <div class="x_rating_page_thank_you d-flex flex-column justify-content-center">
                     <div class="container py-5">
                         <div class="oe_structure" id="oe_structure_rating_header_thanks_you"/>
                         <h3 class="text-center mt-4 pb-2">Thank you for your feedback!</h3>
@@ -19,7 +19,7 @@
         <!-- External page: rate and submit feedback -->
         <template id="rating_external_page_submit" name="Rate our Services">
             <t t-call="web.frontend_layout">
-                <div class="container mb-5 mt-4 o_rating_page_submit">
+                <div class="container mb-5 mt-4 x_rating_page_submit">
                     <div class="oe_structure" id="oe_structure_rate_submit_header"/>
                     <div class="row text-center justify-content-center">
                         <h1 class="col-12 mt-5">Thank you for rating our services!</h1>
@@ -33,7 +33,7 @@
                                            t-attf-id="rate_{{rate_name}}"
                                            t-att-value="rate_name"
                                            t-att-checked="rate == rate_name"/>
-                                    <label t-attf-class="col p-4 btn o_rating_label shadow-none transition-base {{rate == rate_name and 'active' or ''}}"
+                                    <label t-attf-class="col p-4 btn x_rating_label shadow-none transition-base {{rate == rate_name and 'active' or ''}}"
                                            t-att-for="'rate_%s' % (rate_name)">
                                         <img t-attf-src='/rating/static/src/img/rating_#{rate_name}.svg'
                                              t-att-alt="rate_name_value"

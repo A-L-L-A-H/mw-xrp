@@ -1,4 +1,4 @@
-xrp.define("@xrp/o-spreadsheet", ["@web/core/l10n/translation"], function (require) {
+xrp.define("@xrp/x-spreadsheet", ["@web/core/l10n/translation"], function (require) {
     "use strict";
     const { _t, translationLoaded, translatedTerms } = require("@web/core/l10n/translation");
     const spreadsheet = window.o_spreadsheet;

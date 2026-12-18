@@ -12,7 +12,7 @@
 // tray in general, so that it does not fight with the theme's own rules
 // for the tray.
 
-.o_main_navbar .o_menu_systray .o_xrp_pwa_install {
+.x_main_navbar .x_menu_systray .x_xrp_pwa_install {
     color: #cbd4d3;
 
     &:hover,
@@ -41,23 +41,23 @@
 // The navbar is the top of the application, so it is the part that has
 // to stay clear of the notch.
 body.xrp_pwa_standalone {
-    .o_main_navbar {
+    .x_main_navbar {
         padding-top: env(safe-area-inset-top);
         // The navbar has a fixed height, and the padding is added inside
         // it, so the height has to grow with it or the entries are
         // squeezed.
-        height: calc(var(--o-navbar-height) + env(safe-area-inset-top));
+        height: calc(var(--x-navbar-height) + env(safe-area-inset-top));
     }
 
     // The bottom of the application: the home indicator of a phone, and
     // the rounded corners of the window on a tablet.
-    .o_web_client {
+    .x_web_client {
         padding-bottom: env(safe-area-inset-bottom);
     }
 
     // The left and the right, for a phone held in landscape, where the
     // notch is on the side.
-    .o_main_navbar {
+    .x_main_navbar {
         padding-left: env(safe-area-inset-left);
         padding-right: env(safe-area-inset-right);
     }

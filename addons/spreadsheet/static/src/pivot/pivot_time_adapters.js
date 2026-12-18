@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import { helpers, constants } from "@xrp/o-spreadsheet";
+import { helpers, constants } from "@xrp/x-spreadsheet";
 import { deserializeDate } from "@web/core/l10n/dates";
 import { _t } from "@web/core/l10n/translation";
 import { sprintf } from "@web/core/utils/strings";

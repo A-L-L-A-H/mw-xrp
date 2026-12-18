@@ -47,7 +47,7 @@ describe('List', () => {
                     });
                     it('should turn a checked list into a unordered list', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
                             stepFunction: toggleUnorderedList,
                             contentAfter: '<ul><li>ab[]cd</li></ul>',
                         });
@@ -95,17 +95,17 @@ describe('List', () => {
                             `),
                             stepFunction: toggleUnorderedList,
                             contentAfterEdit: unformat(`
-                                <table class="table table-bordered o_selected_table">
+                                <table class="table table-bordered x_selected_table">
                                     <tbody>
                                         <tr>
-                                            <td class="o_selected_td">[<ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td">[<ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
                                         </tr>
                                         <tr>
-                                            <td class="o_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul>]</td>
+                                            <td class="x_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul><li placeholder="List" class="oe-hint"><br></li></ul>]</td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -254,17 +254,17 @@ describe('List', () => {
                             `),
                             stepFunction: toggleUnorderedList,
                             contentAfterEdit: unformat(`
-                                <table class="table table-bordered o_selected_table">
+                                <table class="table table-bordered x_selected_table">
                                     <tbody>
                                         <tr>
-                                            <td class="o_selected_td">[<p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td">[<p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
                                         </tr>
                                         <tr>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p>]</td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p>]</td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -298,7 +298,7 @@ describe('List', () => {
                     });
                     it('should turn an empty ordered list into an unordered list', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>[]<br></li></ul>',
                             stepFunction: toggleUnorderedList,
                             contentAfter: '<ul><li>[]<br></li></ul>',
                         });
@@ -330,7 +330,7 @@ describe('List', () => {
                     });
                     it('should turn a checked list into a ordered list', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
                             stepFunction: toggleOrderedList,
                             contentAfter: '<ol><li>ab[]cd</li></ol>',
                         });
@@ -378,17 +378,17 @@ describe('List', () => {
                             `),
                             stepFunction: toggleOrderedList,
                             contentAfterEdit: unformat(`
-                                <table class="table table-bordered o_selected_table">
+                                <table class="table table-bordered x_selected_table">
                                     <tbody>
                                         <tr>
-                                            <td class="o_selected_td">[<ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
-                                            <td class="o_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
-                                            <td class="o_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
+                                            <td class="x_selected_td">[<ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
+                                            <td class="x_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
+                                            <td class="x_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
                                         </tr>
                                         <tr>
-                                            <td class="o_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
-                                            <td class="o_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
-                                            <td class="o_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol>]</td>
+                                            <td class="x_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
+                                            <td class="x_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol></td>
+                                            <td class="x_selected_td"><ol><li placeholder="List" class="oe-hint"><br></li></ol>]</td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -498,17 +498,17 @@ describe('List', () => {
                             `),
                             stepFunction: toggleOrderedList,
                             contentAfterEdit: unformat(`
-                                <table class="table table-bordered o_selected_table">
+                                <table class="table table-bordered x_selected_table">
                                     <tbody>
                                         <tr>
-                                            <td class="o_selected_td">[<p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td">[<p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
                                         </tr>
                                         <tr>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p>]</td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p>]</td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -540,8 +540,8 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<p>[]<br></p>',
                             stepFunction: toggleCheckList,
-                            // JW cAfter: '<ul class="o_checklist"><li>[]<br></li></ul>',
-                            contentAfter: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                            // JW cAfter: '<ul class="x_checklist"><li>[]<br></li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>[]<br></li></ul>',
                         });
                     });
                     it('should turn a paragraph into a checklist', async () => {
@@ -549,8 +549,8 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<p>ab[]cd</p>',
                             stepFunction: toggleCheckList,
-                            // JW cAfter: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
-                            contentAfter: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
+                            // JW cAfter: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
                         });
                     });
                     it('should turn a ordered list into a checklist', async () => {
@@ -558,7 +558,7 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<ol><li>ab[]cd</li></ol>',
                             stepFunction: toggleCheckList,
-                            contentAfter: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
                         });
                     });
                     it('should turn a unordered list into a checklist', async () => {
@@ -566,7 +566,7 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<ul><li>ab[]cd</li></ul>',
                             stepFunction: toggleCheckList,
-                            contentAfter: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
                         });
                     });
                     it('should turn a heading into a checklist', async () => {
@@ -574,8 +574,8 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<h1>ab[]cd</h1>',
                             stepFunction: toggleCheckList,
-                            // JW cAfter: '<ul class="o_checklist"><li><h1>ab[]cd</h1></li></ul>',
-                            contentAfter: '<ul class="o_checklist"><li><h1>ab[]cd</h1></li></ul>',
+                            // JW cAfter: '<ul class="x_checklist"><li><h1>ab[]cd</h1></li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li><h1>ab[]cd</h1></li></ul>',
                         });
                     });
                     it('should turn a paragraph in a div into a checklist', async () => {
@@ -583,8 +583,8 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<div><p>ab[]cd</p></div>',
                             stepFunction: toggleCheckList,
-                            // JW cAfter: '<div><ul class="o_checklist"><li>ab[]cd</li></ul></div>',
-                            contentAfter: '<div><ul class="o_checklist"><li>ab[]cd</li></ul></div>',
+                            // JW cAfter: '<div><ul class="x_checklist"><li>ab[]cd</li></ul></div>',
+                            contentAfter: '<div><ul class="x_checklist"><li>ab[]cd</li></ul></div>',
                         });
                     });
                     it('should turn a paragraph with formats into a checklist', async () => {
@@ -593,30 +593,30 @@ describe('List', () => {
                             contentBefore:
                                 '<p><span><b>ab</b></span> <span><i>cd</i></span> ef[]gh</p>',
                             stepFunction: toggleCheckList,
-                            // JW cAfter: '<ul class="o_checklist"><li><span><b>ab</b></span> <span><i>cd</i></span> ef[]gh</li></ul>',
+                            // JW cAfter: '<ul class="x_checklist"><li><span><b>ab</b></span> <span><i>cd</i></span> ef[]gh</li></ul>',
                             contentAfter:
-                                '<ul class="o_checklist"><li><b>ab</b> <i>cd</i> ef[]gh</li></ul>',
+                                '<ul class="x_checklist"><li><b>ab</b> <i>cd</i> ef[]gh</li></ul>',
                         });
                     });
                     it('should turn a paragraph between 2 checklist into a checklist item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>d[]ef</p><ul class="o_checklist"><li class="o_checked">ghi</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>d[]ef</p><ul class="x_checklist"><li class="x_checked">ghi</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>d[]ef</li><li class="o_checked">ghi</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>d[]ef</li><li class="x_checked">ghi</li></ul>',
                         });
                     });
                     it('should turn a unordered list into a checklist between 2 checklists inside a checklist', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore: unformat(`
-                                <ul class="o_checklist">
-                                    <li class="o_checked">abc</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">abc</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">def</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">def</li>
                                         </ul>
                                     </li>
                                     <li class="oe-nested">
@@ -625,31 +625,31 @@ describe('List', () => {
                                         </ul>
                                     </li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">jkl</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">jkl</li>
                                         </ul>
                                     </li>
                                 </ul>`),
                             stepFunction: toggleCheckList,
                             contentAfterEdit: unformat(`
-                                <ul class="o_checklist">
-                                    <li class="o_checked">abc</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">abc</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">def</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">def</li>
                                             <li>g[]hi</li>
-                                            <li class="o_checked">jkl</li>
+                                            <li class="x_checked">jkl</li>
                                         </ul>
                                     </li>
                                 </ul>`),
                             contentAfter: unformat(`
-                                <ul class="o_checklist">
-                                    <li class="o_checked">abc</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">abc</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">def</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">def</li>
                                             <li>g[]hi</li>
-                                            <li class="o_checked">jkl</li>
+                                            <li class="x_checked">jkl</li>
                                         </ul>
                                     </li>
                                 </ul>`),
@@ -657,11 +657,11 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore: unformat(`
-                                <ul class="o_checklist">
-                                    <li class="o_checked">abc</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">abc</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">def</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">def</li>
                                         </ul>
                                     </li>
                                     <li class="oe-nested">
@@ -670,20 +670,20 @@ describe('List', () => {
                                         </ul>
                                     </li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">jkl</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">jkl</li>
                                         </ul>
                                     </li>
                                 </ul>`),
                             stepFunction: toggleCheckList,
                             contentAfter: unformat(`
-                                <ul class="o_checklist">
-                                    <li class="o_checked">abc</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">abc</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">def</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">def</li>
                                             <li class="a">g[]hi</li>
-                                            <li class="o_checked">jkl</li>
+                                            <li class="x_checked">jkl</li>
                                         </ul>
                                     </li>
                                 </ul>`),
@@ -698,7 +698,7 @@ describe('List', () => {
                                 </ul>`),
                             stepFunction: toggleCheckList,
                             contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>a[]</li>
                             </ul>`),
                         });
@@ -710,7 +710,7 @@ describe('List', () => {
                                 toggleCheckList(editor);
                                 const id = editor.editable.querySelector('li[id^=checkId-]').getAttribute('id');
                                 window.chai.expect(editor.editable.innerHTML).to.be.equal(
-                                    `<ul class="o_checklist"><li id="${id}">abcd</li></ul>`
+                                    `<ul class="x_checklist"><li id="${id}">abcd</li></ul>`
                                 );
                             },
                         });
@@ -741,17 +741,17 @@ describe('List', () => {
                                 }
                             },
                             contentAfterEdit: unformat(`
-                                <table class="table table-bordered o_selected_table">
+                                <table class="table table-bordered x_selected_table">
                                     <tbody>
                                         <tr>
-                                            <td class="o_selected_td">[<ul class="o_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul class="o_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul class="o_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td">[<ul class="x_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul class="x_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul class="x_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
                                         </tr>
                                         <tr>
-                                            <td class="o_selected_td"><ul class="o_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul class="o_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
-                                            <td class="o_selected_td"><ul class="o_checklist"><li placeholder="List" class="oe-hint"><br></li></ul>]</td>
+                                            <td class="x_selected_td"><ul class="x_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul class="x_checklist"><li placeholder="List" class="oe-hint"><br></li></ul></td>
+                                            <td class="x_selected_td"><ul class="x_checklist"><li placeholder="List" class="oe-hint"><br></li></ul>]</td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -760,14 +760,14 @@ describe('List', () => {
                                 <table class="table table-bordered">
                                     <tbody>
                                         <tr>
-                                            <td>[]<ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
+                                            <td>[]<ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
                                         </tr>
                                         <tr>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -779,7 +779,7 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<ul><li class="nav-item">a[]b</li></ul>',
                             stepFunction: toggleCheckList,
-                            contentAfter: '<ul><li class="nav-item"><ul class="o_checklist"><li>a[]b</li></ul></li></ul>',
+                            contentAfter: '<ul><li class="nav-item"><ul class="x_checklist"><li>a[]b</li></ul></li></ul>',
                         });
                     });
                     it('should create a new checked list if closestBlock is inside a nav-item list', async () => {
@@ -787,7 +787,7 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<ul><li class="nav-item"><div><p>a[]b</p></div></li></ul>',
                             stepFunction: toggleCheckList,
-                            contentAfter: '<ul><li class="nav-item"><div><ul class="o_checklist"><li>a[]b</li></ul></div></li></ul>',
+                            contentAfter: '<ul><li class="nav-item"><div><ul class="x_checklist"><li>a[]b</li></ul></div></li></ul>',
                         });
                     });
                     it('should only keep dir attribute when converting a non Paragraph element', async () => {
@@ -795,7 +795,7 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<h1 dir="rtl" class="h1">a[]b</h1>',
                             stepFunction: toggleCheckList,
-                            contentAfter: '<ul class="o_checklist" dir="rtl"><li><h1 dir="rtl" class="h1">a[]b</h1></li></ul>',
+                            contentAfter: '<ul class="x_checklist" dir="rtl"><li><h1 dir="rtl" class="h1">a[]b</h1></li></ul>',
                         });
                     });
                     it('should keep all attributes when converting a Paragraph element', async () => {
@@ -803,28 +803,28 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<p dir="rtl" class="text-uppercase">a[]b</p>',
                             stepFunction: toggleCheckList,
-                            contentAfter: '<ul class="o_checklist text-uppercase" dir="rtl"><li>a[]b</li></ul>',
+                            contentAfter: '<ul class="x_checklist text-uppercase" dir="rtl"><li>a[]b</li></ul>',
                         });
                     });
                 });
                 describe('Remove', () => {
                     it('should turn an empty list into a paragraph', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>[]<br></li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter: '<p>[]<br></p>',
                         });
                     });
                     it('should turn a checklist into a paragraph', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter: '<p>ab[]cd</p>',
                         });
                     });
                     it('should turn a checklist into a heading', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: '<ul class="o_checklist"><li><h1>ab[]cd</h1></li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li><h1>ab[]cd</h1></li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter: '<h1>ab[]cd</h1>',
                         });
@@ -833,16 +833,16 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<p>ab</p><ul class="o_checklist"><li>cd</li><li>ef[]gh</li></ul>',
+                                '<p>ab</p><ul class="x_checklist"><li>cd</li><li>ef[]gh</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<p>ab</p><ul class="o_checklist"><li>cd</li></ul><p>ef[]gh</p>',
+                                '<p>ab</p><ul class="x_checklist"><li>cd</li></ul><p>ef[]gh</p>',
                         });
                     });
                     it('should turn a checklist with formats into a paragraph', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<ul class="o_checklist"><li><span><b>ab</b></span> <span><i>cd</i></span> ef[]gh</li></ul>',
+                                '<ul class="x_checklist"><li><span><b>ab</b></span> <span><i>cd</i></span> ef[]gh</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
                                 '<p><b>ab</b> <i>cd</i> ef[]gh</p>',
@@ -852,18 +852,18 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore: unformat(`
-                                <ul class="o_checklist">
-                                    <li class="o_checked">a</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">a</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">[]b</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">[]b</li>
                                         </ul>
                                     </li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li class="oe-nested">
-                                                <ul class="o_checklist">
-                                                    <li class="o_checked">c</li>
+                                                <ul class="x_checklist">
+                                                    <li class="x_checked">c</li>
                                                 </ul>
                                             </li>
                                         </ul>
@@ -871,16 +871,16 @@ describe('List', () => {
                                 </ul>`),
                             stepFunction: toggleCheckList,
                             contentAfter: unformat(`
-                                <ul class="o_checklist">
-                                    <li class="o_checked">a</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">a</li>
                                 </ul>
                                 <p>[]b</p>
-                                <ul class="o_checklist">
+                                <ul class="x_checklist">
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li class="oe-nested">
-                                                <ul class="o_checklist">
-                                                    <li class="o_checked">c</li>
+                                                <ul class="x_checklist">
+                                                    <li class="x_checked">c</li>
                                                 </ul>
                                             </li>
                                         </ul>
@@ -894,31 +894,31 @@ describe('List', () => {
                                 <table class="table table-bordered">
                                     <tbody>
                                         <tr>
-                                            <td>[<ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
+                                            <td>[<ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
                                         </tr>
                                         <tr>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul></td>
-                                            <td><ul class="o_checklist"><li><br></li></ul>]</td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul></td>
+                                            <td><ul class="x_checklist"><li><br></li></ul>]</td>
                                         </tr>
                                     </tbody>
                                 </table>
                             `),
                             stepFunction: toggleCheckList,
                             contentAfterEdit: unformat(`
-                                <table class="table table-bordered o_selected_table">
+                                <table class="table table-bordered x_selected_table">
                                     <tbody>
                                         <tr>
-                                            <td class="o_selected_td">[<p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td">[<p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
                                         </tr>
                                         <tr>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p></td>
-                                            <td class="o_selected_td"><p><br></p>]</td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p></td>
+                                            <td class="x_selected_td"><p><br></p>]</td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -1167,7 +1167,7 @@ describe('List', () => {
                             removeCheckIds: true,
                             contentBefore: '<p>ab</p><p>cd[ef]gh</p>',
                             stepFunction: toggleCheckList,
-                            contentAfter: '<p>ab</p><ul class="o_checklist"><li>cd[ef]gh</li></ul>',
+                            contentAfter: '<p>ab</p><ul class="x_checklist"><li>cd[ef]gh</li></ul>',
                         });
                     });
                     it('should turn a heading into a checklist', async () => {
@@ -1176,7 +1176,7 @@ describe('List', () => {
                             contentBefore: '<p>ab</p><h1>cd[ef]gh</h1>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<p>ab</p><ul class="o_checklist"><li><h1>cd[ef]gh</h1></li></ul>',
+                                '<p>ab</p><ul class="x_checklist"><li><h1>cd[ef]gh</h1></li></ul>',
                         });
                     });
                     it('should turn two paragraphs into a checklist with two items', async () => {
@@ -1185,7 +1185,7 @@ describe('List', () => {
                             contentBefore: '<p>ab</p><p>cd[ef</p><p>gh]ij</p>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<p>ab</p><ul class="o_checklist"><li>cd[ef</li><li>gh]ij</li></ul>',
+                                '<p>ab</p><ul class="x_checklist"><li>cd[ef</li><li>gh]ij</li></ul>',
                         });
                     });
                     it('should turn two paragraphs in a div into a checklist with two items', async () => {
@@ -1194,65 +1194,65 @@ describe('List', () => {
                             contentBefore: '<div><p>ab[cd</p><p>ef]gh</p></div>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<div><ul class="o_checklist"><li>ab[cd</li><li>ef]gh</li></ul></div>',
+                                '<div><ul class="x_checklist"><li>ab[cd</li><li>ef]gh</li></ul></div>',
                         });
                     });
                     it('should turn a paragraph and a checklist item into two list items', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<p>a[b</p><ul class="o_checklist"><li class="o_checked">c]d</li><li>ef</li></ul>',
+                                '<p>a[b</p><ul class="x_checklist"><li class="x_checked">c]d</li><li>ef</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<ul class="o_checklist"><li>a[b</li><li class="o_checked">c]d</li><li>ef</li></ul>',
+                                '<ul class="x_checklist"><li>a[b</li><li class="x_checked">c]d</li><li>ef</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<p>a[b</p><ul class="o_checklist"><li class="o_checked">c]d</li><li class="o_checked">ef</li></ul>',
+                                '<p>a[b</p><ul class="x_checklist"><li class="x_checked">c]d</li><li class="x_checked">ef</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<ul class="o_checklist"><li>a[b</li><li class="o_checked">c]d</li><li class="o_checked">ef</li></ul>',
+                                '<ul class="x_checklist"><li>a[b</li><li class="x_checked">c]d</li><li class="x_checked">ef</li></ul>',
                         });
                     });
                     it('should turn a checklist item and a paragraph into two list items', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>ab</li><li class="o_checked">c[d</li></ul><p>e]f</p>',
+                                '<ul class="x_checklist"><li>ab</li><li class="x_checked">c[d</li></ul><p>e]f</p>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<ul class="o_checklist"><li>ab</li><li class="o_checked">c[d</li><li>e]f</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li class="x_checked">c[d</li><li>e]f</li></ul>',
                         });
                     });
                     it('should turn a checklist, a paragraph and another list into one list with three list items', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>a[b</li></ul><p>cd</p><ul class="o_checklist"><li class="o_checked">e]f</li></ul>',
+                                '<ul class="x_checklist"><li>a[b</li></ul><p>cd</p><ul class="x_checklist"><li class="x_checked">e]f</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<ul class="o_checklist"><li>a[b</li><li>cd</li><li class="o_checked">e]f</li></ul>',
+                                '<ul class="x_checklist"><li>a[b</li><li>cd</li><li class="x_checked">e]f</li></ul>',
                         });
                     });
                     it('should turn a checklist item, a paragraph and another list into one list with all three as list items', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">ab<li>c[d</li></ul><p>ef</p><ul class="o_checklist"><li class="o_checked">g]h</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab<li>c[d</li></ul><p>ef</p><ul class="x_checklist"><li class="x_checked">g]h</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">ab</li><li>c[d</li><li>ef</li><li class="o_checked">g]h</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab</li><li>c[d</li><li>ef</li><li class="x_checked">g]h</li></ul>',
                         });
                     });
                     it('should turn a checklist, a paragraph and a checklist item into one list with all three as list items', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">a[b</li></ul><p>cd</p><ul class="o_checklist"><li class="o_checked">e]f</li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">a[b</li></ul><p>cd</p><ul class="x_checklist"><li class="x_checked">e]f</li><li>gh</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">a[b</li><li>cd</li><li class="o_checked">e]f</li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">a[b</li><li>cd</li><li class="x_checked">e]f</li><li>gh</li></ul>',
                         });
                     });
                 });
@@ -1260,7 +1260,7 @@ describe('List', () => {
                     it('should turn a checklist into a paragraph', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<p>ab</p><ul class="o_checklist"><li>cd[ef]gh</li></ul>',
+                                '<p>ab</p><ul class="x_checklist"><li>cd[ef]gh</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter: '<p>ab</p><p>cd[ef]gh</p>',
                         });
@@ -1268,7 +1268,7 @@ describe('List', () => {
                     it('should turn a checklist into a heading', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<p>ab</p><ul class="o_checklist"><li><h1>cd[ef]gh</h1></li></ul>',
+                                '<p>ab</p><ul class="x_checklist"><li><h1>cd[ef]gh</h1></li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter: '<p>ab</p><h1>cd[ef]gh</h1>',
                         });
@@ -1276,7 +1276,7 @@ describe('List', () => {
                     it('should turn a checklist into two paragraphs', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<p>ab</p><ul class="o_checklist"><li>cd[ef</li><li>gh]ij</li></ul>',
+                                '<p>ab</p><ul class="x_checklist"><li>cd[ef</li><li>gh]ij</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter: '<p>ab</p><p>cd[ef</p><p>gh]ij</p>',
                         });
@@ -1285,10 +1285,10 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<p>ab</p><ul class="o_checklist"><li class="o_checked">cd</li><li class="o_checked">ef[gh]ij</li></ul>',
+                                '<p>ab</p><ul class="x_checklist"><li class="x_checked">cd</li><li class="x_checked">ef[gh]ij</li></ul>',
                             stepFunction: toggleCheckList,
                             contentAfter:
-                                '<p>ab</p><ul class="o_checklist"><li class="o_checked">cd</li></ul><p>ef[gh]ij</p>',
+                                '<p>ab</p><ul class="x_checklist"><li class="x_checked">cd</li></ul><p>ef[gh]ij</p>',
                         });
                     });
                 });
@@ -1655,28 +1655,28 @@ describe('List', () => {
                         removeCheckIds: true,
                         contentBefore: '<ul><li>a[b]c</li></ul>',
                         stepFunction: toggleCheckList,
-                        contentAfter: '<ul class="o_checklist"><li>a[b]c</li></ul>',
+                        contentAfter: '<ul class="x_checklist"><li>a[b]c</li></ul>',
                     });
                 });
                 it('should turn an unordered list into a checklist just after a checklist', async () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore:
-                            '<ul class="o_checklist"><li class="o_checked">abc</li></ul><ul><li>d[e]f</li></ul>',
+                            '<ul class="x_checklist"><li class="x_checked">abc</li></ul><ul><li>d[e]f</li></ul>',
                         stepFunction: toggleCheckList,
                         contentAfter:
-                            '<ul class="o_checklist"><li class="o_checked">abc</li><li>d[e]f</li></ul>',
+                            '<ul class="x_checklist"><li class="x_checked">abc</li><li>d[e]f</li></ul>',
                     });
                 });
                 it('should turn an unordered list into a checklist just after a checklist and inside a checklist', async () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">title</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">title</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">abc</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">abc</li>
                                     </ul>
                                 </li>
                                 <li class="oe-nested">
@@ -1687,11 +1687,11 @@ describe('List', () => {
                             </ul>`),
                         stepFunction: toggleCheckList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">title</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">title</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">abc</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">abc</li>
                                         <li>d[e]f</li>
                                     </ul>
                                 </li>
@@ -1706,18 +1706,18 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                     removeCheckIds: true,
                     contentBefore: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>1</li>
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[0];
                     await click(li, { clientX: li.getBoundingClientRect().left + 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>1</li>
                     </ul>`),
             });
@@ -1726,19 +1726,19 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>1</li>
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[0];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked">1</li>
+                    <ul class="x_checklist">
+                        <li class="x_checked">1</li>
                     </ul>`),
             });
         });
@@ -1746,18 +1746,18 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked">1</li>
+                    <ul class="x_checklist">
+                        <li class="x_checked">1</li>
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[0];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>1</li>
                     </ul>`),
             });
@@ -1766,19 +1766,19 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li><br></li>
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[0];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked"><br></li>
+                    <ul class="x_checklist">
+                        <li class="x_checked"><br></li>
                     </ul>`),
             });
         });
@@ -1786,19 +1786,19 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li><br></li>
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[0];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked"><br></li>
+                    <ul class="x_checklist">
+                        <li class="x_checked"><br></li>
                     </ul>`),
             });
         });
@@ -1806,29 +1806,29 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                <ul class="o_checklist">
+                <ul class="x_checklist">
                     <li>2</li>
                     <li class="oe-nested">
-                        <ul class="o_checklist">
-                            <li class="o_checked">2.1</li>
+                        <ul class="x_checklist">
+                            <li class="x_checked">2.1</li>
                             <li>2.2</li>
                         </ul>
                     </li>
                 </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[2];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                <ul class="o_checklist">
+                <ul class="x_checklist">
                     <li>2</li>
                     <li class="oe-nested">
-                        <ul class="o_checklist">
-                            <li class="o_checked">2.1</li>
-                            <li class="o_checked">2.2</li>
+                        <ul class="x_checklist">
+                            <li class="x_checked">2.1</li>
+                            <li class="x_checked">2.2</li>
                         </ul>
                     </li>
                 </ul>`),
@@ -1838,28 +1838,28 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                <ul class="o_checklist">
-                    <li class="o_checked">2</li>
+                <ul class="x_checklist">
+                    <li class="x_checked">2</li>
                     <li class="oe-nested">
-                        <ul class="o_checklist">
-                            <li class="o_checked">2.1</li>
-                            <li class="o_checked">2.2</li>
+                        <ul class="x_checklist">
+                            <li class="x_checked">2.1</li>
+                            <li class="x_checked">2.2</li>
                         </ul>
                     </li>
                 </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[2];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                <ul class="o_checklist">
-                    <li class="o_checked">2</li>
+                <ul class="x_checklist">
+                    <li class="x_checked">2</li>
                     <li class="oe-nested">
-                        <ul class="o_checklist">
-                            <li class="o_checked">2.1</li>
+                        <ul class="x_checklist">
+                            <li class="x_checked">2.1</li>
                             <li>2.2</li>
                         </ul>
                     </li>
@@ -1870,14 +1870,14 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.2.1</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.2.1</li>
                                         <li>3.2.2</li>
                                     </ul>
                                 </li>
@@ -1886,21 +1886,21 @@ describe('List', () => {
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[3];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.2.1</li>
-                                        <li class="o_checked">3.2.2</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.2.1</li>
+                                        <li class="x_checked">3.2.2</li>
                                     </ul>
                                 </li>
                             </ul>
@@ -1912,15 +1912,15 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked">3</li>
+                    <ul class="x_checklist">
+                        <li class="x_checked">3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
-                                <li class="o_checked">3.1</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.1.1</li>
-                                        <li class="o_checked">3.1.2</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.1.1</li>
+                                        <li class="x_checked">3.1.2</li>
                                     </ul>
                                 </li>
                             </ul>
@@ -1928,20 +1928,20 @@ describe('List', () => {
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[3];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked">3</li>
+                    <ul class="x_checklist">
+                        <li class="x_checked">3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
-                                <li class="o_checked">3.1</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.1.1</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.1.1</li>
                                         <li>3.1.2</li>
                                     </ul>
                                 </li>
@@ -1954,20 +1954,20 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                        <ul class="o_checklist">
+                        <ul class="x_checklist">
                             <li>3</li>
                             <li class="oe-nested">
-                                <ul class="o_checklist">
+                                <ul class="x_checklist">
                                     <li>3.1</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">3.1.1</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">3.1.1</li>
                                             <li>3.1.2</li>
                                         </ul>
                                     </li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">3.2.1</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">3.2.1</li>
                                             <li>3.2.2</li>
                                         </ul>
                                     </li>
@@ -1977,22 +1977,22 @@ describe('List', () => {
                         </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[0];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked">3</li>
+                    <ul class="x_checklist">
+                        <li class="x_checked">3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.1.1</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.1.1</li>
                                         <li>3.1.2</li>
-                                        <li class="o_checked">3.2.1</li>
+                                        <li class="x_checked">3.2.1</li>
                                         <li>3.2.2</li>
                                     </ul>
                                 </li>
@@ -2006,49 +2006,49 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                        <ul class="o_checklist">
-                            <li class="o_checked">3</li>
+                        <ul class="x_checklist">
+                            <li class="x_checked">3</li>
                             <li class="oe-nested">
-                                <ul class="o_checklist">
-                                    <li class="o_checked">3.1</li>
+                                <ul class="x_checklist">
+                                    <li class="x_checked">3.1</li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">3.1.1</li>
-                                            <li class="o_checked">3.1.2</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">3.1.1</li>
+                                            <li class="x_checked">3.1.2</li>
                                         </ul>
                                     </li>
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
-                                            <li class="o_checked">3.2.1</li>
-                                            <li class="o_checked">3.2.2</li>
+                                        <ul class="x_checklist">
+                                            <li class="x_checked">3.2.1</li>
+                                            <li class="x_checked">3.2.2</li>
                                         </ul>
                                     </li>
-                                    <li class="o_checked">3.3</li>
+                                    <li class="x_checked">3.3</li>
                                 </ul>
                             </li>
                         </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[0];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
-                                <li class="o_checked">3.1</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.1.1</li>
-                                        <li class="o_checked">3.1.2</li>
-                                        <li class="o_checked">3.2.1</li>
-                                        <li class="o_checked">3.2.2</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.1.1</li>
+                                        <li class="x_checked">3.1.2</li>
+                                        <li class="x_checked">3.2.1</li>
+                                        <li class="x_checked">3.2.2</li>
                                     </ul>
                                 </li>
-                                <li class="o_checked">3.3</li>
+                                <li class="x_checked">3.3</li>
                             </ul>
                         </li>
                     </ul>`),
@@ -2058,14 +2058,14 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.2.1</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.2.1</li>
                                         <li>3.2.2</li>
                                     </ul>
                                 </li>
@@ -2074,20 +2074,20 @@ describe('List', () => {
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[1];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
+                    <ul class="x_checklist">
                         <li>3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
-                                <li class="o_checked">3.1</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.2.1</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.2.1</li>
                                         <li>3.2.2</li>
                                     </ul>
                                 </li>
@@ -2100,15 +2100,15 @@ describe('List', () => {
             await testEditor(BasicEditor, {
                 removeCheckIds: true,
                 contentBefore: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked">3</li>
+                    <ul class="x_checklist">
+                        <li class="x_checked">3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
-                                <li class="o_checked">3.1</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.2.1</li>
-                                        <li class="o_checked">3.2.2</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.2.1</li>
+                                        <li class="x_checked">3.2.2</li>
                                     </ul>
                                 </li>
                             </ul>
@@ -2116,21 +2116,21 @@ describe('List', () => {
                     </ul>`),
                 stepFunction: async editor => {
                     const lis = editor.editable.querySelectorAll(
-                        '.o_checklist > li:not([class^="oe-nested"])',
+                        '.x_checklist > li:not([class^="oe-nested"])',
                     );
                     const li = lis[1];
                     await click(li, { clientX: li.getBoundingClientRect().left - 10 });
                 },
                 contentAfter: unformat(`
-                    <ul class="o_checklist">
-                        <li class="o_checked">3</li>
+                    <ul class="x_checklist">
+                        <li class="x_checked">3</li>
                         <li class="oe-nested">
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>3.1</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">3.2.1</li>
-                                        <li class="o_checked">3.2.2</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">3.2.1</li>
+                                        <li class="x_checked">3.2.2</li>
                                     </ul>
                                 </li>
                             </ul>
@@ -2158,17 +2158,17 @@ describe('List', () => {
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
-                            contentBefore: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>[]<br></li></ul>',
                             stepFunction: deleteForward,
-                            contentAfter: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>[]<br></li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">abc[]</li></ul></li></ul>',
+                                '<ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">abc[]</li></ul></li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">abc[]</li></ul></li></ul>',
+                                '<ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">abc[]</li></ul></li></ul>',
                         });
                     });
                     it('should delete the first character in a list item', async () => {
@@ -2357,106 +2357,106 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>[]defg</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>[]defg</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>[]efg</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>[]efg</li></ul>',
                         });
                     });
                     it('should delete a character within a checklist item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>de[]fg</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>de[]fg</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>de[]g</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>de[]g</li></ul>',
                         });
                     });
                     it('should delete the last character in a checklist item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>def[]g</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>def[]g</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>def[]</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>def[]</li></ul>',
                         });
                     });
                     it('should remove the only character in a checklist', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">[]a</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[]a</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><p>[]a</p></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><p>[]a</p></li></ul>',
                             stepFunction: deleteForward,
                             // Paragraphs in list items are treated as nonsense.
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                         });
                     });
                     it('should merge a checklist item with its next list item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc[]</li><li>def</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc[]</li><li>def</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc[]def</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc[]def</li></ul>',
                         });
                         // With another list item before.
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>def[]</li><li class="o_checked">ghi</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>def[]</li><li class="x_checked">ghi</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li>def[]ghi</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li>def[]ghi</li></ul>',
                         });
                         // Where the list item to merge into is empty, with an
                         // empty list item before.
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li><br></li><li>[]<br></li><li>abc</li></ul>',
+                                '<ul class="x_checklist"><li><br></li><li>[]<br></li><li>abc</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li><br></li><li>[]abc</li></ul>',
+                                '<ul class="x_checklist"><li><br></li><li>[]abc</li></ul>',
                         });
                     });
                     it('should rejoin sibling lists', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">a[]</li></ul><p>b</p><ul class="o_checklist"><li class="o_checked">c</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">a[]</li></ul><p>b</p><ul class="x_checklist"><li class="x_checked">c</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">a[]b</li><li class="o_checked">c</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">a[]b</li><li class="x_checked">c</li></ul>',
                         });
                     });
                     it('should rejoin multi-level sibling lists', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b[]</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b[]</li>
                                             </ul>
                                         </li>
                                     </ul>
                                     <p>c</p>
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>d</li>
                                             </ul>
                                         </li>
@@ -2464,11 +2464,11 @@ describe('List', () => {
                                     </ul>`),
                             stepFunction: deleteForward,
                             contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b[]c</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b[]c</li>
                                                 <li>d</li>
                                             </ul>
                                         </li>
@@ -2480,40 +2480,40 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">c[]</li>
+                                        <li class="x_checked">c[]</li>
                                     </ul>
                                     <p>d</p>
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>e</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">f</li>
+                                        <li class="x_checked">f</li>
                                     </ul>`),
                             stepFunction: deleteForward,
                             contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">c[]d</li>
+                                        <li class="x_checked">c[]d</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>e</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">f</li>
+                                        <li class="x_checked">f</li>
                                     </ul>`),
                         });
                     });
@@ -2521,21 +2521,21 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">a[]</li></ul><p>b</p><ul><li>c</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">a[]</li></ul><p>b</p><ul><li>c</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">a[]b</li></ul><ul><li>c</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">a[]b</li></ul><ul><li>c</li></ul>',
                         });
                     });
                     it('should not convert mixed multi-level lists on rejoin', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
                                             <ul>
-                                                <li class="o_checked">b[]</li>
+                                                <li class="x_checked">b[]</li>
                                             </ul>
                                         </li>
                                     </ul>
@@ -2550,11 +2550,11 @@ describe('List', () => {
                                     </ul>`),
                             stepFunction: deleteForward,
                             contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
                                             <ul>
-                                                <li class="o_checked">b[]c</li>
+                                                <li class="x_checked">b[]c</li>
                                             </ul>
                                         </li>
                                     </ul>
@@ -2615,23 +2615,23 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>abc[]</li><li class="oe-nested"><ul class="o_checklist"><li>def</li><li class="o_checked">ghi</li></ul></li></ul>',
+                                '<ul class="x_checklist"><li>abc[]</li><li class="oe-nested"><ul class="x_checklist"><li>def</li><li class="x_checked">ghi</li></ul></li></ul>',
                             stepFunction: async editor => {
                                 await deleteForward(editor);
                             },
                             contentAfter:
-                                '<ul class="o_checklist"><li>abc[]def</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ghi</li></ul></li></ul>',
+                                '<ul class="x_checklist"><li>abc[]def</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ghi</li></ul></li></ul>',
                         });
                     });
                     it('should merge the only item in an indented list into a non-indented list item and remove the now empty indented list', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>abc[]</li><li class="oe-nested"><ul class="o_checklist"><li>def</li></ul></li></ul>',
+                                '<ul class="x_checklist"><li>abc[]</li><li class="oe-nested"><ul class="x_checklist"><li>def</li></ul></li></ul>',
                             stepFunction: async editor => {
                                 await deleteForward(editor);
                             },
-                            contentAfter: '<ul class="o_checklist"><li>abc[]def</li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>abc[]def</li></ul>',
                         });
                     });
                 });
@@ -2682,7 +2682,7 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<p>ab[]cd</p><ul class="o_checklist"><li class="o_checked">ef</li><li class="o_checked">gh</li></ul>',
+                                '<p>ab[]cd</p><ul class="x_checklist"><li class="x_checked">ef</li><li class="x_checked">gh</li></ul>',
                             stepFunction: async editor => {
                                 await deleteForward(editor);
                                 await deleteForward(editor);
@@ -2690,117 +2690,117 @@ describe('List', () => {
                                 await deleteForward(editor);
                             },
                             contentAfter:
-                                '<p>ab[]f</p><ul class="o_checklist"><li class="o_checked">gh</li></ul>',
+                                '<p>ab[]f</p><ul class="x_checklist"><li class="x_checked">gh</li></ul>',
                         });
                     });
                     it('should merge a paragraph into a checklist item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc[]</li></ul><p>def</p>',
+                                '<ul class="x_checklist"><li class="x_checked">abc[]</li></ul><p>def</p>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc[]def</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc[]def</li></ul>',
                         });
                     });
                     it('should treat two blocks in a checklist item (checked/unchecked) as two list items and merge them', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li><h2>def[]</h2><h3>ghi</h3></li><li class="o_checked"><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li><h2>def[]</h2><h3>ghi</h3></li><li class="x_checked"><h4>klm</h4></li></ul>',
                             stepFunction: deleteForward,
                             // Paragraphs in list items are treated as nonsense.
                             // unchecked folowed by checked
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li><h2>def[]ghi</h2></li><li class="o_checked"><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li><h2>def[]ghi</h2></li><li class="x_checked"><h4>klm</h4></li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li class="o_checked"><h2>def[]</h2><h3>ghi</h3></li><li><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li class="x_checked"><h2>def[]</h2><h3>ghi</h3></li><li><h4>klm</h4></li></ul>',
                             stepFunction: deleteForward,
                             // Paragraphs in list items are treated as nonsense.
                             // checked folowed by unchecked
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li class="o_checked"><h2>def[]ghi</h2></li><li><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li class="x_checked"><h2>def[]ghi</h2></li><li><h4>klm</h4></li></ul>',
                         });
                     });
                     it('should merge a bold list item into a non-formatted list item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>abc</li><li><b>de</b>fg[]</li><li><b>hij</b>klm</li><li>nop</li></ul>',
+                                '<ul class="x_checklist"><li>abc</li><li><b>de</b>fg[]</li><li><b>hij</b>klm</li><li>nop</li></ul>',
                             stepFunction: deleteForward,
                             // all checked
                             contentAfter:
-                                '<ul class="o_checklist"><li>abc</li><li><b>de</b>fg[]<b>hij</b>klm</li><li>nop</li></ul>',
+                                '<ul class="x_checklist"><li>abc</li><li><b>de</b>fg[]<b>hij</b>klm</li><li>nop</li></ul>',
                         });
                     });
                     it('should merge a bold list item (checked/unchecked) into a non-formatted list item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked"><b>de</b>fg[]</li><li class="o_checked"><b>hij</b>klm</li><li class="o_checked">nop</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked"><b>de</b>fg[]</li><li class="x_checked"><b>hij</b>klm</li><li class="x_checked">nop</li></ul>',
                             stepFunction: deleteForward,
                             // all checked
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked"><b>de</b>fg[]<b>hij</b>klm</li><li class="o_checked">nop</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked"><b>de</b>fg[]<b>hij</b>klm</li><li class="x_checked">nop</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked"><b>de</b>fg[]</li><li><b>hij</b>klm</li><li class="o_checked">nop</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked"><b>de</b>fg[]</li><li><b>hij</b>klm</li><li class="x_checked">nop</li></ul>',
                             stepFunction: deleteForward,
                             // only the removed li are unchecked
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked"><b>de</b>fg[]<b>hij</b>klm</li><li class="o_checked">nop</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked"><b>de</b>fg[]<b>hij</b>klm</li><li class="x_checked">nop</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>abc</li><li><b>de</b>fg[]</li><li class="o_checked"><b>hij</b>klm</li><li>nop</li></ul>',
+                                '<ul class="x_checklist"><li>abc</li><li><b>de</b>fg[]</li><li class="x_checked"><b>hij</b>klm</li><li>nop</li></ul>',
                             stepFunction: deleteForward,
                             // only the removed li are checked
                             contentAfter:
-                                '<ul class="o_checklist"><li>abc</li><li><b>de</b>fg[]<b>hij</b>klm</li><li>nop</li></ul>',
+                                '<ul class="x_checklist"><li>abc</li><li><b>de</b>fg[]<b>hij</b>klm</li><li>nop</li></ul>',
                         });
                     });
                     it('should merge a paragraph starting with bold text into a checklist item with ending without formatting', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li><i>abc</i>def[]</li></ul><p><b>ghi</b>jkl</p>',
+                                '<ul class="x_checklist"><li><i>abc</i>def[]</li></ul><p><b>ghi</b>jkl</p>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li><i>abc</i>def[]<b>ghi</b>jkl</li></ul>',
+                                '<ul class="x_checklist"><li><i>abc</i>def[]<b>ghi</b>jkl</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><i>abc</i>def[]</li></ul><p><b>ghi</b>jkl</p>',
+                                '<ul class="x_checklist"><li class="x_checked"><i>abc</i>def[]</li></ul><p><b>ghi</b>jkl</p>',
                             stepFunction: deleteForward,
                             // kepp checked
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked"><i>abc</i>def[]<b>ghi</b>jkl</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><i>abc</i>def[]<b>ghi</b>jkl</li></ul>',
                         });
                     });
                     it('should merge a paragraph starting with bold text into a checklist item with ending with italic text', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li><b>abc</b><i>def[]</i></li></ul><p><b>ghi</b>jkl</p>',
+                                '<ul class="x_checklist"><li><b>abc</b><i>def[]</i></li></ul><p><b>ghi</b>jkl</p>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li><b>abc</b><i>def[]</i><b>ghi</b>jkl</li></ul>',
+                                '<ul class="x_checklist"><li><b>abc</b><i>def[]</i><b>ghi</b>jkl</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><b>abc</b><i>def[]</i></li></ul><p><b>ghi</b>jkl</p>',
+                                '<ul class="x_checklist"><li class="x_checked"><b>abc</b><i>def[]</i></li></ul><p><b>ghi</b>jkl</p>',
                             stepFunction: deleteForward,
                             // kepp checked
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked"><b>abc</b><i>def[]</i><b>ghi</b>jkl</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><b>abc</b><i>def[]</i><b>ghi</b>jkl</li></ul>',
                         });
                     });
                 });
@@ -2830,10 +2830,10 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li class="o_checked"><h2>def[]</h2><h3>ghi</h3></li><li class="o_checked"><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li class="x_checked"><h2>def[]</h2><h3>ghi</h3></li><li class="x_checked"><h4>klm</h4></li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li class="o_checked"><h2>def[]ghi</h2></li><li class="o_checked"><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li class="x_checked"><h2>def[]ghi</h2></li><li class="x_checked"><h4>klm</h4></li></ul>',
                         });
                     });
                 });
@@ -3031,31 +3031,31 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">ab[cd]ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab[cd]ef</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">ab[]ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab[]ef</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
-                            contentBefore: '<ul class="o_checklist"><li>ab[cd]ef</li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>ab[cd]ef</li></ul>',
                             stepFunction: deleteForward,
-                            contentAfter: '<ul class="o_checklist"><li>ab[]ef</li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>ab[]ef</li></ul>',
                         });
                         // Backward selection
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">ab]cd[ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab]cd[ef</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">ab[]ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab[]ef</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
-                            contentBefore: '<ul class="o_checklist"><li>ab]cd[ef</li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>ab]cd[ef</li></ul>',
                             stepFunction: deleteForward,
-                            contentAfter: '<ul class="o_checklist"><li>ab[]ef</li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>ab[]ef</li></ul>',
                         });
                     });
                     it('should delete all the text in a checklist item', async () => {
@@ -3063,31 +3063,31 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">[abc]</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[abc]</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
-                            contentBefore: '<ul class="o_checklist"><li>[abc]</li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>[abc]</li></ul>',
                             stepFunction: deleteForward,
-                            contentAfter: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>[]<br></li></ul>',
                         });
                         // Backward selection
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">]abc[</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">]abc[</li></ul>',
                             stepFunction: deleteForward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
-                            contentBefore: '<ul class="o_checklist"><li>]abc[</li></ul>',
+                            contentBefore: '<ul class="x_checklist"><li>]abc[</li></ul>',
                             stepFunction: deleteForward,
-                            contentAfter: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                            contentAfter: '<ul class="x_checklist"><li>[]<br></li></ul>',
                         });
                     });
                     describe('should delete across two list items', () => {
@@ -3096,38 +3096,38 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li class="o_checked">ef]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li class="x_checked">ef]gh</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (2)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li>ef]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li>ef]gh</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (3)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab[cd</li><li class="o_checked">ef]gh</li></ul>',
+                                    '<ul class="x_checklist"><li>ab[cd</li><li class="x_checked">ef]gh</li></ul>',
                                 stepFunction: deleteForward,
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (4)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab[cd</li><li>ef]gh</li></ul>',
+                                    '<ul class="x_checklist"><li>ab[cd</li><li>ef]gh</li></ul>',
                                 stepFunction: deleteForward,
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                         // Backward selection
@@ -3135,38 +3135,38 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li class="o_checked">ef[gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li class="x_checked">ef[gh</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (6)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab]cd</li><li class="o_checked">ef[gh</li></ul>',
+                                    '<ul class="x_checklist"><li>ab]cd</li><li class="x_checked">ef[gh</li></ul>',
                                 stepFunction: deleteForward,
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (7)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li>ef[gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li>ef[gh</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (8)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab]cd</li><li>ef[gh</li></ul>',
+                                    '<ul class="x_checklist"><li>ab]cd</li><li>ef[gh</li></ul>',
                                 stepFunction: deleteForward,
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                     });
@@ -3176,34 +3176,34 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef]gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across an unindented list item and an indented list item (2)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab[cd</li><li class="oe-nested"><ul class="o_checklist"><li>ef]gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li>ab[cd</li><li class="oe-nested"><ul class="x_checklist"><li>ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 // The indented list's parent gets rendered as
                                 // checked because its only child is checked.
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across an unindented list item and an indented list item (3)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab[cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef]gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li>ab[cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 // The indented list's parent gets rendered as
                                 // checked because its only child is checked. When
                                 // we remove that child, the checklist gets
                                 // unchecked because it becomes independant again.
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                         // Backward selection
@@ -3211,34 +3211,34 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef[gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across an unindented list item and an indented list item (5)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab]cd</li><li class="oe-nested"><ul class="o_checklist"><li>ef[gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li>ab]cd</li><li class="oe-nested"><ul class="x_checklist"><li>ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 // The indented list's parent gets rendered as
                                 // checked because its only child is checked.
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across an unindented list item and an indented list item (6)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>ab]cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef[gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li>ab]cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 // The indented list's parent gets rendered as
                                 // checked because its only child is checked. When
                                 // we remove that child, the checklist gets
                                 // unchecked because it becomes independant again.
-                                contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                             });
                         });
                     });
@@ -3246,14 +3246,14 @@ describe('List', () => {
                         // Forward selection
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<p>abc[</p><ul class="o_checklist"><li><p>def]</p></li></ul>',
+                                '<p>abc[</p><ul class="x_checklist"><li><p>def]</p></li></ul>',
                             stepFunction: deleteForward,
                             contentAfter: '<p>abc[]</p>',
                         });
                         // Backward selection
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<p>abc]</p><ul class="o_checklist"><li><p>def[</p></li></ul>',
+                                '<p>abc]</p><ul class="x_checklist"><li><p>def[</p></li></ul>',
                             stepFunction: deleteForward,
                             contentAfter: '<p>abc[]</p>',
                         });
@@ -3264,40 +3264,40 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li class="o_checked">fg</li><li>h]i</li><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li class="x_checked">fg</li><li>h]i</li><li class="x_checked">jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li class="x_checked">jk</li></ul></custom-block>',
                             });
                         });
                         it('should merge the contents of a checklist item within a block into a heading, and leave the rest of its list as it is (2)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li>fg</li><li>h]i</li><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li>fg</li><li>h]i</li><li class="x_checked">jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li class="x_checked">jk</li></ul></custom-block>',
                             });
                         });
                         it('should merge the contents of a checklist item within a block into a heading, and leave the rest of its list as it is (3)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li class="o_checked">fg</li><li>h]i</li><li>jk</li></ul></custom-block>',
+                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li class="x_checked">fg</li><li>h]i</li><li>jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li>jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li>jk</li></ul></custom-block>',
                             });
                         });
                         it('should merge the contents of a checklist item within a block into a heading, and leave the rest of its list as it is (4)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li>fg</li><li>h]i</li><li>jk</li></ul></custom-block>',
+                                    '<h1>a[b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li>fg</li><li>h]i</li><li>jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li>jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li>jk</li></ul></custom-block>',
                             });
                         });
                         // Backward selection
@@ -3305,40 +3305,40 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li>fg</li><li class="o_checked">h[i</li><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li>fg</li><li class="x_checked">h[i</li><li class="x_checked">jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li class="x_checked">jk</li></ul></custom-block>',
                             });
                         });
                         it('should merge the contents of a checklist item within a block into a heading, and leave the rest of its list as it is (6)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li>fg</li><li>h[i</li><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li>fg</li><li>h[i</li><li class="x_checked">jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li class="o_checked">jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li class="x_checked">jk</li></ul></custom-block>',
                             });
                         });
                         it('should merge the contents of a checklist item within a block into a heading, and leave the rest of its list as it is (7)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li>fg</li><li class="o_checked">h[i</li><li>jk</li></ul></custom-block>',
+                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li>fg</li><li class="x_checked">h[i</li><li>jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li>jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li>jk</li></ul></custom-block>',
                             });
                         });
                         it('should merge the contents of a checklist item within a block into a heading, and leave the rest of its list as it is (8)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="o_checklist"><li>fg</li><li>h[i</li><li>jk</li></ul></custom-block>',
+                                    '<h1>a]b</h1><p>de</p><custom-block style="display: block;"><ul class="x_checklist"><li>fg</li><li>h[i</li><li>jk</li></ul></custom-block>',
                                 stepFunction: deleteForward,
                                 contentAfter:
-                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="o_checklist"><li>jk</li></ul></custom-block>',
+                                    '<h1>a[]i</h1><custom-block style="display: block;"><ul class="x_checklist"><li>jk</li></ul></custom-block>',
                             });
                         });
                     });
@@ -3447,38 +3447,38 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[cd</li></ul><ul><li class="o_checked">ef]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[cd</li></ul><ul><li class="x_checked">ef]gh</li></ul>',
                                     stepFunction: deleteForward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list and an unordered list (2)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li>ab[cd</li></ul><ul><li class="o_checked">ef]gh</li></ul>',
+                                        '<ul class="x_checklist"><li>ab[cd</li></ul><ul><li class="x_checked">ef]gh</li></ul>',
                                     stepFunction: deleteForward,
-                                    contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                    contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list and an unordered list (3)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[cd</li></ul><ul><li>ef]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[cd</li></ul><ul><li>ef]gh</li></ul>',
                                     stepFunction: deleteForward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list and an unordered list (4)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li>ab[cd</li></ul><ul><li>ef]gh</li></ul>',
+                                        '<ul class="x_checklist"><li>ab[cd</li></ul><ul><li>ef]gh</li></ul>',
                                     stepFunction: deleteForward,
-                                    contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                    contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list and an unordered list (5)', async () => {
@@ -3486,38 +3486,38 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">ab]cd</li></ul><ul><li class="o_checked">ef[gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab]cd</li></ul><ul><li class="x_checked">ef[gh</li></ul>',
                                     stepFunction: deleteForward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list and an unordered list (6)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li>ab]cd</li></ul><ul><li class="o_checked">ef[gh</li></ul>',
+                                        '<ul class="x_checklist"><li>ab]cd</li></ul><ul><li class="x_checked">ef[gh</li></ul>',
                                     stepFunction: deleteForward,
-                                    contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                    contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list and an unordered list (7)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">ab]cd</li></ul><ul><li>ef[gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab]cd</li></ul><ul><li>ef[gh</li></ul>',
                                     stepFunction: deleteForward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list and an unordered list (8)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li>ab]cd</li></ul><ul><li>ef[gh</li></ul>',
+                                        '<ul class="x_checklist"><li>ab]cd</li></ul><ul><li>ef[gh</li></ul>',
                                     stepFunction: deleteForward,
-                                    contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                    contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                                 });
                             });
                         });
@@ -3527,19 +3527,19 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li class="oe-nested"><ul><li class="o_checked">ef]gh</li></ul></li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li class="oe-nested"><ul><li class="x_checked">ef]gh</li></ul></li></ul>',
                                     stepFunction: deleteForward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list item and an unordered list item within an checklist list (2)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li>ab[cd</li><li class="oe-nested"><ul><li>ef]gh</li></ul></li></ul>',
+                                        '<ul class="x_checklist"><li>ab[cd</li><li class="oe-nested"><ul><li>ef]gh</li></ul></li></ul>',
                                     stepFunction: deleteForward,
-                                    contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                    contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                                 });
                             });
                             // Backward selection
@@ -3547,19 +3547,19 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li class="oe-nested"><ul><li class="o_checked">ef[gh</li></ul></li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li class="oe-nested"><ul><li class="x_checked">ef[gh</li></ul></li></ul>',
                                     stepFunction: deleteForward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                                 });
                             });
                             it('should delete across an checklist list item and an unordered list item within an checklist list (4)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li>ab]cd</li><li class="oe-nested"><ul><li>ef[gh</li></ul></li></ul>',
+                                        '<ul class="x_checklist"><li>ab]cd</li><li class="oe-nested"><ul><li>ef[gh</li></ul></li></ul>',
                                     stepFunction: deleteForward,
-                                    contentAfter: '<ul class="o_checklist"><li>ab[]gh</li></ul>',
+                                    contentAfter: '<ul class="x_checklist"><li>ab[]gh</li></ul>',
                                 });
                             });
                         });
@@ -3567,14 +3567,14 @@ describe('List', () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab[</p><ul><li>cd</li></ul><ul class="o_checklist"><li class="o_checked">ef]</li></ul>',
+                                    '<p>ab[</p><ul><li>cd</li></ul><ul class="x_checklist"><li class="x_checked">ef]</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<p>ab[]</p>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab]</p><ul><li>cd</li></ul><ul class="o_checklist"><li class="o_checked">ef[</li></ul>',
+                                    '<p>ab]</p><ul><li>cd</li></ul><ul class="x_checklist"><li class="x_checked">ef[</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<p>ab[]</p>',
                             });
@@ -3585,14 +3585,14 @@ describe('List', () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab[cd</li></ul><ul class="o_checklist"><li class="o_checked">ef]gh</li></ul>',
+                                    '<ul><li>ab[cd</li></ul><ul class="x_checklist"><li class="x_checked">ef]gh</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab]cd</li></ul><ul class="o_checklist"><li>ef[gh</li></ul>',
+                                    '<ul><li>ab]cd</li></ul><ul class="x_checklist"><li>ef[gh</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
@@ -3601,14 +3601,14 @@ describe('List', () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab[cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef]gh</li></ul></li></ul>',
+                                    '<ul><li>ab[cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab]cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef[gh</li></ul></li></ul>',
+                                    '<ul><li>ab]cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
@@ -3617,14 +3617,14 @@ describe('List', () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab[</p><ul class="o_checklist"><li class="o_checked">cd</li></ul><ul><li>ef]</li></ul>',
+                                    '<p>ab[</p><ul class="x_checklist"><li class="x_checked">cd</li></ul><ul><li>ef]</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<p>ab[]</p>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab]</p><ul class="o_checklist"><li class="o_checked">cd</li></ul><ul><li>ef[</li></ul>',
+                                    '<p>ab]</p><ul class="x_checklist"><li class="x_checked">cd</li></ul><ul><li>ef[</li></ul>',
                                 stepFunction: deleteForward,
                                 contentAfter: '<p>ab[]</p>',
                             });
@@ -4388,20 +4388,20 @@ describe('List', () => {
                     describe('Basic', () => {
                         it('should remove the list and turn into p', async () => {
                             await testEditor(BasicEditor, {
-                                contentBefore: '<ul class="o_checklist"><li><br>[]</li></ul>',
+                                contentBefore: '<ul class="x_checklist"><li><br>[]</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>[]<br></p>',
                             });
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><br>[]</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><br>[]</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>[]<br></p>',
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]abc</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]abc</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
                                     '<p>[]abc</p>',
@@ -4411,50 +4411,50 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">d[]efg</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">d[]efg</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">[]efg</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">[]efg</li></ul>',
                             });
                         });
                         it('should delete a character within a list item', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">de[]fg</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">de[]fg</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">d[]fg</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">d[]fg</li></ul>',
                             });
                         });
                         it('should delete the last character in a list item', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">defg[]</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">defg[]</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">def[]</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">def[]</li></ul>',
                             });
                         });
                         it('should remove the only character in a list', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">a[]</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a[]</li></ul>',
                                 stepFunction: deleteBackward,
                                 // keep checked because contains the paragraph
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><p>a[]</p></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><p>a[]</p></li></ul>',
                                 stepFunction: deleteBackward,
                                 // Paragraphs in list items are treated as nonsense.
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                             });
                         });
                         describe('should merge a list item with its previous list item', () => {
@@ -4462,29 +4462,29 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">[]def</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">[]def</li></ul>',
                                     stepFunction: deleteBackward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]def</p>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]def</p>',
                                 });
                             });
                             it('should merge a list item with its previous list item (2)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li><li>[]def</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li><li>[]def</li></ul>',
                                     stepFunction: deleteBackward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]def</p>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]def</p>',
                                 });
                             });
                             it('should merge a list item with its previous list item (3)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li>abc</li><li class="o_checked">[]def</li></ul>',
+                                        '<ul class="x_checklist"><li>abc</li><li class="x_checked">[]def</li></ul>',
                                     stepFunction: deleteBackward,
-                                    contentAfter: '<ul class="o_checklist"><li>abc</li></ul><p>[]def</p>',
+                                    contentAfter: '<ul class="x_checklist"><li>abc</li></ul><p>[]def</p>',
                                 });
                             });
                             it('should merge a list item with its previous list item (4)', async () => {
@@ -4492,30 +4492,30 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">[]def</li><li class="o_checked">ghi</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">[]def</li><li class="x_checked">ghi</li></ul>',
                                     stepFunction: deleteBackward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]def</p><ul class="o_checklist"><li class="o_checked">ghi</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]def</p><ul class="x_checklist"><li class="x_checked">ghi</li></ul>',
                                 });
                             });
                             it('should merge a list item with its previous list item (5)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li><li>[]def</li><li>ghi</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li><li>[]def</li><li>ghi</li></ul>',
                                     stepFunction: deleteBackward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]def</p><ul class="o_checklist"><li>ghi</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]def</p><ul class="x_checklist"><li>ghi</li></ul>',
                                 });
                             });
                             it('should merge a list item with its previous list item (6)', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li><li>[]def</li><li class="o_checked">ghi</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li><li>[]def</li><li class="x_checked">ghi</li></ul>',
                                     stepFunction: deleteBackward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]def</p><ul class="o_checklist"><li class="o_checked">ghi</li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]def</p><ul class="x_checklist"><li class="x_checked">ghi</li></ul>',
                                 });
                             });
                             it('should merge a list item with its previous list item (7)', async () => {
@@ -4524,10 +4524,10 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li><br></li><li><br></li><li class="o_checked">[]abc</li></ul>',
+                                        '<ul class="x_checklist"><li><br></li><li><br></li><li class="x_checked">[]abc</li></ul>',
                                     stepFunction: deleteBackward,
                                     contentAfter:
-                                        '<ul class="o_checklist"><li><br></li><li><br></li></ul><p>[]abc</p>',
+                                        '<ul class="x_checklist"><li><br></li><li><br></li></ul><p>[]abc</p>',
                                 });
                             });
                         });
@@ -4535,77 +4535,77 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">a</li></ul><p>[]b</p><ul class="o_checklist"><li class="o_checked">c</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a</li></ul><p>[]b</p><ul class="x_checklist"><li class="x_checked">c</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">a[]b</li><li class="o_checked">c</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a[]b</li><li class="x_checked">c</li></ul>',
                             });
                         });
                         it('should rejoin multi-level sibling lists', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
                                     </ul>
                                     <p>[]c</p>
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">d</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">d</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">e</li>
+                                        <li class="x_checked">e</li>
                                     </ul>`),
                                 stepFunction: deleteBackward,
                                 contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b[]c</li>
-                                                <li class="o_checked">d</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b[]c</li>
+                                                <li class="x_checked">d</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">e</li>
+                                        <li class="x_checked">e</li>
                                     </ul>`),
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
                                     </ul>
                                     <p>[]c</p>
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>d</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">e</li>
+                                        <li class="x_checked">e</li>
                                     </ul>`),
                                 stepFunction: deleteBackward,
                                 contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b[]c</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b[]c</li>
                                                 <li>d</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">e</li>
+                                        <li class="x_checked">e</li>
                                     </ul>`),
                             });
                         });
@@ -4613,79 +4613,79 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">c</li>
+                                        <li class="x_checked">c</li>
                                     </ul>
                                     <p>[]d</p>
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">e</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">e</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">f</li>
+                                        <li class="x_checked">f</li>
                                     </ul>`),
                                 stepFunction: deleteBackward,
                                 contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">c[]d</li>
+                                        <li class="x_checked">c[]d</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">e</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">e</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">f</li>
+                                        <li class="x_checked">f</li>
                                     </ul>`),
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
                                         <li>c</li>
                                     </ul>
                                     <p>[]d</p>
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">e</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">e</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">f</li>
+                                        <li class="x_checked">f</li>
                                     </ul>`),
                                 stepFunction: deleteBackward,
                                 contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">b</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">b</li>
                                             </ul>
                                         </li>
                                         <li>c[]d</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">e</li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">e</li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">f</li>
+                                        <li class="x_checked">f</li>
                                     </ul>`),
                             });
                         });
@@ -4693,18 +4693,18 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">a</li></ul><p>[]b</p><ul><li>c</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a</li></ul><p>[]b</p><ul><li>c</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">a[]b</li></ul><ul><li>c</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a[]b</li></ul><ul><li>c</li></ul>',
                             });
                         });
                         it('should not convert mixed multi-level lists on rejoin', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
                                             <ul>
                                                 <li>b</li>
@@ -4722,8 +4722,8 @@ describe('List', () => {
                                     </ul>`),
                                 stepFunction: deleteBackward,
                                 contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a</li>
                                         <li class="oe-nested">
                                             <ul>
                                                 <li>b[]c</li>
@@ -4746,43 +4746,43 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]def</li><li class="o_checked">ghi</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]def</li><li class="x_checked">ghi</li></ul></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc[]def</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ghi</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc[]def</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ghi</li></ul></li></ul>',
                             });
                         });
                         it('should merge a non-indented list item into an indented list item', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">abc</li></ul></li><li class="o_checked">[]def</li></ul>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">abc</li></ul></li><li class="x_checked">[]def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">abc</li></ul></li></ul><p>[]def</p>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">abc</li></ul></li></ul><p>[]def</p>',
                             });
                         });
                         it('should merge the only item in an indented list into a non-indented list item and remove the now empty indented list', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]def</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]def</li></ul></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc[]def</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc[]def</li></ul>',
                             });
                         });
                         it('should outdent a list item', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]abc</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]abc</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
                                     '<p>[]abc</p>',
@@ -4791,7 +4791,7 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<p>abc</p><ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]def</li></ul></li></ul>',
+                                    '<p>abc</p><ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]def</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
                                     '<p>abc</p><p>[]def</p>',
@@ -4818,19 +4818,19 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><div>abc</div></li><li class="o_checked"><div><div>[]def</div></div></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><div>abc</div></li><li class="x_checked"><div><div>[]def</div></div></li></ul>',
                                 stepFunction: deleteBackward,
                                 // TODO: the additional DIV used to represent
                                 // the LI. The ideal result would be:
-                                // contentAfter: '<ul class="o_checklist"><li class="o_checked"><div>abc</div></li></ul><div><div>[]def</div></div>',
+                                // contentAfter: '<ul class="x_checklist"><li class="x_checked"><div>abc</div></li></ul><div><div>[]def</div></div>',
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked"><div>abc</div></li></ul><div><div><div>[]def</div></div></div>',
+                                    '<ul class="x_checklist"><li class="x_checked"><div>abc</div></li></ul><div><div><div>[]def</div></div></div>',
                             });
                             // With a div before the list:
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<div>abc</div><ul class="o_checklist"><li class="o_checked"><div><div>[]def</div></div></li></ul>',
+                                    '<div>abc</div><ul class="x_checklist"><li class="x_checked"><div><div>[]def</div></div></li></ul>',
                                 stepFunction: deleteBackward,
                                 // TODO: the additional DIV used to represent
                                 // the LI. The ideal result would be:
@@ -4843,29 +4843,29 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore: unformat(`
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>abc</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>[]<br></li>
                                                 <li><br></li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">def</li>
+                                        <li class="x_checked">def</li>
                                     </ul>`),
                                 stepFunction: deleteBackward,
                                 contentAfter: unformat(`
-                                <ul class="o_checklist">
+                                <ul class="x_checklist">
                                     <li>abc</li>
                                 </ul>
                                 <p>[]<br></p>
-                                <ul class="o_checklist">
+                                <ul class="x_checklist">
                                     <li class="oe-nested">
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li><br></li>
                                         </ul>
                                     </li>
-                                    <li class="o_checked">def</li>
+                                    <li class="x_checked">def</li>
                                 </ul>`),
                             });
                         });
@@ -4873,17 +4873,17 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>abc</li><li class="oe-nested"><ul class="o_checklist"><li>[]<br></li></ul></li><li class="o_checked">def</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li><li class="oe-nested"><ul class="x_checklist"><li>[]<br></li></ul></li><li class="x_checked">def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li>abc</li></ul><p>[]<br></p><ul class="o_checklist"><li class="o_checked">def</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li></ul><p>[]<br></p><ul class="x_checklist"><li class="x_checked">def</li></ul>',
                             });
                         });
                         it('should outdent an empty list', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul class="o_checklist"><li class="o_checked"><br>[]</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul class="x_checklist"><li class="x_checked"><br>[]</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
                                     '<p>[]<br></p>',
@@ -4892,7 +4892,7 @@ describe('List', () => {
                         it("should outdent a list to the point that it's a paragraph", async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
-                                contentBefore: '<ul class="o_checklist"><li>[]<br></li></ul>',
+                                contentBefore: '<ul class="x_checklist"><li>[]<br></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>[]<br></p>',
                             });
@@ -4900,7 +4900,7 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<p><br></p><ul class="o_checklist"><li>[]<br></li></ul>',
+                                    '<p><br></p><ul class="x_checklist"><li>[]<br></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p><br></p><p>[]<br></p>',
                             });
@@ -4911,7 +4911,7 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<p>abcd</p><ul class="o_checklist"><li class="o_checked">ef[]gh</li><li class="o_checked">ij</li></ul>',
+                                    '<p>abcd</p><ul class="x_checklist"><li class="x_checked">ef[]gh</li><li class="x_checked">ij</li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -4919,12 +4919,12 @@ describe('List', () => {
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<p>abcd[]gh</p><ul class="o_checklist"><li class="o_checked">ij</li></ul>',
+                                    '<p>abcd[]gh</p><ul class="x_checklist"><li class="x_checked">ij</li></ul>',
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<p>abcd</p><ul class="o_checklist"><li>ef[]gh</li><li class="o_checked">ij</li></ul>',
+                                    '<p>abcd</p><ul class="x_checklist"><li>ef[]gh</li><li class="x_checked">ij</li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -4933,12 +4933,12 @@ describe('List', () => {
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<p>abc[]gh</p><ul class="o_checklist"><li class="o_checked">ij</li></ul>',
+                                    '<p>abc[]gh</p><ul class="x_checklist"><li class="x_checked">ij</li></ul>',
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<p>abcd</p><ul class="o_checklist"><li class="o_checked">ef[]gh</li><li>ij</li></ul>',
+                                    '<p>abcd</p><ul class="x_checklist"><li class="x_checked">ef[]gh</li><li>ij</li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -4947,38 +4947,38 @@ describe('List', () => {
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<p>abc[]gh</p><ul class="o_checklist"><li>ij</li></ul>',
+                                    '<p>abc[]gh</p><ul class="x_checklist"><li>ij</li></ul>',
                             });
                         });
                         it('should merge a paragraph into a list item', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]def</p>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]def</p>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc[]def</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc[]def</li></ul>',
                             });
                         });
                         it('should merge a bold list item into a non-formatted list item', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist">' +
-                                        '<li class="o_checked">abc</li>' +
-                                        '<li class="o_checked"><b>de</b>fg</li>' +
-                                        '<li class="o_checked"><b>[]hij</b>klm</li>' +
-                                        '<li class="o_checked">nop</li>' +
+                                    '<ul class="x_checklist">' +
+                                        '<li class="x_checked">abc</li>' +
+                                        '<li class="x_checked"><b>de</b>fg</li>' +
+                                        '<li class="x_checked"><b>[]hij</b>klm</li>' +
+                                        '<li class="x_checked">nop</li>' +
                                     '</ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist">' +
-                                        '<li class="o_checked">abc</li>' +
-                                        '<li class="o_checked"><b>de</b>fg</li>' +
+                                    '<ul class="x_checklist">' +
+                                        '<li class="x_checked">abc</li>' +
+                                        '<li class="x_checked"><b>de</b>fg</li>' +
                                     '</ul>' +
                                     '<p><b>[]hij</b>klm</p>' +
-                                    '<ul class="o_checklist">' +
-                                        '<li class="o_checked">nop</li>' +
+                                    '<ul class="x_checklist">' +
+                                        '<li class="x_checked">nop</li>' +
                                     '</ul>',
                             });
                         });
@@ -4986,20 +4986,20 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><i>abc</i>def</li></ul><p><b>[]ghi</b>jkl</p>',
+                                    '<ul class="x_checklist"><li class="x_checked"><i>abc</i>def</li></ul><p><b>[]ghi</b>jkl</p>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked"><i>abc</i>def[]<b>ghi</b>jkl</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><i>abc</i>def[]<b>ghi</b>jkl</li></ul>',
                             });
                         });
                         it('should merge a paragraph starting with bold text into a list item with ending with italic text', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><b>abc</b><i>def</i></li></ul><p><b>[]ghi</b>jkl</p>',
+                                    '<ul class="x_checklist"><li class="x_checked"><b>abc</b><i>def</i></li></ul><p><b>[]ghi</b>jkl</p>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked"><b>abc</b><i>def[]</i><b>ghi</b>jkl</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><b>abc</b><i>def[]</i><b>ghi</b>jkl</li></ul>',
                             });
                         });
                     });
@@ -5245,7 +5245,7 @@ describe('List', () => {
                         it('should merge an checklist list into an unordered list', async () => {
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>a</li></ul><ul class="o_checklist"><li>[]b</li></ul>',
+                                    '<ul><li>a</li></ul><ul class="x_checklist"><li>[]b</li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -5254,7 +5254,7 @@ describe('List', () => {
                             });
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>a</li></ul><ul class="o_checklist"><li><p>[]b</p></li></ul>',
+                                    '<ul><li>a</li></ul><ul class="x_checklist"><li><p>[]b</p></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -5263,7 +5263,7 @@ describe('List', () => {
                             });
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li><p>a</p></li></ul><ul class="o_checklist"><li>[]b</li></ul>',
+                                    '<ul><li><p>a</p></li></ul><ul class="x_checklist"><li>[]b</li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -5272,7 +5272,7 @@ describe('List', () => {
                             });
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li><p>a</p></li></ul><ul class="o_checklist"><li><p>[]b</p></li></ul>',
+                                    '<ul><li><p>a</p></li></ul><ul class="x_checklist"><li><p>[]b</p></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -5284,29 +5284,29 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul><li>abc</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]def</li><li class="o_checked">ghi</li></ul></li></ul>',
+                                    '<ul><li>abc</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]def</li><li class="x_checked">ghi</li></ul></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<ul><li>abc[]def</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ghi</li></ul></li></ul>',
+                                    '<ul><li>abc[]def</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ghi</li></ul></li></ul>',
                             });
                         });
                         it('should merge an checklist list item into an unordered list item that is in the same checklist list', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul><li>abc</li></ul></li><li>[]def</li></ul>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul><li>abc</li></ul></li><li>[]def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul><li>abc</li></ul></li></ul><p>[]def</p>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul><li>abc</li></ul></li></ul><p>[]def</p>',
                             });
                         });
                         it('should merge the only item in an checklist list that is in an unordered list into a checklist item that is in the same unordered list, and remove the now empty checklist list', async () => {
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>abc</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]def</li></ul></li></ul>',
+                                    '<ul><li>abc</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]def</li></ul></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
@@ -5317,14 +5317,14 @@ describe('List', () => {
                         it('should outdent an checklist list item that is within a unordered list', async () => {
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]abc</li></ul></li></ul>',
+                                    '<ul><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]abc</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>[]abc</p>',
                             });
                             // With a paragraph before the list:
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>abc</p><ul><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">[]def</li></ul></li></ul>',
+                                    '<p>abc</p><ul><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">[]def</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>abc</p><p>[]def</p>',
                             });
@@ -5333,16 +5333,16 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul><li>abc</li><li class="oe-nested"><ul class="o_checklist"><li>[]<br></li><li><br></li></ul></li><li>def</li></ul>',
+                                    '<ul><li>abc</li><li class="oe-nested"><ul class="x_checklist"><li>[]<br></li><li><br></li></ul></li><li>def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul><li>abc</li></ul><p>[]<br></p><ul><li class="oe-nested"><ul class="o_checklist"><li><br></li></ul></li><li>def</li></ul>',
+                                    '<ul><li>abc</li></ul><p>[]<br></p><ul><li class="oe-nested"><ul class="x_checklist"><li><br></li></ul></li><li>def</li></ul>',
                             });
                         });
                         it('should outdent an empty checklist list within an unordered list', async () => {
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>abc</li><li class="oe-nested"><ul class="o_checklist"><li>[]<br></li></ul></li><li>def</li></ul>',
+                                    '<ul><li>abc</li><li class="oe-nested"><ul class="x_checklist"><li>[]<br></li></ul></li><li>def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<ul><li>abc</li></ul><p>[]<br></p><ul><li>def</li></ul>',
                             });
@@ -5350,7 +5350,7 @@ describe('List', () => {
                         it('should outdent an empty checklist list within an unordered list', async () => {
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li class="oe-nested"><ul class="o_checklist"><li><br>[]</li></ul></li></ul>',
+                                    '<ul><li class="oe-nested"><ul class="x_checklist"><li><br>[]</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>[]<br></p>',
                             });
@@ -5361,57 +5361,57 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">a</li></ul><ul><li>[]b</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a</li></ul><ul><li>[]b</li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">a[]b</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a[]b</li></ul>',
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">a</li></ul><ul><li><p>[]b</p></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a</li></ul><ul><li><p>[]b</p></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 // Paragraphs in list items are treated as nonsense.
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">a[]b</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a[]b</li></ul>',
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><p>a</p></li></ul><ul><li>[]b</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><p>a</p></li></ul><ul><li>[]b</li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 // Paragraphs in list items are kept unless empty
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">a[]b</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a[]b</li></ul>',
                             });
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><p>a</p></li></ul><ul><li><p>[]b</p></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><p>a</p></li></ul><ul><li><p>[]b</p></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 // Paragraphs in list items are kept unless empty
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">a[]b</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">a[]b</li></ul>',
                             });
                         });
                         it('should merge an unordered list item that is in an checklist list item into a non-indented list item', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">abc</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">abc</li>
                                         <li class="oe-nested">
                                             <ul>
                                                 <li>[]def</li>
@@ -5424,8 +5424,8 @@ describe('List', () => {
                                     await deleteBackward(editor);
                                 },
                                 contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">abc[]def</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">abc[]def</li>
                                         <li class="oe-nested">
                                             <ul>
                                                 <li>ghi</li>
@@ -5438,30 +5438,30 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">abc</li></ul></li><li>[]def</li></ul>',
+                                    '<ul><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">abc</li></ul></li><li>[]def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">abc</li></ul></li></ul><p>[]def</p>',
+                                    '<ul><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">abc</li></ul></li></ul><p>[]def</p>',
                             });
                         });
                         it('should merge the only item in an unordered list that is in an checklist list into a checklist item that is in the same checklist list, and remove the now empty unordered list', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="oe-nested"><ul><li>[]def</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="oe-nested"><ul><li>[]def</li></ul></li></ul>',
                                 stepFunction: async editor => {
                                     await deleteBackward(editor);
                                     await deleteBackward(editor);
                                 },
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc[]def</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc[]def</li></ul>',
                             });
                         });
                         it('should outdent an unordered list item that is within a checklist list', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul><li>[]abc</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul><li>[]abc</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>[]abc</p>',
                             });
@@ -5469,57 +5469,57 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<p>abc</p><ul class="o_checklist"><li class="oe-nested"><ul><li>[]def</li></ul></li></ul>',
+                                    '<p>abc</p><ul class="x_checklist"><li class="oe-nested"><ul><li>[]def</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
                                     '<p>abc</p><p>[]def</p>',
                             });
                         });
-                        it('should outdent an empty unordered list item within an checklist list (o_checked)', async () => {
+                        it('should outdent an empty unordered list item within an checklist list (x_checked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="oe-nested"><ul><li>[]<br></li><li><br></li></ul></li><li class="o_checked">def</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="oe-nested"><ul><li>[]<br></li><li><br></li></ul></li><li class="x_checked">def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]<br></p><ul class="o_checklist"><li class="oe-nested"><ul><li><br></li></ul></li><li class="o_checked">def</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]<br></p><ul class="x_checklist"><li class="oe-nested"><ul><li><br></li></ul></li><li class="x_checked">def</li></ul>',
                             });
                         });
                         it('should outdent an empty unordered list item within an checklist list (unchecked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>abc</li><li class="oe-nested"><ul><li>[]<br></li><li><br></li></ul></li><li>def</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li><li class="oe-nested"><ul><li>[]<br></li><li><br></li></ul></li><li>def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li>abc</li></ul><p>[]<br></p><ul class="o_checklist"><li class="oe-nested"><ul><li><br></li></ul></li><li>def</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li></ul><p>[]<br></p><ul class="x_checklist"><li class="oe-nested"><ul><li><br></li></ul></li><li>def</li></ul>',
                             });
                         });
                         it('should outdent an empty unordered list within an checklist list (checked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="oe-nested"><ul><li>[]<br></li></ul></li><li class="o_checked">def</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="oe-nested"><ul><li>[]<br></li></ul></li><li class="x_checked">def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]<br></p><ul class="o_checklist"><li class="o_checked">def</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]<br></p><ul class="x_checklist"><li class="x_checked">def</li></ul>',
                             });
                         });
                         it('should outdent an empty unordered list within an checklist list (unchecked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>abc</li><li class="oe-nested"><ul><li>[]<br></li></ul></li><li>def</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li><li class="oe-nested"><ul><li>[]<br></li></ul></li><li>def</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li>abc</li></ul><p>[]<br></p><ul class="o_checklist"><li>def</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li></ul><p>[]<br></p><ul class="x_checklist"><li>def</li></ul>',
                             });
                         });
                         it('should outdent an empty unordered list within an otherwise empty checklist list', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="oe-nested"><ul><li><br>[]</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="oe-nested"><ul><li><br>[]</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>[]<br></p>',
                             });
@@ -5603,39 +5603,39 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><p>abc</p></li><li class="o_checked"><p>def</p><p>[]ghi</p></li><li class="o_checked"><p>klm</p></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><p>abc</p></li><li class="x_checked"><p>def</p><p>[]ghi</p></li><li class="x_checked"><p>klm</p></li></ul>',
                             // Paragraphs in list items are treated as nonsense.
                             contentBeforeEdit:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">def<br>[]ghi</li><li class="o_checked">klm</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">def<br>[]ghi</li><li class="x_checked">klm</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked">def[]ghi</li><li class="o_checked">klm</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked">def[]ghi</li><li class="x_checked">klm</li></ul>',
                         });
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li class="o_checked"><h2>def</h2><h3>[]ghi</h3></li><li class="o_checked"><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li class="x_checked"><h2>def</h2><h3>[]ghi</h3></li><li class="x_checked"><h4>klm</h4></li></ul>',
                             // Paragraphs in list items are treated as nonsense.
                             // Headings aren't, as they do provide extra information.
                             contentBeforeEdit:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li class="o_checked"><h2>def</h2><h3>[]ghi</h3></li><li class="o_checked"><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li class="x_checked"><h2>def</h2><h3>[]ghi</h3></li><li class="x_checked"><h4>klm</h4></li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked"><h1>abc</h1></li><li class="o_checked"><h2>def[]ghi</h2></li><li class="o_checked"><h4>klm</h4></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><h1>abc</h1></li><li class="x_checked"><h2>def[]ghi</h2></li><li class="x_checked"><h4>klm</h4></li></ul>',
                         });
                     });
                     it('should merge a bold list item into a non-formatted list item', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked"><p>abc</p></li><li class="o_checked"><p><b>de</b>fg</p><p><b>[]hij</b>klm</p></li><li class="o_checked"><p>nop</p></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked"><p>abc</p></li><li class="x_checked"><p><b>de</b>fg</p><p><b>[]hij</b>klm</p></li><li class="x_checked"><p>nop</p></li></ul>',
                             contentBeforeEdit:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked"><b>de</b>fg<br><b>[]hij</b>klm</li><li class="o_checked">nop</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked"><b>de</b>fg<br><b>[]hij</b>klm</li><li class="x_checked">nop</li></ul>',
                             // Two paragraphs in a list item = Two list items.
                             // Paragraphs in list items are treated as nonsense.
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">abc</li><li class="o_checked"><b>de</b>fg[]<b>hij</b>klm</li><li class="o_checked">nop</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">abc</li><li class="x_checked"><b>de</b>fg[]<b>hij</b>klm</li><li class="x_checked">nop</li></ul>',
                         });
                     });
                 });
@@ -5851,19 +5851,19 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">ab[cd]ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab[cd]ef</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">ab[]ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab[]ef</li></ul>',
                         });
                         // Backward selection
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">ab]cd[ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab]cd[ef</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">ab[]ef</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">ab[]ef</li></ul>',
                         });
                     });
                     it('should delete all the text in a checklist item', async () => {
@@ -5871,19 +5871,19 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">[abc]</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[abc]</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                         });
                         // Backward selection
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li class="o_checked">]abc[</li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">]abc[</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li class="o_checked">[]<br></li></ul>',
+                                '<ul class="x_checklist"><li class="x_checked">[]<br></li></ul>',
                         });
                     });
                     describe('should delete across two list items', () => {
@@ -5892,20 +5892,20 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li class="o_checked">ef]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li class="x_checked">ef]gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (2)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li>ef]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li>ef]gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         // Backward selection
@@ -5913,20 +5913,20 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li class="o_checked">ef[gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li class="x_checked">ef[gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across two list items (4)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li>ef[gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li>ef[gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                     });
@@ -5936,17 +5936,17 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef]gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across an unindented list item and an indented list item (2)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li class="oe-nested"><ul class="o_checklist"><li>ef]gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li class="oe-nested"><ul class="x_checklist"><li>ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 // The indented list cannot be unchecked while its
                                 // parent is checked: it gets checked automatically
@@ -5954,7 +5954,7 @@ describe('List', () => {
                                 // Given that the parent list item was explicitely
                                 // set as "checked", that status is preserved.
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         // Backward selection
@@ -5962,17 +5962,17 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef[gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across an unindented list item and an indented list item (4)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li class="oe-nested"><ul class="o_checklist"><li>ef[gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li class="oe-nested"><ul class="x_checklist"><li>ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 // The indented list cannot be unchecked while its
                                 // parent is checked: it gets checked automatically
@@ -5980,7 +5980,7 @@ describe('List', () => {
                                 // Given that the parent list item was explicitely
                                 // set as "checked", that status is preserved.
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                     });
@@ -5988,14 +5988,14 @@ describe('List', () => {
                         // Forward selection
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<p>abc[</p><ul class="o_checklist"><li class="o_checked"><p>def]</p></li></ul>',
+                                '<p>abc[</p><ul class="x_checklist"><li class="x_checked"><p>def]</p></li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter: '<p>abc[]</p>',
                         });
                         // Backward selection
                         await testEditor(BasicEditor, {
                             contentBefore:
-                                '<p>abc]</p><ul class="o_checklist"><li class="o_checked"><p>def[</p></li></ul>',
+                                '<p>abc]</p><ul class="x_checklist"><li class="x_checked"><p>def[</p></li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter: '<p>abc[]</p>',
                         });
@@ -6005,51 +6005,51 @@ describe('List', () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<h1>a[b</h1><p>de</p><custom-block style="display:block;"><ul class="o_checklist"><li class="o_checked">fg</li><li class="o_checked">h]i</li><li class="o_checked">jk</li></ul></custom-block>',
+                                '<h1>a[b</h1><p>de</p><custom-block style="display:block;"><ul class="x_checklist"><li class="x_checked">fg</li><li class="x_checked">h]i</li><li class="x_checked">jk</li></ul></custom-block>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<h1>a[]i</h1><custom-block style="display:block;"><ul class="o_checklist"><li class="o_checked">jk</li></ul></custom-block>',
+                                '<h1>a[]i</h1><custom-block style="display:block;"><ul class="x_checklist"><li class="x_checked">jk</li></ul></custom-block>',
                         });
                         // Backward selection
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<h1>a]b</h1><p>de</p><custom-block style="display:block;"><ul class="o_checklist"><li class="o_checked">fg</li><li class="o_checked">h[i</li><li class="o_checked">jk</li></ul></custom-block>',
+                                '<h1>a]b</h1><p>de</p><custom-block style="display:block;"><ul class="x_checklist"><li class="x_checked">fg</li><li class="x_checked">h[i</li><li class="x_checked">jk</li></ul></custom-block>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<h1>a[]i</h1><custom-block style="display:block;"><ul class="o_checklist"><li class="o_checked">jk</li></ul></custom-block>',
+                                '<h1>a[]i</h1><custom-block style="display:block;"><ul class="x_checklist"><li class="x_checked">jk</li></ul></custom-block>',
                         });
                     });
                     it('should not join the next list with the first one on delete range', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>ab</li><li class="o_checked">[cd</li><li>ef]</li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li class="x_checked">[cd</li><li>ef]</li><li>gh</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li>ab</li><li>[]<br></li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li>[]<br></li><li>gh</li></ul>',
                         });
                     });
-                    it('should remove the o_checked class on delete range', async () => {
+                    it('should remove the x_checked class on delete range', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>ab</li><li class="o_checked"><a href="#">[cd</a></li><li>ef]</li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li class="x_checked"><a href="#">[cd</a></li><li>ef]</li><li>gh</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfterEdit:
-                                '<ul class="o_checklist"><li>ab</li><li placeholder="List" class="oe-hint">[]<br></li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li placeholder="List" class="oe-hint">[]<br></li><li>gh</li></ul>',
                             contentAfter:
-                                '<ul class="o_checklist"><li>ab</li><li>[]<br></li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li>[]<br></li><li>gh</li></ul>',
                         });
                     });
-                    it('should remove the o_checked class on delete range (2)', async () => {
+                    it('should remove the x_checked class on delete range (2)', async () => {
                         await testEditor(BasicEditor, {
                             removeCheckIds: true,
                             contentBefore:
-                                '<ul class="o_checklist"><li>ab</li><li class="o_checked"><h1>[cd</h1></li><li>ef]</li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li class="x_checked"><h1>[cd</h1></li><li>ef]</li><li>gh</li></ul>',
                             stepFunction: deleteBackward,
                             contentAfter:
-                                '<ul class="o_checklist"><li>ab</li><li><h1>[]<br></h1></li><li>gh</li></ul>',
+                                '<ul class="x_checklist"><li>ab</li><li><h1>[]<br></h1></li><li>gh</li></ul>',
                         });
                     });
                 });
@@ -6156,19 +6156,19 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li></ul><ul><li>ef]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li></ul><ul><li>ef]gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li></ul><ul><li>ef[gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li></ul><ul><li>ef[gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete across an checklist list item and an unordered list item within an checklist list', async () => {
@@ -6176,33 +6176,33 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[cd</li><li class="oe-nested"><ul><li>ef]gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[cd</li><li class="oe-nested"><ul><li>ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab]cd</li><li class="oe-nested"><ul><li>ef[gh</li></ul></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab]cd</li><li class="oe-nested"><ul><li>ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]gh</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]gh</li></ul>',
                             });
                         });
                         it('should delete an checklist list and an unordered list', async () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab[</p><ul><li>cd</li></ul><ul class="o_checklist"><li class="o_checked">ef]</li></ul>',
+                                    '<p>ab[</p><ul><li>cd</li></ul><ul class="x_checklist"><li class="x_checked">ef]</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>ab[]</p>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab]</p><ul><li>cd</li></ul><ul class="o_checklist"><li class="o_checked">ef[</li></ul>',
+                                    '<p>ab]</p><ul><li>cd</li></ul><ul class="x_checklist"><li class="x_checked">ef[</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>ab[]</p>',
                             });
@@ -6213,14 +6213,14 @@ describe('List', () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab[cd</li></ul><ul class="o_checklist"><li class="o_checked">ef]gh</li></ul>',
+                                    '<ul><li>ab[cd</li></ul><ul class="x_checklist"><li class="x_checked">ef]gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab]cd</li></ul><ul class="o_checklist"><li class="o_checked">ef[gh</li></ul>',
+                                    '<ul><li>ab]cd</li></ul><ul class="x_checklist"><li class="x_checked">ef[gh</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
@@ -6229,14 +6229,14 @@ describe('List', () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab[cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef]gh</li></ul></li></ul>',
+                                    '<ul><li>ab[cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef]gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul><li>ab]cd</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">ef[gh</li></ul></li></ul>',
+                                    '<ul><li>ab]cd</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">ef[gh</li></ul></li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<ul><li>ab[]gh</li></ul>',
                             });
@@ -6245,14 +6245,14 @@ describe('List', () => {
                             // Forward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab[</p><ul class="o_checklist"><li class="o_checked">cd</li></ul><ul><li>ef]</li></ul>',
+                                    '<p>ab[</p><ul class="x_checklist"><li class="x_checked">cd</li></ul><ul><li>ef]</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>ab[]</p>',
                             });
                             // Backward selection
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<p>ab]</p><ul class="o_checklist"><li class="o_checked">cd</li></ul><ul><li>ef[</li></ul>',
+                                    '<p>ab]</p><ul class="x_checklist"><li class="x_checked">cd</li></ul><ul><li>ef[</li></ul>',
                                 stepFunction: deleteBackward,
                                 contentAfter: '<p>ab[]</p>',
                             });
@@ -6699,58 +6699,58 @@ describe('List', () => {
                         it('should add an empty list item before a checklist item (unchecked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
-                                contentBefore: '<ul class="o_checklist"><li>[]abc</li></ul>',
+                                contentBefore: '<ul class="x_checklist"><li>[]abc</li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li><br></li><li>[]abc</li></ul>',
+                                    '<ul class="x_checklist"><li><br></li><li>[]abc</li></ul>',
                             });
                         });
                         it('should add an empty list item before a checklist item (checked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
-                                contentBefore: '<ul class="o_checklist"><li>[]abc</li></ul>',
+                                contentBefore: '<ul class="x_checklist"><li>[]abc</li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li><br></li><li>[]abc</li></ul>',
+                                    '<ul class="x_checklist"><li><br></li><li>[]abc</li></ul>',
                             });
                         });
                         it('should split a checklist item in two (unchecked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
-                                contentBefore: '<ul class="o_checklist"><li>ab[]cd</li></ul>',
+                                contentBefore: '<ul class="x_checklist"><li>ab[]cd</li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li>ab</li><li>[]cd</li></ul>',
+                                    '<ul class="x_checklist"><li>ab</li><li>[]cd</li></ul>',
                             });
                         });
                         it('should split a checklist item in two (checked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">ab[]cd</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab[]cd</li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">ab</li><li>[]cd</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">ab</li><li>[]cd</li></ul>',
                             });
                         });
                         it('should add an empty list item after a checklist item (unchecked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc[]</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc[]</li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li>[]<br></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li>[]<br></li></ul>',
                             });
                         });
                         it('should add an empty list item after a checklist item (checked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc[]</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc[]</li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li>[]<br></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li>[]<br></li></ul>',
                             });
                         });
                     });
@@ -6759,45 +6759,45 @@ describe('List', () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc[]</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc[]</li></ul>',
                                 stepFunction: async editor => {
                                     await insertParagraphBreak(editor);
                                     await insertParagraphBreak(editor);
                                 },
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li></ul><p>[]<br></p>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li></ul><p>[]<br></p>',
                             });
                         });
                         it('should add an empty list item at the end of an indented list, then outdent it (checked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">def[]</li></ul></li><li class="o_checked">ghi</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">def[]</li></ul></li><li class="x_checked">ghi</li></ul>',
                                 stepFunction: async editor => {
                                     await insertParagraphBreak(editor);
                                     await insertParagraphBreak(editor);
                                 },
                                 contentAfter:
-                                    '<ul class="o_checklist"><li class="o_checked">abc</li><li class="oe-nested"><ul class="o_checklist"><li class="o_checked">def</li></ul></li><li>[]<br></li><li class="o_checked">ghi</li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked">abc</li><li class="oe-nested"><ul class="x_checklist"><li class="x_checked">def</li></ul></li><li>[]<br></li><li class="x_checked">ghi</li></ul>',
                             });
                         });
                         it('should add an empty list item at the end of an indented list, then outdent it (unchecked)', async () => {
                             await testEditor(BasicEditor, {
                                 removeCheckIds: true,
                                 contentBefore:
-                                    '<ul class="o_checklist"><li>abc</li><li class="oe-nested"><ul class="o_checklist"><li>def[]</li></ul></li><li class="o_checked">ghi</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li><li class="oe-nested"><ul class="x_checklist"><li>def[]</li></ul></li><li class="x_checked">ghi</li></ul>',
                                 stepFunction: async editor => {
                                     await insertParagraphBreak(editor);
                                     await insertParagraphBreak(editor);
                                 },
                                 contentAfter:
-                                    '<ul class="o_checklist"><li>abc</li><li class="oe-nested"><ul class="o_checklist"><li>def</li></ul></li><li>[]<br></li><li class="o_checked">ghi</li></ul>',
+                                    '<ul class="x_checklist"><li>abc</li><li class="oe-nested"><ul class="x_checklist"><li>def</li></ul></li><li>[]<br></li><li class="x_checked">ghi</li></ul>',
                             });
                         });
                         it('should remove a checklist', async () => {
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><p>[]<br></p></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><p>[]<br></p></li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter: '<p><br>[]</p>',
                             });
@@ -6805,7 +6805,7 @@ describe('List', () => {
                         it('should remove a checklist set to bold', async () => {
                             await testEditor(BasicEditor, {
                                 contentBefore:
-                                    '<ul class="o_checklist"><li class="o_checked"><p><b>[]<br></b></p></li></ul>',
+                                    '<ul class="x_checklist"><li class="x_checked"><p><b>[]<br></b></p></li></ul>',
                                 stepFunction: insertParagraphBreak,
                                 contentAfter: '<p><b>[]<br></b></p>',
                             });
@@ -6829,42 +6829,42 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="a">abc[]</li></ul>',
+                                        '<ul class="x_checklist"><li class="a">abc[]</li></ul>',
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
                                         await insertText(editor, 'd');
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="a">abc</li><li class="a">d</li><li class="a">[]<br></li></ul>',
+                                        '<ul class="x_checklist"><li class="a">abc</li><li class="a">d</li><li class="a">[]<br></li></ul>',
                                 });
                             });
                             it('should create list items after one with a block in it', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="a"><custom-block style="display: block;">abc[]</custom-block></li></ul>',
+                                        '<ul class="x_checklist"><li class="a"><custom-block style="display: block;">abc[]</custom-block></li></ul>',
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
                                         await insertText(editor, 'd');
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="a"><custom-block style="display: block;">abc</custom-block></li>' +
+                                        '<ul class="x_checklist"><li class="a"><custom-block style="display: block;">abc</custom-block></li>' +
                                         '<li class="a"><custom-block style="display: block;">d</custom-block></li>' +
                                         '<li class="a"><custom-block style="display: block;">[]<br></custom-block></li></ul>',
                                 });
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li><custom-block class="a" style="display: block;">abc[]</custom-block></li></ul>',
+                                        '<ul class="x_checklist"><li><custom-block class="a" style="display: block;">abc[]</custom-block></li></ul>',
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
                                         await insertText(editor, 'd');
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter:
-                                        '<ul class="o_checklist"><li><custom-block class="a" style="display: block;">abc</custom-block></li>' +
+                                        '<ul class="x_checklist"><li><custom-block class="a" style="display: block;">abc</custom-block></li>' +
                                         '<li><custom-block class="a" style="display: block;">d</custom-block></li>' +
                                         '<li><custom-block class="a" style="display: block;">[]<br></custom-block></li></ul>',
                                 });
@@ -6873,16 +6873,16 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore: unformat(`
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>ab</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>
                                                     <font style="color: red;">cd[]</font>
                                                 </li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">ef</li>
+                                        <li class="x_checked">ef</li>
                                     </ul>`),
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
@@ -6890,16 +6890,16 @@ describe('List', () => {
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter: unformat(`
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>ab</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li><font style="color: red;">cd</font></li>
                                                 <li>0</li>
                                                 <li>[]<br></li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">ef</li>
+                                        <li class="x_checked">ef</li>
                                     </ul>`),
                                 });
                             });
@@ -6912,72 +6912,72 @@ describe('List', () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="checklist a"><li class="o_checked">abc[]</li></ul>',
+                                        '<ul class="checklist a"><li class="x_checked">abc[]</li></ul>',
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
                                         await insertText(editor, 'd');
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter:
-                                        '<ul class="checklist a"><li class="o_checked">abc</li><li>d</li><li>[]<br></li></ul>',
+                                        '<ul class="checklist a"><li class="x_checked">abc</li><li>d</li><li>[]<br></li></ul>',
                                 });
                             });
                             it('should add two list items with a class at the end of a checklist', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="a o_checked">abc[]</li></ul>',
+                                        '<ul class="x_checklist"><li class="a x_checked">abc[]</li></ul>',
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
                                         await insertText(editor, 'd');
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="a o_checked">abc</li><li class="a">d</li><li class="a">[]<br></li></ul>',
+                                        '<ul class="x_checklist"><li class="a x_checked">abc</li><li class="a">d</li><li class="a">[]<br></li></ul>',
                                 });
                             });
                             it.skip('should add two list items with a class and a div at the end of a checklist', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="a o_checked"><div>abc[]</div></li></ul>',
+                                        '<ul class="x_checklist"><li class="a x_checked"><div>abc[]</div></li></ul>',
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
                                         await insertText(editor, 'd');
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="a o_checked"><div>abc</div></li><li class="a"><div>d</div></li><li class="a"><div>[]<br></div></li></ul>',
+                                        '<ul class="x_checklist"><li class="a x_checked"><div>abc</div></li><li class="a"><div>d</div></li><li class="a"><div>[]<br></div></li></ul>',
                                 });
                             });
                             it.skip('should add two list items with a div with a class at the end of a checklist', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore:
-                                        '<ul class="o_checklist"><li class="o_checked"><div class="a">abc[]</div></li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked"><div class="a">abc[]</div></li></ul>',
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
                                         await insertText(editor, 'd');
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter:
-                                        '<ul class="o_checklist"><li class="o_checked"><div class="a">abc</div></li><li><div class="a">d</div></li><li><div class="a">[]<br></div></li></ul>',
+                                        '<ul class="x_checklist"><li class="x_checked"><div class="a">abc</div></li><li><div class="a">d</div></li><li><div class="a">[]<br></div></li></ul>',
                                 });
                             });
                             it('should add two list items with a font at the end of a checklist within a checklist', async () => {
                                 await testEditor(BasicEditor, {
                                     removeCheckIds: true,
                                     contentBefore: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">ab</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">ab</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked">
+                                            <ul class="x_checklist">
+                                                <li class="x_checked">
                                                     <font style="color: red;">cd[]</font>
                                                 </li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">ef</li>
+                                        <li class="x_checked">ef</li>
                                     </ul>`),
                                     stepFunction: async editor => {
                                         await insertParagraphBreak(editor);
@@ -6985,16 +6985,16 @@ describe('List', () => {
                                         await insertParagraphBreak(editor);
                                     },
                                     contentAfter: unformat(`
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">ab</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">ab</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
-                                                <li class="o_checked"><font style="color: red;">cd</font></li>
+                                            <ul class="x_checklist">
+                                                <li class="x_checked"><font style="color: red;">cd</font></li>
                                                 <li>0</li>
                                                 <li>[]<br></li>
                                             </ul>
                                         </li>
-                                        <li class="o_checked">ef</li>
+                                        <li class="x_checked">ef</li>
                                     </ul>`),
                                 });
                             });
@@ -7146,15 +7146,15 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">a[b]c</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">a[b]c</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a[b]c</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a[b]c</li>
                                     </ul>
                                 </li>
                             </ul>`),
@@ -7162,14 +7162,14 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>a[b]c</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>a[b]c</li>
                                     </ul>
                                 </li>
@@ -7180,17 +7180,17 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
-                                <li class="o_checked">d[e]f</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
+                                <li class="x_checked">d[e]f</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                    <li class="o_checked">d[e]f</li>
+                                    <ul class="x_checklist">
+                                    <li class="x_checked">d[e]f</li>
                                     </ul>
                                 </li>
                             </ul>`),
@@ -7198,16 +7198,16 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li>d[e]f</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>d[e]f</li>
                                     </ul>
                                 </li>
@@ -7216,16 +7216,16 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li>d[e]f</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                     <li>d[e]f</li>
                                     </ul>
                                 </li>
@@ -7234,17 +7234,17 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
-                                <li class="o_checked">d[e]f</li>
+                                <li class="x_checked">d[e]f</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                    <li class="o_checked">d[e]f</li>
+                                    <ul class="x_checklist">
+                                    <li class="x_checked">d[e]f</li>
                                     </ul>
                                 </li>
                             </ul>`),
@@ -7254,21 +7254,21 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">def</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">def</li>
                                     </ul>
                                 </li>
-                                <li class="o_checked">g[h]i</li>
+                                <li class="x_checked">g[h]i</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">def</li>
-                                        <li class="o_checked">g[h]i</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">def</li>
+                                        <li class="x_checked">g[h]i</li>
                                     </ul>
                                 </li>
                             </ul>`),
@@ -7277,23 +7277,23 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>def</li>
                                     </ul>
                                 </li>
-                                <li class="o_checked">g[h]i</li>
+                                <li class="x_checked">g[h]i</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>def</li>
-                                        <li class="o_checked">g[h]i</li>
+                                        <li class="x_checked">g[h]i</li>
                                     </ul>
                                 </li>
                             </ul>`),
@@ -7301,22 +7301,22 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">def</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">def</li>
                                     </ul>
                                 </li>
                                 <li>g[h]i</li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">def</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">def</li>
                                         <li>g[h]i</li>
                                     </ul>
                                 </li>
@@ -7327,23 +7327,23 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
-                                <li class="o_checked">d[e]f</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
+                                <li class="x_checked">d[e]f</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">ghi</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">ghi</li>
                                     </ul>
                                 </li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">d[e]f</li>
-                                        <li class="o_checked">ghi</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">d[e]f</li>
+                                        <li class="x_checked">ghi</li>
                                     </ul>
                                 </li>
                             </ul>`),
@@ -7351,23 +7351,23 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
-                                <li class="o_checked">d[e]f</li>
+                                <li class="x_checked">d[e]f</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">ghi</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">ghi</li>
                                     </ul>
                                 </li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">d[e]f</li>
-                                        <li class="o_checked">ghi</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">d[e]f</li>
+                                        <li class="x_checked">ghi</li>
                                     </ul>
                                 </li>
                             </ul>`),
@@ -7375,21 +7375,21 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li>d[e]f</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>ghi</li>
                                     </ul>
                                 </li>
                             </ul>`),
                         stepFunction: indentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>d[e]f</li>
                                         <li>ghi</li>
                                     </ul>
@@ -7471,32 +7471,32 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">a[b]c</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">a[b]c</li>
                                     </ul>
                                 </li>
                             </ul>`),
                         stepFunction: outdentList,
                         contentAfter: unformat(`
-                        <ul class="o_checklist">
-                            <li class="o_checked">a[b]c</li>
+                        <ul class="x_checklist">
+                            <li class="x_checked">a[b]c</li>
                         </ul>`),
                     });
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>a[b]c</li>
                                     </ul>
                                 </li>
                             </ul>`),
                         stepFunction: outdentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>a[b]c</li>
                             </ul>`),
                     });
@@ -7505,35 +7505,35 @@ describe('List', () => {
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
-                                        <li class="o_checked">d[e]f</li>
+                                    <ul class="x_checklist">
+                                        <li class="x_checked">d[e]f</li>
                                     </ul>
                                 </li>
                             </ul>`),
                         stepFunction: outdentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
-                                <li class="o_checked">abc</li>
-                                <li class="o_checked">d[e]f</li>
+                            <ul class="x_checklist">
+                                <li class="x_checked">abc</li>
+                                <li class="x_checked">d[e]f</li>
                             </ul>`),
                     });
                     await testEditor(BasicEditor, {
                         removeCheckIds: true,
                         contentBefore: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li class="oe-nested">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>d[e]f</li>
                                     </ul>
                                 </li>
                             </ul>`),
                         stepFunction: outdentList,
                         contentAfter: unformat(`
-                            <ul class="o_checklist">
+                            <ul class="x_checklist">
                                 <li>abc</li>
                                 <li>d[e]f</li>
                             </ul>`),
@@ -7822,7 +7822,7 @@ describe('List', () => {
                             <tbody>
                                 <tr>
                                     <td>
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li>abc</li>
                                             <li>def[]</li>
                                         </ul>
@@ -7843,10 +7843,10 @@ describe('List', () => {
                             <tbody>
                                 <tr>
                                     <td>
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li>abc</li>
                                             <li class="oe-nested">
-                                                <ul class="o_checklist">
+                                                <ul class="x_checklist">
                                                     <li>def[]</li>
                                                 </ul>
                                             </li>
@@ -8536,10 +8536,10 @@ describe('List', () => {
                                         ghi
                                     </td>
                                     <td>
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li>abc</li>
                                             <li class="oe-nested">
-                                                <ul class="o_checklist">
+                                                <ul class="x_checklist">
                                                     <li>def[]</li>
                                                 </ul>
                                             </li>
@@ -8561,7 +8561,7 @@ describe('List', () => {
                                         ghi
                                     </td>
                                     <td>
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li>abc</li>
                                             <li>def[]</li>
                                         </ul>
@@ -8623,7 +8623,7 @@ describe('List', () => {
                         contentBefore: unformat(`
                             <ul>
                                 <li class="nav-item">
-                                    <ul class="o_checklist">
+                                    <ul class="x_checklist">
                                         <li>a[]b</li>
                                     </ul>
                                 </li>
@@ -8697,7 +8697,7 @@ describe('List', () => {
                             <ul>
                                 <li class="nav-item">
                                     <div>
-                                        <ul class="o_checklist">
+                                        <ul class="x_checklist">
                                             <li>a[]b</li>
                                         </ul>
                                     </div>
@@ -8975,9 +8975,9 @@ describe('List', () => {
                 });
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul class="o_checklist"><li>a</li><li>b[]</li><li>c</li></ul>`,
+                    contentBefore: `<ul class="x_checklist"><li>a</li><li>b[]</li><li>c</li></ul>`,
                     stepFunction: switchDirection,
-                    contentAfter: `<ul class="o_checklist" dir="rtl"><li>a</li><li>b[]</li><li>c</li></ul>`,
+                    contentAfter: `<ul class="x_checklist" dir="rtl"><li>a</li><li>b[]</li><li>c</li></ul>`,
                 });
             });
             it('should properly switch the direction of nested list (ltr).', async () => {
@@ -8993,15 +8993,15 @@ describe('List', () => {
                 });
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul class="o_checklist"><li>a[]</li><li class="oe-nested"><ul class="o_checklist"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentBefore: `<ul class="x_checklist"><li>a[]</li><li class="oe-nested"><ul class="x_checklist"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
                     stepFunction: switchDirection,
-                    contentAfter: `<ul class="o_checklist" dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="o_checklist" dir="rtl"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentAfter: `<ul class="x_checklist" dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="x_checklist" dir="rtl"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
                 });
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul><li>a[]</li><li class="oe-nested"><ul class="o_checklist"><li>b</li><li class="oe-nested"><ol><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentBefore: `<ul><li>a[]</li><li class="oe-nested"><ul class="x_checklist"><li>b</li><li class="oe-nested"><ol><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
                     stepFunction: switchDirection,
-                    contentAfter: `<ul dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="o_checklist" dir="rtl"><li>b</li><li class="oe-nested"><ol dir="rtl"><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentAfter: `<ul dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="x_checklist" dir="rtl"><li>b</li><li class="oe-nested"><ol dir="rtl"><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
                 });
             });
         });
@@ -9019,9 +9019,9 @@ describe('List', () => {
                 });
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul class="o_checklist" dir="rtl"><li>a</li><li>b[]</li><li>c</li></ul>`,
+                    contentBefore: `<ul class="x_checklist" dir="rtl"><li>a</li><li>b[]</li><li>c</li></ul>`,
                     stepFunction: switchDirection,
-                    contentAfter: `<ul class="o_checklist"><li>a</li><li>b[]</li><li>c</li></ul>`,
+                    contentAfter: `<ul class="x_checklist"><li>a</li><li>b[]</li><li>c</li></ul>`,
                 });
             });
             it('should properly switch the direction of nested list (rtl).', async () => {
@@ -9037,15 +9037,15 @@ describe('List', () => {
                 });
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul class="o_checklist" dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="o_checklist" dir="rtl"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentBefore: `<ul class="x_checklist" dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="x_checklist" dir="rtl"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
                     stepFunction: switchDirection,
-                    contentAfter: `<ul class="o_checklist"><li>a[]</li><li class="oe-nested"><ul class="o_checklist"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentAfter: `<ul class="x_checklist"><li>a[]</li><li class="oe-nested"><ul class="x_checklist"><li>b</li><li>c</li></ul></li><li>d</li></ul>`,
                 });
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="o_checklist" dir="rtl"><li>b</li><li class="oe-nested"><ol dir="rtl"><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentBefore: `<ul dir="rtl"><li>a[]</li><li class="oe-nested"><ul class="x_checklist" dir="rtl"><li>b</li><li class="oe-nested"><ol dir="rtl"><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
                     stepFunction: switchDirection,
-                    contentAfter: `<ul><li>a[]</li><li class="oe-nested"><ul class="o_checklist"><li>b</li><li class="oe-nested"><ol><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
+                    contentAfter: `<ul><li>a[]</li><li class="oe-nested"><ul class="x_checklist"><li>b</li><li class="oe-nested"><ol><li>g</li><li>e</li></ol></li><li>c</li></ul></li><li>d</li></ul>`,
                 });
             });
         });
@@ -9062,7 +9062,7 @@ describe('List', () => {
                         <ul>
                             <li>
                                 <br>
-                                <table class="table table-bordered o_table">
+                                <table class="table table-bordered x_table">
                                     <tbody>
                                         <tr>
                                             <td><p>[]<br></p></td>
@@ -9098,7 +9098,7 @@ describe('List', () => {
                     contentAfter: unformat(`
                         <ul>
                             <li>abc
-                                <table class="table table-bordered o_table">
+                                <table class="table table-bordered x_table">
                                     <tbody>
                                         <tr>
                                             <td><p>[]<br></p></td>
@@ -9128,7 +9128,7 @@ describe('List', () => {
                     contentBefore: unformat(`
                         <ul>
                             <li><br>
-                                <table class="table table-bordered o_table">
+                                <table class="table table-bordered x_table">
                                     <tbody>
                                         <tr>
                                             <td><p><br></p></td>
@@ -9155,7 +9155,7 @@ describe('List', () => {
                     contentAfter: unformat(`
                         <ul>
                             <li><br>
-                                <table class="table table-bordered o_table">
+                                <table class="table table-bordered x_table">
                                     <tbody>
                                         <tr>
                                             <td><p><br></p></td>

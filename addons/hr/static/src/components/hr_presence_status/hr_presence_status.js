@@ -21,7 +21,7 @@ export class HrPresenceStatus extends Component {
         classNames.push(
             this.icon,
             "fa-fw",
-            "o_button_icon",
+            "x_button_icon",
             "hr_presence",
             "align-middle",
             this.color,

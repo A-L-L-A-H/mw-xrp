@@ -32,7 +32,7 @@ export class TotpConfirmationDialog extends InputConfirmationDialog {
                     return () => clipboardButtonEl.removeEventListener("click", onClickClipboardButton);
                 }
             },
-            () => [this.modalRef.el?.querySelector("#collapseTotpSecret .o_clipboard_button")]
+            () => [this.modalRef.el?.querySelector("#collapseTotpSecret .x_clipboard_button")]
         );
     }
 }

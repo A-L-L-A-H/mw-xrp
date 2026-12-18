@@ -1,4 +1,4 @@
-.o_install_prompt {
+.x_install_prompt {
     /* We don't use a rounded-x class for this dialog to match the look of a native OS dialog */
     border-radius: 20px;
     height: unset !important;
@@ -8,7 +8,7 @@
     inset: 0 auto auto 0 !important;
     width: fit-content !important;
 
-    &.o_touch_bounce {
+    &.x_touch_bounce {
         animation: none;
     }
 

@@ -414,7 +414,7 @@ PwaInstallButton.template = xml`
     <button
         t-if="isVisible"
         type="button"
-        class="btn btn-link o_xrp_pwa_install"
+        class="btn btn-link x_xrp_pwa_install"
         t-att-title="label"
         t-att-aria-label="label"
         t-on-click="onClick"

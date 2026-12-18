@@ -12,7 +12,7 @@
                         </label>
                     </td>
                     <td class="oe_form_required">
-                        <select id="formview_default_fields" class="o_input" t-model="state.fieldToSet">
+                        <select id="formview_default_fields" class="x_input" t-model="state.fieldToSet">
                             <option value=""/>
                             <option t-foreach="defaultFields" t-as="field" t-att-value="field.name" t-key="field.name">
                                 <t t-esc="field.string"/> = <t t-esc="field.displayed"/>
@@ -28,7 +28,7 @@
                         </label>
                     </td>
                     <td>
-                        <select id="formview_default_conditions" class="o_input" t-model="state.condition">
+                        <select id="formview_default_conditions" class="x_input" t-model="state.condition">
                             <option value=""/>
                             <option t-foreach="conditions" t-as="cond" t-att-value="cond.name + '=' + cond.value" t-key="cond.name">
                                 <t t-esc="cond.string"/>=<t t-esc="cond.displayed"/>
@@ -117,7 +117,7 @@
         <Dialog title="title">
             <pre t-esc="props.arch.outerHTML"/>
             <t t-set-slot="footer">
-                <button class="btn btn-primary o-default-button" t-on-click="() => props.close()">Close</button>
+                <button class="btn btn-primary x-default-button" t-on-click="() => props.close()">Close</button>
             </t>
         </Dialog>
     </t>

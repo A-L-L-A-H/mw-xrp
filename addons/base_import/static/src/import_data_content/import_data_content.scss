@@ -1,5 +1,5 @@
-.o_import_data_content {
-    .o_import_field_icon {
+.x_import_data_content {
+    .x_import_field_icon {
         filter: invert(0.5); // make the icons visible in dark theme
         background-image: url('/base_import/static/src/import_data_content/img/studio_icons.png');
         background-repeat: no-repeat;
@@ -7,11 +7,11 @@
         height: 20px;
     }
 
-    .o_import_file_column_cell {
+    .x_import_file_column_cell {
         max-width: 300px;
     }
 
-    .o_import_preview {
+    .x_import_preview {
         width: fit-content;
     }
 
@@ -20,58 +20,58 @@
     }
 }
 
-@mixin o-import-sprite-icon($x: 0, $y: 0) {
+@mixin x-import-sprite-icon($x: 0, $y: 0) {
     background-position: $x $y;
 }
 
-.o_import_field_icon_binary {
-    @include o-import-sprite-icon(0, 0);
+.x_import_field_icon_binary {
+    @include x-import-sprite-icon(0, 0);
 }
 
-.o_import_field_icon_boolean {
-    @include o-import-sprite-icon(0, -20px);
+.x_import_field_icon_boolean {
+    @include x-import-sprite-icon(0, -20px);
 }
 
-.o_import_field_icon_char {
-    @include o-import-sprite-icon(0, -40px);
+.x_import_field_icon_char {
+    @include x-import-sprite-icon(0, -40px);
 }
 
-.o_import_field_icon_date {
-    @include o-import-sprite-icon(0, -80px);
+.x_import_field_icon_date {
+    @include x-import-sprite-icon(0, -80px);
 }
 
-.o_import_field_icon_datetime {
-    @include o-import-sprite-icon(0, -100px);
+.x_import_field_icon_datetime {
+    @include x-import-sprite-icon(0, -100px);
 }
 
-.o_import_field_icon_float {
-    @include o-import-sprite-icon(0, -120px);
+.x_import_field_icon_float {
+    @include x-import-sprite-icon(0, -120px);
 }
 
-.o_import_field_icon_html {
-    @include o-import-sprite-icon(0, -140px);
+.x_import_field_icon_html {
+    @include x-import-sprite-icon(0, -140px);
 }
 
-.o_import_field_icon_integer {
-    @include o-import-sprite-icon(0, -180px);
+.x_import_field_icon_integer {
+    @include x-import-sprite-icon(0, -180px);
 }
 
-.o_import_field_icon_many2many {
-    @include o-import-sprite-icon(0, -200px);
+.x_import_field_icon_many2many {
+    @include x-import-sprite-icon(0, -200px);
 }
 
-.o_import_field_icon_many2one {
-    @include o-import-sprite-icon(0, -220px);
+.x_import_field_icon_many2one {
+    @include x-import-sprite-icon(0, -220px);
 }
 
-.o_import_field_icon_one2many {
-    @include o-import-sprite-icon(0, -260px);
+.x_import_field_icon_one2many {
+    @include x-import-sprite-icon(0, -260px);
 }
 
-.o_import_field_icon_selection {
-    @include o-import-sprite-icon(0, -280px);
+.x_import_field_icon_selection {
+    @include x-import-sprite-icon(0, -280px);
 }
 
-.o_import_field_icon_text {
-    @include o-import-sprite-icon(0, -340px);
+.x_import_field_icon_text {
+    @include x-import-sprite-icon(0, -340px);
 }

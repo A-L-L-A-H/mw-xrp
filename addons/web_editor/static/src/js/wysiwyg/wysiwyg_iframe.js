@@ -86,7 +86,7 @@ patch(Wysiwyg.prototype, {
         if (isEditableRoot) {
             this.$root = this.$editable;
         }
-        this.$iframe = $('<iframe class="wysiwyg_iframe o_iframe">').css({
+        this.$iframe = $('<iframe class="wysiwyg_iframe x_iframe">').css({
             width: '100%'
         });
         var avoidDoubleLoad = 0; // this bug only appears on some configurations.
@@ -111,8 +111,8 @@ patch(Wysiwyg.prototype, {
                 self.$utilsZone = $utilsZone;
 
                 const $iframeWrapper = $('<div class="iframe-editor-wrapper xrp-editor">');
-                const $codeview = $('<textarea class="o_codeview d-none"/>');
-                self.$editable.addClass('o_editable oe_structure');
+                const $codeview = $('<textarea class="x_codeview d-none"/>');
+                self.$editable.addClass('x_editable oe_structure');
 
                 $iframeTarget.append($codeview);
                 $iframeTarget.append($iframeWrapper);
@@ -120,10 +120,10 @@ patch(Wysiwyg.prototype, {
                 $iframeWrapper.append(self.$editable);
 
                 self.options.toolbarHandler = $('#web_editor-top-edit', self.$iframe[0].contentWindow.document);
-                $iframeTarget.on('click', '.o_fullscreen_btn', function () {
-                    $("body").toggleClass("o_field_widgetTextHtml_fullscreen");
-                    var full = $("body").hasClass("o_field_widgetTextHtml_fullscreen");
-                    self.$iframe.parents().toggleClass('o_form_fullscreen_ancestor', full);
+                $iframeTarget.on('click', '.x_fullscreen_btn', function () {
+                    $("body").toggleClass("x_field_widgetTextHtml_fullscreen");
+                    var full = $("body").hasClass("x_field_widgetTextHtml_fullscreen");
+                    self.$iframe.parents().toggleClass('x_form_fullscreen_ancestor', full);
                     $(window).trigger("resize"); // induce a resize() call and let other backend elements know (the navbar extra items management relies on this)
                 });
                 resolve();
@@ -280,7 +280,7 @@ function getWysiwygIframeContent(params) {
             });
         </script>
     </head>
-    <body class="o_in_iframe">
+    <body class="x_in_iframe">
         <div id="iframe_target"/>
         <script type="text/javascript">
             xrp.define('web_editor.wysiwyg.iniframe', [], function (require) {

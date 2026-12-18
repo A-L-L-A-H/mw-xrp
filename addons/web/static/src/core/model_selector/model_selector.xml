@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <templates>
     <t t-name="web.ModelSelector">
-        <div class="o_model_selector" t-ref="autocomplete_container">
+        <div class="x_model_selector" t-ref="autocomplete_container">
             <input t-if="env.isSmall"
                 type="text"
-                class="o_input"
+                class="x_input"
                 readonly=""
                 t-att-id="props.id"
                 t-att-value="props.value"
@@ -17,7 +17,7 @@
                 autoSelect="props.autoSelect"
                 onSelect.bind="onSelect"
             />
-            <span class="o_dropdown_button" />
+            <span class="x_dropdown_button" />
         </div>
     </t>
 </templates>

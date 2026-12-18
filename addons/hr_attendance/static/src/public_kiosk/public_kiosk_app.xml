@@ -3,7 +3,7 @@
 
 <t t-name="hr_attendance.companyHeader">
     <h2 class="mb-2"><small>Welcome to</small></h2>
-    <img t-att-src="companyImageUrl" alt="Company Logo" class="o_hr_attendance_kiosk_company_image align-self-center img img-fluid mb-3" width="200"/>
+    <img t-att-src="companyImageUrl" alt="Company Logo" class="x_hr_attendance_kiosk_company_image align-self-center img img-fluid mb-3" width="200"/>
 </t>
 
 <t t-name="hr_attendance.public_kiosk_app">
@@ -22,7 +22,7 @@
             </t>
             <t t-if="this.props.kioskMode !== 'barcode'">
                 <div class="mt-5 align-self-center">
-                    <button t-on-click="() => this.switchDisplay('manual')"  class="o_hr_attendance_button_employees btn btn-link">
+                    <button t-on-click="() => this.switchDisplay('manual')"  class="x_hr_attendance_button_employees btn btn-link">
                         Identify Manually
                     </button>
                 </div>

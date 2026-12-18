@@ -1,22 +1,22 @@
-.o_kanban_renderer, .o_list_renderer, .o_activity_record {
-    .o_field_many2many_avatar_user {
-        &:not(:has(.o_tags_input)) {
+.x_kanban_renderer, .x_list_renderer, .x_activity_record {
+    .x_field_many2many_avatar_user {
+        &:not(:has(.x_tags_input)) {
             display: flex !important;
         }
 
-        .o_field_tags:not(.o_tags_input) {
-            .o_tag {
+        .x_field_tags:not(.x_tags_input) {
+            .x_tag {
                 background-color: transparent;
                 box-shadow: none;
                 color: inherit;
                 margin-right: 0px;
             }
 
-            .o_m2m_avatar_empty {
+            .x_m2m_avatar_empty {
                 width: 20px;
                 height: 20px;
                 margin-left: 0px;
-                background-color: $o-gray-300;
+                background-color: $x-gray-300;
                 vertical-align: bottom;
             }
         }

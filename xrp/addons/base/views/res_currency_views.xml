@@ -99,7 +99,7 @@
             <field name="name">res.currency.kanban</field>
             <field name="model">res.currency</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile">
+                <kanban class="x_kanban_mobile">
                     <field name="name"/>
                     <field name="symbol"/>
                     <field name="full_name"/>
@@ -167,7 +167,7 @@
                                 <field name="position"/>
                             </group>
                         </group>
-                        <notebook class="o_currency_rate_list" invisible="is_current_company_currency">
+                        <notebook class="x_currency_rate_list" invisible="is_current_company_currency">
                             <page string="Rates" name="rates">
                                 <field name="rate_ids" widget="one2many">
                                     <tree string="Rates"  editable="top" limit="25">

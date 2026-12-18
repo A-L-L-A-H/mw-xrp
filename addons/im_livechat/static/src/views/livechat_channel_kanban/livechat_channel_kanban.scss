@@ -1,15 +1,15 @@
-.o_kanban_record:has(.o-livechat-ChannelKanban-highlighted) {
+.x_kanban_record:has(.x-livechat-ChannelKanban-highlighted) {
     & .oe_kanban_global_click {
-        background-color: $o-component-active-bg !important;
-        color: $o-component-active-color;
+        background-color: $x-component-active-bg !important;
+        color: $x-component-active-color;
     }
 }
 
-.o-livechat-ChannelKanban-highlighted {
-    background-color: $o-component-active-bg !important;
-    color: $o-component-active-color;
+.x-livechat-ChannelKanban-highlighted {
+    background-color: $x-component-active-bg !important;
+    color: $x-component-active-color;
 
     &::before {
-        background-color: $o-component-active-bg !important;
+        background-color: $x-component-active-bg !important;
     }
 }

@@ -9,7 +9,7 @@
                     <sheet>
                         <h3><strong>Please enter your password to confirm you own this account</strong></h3>
                         <div>
-                            <field class="o_field_highlight col-10 col-md-6 px-0" name="password" autocomplete="current-password"
+                            <field class="x_field_highlight col-10 col-md-6 px-0" name="password" autocomplete="current-password"
                                 required="True" password="True" placeholder="************"/>
                         </div>
                         <a href="/web/reset_password/" class="btn btn-link" role="button">Forgot password?</a>
@@ -31,7 +31,7 @@
                     <div>
                         You are about to log out from all devices that currently have access to your account.<br/><br/>
                         <strong>Type in your password to confirm :</strong>
-                        <field class="oe_inline o_field_highlight" name="password" password="True" required="True"/>
+                        <field class="oe_inline x_field_highlight" name="password" password="True" required="True"/>
                     </div>
                     <footer>
                         <button string="Log out from all devices" name="revoke_all_devices" type="object" class="btn-primary" data-hotkey="q"/>

@@ -1,40 +1,40 @@
-.o-mail-Discuss-content {
-    .o-mail-Thread {
+.x-mail-Discuss-content {
+    .x-mail-Thread {
         flex-grow: 1;
     }
 }
 
-.o-mail-Discuss-inspector {
-    flex-basis: $o-mail-Discuss-inspector;
+.x-mail-Discuss-inspector {
+    flex-basis: $x-mail-Discuss-inspector;
     flex-shrink: 0;
 }
 
-.o-mail-Discuss-selfAvatar {
-    height: $o-mail-Avatar-sizeSmall;
-    width: $o-mail-Avatar-sizeSmall;
+.x-mail-Discuss-selfAvatar {
+    height: $x-mail-Avatar-sizeSmall;
+    width: $x-mail-Avatar-sizeSmall;
 }
 
-.o-mail-Discuss-threadName {
+.x-mail-Discuss-threadName {
     max-width: 75%;
 }
 
-.o-mail-Discuss-header {
-    height: $o-mail-Discuss-headerHeight;
+.x-mail-Discuss-header {
+    height: $x-mail-Discuss-headerHeight;
 
     button {
-        &:not(.o-isActive):hover {
+        &:not(.x-isActive):hover {
             background-color: $gray-200;
         }
-        &.o-isActive {
+        &.x-isActive {
             background-color: $gray-300;
         }
-        &.o-isActive:hover {
+        &.x-isActive:hover {
             background-color: $gray-300;
         }
     }
 }
 
-.o-mail-Discuss-threadAvatar {
+.x-mail-Discuss-threadAvatar {
     img {
         height: 36px;
         width: 36px;

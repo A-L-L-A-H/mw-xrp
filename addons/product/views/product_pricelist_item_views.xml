@@ -110,20 +110,20 @@
                                 invisible="compute_price != 'fixed'"
                                 options="{'field_digits': True}"/>
                             <label for="percent_price" string="Discount" invisible="compute_price != 'percentage'"/>
-                            <div class="o_row" invisible="compute_price != 'percentage'">
+                            <div class="x_row" invisible="compute_price != 'percentage'">
                                 <field name="percent_price" class="oe_inline" invisible="compute_price != 'percentage'"/>%
                             </div>
                             <field name="base" invisible="compute_price != 'formula'"/>
                             <field name="base_pricelist_id" invisible="compute_price != 'formula' or base != 'pricelist'" readonly="base != 'pricelist'" required="compute_price == 'formula' and base == 'pricelist'"/>
                             <label for="price_discount" string="Discount" invisible="compute_price != 'formula'"/>
-                            <div class="o_row" invisible="compute_price != 'formula'">
+                            <div class="x_row" invisible="compute_price != 'formula'">
                                 <field name="price_discount"/>
                                 <span>%</span>
                             </div>
                             <field name="price_surcharge" widget="monetary" string="Extra Fee" invisible="compute_price != 'formula'"/>
                             <field name="price_round" string="Rounding Method" invisible="compute_price != 'formula'"/>
                             <label string="Margins" for="price_min_margin" invisible="compute_price != 'formula'"/>
-                            <div class="o_row" invisible="compute_price != 'formula'">
+                            <div class="x_row" invisible="compute_price != 'formula'">
                                 <field name="price_min_margin"
                                     string="Min. Margin"
                                     class="oe_inline"

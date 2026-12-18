@@ -31,7 +31,7 @@ export function _getGridProperties(rowEl) {
  */
 export function _setElementToMaxZindex(element, rowEl) {
     const childrenEls = [...rowEl.children].filter(el => el !== element
-        && !el.classList.contains("o_we_grid_preview"));
+        && !el.classList.contains("x_we_grid_preview"));
     element.style.zIndex = Math.max(...childrenEls.map(el => el.style.zIndex)) + 1;
 }
 /**
@@ -60,7 +60,7 @@ export function _addBackgroundGrid(rowEl, gridHeight) {
  * @param {Element} rowEl
  */
 export function _resizeGrid(rowEl) {
-    const columnEls = [...rowEl.children].filter(c => c.classList.contains('o_grid_item'));
+    const columnEls = [...rowEl.children].filter(c => c.classList.contains('x_grid_item'));
     rowEl.dataset.rowCount = Math.max(...columnEls.map(el => el.style.gridRowEnd)) - 1;
 }
 /**
@@ -145,7 +145,7 @@ export function _toggleGridMode(containerEl) {
     });
     rowEl.classList.remove(...classesToRemove);
 
-    rowEl.classList.add('o_grid_mode');
+    rowEl.classList.add('x_grid_mode');
 }
 /**
  * Places each column in the grid based on their position and returns the
@@ -165,7 +165,7 @@ function _placeColumns(columnEls, rowSize, rowGap, columnSize, columnGap) {
     const columnSpans = [];
     let zIndex = 1;
     const imageColumns = []; // array of boolean telling if it is a column with only an image.
-    const isRtl = columnEls[0]?.closest(".o_rtl, [dir='rtl']");
+    const isRtl = columnEls[0]?.closest(".x_rtl, [dir='rtl']");
 
     for (const columnEl of columnEls) {
         // Finding out if the images are alone in their column.
@@ -173,7 +173,7 @@ function _placeColumns(columnEls, rowSize, rowGap, columnSize, columnGap) {
         const imageEl = columnEl.querySelector('img');
         // Checking if the column has a background color to take that into
         // account when computing its size and padding (to make it look good).
-        const hasBackgroundColor = columnEl.classList.contains("o_cc");
+        const hasBackgroundColor = columnEl.classList.contains("x_cc");
         const isImageWithoutPadding = isImageColumn && !hasBackgroundColor;
 
         // Placing the column.
@@ -217,7 +217,7 @@ function _placeColumns(columnEls, rowSize, rowGap, columnSize, columnGap) {
         const rowEnd = rowStart + rowSpan;
 
         columnEl.style.gridArea = `${rowStart} / ${columnStart} / ${rowEnd} / ${columnEnd}`;
-        columnEl.classList.add('o_grid_item');
+        columnEl.classList.add('x_grid_item');
 
         // Adding the grid classes.
         columnEl.classList.add('g-col-lg-' + columnSpan, 'g-height-' + rowSpan);
@@ -304,7 +304,7 @@ export function _convertColumnToGrid(rowEl, columnEl, columnWidth, columnHeight)
 
     // Adding the grid classes.
     columnEl.classList.add('g-col-lg-' + columnColCount, 'g-height-' + columnRowCount, 'col-lg-' + columnColCount);
-    columnEl.classList.add('o_grid_item');
+    columnEl.classList.add('x_grid_item');
 
     return {columnColCount: columnColCount, columnRowCount: columnRowCount};
 }
@@ -316,7 +316,7 @@ export function _convertColumnToGrid(rowEl, columnEl, columnWidth, columnHeight)
  */
 export function _convertToNormalColumn(columnEl) {
     const gridSizeClasses = columnEl.className.match(/(g-col-lg|g-height)-[0-9]+/g);
-    columnEl.classList.remove("o_grid_item", "o_grid_item_image", "o_grid_item_image_contain", ...gridSizeClasses);
+    columnEl.classList.remove("x_grid_item", "x_grid_item_image", "x_grid_item_image_contain", ...gridSizeClasses);
     columnEl.style.removeProperty("z-index");
     columnEl.style.removeProperty("--grid-item-padding-x");
     columnEl.style.removeProperty("--grid-item-padding-y");
@@ -357,6 +357,6 @@ function _convertImageColumn(columnEl) {
     const textNodeEls = [...columnEl.childNodes].filter(el => el.nodeType === Node.TEXT_NODE);
     textNodeEls.forEach(el => el.remove());
     const imageEl = columnEl.querySelector('img');
-    columnEl.classList.add('o_grid_item_image');
+    columnEl.classList.add('x_grid_item_image');
     imageEl.style.removeProperty('width');
 }

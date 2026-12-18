@@ -16,12 +16,12 @@ $primary: $blue !default;
 
 // The contrast ratio to reach against white, to determine if color changes from "light" to "dark". Acceptable values for WCAG 2.0 are 3, 4.5 and 7.
 // See https://www.w3.org/TR/WCAG20/#visual-audio-contrast-contrast
-$min-contrast-ratio: $o-frontend-min-contrast-ratio !default;
+$min-contrast-ratio: $x-frontend-min-contrast-ratio !default;
 
 // Body
 
 $body-bg: $white !default; // BS Default
-$body-color: $o-main-text-color !default;
+$body-color: $x-main-text-color !default;
 
 // Components
 //
@@ -33,7 +33,7 @@ $border-width: 1px !default; // BS Default
 //
 // Font, line-height, and color for body text, headings, and more.
 
-$font-family-sans-serif: o-add-unicode-support-font($o-system-fonts) !default;
+$font-family-sans-serif: x-add-unicode-support-font($x-system-fonts) !default;
 
 $font-size-base: (14 / 16) * 1rem !default;
 

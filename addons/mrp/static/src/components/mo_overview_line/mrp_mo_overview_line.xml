@@ -14,8 +14,8 @@
             </div>
         </td>
         <td class="text-center" t-if="props.showOptions.replenishments">
-            <div class="o_field_badge">
-                <span t-attf-class="badge rounded-pill o_mrp_overview_badge {{ stateDecorator }}" t-out="data.formatted_state"/>
+            <div class="x_field_badge">
+                <span t-attf-class="badge rounded-pill x_mrp_overview_badge {{ stateDecorator }}" t-out="data.formatted_state"/>
             </div>
         </td>
         <td t-attf-class="text-end {{ getColorClass(data.quantity_decorator) }}" t-out="formattedQuantity"/>

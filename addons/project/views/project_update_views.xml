@@ -31,7 +31,7 @@
                 <sheet>
                     <div class="oe_title">
                         <h1>
-                            <field name="name" class="o_text_overflow" placeholder="e.g. Monthly review"/>
+                            <field name="name" class="x_text_overflow" placeholder="e.g. Monthly review"/>
                         </h1>
                     </div>
                     <group>
@@ -49,7 +49,7 @@
                     <separator/>
                     <notebook>
                         <page string="Description" name="description">
-                            <field name="description" nolabel="1" class="o_project_update_description" options="{'resizable': false, 'collaborative': true}"/>
+                            <field name="description" nolabel="1" class="x_project_update_description" options="{'resizable': false, 'collaborative': true}"/>
                         </page>
                     </notebook>
                 </sheet>
@@ -70,10 +70,10 @@
                 <field name="color"/>
                 <templates>
                     <t t-name="kanban-box">
-                        <div t-attf-class="{{!selection_mode ? 'oe_kanban_color_' + record.color.raw_value : ''}} oe_kanban_global_click o_pupdate_kanban_card">
+                        <div t-attf-class="{{!selection_mode ? 'oe_kanban_color_' + record.color.raw_value : ''}} oe_kanban_global_click x_pupdate_kanban_card">
                             <!-- Project Update Kanban View is always ungrouped - see js_class -->
-                            <div class="o_kanban_detail_ungrouped row">
-                                <div class="col-sm-4 col-6 o_pupdate_name">
+                            <div class="x_kanban_detail_ungrouped row">
+                                <div class="col-sm-4 col-6 x_pupdate_name">
                                     <b><field name="name_cropped"/></b>
                                     <div class="d-flex gap-1">
                                         <field name="user_id" widget="many2one_avatar_user"/>
@@ -127,7 +127,7 @@
         <field name="domain">[('project_id', '=', active_id)]</field>
         <field name="search_view_id" ref="project_update_view_search"/>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             No updates found. Let's create one!
             </p><p>
             Get a snapshot of the status of your project and share its progress with key stakeholders.

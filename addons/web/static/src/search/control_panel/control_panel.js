@@ -12,7 +12,7 @@ import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 
 import { Component, useState, onMounted, useExternalListener, useRef, useEffect } from "@xrp/owl";
 
-const STICKY_CLASS = "o_mobile_sticky";
+const STICKY_CLASS = "x_mobile_sticky";
 
 export class ControlPanel extends Component {
     setup() {
@@ -75,16 +75,16 @@ export class ControlPanel extends Component {
         useEffect(() => {
             // on small screen, clean-up the dropdown elements
             const dropdownButtons = this.mainButtons.el.querySelectorAll(
-                ".o_control_panel_collapsed_create.dropdown-menu button"
+                ".x_control_panel_collapsed_create.dropdown-menu button"
             );
             if (!dropdownButtons.length) {
                 this.mainButtons.el
                     .querySelectorAll(
-                        ".o_control_panel_collapsed_create.dropdown-menu, .o_control_panel_collapsed_create.dropdown-toggle"
+                        ".x_control_panel_collapsed_create.dropdown-menu, .x_control_panel_collapsed_create.dropdown-toggle"
                     )
                     .forEach((el) => el.classList.add("d-none"));
                 this.mainButtons.el
-                    .querySelectorAll(".o_control_panel_collapsed_create.btn-group")
+                    .querySelectorAll(".x_control_panel_collapsed_create.btn-group")
                     .forEach((el) => el.classList.remove("btn-group"));
                 return;
             }
@@ -199,7 +199,7 @@ export class ControlPanel extends Component {
      * @param {MouseEvent} ev
      */
     onWindowClick(ev) {
-        if (this.state.showViewSwitcher && !ev.target.closest(".o_cp_switch_buttons")) {
+        if (this.state.showViewSwitcher && !ev.target.closest(".x_cp_switch_buttons")) {
             this.state.showViewSwitcher = false;
         }
     }

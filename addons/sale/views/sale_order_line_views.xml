@@ -116,7 +116,7 @@
         <field name="name">sale.order.line.kanban</field>
         <field name="model">sale.order.line</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_mobile">
+            <kanban class="x_kanban_mobile">
                 <templates>
                     <t t-name="kanban-box">
                         <div class="oe_kanban_content oe_kanban_global_click">

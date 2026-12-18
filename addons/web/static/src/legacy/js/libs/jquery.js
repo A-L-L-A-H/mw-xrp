@@ -96,8 +96,8 @@ $.fn.extend({
      */
     xrpBounce: function (extraClass) {
         for (const el of this) {
-            el.classList.add('o_catch_attention', extraClass);
-            setTimeout(() => el.classList.remove('o_catch_attention', extraClass), 400);
+            el.classList.add('x_catch_attention', extraClass);
+            setTimeout(() => el.classList.remove('x_catch_attention', extraClass), 400);
         }
         return this;
     },
@@ -159,7 +159,7 @@ $.fn.extend({
         for (const el of this) {
             // Compensate scrollbar
             const scrollableEl = isScrollElement ? el : $(el).parent().closestScrollable()[0];
-            const isRTL = scrollableEl.matches(".o_rtl");
+            const isRTL = scrollableEl.matches(".x_rtl");
             if (isRTL) {
                 cssProperty = cssProperty.replace("right", "left");
             }

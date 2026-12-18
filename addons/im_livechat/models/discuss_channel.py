@@ -124,7 +124,7 @@ class DiscussChannel(models.Model):
             # Notify that the visitor has left the conversation
             self.message_post(
                 author_id=self.env.ref('base.partner_root').id,
-                body=Markup('<div class="o_mail_notification o_hide_author">%s</div>')
+                body=Markup('<div class="x_mail_notification x_hide_author">%s</div>')
                 % self._get_visitor_leave_message(**kwargs),
                 message_type='notification',
                 subtype_xmlid='mail.mt_comment'
@@ -239,7 +239,7 @@ class DiscussChannel(models.Model):
 
         return self._chatbot_post_message(
             chatbot_script,
-            Markup('<div class="o_mail_notification">%s</div>') % _('Restarting conversation...'),
+            Markup('<div class="x_mail_notification">%s</div>') % _('Restarting conversation...'),
         )
 
     def _types_allowing_seen_infos(self):

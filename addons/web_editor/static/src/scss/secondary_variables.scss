@@ -4,47 +4,47 @@
 //------------------------------------------------------------------------------
 
 // Color combinations
-$o-color-combinations: o-safe-nth($o-color-combinations-presets, $o-color-combinations-preset-number, ()) !default;
+$x-color-combinations: x-safe-nth($x-color-combinations-presets, $x-color-combinations-preset-number, ()) !default;
 $-combination-additions: ();
-@for $index from 1 through length($o-color-combinations) {
-    $combination: map-merge($o-base-color-combination, nth($o-color-combinations, $index));
+@for $index from 1 through length($x-color-combinations) {
+    $combination: map-merge($x-base-color-combination, nth($x-color-combinations, $index));
 
     @each $element, $color in $combination {
         $-combination-additions: map-merge($-combination-additions, (
-            'o-cc#{$index}-#{$element}': $color,
+            'x-cc#{$index}-#{$element}': $color,
         ));
     }
 }
 
 // Colors
-$o-color-palette: map-get($o-color-palettes, $o-color-palette-name) or ();
+$x-color-palette: map-get($x-color-palettes, $x-color-palette-name) or ();
 // Original color palette can contain override of the default combinations (so keep 'null' values for this merge)
-$o-color-palette: map-merge($-combination-additions, $o-color-palette);
-$o-color-palette: map-merge($o-base-color-palette, $o-color-palette);
+$x-color-palette: map-merge($-combination-additions, $x-color-palette);
+$x-color-palette: map-merge($x-base-color-palette, $x-color-palette);
 
 // Theme colors
-$o-theme-color-palette: map-get($o-theme-color-palettes, $o-theme-color-palette-name) or () !default;
-@if not $o-support-13-0-color-system {
-    $o-theme-color-palette: map-remove($o-theme-color-palette, 'alpha', 'beta', 'gamma', 'delta', 'epsilon');
+$x-theme-color-palette: map-get($x-theme-color-palettes, $x-theme-color-palette-name) or () !default;
+@if not $x-support-13-0-color-system {
+    $x-theme-color-palette: map-remove($x-theme-color-palette, 'alpha', 'beta', 'gamma', 'delta', 'epsilon');
 }
-$-main-color: map-get($o-color-palette, 'o-color-1');
+$-main-color: map-get($x-color-palette, 'x-color-1');
 $-main-color-lightness: lightness($-main-color);
-$o-theme-color-palette: map-merge((
+$x-theme-color-palette: map-merge((
     // color 1 and 2 are used to override primary and secondary BS4
     // colors by default, so that theme colors affect the default XRP layouts
     'primary': $-main-color,
-    'secondary': map-get($o-color-palette, 'o-color-2'),
-), $o-theme-color-palette);
-$o-theme-color-palette: map-merge($o-base-theme-color-palette, $o-theme-color-palette);
+    'secondary': map-get($x-color-palette, 'x-color-2'),
+), $x-theme-color-palette);
+$x-theme-color-palette: map-merge($x-base-theme-color-palette, $x-theme-color-palette);
 
 // Gray colors
 // Extend grays with transparent ones (for some reason, BS4 create black-50 and
 // white-50 but does not allow overridding that with variables).
-$o-gray-color-palette: map-get($o-gray-color-palettes, $o-gray-color-palette-name) or () !default;
-$o-gray-color-palette: map-merge($o-transparent-grays, $o-gray-color-palette);
-$o-gray-color-palette: map-merge($o-base-gray-color-palette, $o-gray-color-palette);
+$x-gray-color-palette: map-get($x-gray-color-palettes, $x-gray-color-palette-name) or () !default;
+$x-gray-color-palette: map-merge($x-transparent-grays, $x-gray-color-palette);
+$x-gray-color-palette: map-merge($x-base-gray-color-palette, $x-gray-color-palette);
 
-$o-color-system-initialized: false;
+$x-color-system-initialized: false;
 
 // Returns:
 // - true if the given name is a css color or null
@@ -63,13 +63,13 @@ $o-color-system-initialized: false;
     @if type-of($name) == 'number' {
         // Preset number, let's return the background color of the related
         // preset.
-        @return 'o-cc#{$name}-bg';
+        @return 'x-cc#{$name}-bg';
     }
     @return $name;
 }
 // Looks up for the color related to the given name in the related xrp palettes
 // following redirection a maximum number of time (by default none).
-@function o-related-color($name, $max-recursions: 0, $original-name: $name, $use-cc-bg: false) {
+@function x-related-color($name, $max-recursions: 0, $original-name: $name, $use-cc-bg: false) {
     @if $use-cc-bg {
         $name: use-cc-bg($name);
     } @else if type-of($name) == 'number' {
@@ -81,19 +81,19 @@ $o-color-system-initialized: false;
     }
 
     $-value: null;
-    @if map-has-key($o-color-palette, $name) {
-        $-value: map-get($o-color-palette, $name);
-    } @else if map-has-key($o-theme-color-palette, $name) {
-        $-value: map-get($o-theme-color-palette, $name);
-    } @else if map-has-key($o-gray-color-palette, $name) {
-        $-value: map-get($o-gray-color-palette, $name);
+    @if map-has-key($x-color-palette, $name) {
+        $-value: map-get($x-color-palette, $name);
+    } @else if map-has-key($x-theme-color-palette, $name) {
+        $-value: map-get($x-theme-color-palette, $name);
+    } @else if map-has-key($x-gray-color-palette, $name) {
+        $-value: map-get($x-gray-color-palette, $name);
     }
-    @return o-related-color($-value, $max-recursions - 1, $original-name);
+    @return x-related-color($-value, $max-recursions - 1, $original-name);
 }
 // Function which allows to retrieve a color value from a name, the color being
 // either in $theme-colors, $grays or $colors maps. If those maps are not
 // initialized yet, it will look up the color in the related xrp palettes.
-@function o-color($name) {
+@function x-color($name) {
     $name: use-cc-bg($name);
 
     @if check-color-identifier-type($name) {
@@ -103,7 +103,7 @@ $o-color-system-initialized: false;
     // When the system is initialized, it means that the bootstrap maps have
     // been configured and contain a direct mapping between color name -> css
     // value. We can thus search in those.
-    @if $o-color-system-initialized {
+    @if $x-color-system-initialized {
         @if map-has-key($colors, $name) {
             @return map-get($colors, $name);
         }
@@ -116,14 +116,14 @@ $o-color-system-initialized: false;
     }
 
     // If not initialized, search the css color value in selected color palettes
-    @return o-related-color($name, $max-recursions: 10, $use-cc-bg: true);
+    @return x-related-color($name, $max-recursions: 10, $use-cc-bg: true);
 }
 
 // Same as 'increase-contrast' except that the color is not changed if the given
 // related color name is part of the given exclusion list (default to a global
 // exclusion list which can be extended by other apps).
-$o-we-auto-contrast-exclusions: () !default;
-@function auto-contrast($color1, $color2, $color1-name, $exclude: $o-we-auto-contrast-exclusions) {
+$x-we-auto-contrast-exclusions: () !default;
+@function auto-contrast($color1, $color2, $color1-name, $exclude: $x-we-auto-contrast-exclusions) {
     @if index($exclude, $color1-name) {
         @return $color1;
     }
@@ -145,7 +145,7 @@ $o-we-auto-contrast-exclusions: () !default;
 // Fonts
 //------------------------------------------------------------------------------
 
-$o-small-font-size: 0.875rem !default;
-$o-small-twelve-font-size: 0.75rem !default;
-$o-small-ten-font-size: 0.625rem !default;
-$o-small-eight-font-size: 0.5rem !default;
+$x-small-font-size: 0.875rem !default;
+$x-small-twelve-font-size: 0.75rem !default;
+$x-small-ten-font-size: 0.625rem !default;
+$x-small-eight-font-size: 0.5rem !default;

@@ -42,7 +42,7 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
         } else {
             fadeOutPromise = Promise.resolve();
             self.$sessionResults.hide();
-            self.$('.o_survey_session_leaderboard_container').empty();
+            self.$('.x_survey_session_leaderboard_container').empty();
         }
 
         var leaderboardPromise = this.rpc(`/survey/session/leaderboard/${this.surveyAccessToken}`);
@@ -50,15 +50,15 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
         Promise.all([fadeOutPromise, leaderboardPromise]).then(function (results) {
             var leaderboardResults = results[1];
             var $renderedTemplate = $(leaderboardResults);
-            self.$('.o_survey_session_leaderboard_container').append($renderedTemplate);
+            self.$('.x_survey_session_leaderboard_container').append($renderedTemplate);
 
-            self.$('.o_survey_session_leaderboard_item').each(function (index) {
+            self.$('.x_survey_session_leaderboard_item').each(function (index) {
                 var rgb = SESSION_CHART_COLORS[index % 10];
                 $(this)
-                    .find('.o_survey_session_leaderboard_bar')
+                    .find('.x_survey_session_leaderboard_bar')
                     .css('background-color', `rgba(${rgb},1)`);
                 $(this)
-                    .find('.o_survey_session_leaderboard_bar_question')
+                    .find('.x_survey_session_leaderboard_bar_question')
                     .css('background-color', `rgba(${rgb},${0.4})`);
             });
 
@@ -79,7 +79,7 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
     hideLeaderboard: function () {
         var self = this;
         this.$el.fadeOut(400, function () {
-            self.$('.o_survey_session_leaderboard_container').empty();
+            self.$('.x_survey_session_leaderboard_container').empty();
             self.$sessionResults.fadeIn(400);
         });
     },
@@ -146,9 +146,9 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
             animationDone = resolve;
         });
         setTimeout(function () {
-            this.$('.o_survey_session_leaderboard_bar').each(function () {
+            this.$('.x_survey_session_leaderboard_bar').each(function () {
                 var currentScore = parseInt($(this)
-                    .closest('.o_survey_session_leaderboard_item')
+                    .closest('.x_survey_session_leaderboard_item')
                     .data('currentScore'))
                 if (currentScore && currentScore !== 0) {
                     $(this).css('transition', `width 1s cubic-bezier(.4,0,.4,1)`);
@@ -182,7 +182,7 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
             animationDone = resolve;
         });
         setTimeout(function () {
-            self.$('.o_survey_session_leaderboard_item').each(async function () {
+            self.$('.x_survey_session_leaderboard_item').each(async function () {
                 var $score = $(this);
                 var currentPosition = parseInt($(this).data('currentPosition'));
                 var newPosition = parseInt($(this).data('newPosition'));
@@ -218,14 +218,14 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
             animationDone = resolve;
         });
         setTimeout(function () {
-            this.$('.o_survey_session_leaderboard_bar_question').each(function () {
+            this.$('.x_survey_session_leaderboard_bar_question').each(function () {
                 var $barEl = $(this);
                 var width = `calc(calc(100% - ${self.BAR_WIDTH}) * ${$barEl.data('widthRatio')} + ${self.BAR_MIN_WIDTH})`;
                 $barEl.css('transition', 'width 1s ease-out');
                 $barEl.css('width', width);
 
                 var $scoreEl = $barEl
-                    .find('.o_survey_session_leaderboard_bar_question_score')
+                    .find('.x_survey_session_leaderboard_bar_question_score')
                     .text('0 p');
                 var questionScore = parseInt($barEl.data('questionScore'));
                 if (questionScore && questionScore > 0) {
@@ -286,7 +286,7 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
         // values that felt the best after a lot of testing
         var growthAnimation = 'cubic-bezier(.5,0,.66,1.11)';
         setTimeout(function () {
-            this.$('.o_survey_session_leaderboard_item').each(function () {
+            this.$('.x_survey_session_leaderboard_item').each(function () {
                 var currentScore = parseInt($(this).data('currentScore'));
                 var updatedScore = parseInt($(this).data('updatedScore'));
                 var increment = parseInt($(this).data('maxQuestionScore') / 40);
@@ -294,7 +294,7 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
                     increment = 1;
                 }
                 self._animateScoreCounter(
-                    $(this).find('.o_survey_session_leaderboard_score'),
+                    $(this).find('.x_survey_session_leaderboard_score'),
                     currentScore,
                     updatedScore,
                     increment,
@@ -309,14 +309,14 @@ publicWidget.registry.SurveySessionLeaderboard = publicWidget.Widget.extend({
                 // even if the user already has 1.000.000 points
                 var questionWith = `calc(calc(calc(100% - ${self.BAR_WIDTH}) * ${questionRatio * baseRatio}) + ${self.BAR_MIN_WIDTH})`;
                 $(this)
-                    .find('.o_survey_session_leaderboard_bar_question')
+                    .find('.x_survey_session_leaderboard_bar_question')
                     .css('transition', `width ease .5s ${growthAnimation}`)
                     .css('width', questionWith);
 
                 var updatedScoreRatio = 1 - questionRatio;
                 var updatedScoreWidth = `calc(calc(100% - ${self.BAR_WIDTH}) * ${updatedScoreRatio * baseRatio})`;
                 $(this)
-                    .find('.o_survey_session_leaderboard_bar')
+                    .find('.x_survey_session_leaderboard_bar')
                     .css('min-width', '0px')
                     .css('transition', `width ease .5s ${growthAnimation}`)
                     .css('width', updatedScoreWidth);

@@ -63,7 +63,7 @@ export const PublicRoot = publicWidget.RootWidget.extend({
         ];
 
         // Display image thumbnail
-        this.$(".o_image[data-mimetype^='image']").each(function () {
+        this.$(".x_image[data-mimetype^='image']").each(function () {
             var $img = $(this);
             if (/gif|jpe|jpg|png|webp/.test($img.data('mimetype')) && $img.data('src')) {
                 $img.css('background-image', "url('" + $img.data('src') + "')");
@@ -272,7 +272,7 @@ export const PublicRoot = publicWidget.RootWidget.extend({
         var $buttons = $(ev.currentTarget).find('button[type="submit"], a.a-submit').toArray();
         $buttons.forEach((btn) => {
             var $btn = $(btn);
-            $btn.prepend('<i class="fa fa-circle-o-notch fa-spin"></i> ');
+            $btn.prepend('<i class="fa fa-circle-x-notch fa-spin"></i> ');
             $btn.prop('disabled', true);
         });
     },

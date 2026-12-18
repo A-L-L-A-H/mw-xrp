@@ -1595,7 +1595,7 @@ actual arch.
         for_ = node.get('for')
         if not for_:
             msg = _('Label tag must contain a "for". To match label style '
-                    'without corresponding field or button, use \'class="o_form_label"\'.')
+                    'without corresponding field or button, use \'class="x_form_label"\'.')
             self._raise_view_error(msg, node)
         else:
             name_manager.must_have_name(for_, '<label for="...">')
@@ -1639,18 +1639,18 @@ actual arch.
                 self._log_view_warning(msg, node)
 
     def _check_progress_bar(self, node):
-        if any('o_progressbar' in node.get(cl, '') for cl in att_names('class')):
+        if any('x_progressbar' in node.get(cl, '') for cl in att_names('class')):
             if node.get('role') != 'progressbar':
-                msg = 'o_progressbar class must have progressbar role'
+                msg = 'x_progressbar class must have progressbar role'
                 self._log_view_warning(msg, node)
             if not any(node.get(at) for at in att_names('aria-valuenow')):
-                msg = 'o_progressbar class must have aria-valuenow attribute'
+                msg = 'x_progressbar class must have aria-valuenow attribute'
                 self._log_view_warning(msg, node)
             if not any(node.get(at) for at in att_names('aria-valuemin')):
-                msg = 'o_progressbar class must have aria-valuemin attribute'
+                msg = 'x_progressbar class must have aria-valuemin attribute'
                 self._log_view_warning(msg, node)
             if not any(node.get(at) for at in att_names('aria-valuemax')):
-                msg = 'o_progressbar class must have aria-valuemaxattribute'
+                msg = 'x_progressbar class must have aria-valuemaxattribute'
                 self._log_view_warning(msg, node)
 
     def _is_qweb_based_view(self, view_type):
@@ -2384,7 +2384,7 @@ class Model(models.AbstractModel):
         """
 
         field = E.field(name=self._rec_name_fallback())
-        content_div = E.div(field, {'class': "o_kanban_card_content"})
+        content_div = E.div(field, {'class': "x_kanban_card_content"})
         card_div = E.div(content_div, {'t-attf-class': "oe_kanban_card oe_kanban_global_click"})
         kanban_box = E.t(card_div, {'t-name': "kanban-box"})
         templates = E.templates(kanban_box)

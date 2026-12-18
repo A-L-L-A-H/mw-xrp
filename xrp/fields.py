@@ -1736,7 +1736,7 @@ class _String(Field):
 
             # use a wrapper to let the frontend js code identify each term and its metadata in the 'edit_translations' context
             def translate_func(term):
-                return f'''<span {'class="o_delay_translation" ' if delay_translation else ''}data-oe-model="{record._name}" data-oe-id="{record.id}" data-oe-field="{self.name}" data-oe-translation-state="{term_to_state[term]}" data-oe-translation-initial-sha="{sha256(term.encode()).hexdigest()}">{term}</span>'''
+                return f'''<span {'class="x_delay_translation" ' if delay_translation else ''}data-oe-model="{record._name}" data-oe-id="{record.id}" data-oe-field="{self.name}" data-oe-translation-state="{term_to_state[term]}" data-oe-translation-initial-sha="{sha256(term.encode()).hexdigest()}">{term}</span>'''
             # pylint: disable=not-callable
             value = self.translate(translate_func, value)
         return value

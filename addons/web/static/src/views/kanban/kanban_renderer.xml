@@ -2,15 +2,15 @@
 <templates xml:space="preserve">
 
     <t t-name="web.KanbanRenderer">
-        <div class="o_kanban_renderer o_renderer d-flex"
-            t-attf-class="{{ props.list.isGrouped ? 'o_kanban_grouped align-content-stretch' : 'o_kanban_ungrouped align-content-start flex-wrap justify-content-start' }}"
+        <div class="x_kanban_renderer x_renderer d-flex"
+            t-attf-class="{{ props.list.isGrouped ? 'x_kanban_grouped align-content-stretch' : 'x_kanban_ungrouped align-content-start flex-wrap justify-content-start' }}"
             t-ref="root"
         >
             <t t-foreach="getGroupsOrRecords()" t-as="groupOrRecord" t-key="groupOrRecord.key">
                 <t t-if="groupOrRecord.group">
                     <t t-set="group" t-value="groupOrRecord.group" />
                     <t t-set="isGroupProcessing" t-value="isProcessing(group.id)" />
-                    <div class="o_kanban_group flex-shrink-0 flex-grow-1 flex-md-grow-0"
+                    <div class="x_kanban_group flex-shrink-0 flex-grow-1 flex-md-grow-0"
                         t-att-class="getGroupClasses(group, isGroupProcessing)"
                         t-attf-class="{{ !env.isSmall and group.isFolded ? 'opacity-trigger-hover' : '' }}"
                         t-att-data-id="group.id"
@@ -54,13 +54,13 @@
                                 />
                             </t>
                             <t t-set="unloadedCount" t-value="getGroupUnloadedCount(group)" />
-                            <div t-if="unloadedCount > 0" class="o_kanban_load_more">
+                            <div t-if="unloadedCount > 0" class="x_kanban_load_more">
                                 <button class="btn btn-outline-primary w-100 mt-4" t-on-click="() => this.loadMore(group)">Load more... (<t t-out="unloadedCount"/> remaining)</button>
                             </div>
                         </t>
                         <t t-elif="env.isSmall">
                             <t t-set="unloadedCount" t-value="getGroupUnloadedCount(group)" />
-                            <div t-if="unloadedCount > 0" class="o_kanban_load_more">
+                            <div t-if="unloadedCount > 0" class="x_kanban_load_more">
                                 <button class="btn btn-outline-primary w-100 mt-4" t-on-click="() => this.toggleGroup(group)">Load more... (<t t-out="unloadedCount"/> remaining)</button>
                             </div>
                         </t>
@@ -91,16 +91,16 @@
                         groupByField="props.list.groupByField"
                     />
                     <!-- Kanban Example Background -->
-                    <div t-if="props.list.groups.length === 0" class="o_kanban_example_background_container d-flex opacity-50">
-                        <div class="o_kanban_example_background flex-grow-1">
-                            <div class="o_kanban_examples d-flex p-2">
-                                <div t-foreach="ghostColumns" t-as="column" t-key="column.name" class="o_kanban_examples_group flex-grow-1 m-3">
+                    <div t-if="props.list.groups.length === 0" class="x_kanban_example_background_container d-flex opacity-50">
+                        <div class="x_kanban_example_background flex-grow-1">
+                            <div class="x_kanban_examples d-flex p-2">
+                                <div t-foreach="ghostColumns" t-as="column" t-key="column.name" class="x_kanban_examples_group flex-grow-1 m-3">
                                     <h6><b t-esc="column.name"/></h6>
-                                    <div t-foreach="column.cards" t-as="card" t-key="card_index" class="o_kanban_examples_ghost d-flex flex-wrap justify-content-between mb-3 p-2 border bg-light">
-                                        <div class="o_ghost_content w-100 pb-3 bg-300"/>
-                                        <div class="o_ghost_content o_ghost_tag d-inline-block w-50 mt-3 pb-3 bg-300"/>
+                                    <div t-foreach="column.cards" t-as="card" t-key="card_index" class="x_kanban_examples_ghost d-flex flex-wrap justify-content-between mb-3 p-2 border bg-light">
+                                        <div class="x_ghost_content w-100 pb-3 bg-300"/>
+                                        <div class="x_ghost_content x_ghost_tag d-inline-block w-50 mt-3 pb-3 bg-300"/>
                                         <span class="mt-2 rounded-circle bg-300">
-                                            <img class="o_ghost_avatar" src="/base/static/img/avatar.png" alt="Avatar"/>
+                                            <img class="x_ghost_avatar" src="/base/static/img/avatar.png" alt="Avatar"/>
                                         </span>
                                     </div>
                                 </div>
@@ -111,7 +111,7 @@
             </t>
             <t t-else="">
                 <!-- kanban ghost cards are used to properly space last elements. -->
-                <div t-foreach="[,,,,,,]" t-as="i" t-key="i_index" class="o_kanban_record o_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0" />
+                <div t-foreach="[,,,,,,]" t-as="i" t-key="i_index" class="x_kanban_record x_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0" />
             </t>
             <t t-if="showNoContentHelper">
                 <t t-if="props.noContentHelp" t-call="web.ActionHelper">

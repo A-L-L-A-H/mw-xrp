@@ -131,9 +131,9 @@ body.f_dark_mode {
     color: $xrp-dark-text !important;
 
     // ── The app shell ──────────────────────────────────────────────────
-    .o_web_client,
-    .o_action_manager > .o_action > .o_content,
-    .o_main_components-container {
+    .x_web_client,
+    .x_action_manager > .x_action > .x_content,
+    .x_main_components-container {
         background-color: $xrp-dark-canvas !important;
         color: $xrp-dark-text;
     }
@@ -141,12 +141,12 @@ body.f_dark_mode {
     // ── The navbar ─────────────────────────────────────────────────────
     // The navbar is the inverse surface in both modes: it is the one
     // plane that stays dark, so the bar keeps its place in the screen.
-    .o_main_navbar {
+    .x_main_navbar {
         background-color: $xrp-dark-inverse !important;
         border-bottom-color: $xrp-dark-border-strong !important;
         color: $xrp-dark-text;
 
-        .o_menu_systray .btn {
+        .x_menu_systray .btn {
             color: $xrp-dark-text-secondary;
 
             &:hover {
@@ -155,24 +155,24 @@ body.f_dark_mode {
             }
         }
 
-        .o_user_menu .o_avatar {
+        .x_user_menu .x_avatar {
             background-color: $xrp-dark-accent;
             color: $xrp-dark-text-inverse;
         }
     }
 
     // ── The control panel ──────────────────────────────────────────────
-    .o_control_panel {
+    .x_control_panel {
         background-color: $xrp-dark-raised !important;
         border-bottom-color: $xrp-dark-border !important;
         color: $xrp-dark-text;
 
-        .o_cp_bottom {
+        .x_cp_bottom {
             border-top-color: $xrp-dark-border-subtle;
         }
 
         .breadcrumb-item a,
-        .o_menu_item a {
+        .x_menu_item a {
             color: $xrp-dark-accent !important;
         }
     }
@@ -182,63 +182,63 @@ body.f_dark_mode {
     // sets on the table itself, so that is what has to be set here: a
     // rule on the background would lose to the `!important` the client
     // applies.
-    .o_list_view .o_list_table,
-    .o_list_renderer .o_list_table {
+    .x_list_view .x_list_table,
+    .x_list_renderer .x_list_table {
         --table-bg: #{$xrp-dark-raised};
         --ListRenderer-thead-bg-color: #{$xrp-dark-sunken};
         background-color: $xrp-dark-raised;
         color: $xrp-dark-text;
     }
 
-    .o_list_view .o_list_table thead,
-    .o_list_view .o_list_table thead > tr > th,
-    .o_list_renderer .o_list_table thead,
-    .o_list_renderer .o_list_table thead > tr > th {
+    .x_list_view .x_list_table thead,
+    .x_list_view .x_list_table thead > tr > th,
+    .x_list_renderer .x_list_table thead,
+    .x_list_renderer .x_list_table thead > tr > th {
         background-color: $xrp-dark-sunken !important;
         color: $xrp-dark-text-secondary !important;
         border-bottom-color: $xrp-dark-border !important;
     }
 
-    .o_list_view .o_list_table tbody > tr > td,
-    .o_list_renderer .o_list_table tbody > tr > td {
+    .x_list_view .x_list_table tbody > tr > td,
+    .x_list_renderer .x_list_table tbody > tr > td {
         border-bottom-color: $xrp-dark-border-subtle !important;
         color: $xrp-dark-text;
     }
 
-    .o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(odd) {
+    .x_list_view .x_list_table.table-striped > tbody > tr:nth-of-type(odd) {
         background-color: $xrp-dark-raised;
     }
 
-    .o_list_view .o_list_table.table-striped > tbody > tr:nth-of-type(even) {
+    .x_list_view .x_list_table.table-striped > tbody > tr:nth-of-type(even) {
         background-color: $xrp-dark-sunken;
     }
 
-    .o_list_view .o_list_table tr.o_selected_row > td {
+    .x_list_view .x_list_table tr.x_selected_row > td {
         background-color: $xrp-dark-accent-soft;
     }
 
-    .o_list_view .o_list_table tfoot > tr > td {
+    .x_list_view .x_list_table tfoot > tr > td {
         background-color: $xrp-dark-sunken;
         color: $xrp-dark-text;
         border-top-color: $xrp-dark-border;
     }
 
     // ── The form ───────────────────────────────────────────────────────
-    .o_form_sheet_bg,
-    .o_form_sheet_bg .o_form_sheet,
-    .o_form_view .o_form_sheet {
+    .x_form_sheet_bg,
+    .x_form_sheet_bg .x_form_sheet,
+    .x_form_view .x_form_sheet {
         background-color: $xrp-dark-raised !important;
         color: $xrp-dark-text;
     }
 
-    .o_form_view .o_form_label {
+    .x_form_view .x_form_label {
         color: $xrp-dark-text-secondary;
     }
 
-    .o_form_view .o_input,
-    .o_form_view input,
-    .o_form_view textarea,
-    .o_form_view select {
+    .x_form_view .x_input,
+    .x_form_view input,
+    .x_form_view textarea,
+    .x_form_view select {
         background-color: $xrp-dark-sunken;
         color: $xrp-dark-text;
         border-bottom-color: $xrp-dark-border;
@@ -248,19 +248,19 @@ body.f_dark_mode {
         }
     }
 
-    .o_form_view .o_horizontal_separator {
+    .x_form_view .x_horizontal_separator {
         color: $xrp-dark-text-secondary !important;
     }
 
     // ── The search bar ─────────────────────────────────────────────────
     // The client's search bar paints itself from a custom property, so
     // the property is what has to be set.
-    .o_searchview {
+    .x_searchview {
         --SearchBar-background-color: #{$xrp-dark-raised};
         background-color: $xrp-dark-raised !important;
         color: $xrp-dark-text;
 
-        .o_searchview_input {
+        .x_searchview_input {
             color: $xrp-dark-text;
 
             &::placeholder {
@@ -269,7 +269,7 @@ body.f_dark_mode {
         }
     }
 
-    .o_searchview_facet_label {
+    .x_searchview_facet_label {
         background-color: $xrp-dark-accent-soft !important;
         color: $xrp-dark-accent-strong !important;
         border-color: $xrp-dark-border !important;
@@ -277,32 +277,37 @@ body.f_dark_mode {
 
     // ── The apps menu ──────────────────────────────────────────────────
     #apps_menu,
-    .o_apps_menu {
+    .x_apps_menu {
         background-color: $xrp-dark-canvas !important;
         color: $xrp-dark-text;
 
-        .o_app {
+        .x_app {
             background-color: $xrp-dark-raised !important;
             border-color: $xrp-dark-border !important;
             color: $xrp-dark-text;
+
+            &:hover {
+                background-color: $xrp-dark-accent-soft !important;
+                border-color: $xrp-dark-accent !important;
+            }
         }
 
-        .o_apps_menu_header,
-        .o_apps_menu_search {
+        .x_apps_menu_header,
+        .x_apps_menu_search {
             color: $xrp-dark-text-secondary;
         }
     }
 
     // ── The settings ───────────────────────────────────────────────────
-    .o_setting_box,
-    .o_settings,
-    .o_base_settings {
+    .x_setting_box,
+    .x_settings,
+    .x_base_settings {
         background-color: $xrp-dark-raised !important;
         color: $xrp-dark-text;
     }
 
     // ── The dialogs ─────────────────────────────────────────────────────
-    .o_dialog .o_dialog_content,
+    .x_dialog .x_dialog_content,
     .modal-content,
     .modal-header,
     .modal-body,
@@ -312,13 +317,13 @@ body.f_dark_mode {
         border-color: $xrp-dark-border !important;
     }
 
-    .o_dialog .modal-title {
+    .x_dialog .modal-title {
         color: $xrp-dark-text;
     }
 
     // ── The dropdowns ──────────────────────────────────────────────────
     .dropdown-menu,
-    .o-dropdown-menu {
+    .x-dropdown-menu {
         background-color: $xrp-dark-overlay !important;
         color: $xrp-dark-text;
         border-color: $xrp-dark-border !important;
@@ -344,8 +349,8 @@ body.f_dark_mode {
         color: $xrp-dark-text;
     }
 
-    .o_field_tags .o_tag,
-    .o_tag {
+    .x_field_tags .x_tag,
+    .x_tag {
         background-color: $xrp-dark-accent-soft;
         color: $xrp-dark-accent-strong;
     }

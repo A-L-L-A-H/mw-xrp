@@ -23,8 +23,8 @@ export class ActionContainer extends Component {
 ActionContainer.components = { ActionDialog };
 ActionContainer.template = xml`
     <t t-name="web.ActionContainer">
-      <div class="o_action_manager">
-        <t t-if="info.Component" t-component="info.Component" className="'o_action'" t-props="info.componentProps" t-key="info.id"/>
+      <div class="x_action_manager">
+        <t t-if="info.Component" t-component="info.Component" className="'x_action'" t-props="info.componentProps" t-key="info.id"/>
       </div>
     </t>`;
 ActionContainer.props = {};

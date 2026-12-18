@@ -12,7 +12,7 @@
                     <t t-set="qty" t-value="qtys[index]"/>
                     <t t-set="source" t-value="move._get_source_document()"/>
                     <t t-foreach="range(qty)" t-as="j">
-                        <div class="o_label_page o_label_dymo">
+                        <div class="x_label_page x_label_dymo">
                             <span t-out="move.product_id.display_name">Product Display Name</span> <br/>
                             <span t-if="source" t-out="source.name">Source Name</span>
                             <div class="address"
@@ -41,8 +41,8 @@
     </record>
 
     <template id="report_reception_body">
-        <div class="o_report_reception justify-content-between">
-            <div class="o_report_reception_header my-5">
+        <div class="x_report_reception justify-content-between">
+            <div class="x_report_reception_header my-5">
                 <h3>
                     <t t-if="docs">
                         <t t-foreach="docs" t-as="doc">
@@ -60,13 +60,13 @@
                     </t>
                 </h3>
             </div>
-            <table t-if="sources_to_lines" class="o_report_reception_table table table-sm text-start">
+            <table t-if="sources_to_lines" class="x_report_reception_table table table-sm text-start">
                 <t t-foreach="sources_to_lines" t-as="source">
                     <thead t-if="any(line['is_assigned'] for line in sources_to_lines[source])">
                         <tr class="bg-light">
                             <th>
                                 <span t-field="source[0].display_name" t-options="{'widget': 'barcode', 'width': 200, 'height': 30}">Display Name</span>
-                                <i t-if="source[0].priority == '1'" class="o_priority o_priority_star fa fa-star"/>
+                                <i t-if="source[0].priority == '1'" class="x_priority x_priority_star fa fa-star"/>
                                 <a name="source_link" href="#" t-att-res-model="source[0]._name" view-type="form" t-att-res-id="source[0].id">
                                     <span t-out="source[0].display_name">DEMO_SOURCE_DISPLAY_NAME</span>
                                 </a>

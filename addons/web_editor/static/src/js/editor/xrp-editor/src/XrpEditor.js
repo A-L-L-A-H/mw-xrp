@@ -177,8 +177,8 @@ export const CLIPBOARD_WHITELISTS = {
         /^text-o-/,
         /^bg-o-/,
         // XRP lists
-        'o_checked',
-        'o_checklist',
+        'x_checked',
+        'x_checklist',
         'oe-nested',
         // Miscellaneous
         /^btn/,
@@ -415,86 +415,86 @@ export class XRPEditor extends EventTarget {
         });
         // Create the table UI.
         this._tableUiContainer = this.document.createElement('div');
-        this._tableUiContainer.classList.add('o_table_ui_container');
+        this._tableUiContainer.classList.add('x_table_ui_container');
         const parser = new DOMParser();
         const isRTL = this.options.direction === "rtl";
         for (const direction of ['row', 'column']) {
             // Create the containers and the menu toggler.
             const iconClass = (direction === 'row') ? 'fa-ellipsis-v' : 'fa-ellipsis-h';
-            const ui = parser.parseFromString(`<div class="o_table_ui o_${direction}_ui" style="visibility: hidden;">
+            const ui = parser.parseFromString(`<div class="x_table_ui o_${direction}_ui" style="visibility: hidden;">
                 <div>
-                    <span class="o_table_ui_menu_toggler fa ${iconClass}"></span>
-                    <div class="o_table_ui_menu"></div>
+                    <span class="x_table_ui_menu_toggler fa ${iconClass}"></span>
+                    <div class="x_table_ui_menu"></div>
                 </div>
             </div>`, 'text/html').body.firstElementChild;
-            const uiMenu = ui.querySelector('.o_table_ui_menu');
+            const uiMenu = ui.querySelector('.x_table_ui_menu');
             // Create the move buttons.
             if (direction === 'column') {
                 if (isRTL) {
                     uiMenu.append(...parser.parseFromString(`
-                        <div class="o_move_right"><span class="fa fa-chevron-right"></span>` + this.options._t('Move left') + `</div>
-                        <div class="o_move_left"><span class="fa fa-chevron-left"></span>` + this.options._t('Move right') + `</div>
+                        <div class="x_move_right"><span class="fa fa-chevron-right"></span>` + this.options._t('Move left') + `</div>
+                        <div class="x_move_left"><span class="fa fa-chevron-left"></span>` + this.options._t('Move right') + `</div>
                     `, 'text/html').body.children);
                 } else {
                     uiMenu.append(...parser.parseFromString(`
-                        <div class="o_move_left"><span class="fa fa-chevron-left"></span>` + this.options._t('Move left') + `</div>
-                        <div class="o_move_right"><span class="fa fa-chevron-right"></span>` + this.options._t('Move right') + `</div>
+                        <div class="x_move_left"><span class="fa fa-chevron-left"></span>` + this.options._t('Move left') + `</div>
+                        <div class="x_move_right"><span class="fa fa-chevron-right"></span>` + this.options._t('Move right') + `</div>
                     `, 'text/html').body.children);
                 }
-                this.addDomListener(uiMenu.querySelector('.o_move_left'), 'click', this._onTableMoveLeftClick);
-                this.addDomListener(uiMenu.querySelector('.o_move_right'), 'click', this._onTableMoveRightClick);
+                this.addDomListener(uiMenu.querySelector('.x_move_left'), 'click', this._onTableMoveLeftClick);
+                this.addDomListener(uiMenu.querySelector('.x_move_right'), 'click', this._onTableMoveRightClick);
             } else {
                 uiMenu.append(...parser.parseFromString(`
-                    <div class="o_move_up"><span class="fa fa-chevron-left" style="transform: rotate(90deg);"></span>` + this.options._t('Move up') + `</div>
-                    <div class="o_move_down"><span class="fa fa-chevron-right" style="transform: rotate(90deg);"></span>` + this.options._t('Move down') + `</div>
+                    <div class="x_move_up"><span class="fa fa-chevron-left" style="transform: rotate(90deg);"></span>` + this.options._t('Move up') + `</div>
+                    <div class="x_move_down"><span class="fa fa-chevron-right" style="transform: rotate(90deg);"></span>` + this.options._t('Move down') + `</div>
                 `, 'text/html').body.children);
-                this.addDomListener(uiMenu.querySelector('.o_move_up'), 'click', this._onTableMoveUpClick);
-                this.addDomListener(uiMenu.querySelector('.o_move_down'), 'click', this._onTableMoveDownClick);
+                this.addDomListener(uiMenu.querySelector('.x_move_up'), 'click', this._onTableMoveUpClick);
+                this.addDomListener(uiMenu.querySelector('.x_move_down'), 'click', this._onTableMoveDownClick);
             }
 
             // Create the add buttons.
             if (direction === 'column') {
                 if (isRTL) {
                     uiMenu.append(...parser.parseFromString(`
-                        <div class="o_insert_right"><span class="fa fa-plus"></span>` + this.options._t('Insert left') + `</div>
-                        <div class="o_insert_left"><span class="fa fa-plus"></span>` + this.options._t('Insert right') + `</div>
+                        <div class="x_insert_right"><span class="fa fa-plus"></span>` + this.options._t('Insert left') + `</div>
+                        <div class="x_insert_left"><span class="fa fa-plus"></span>` + this.options._t('Insert right') + `</div>
                     `, 'text/html').body.children);
                 } else {
                     uiMenu.append(...parser.parseFromString(`
-                        <div class="o_insert_left"><span class="fa fa-plus"></span>` + this.options._t('Insert left') + `</div>
-                        <div class="o_insert_right"><span class="fa fa-plus"></span>` + this.options._t('Insert right') + `</div>
+                        <div class="x_insert_left"><span class="fa fa-plus"></span>` + this.options._t('Insert left') + `</div>
+                        <div class="x_insert_right"><span class="fa fa-plus"></span>` + this.options._t('Insert right') + `</div>
                     `, 'text/html').body.children);
                 }
-                this.addDomListener(uiMenu.querySelector('.o_insert_left'), 'click', () => this.execCommand('addColumn', 'before', this._columnUiTarget));
-                this.addDomListener(uiMenu.querySelector('.o_insert_right'), 'click', () => this.execCommand('addColumn', 'after', this._columnUiTarget));
+                this.addDomListener(uiMenu.querySelector('.x_insert_left'), 'click', () => this.execCommand('addColumn', 'before', this._columnUiTarget));
+                this.addDomListener(uiMenu.querySelector('.x_insert_right'), 'click', () => this.execCommand('addColumn', 'after', this._columnUiTarget));
             } else {
                 uiMenu.append(...parser.parseFromString(`
-                    <div class="o_insert_above"><span class="fa fa-plus"></span>` + this.options._t('Insert above') + `</div>
-                    <div class="o_insert_below"><span class="fa fa-plus"></span>` + this.options._t('Insert below') + `</div>
+                    <div class="x_insert_above"><span class="fa fa-plus"></span>` + this.options._t('Insert above') + `</div>
+                    <div class="x_insert_below"><span class="fa fa-plus"></span>` + this.options._t('Insert below') + `</div>
                 `, 'text/html').body.children);
-                this.addDomListener(uiMenu.querySelector('.o_insert_above'), 'click', () => this.execCommand('addRow', 'before', this._rowUiTarget));
-                this.addDomListener(uiMenu.querySelector('.o_insert_below'), 'click', () => this.execCommand('addRow', 'after', this._rowUiTarget));
+                this.addDomListener(uiMenu.querySelector('.x_insert_above'), 'click', () => this.execCommand('addRow', 'before', this._rowUiTarget));
+                this.addDomListener(uiMenu.querySelector('.x_insert_below'), 'click', () => this.execCommand('addRow', 'after', this._rowUiTarget));
             }
 
             // Add the delete button.
             if (direction === 'column') {
-                uiMenu.append(parser.parseFromString(`<div class="o_delete_column"><span class="fa fa-trash"></span>` + this.options._t('Delete') + `</div>
+                uiMenu.append(parser.parseFromString(`<div class="x_delete_column"><span class="fa fa-trash"></span>` + this.options._t('Delete') + `</div>
                 `, 'text/html').body.firstChild)
-                this.addDomListener(uiMenu.querySelector('.o_delete_column'), 'click', this._onTableDeleteColumnClick);
+                this.addDomListener(uiMenu.querySelector('.x_delete_column'), 'click', this._onTableDeleteColumnClick);
             } else {
-                uiMenu.append(parser.parseFromString(`<div class="o_delete_row"><span class="fa fa-trash"></span>` + this.options._t('Delete') + `</div>
+                uiMenu.append(parser.parseFromString(`<div class="x_delete_row"><span class="fa fa-trash"></span>` + this.options._t('Delete') + `</div>
                 `, 'text/html').body.firstChild)
-                this.addDomListener(uiMenu.querySelector('.o_delete_row'), 'click', this._onTableDeleteRowClick);
+                this.addDomListener(uiMenu.querySelector('.x_delete_row'), 'click', this._onTableDeleteRowClick);
             }
 
             // Reset the size of the table
-            uiMenu.append(parser.parseFromString(`<div class="o_reset_table_size"><span class="fa fa-table"></span>` + this.options._t('Reset Size') + `</div>
+            uiMenu.append(parser.parseFromString(`<div class="x_reset_table_size"><span class="fa fa-table"></span>` + this.options._t('Reset Size') + `</div>
                 `, 'text/html').body.firstChild)
-            this.addDomListener(uiMenu.querySelector('.o_reset_table_size'), 'click', () => this.execCommand('resetSize', this._tableUiTarget));
+            this.addDomListener(uiMenu.querySelector('.x_reset_table_size'), 'click', () => this.execCommand('resetSize', this._tableUiTarget));
 
             this[`_${direction}Ui`] = ui;
             this._tableUiContainer.append(ui);
-            this.addDomListener(ui.querySelector('.o_table_ui_menu_toggler'), 'click', this._onTableMenuTogglerClick);
+            this.addDomListener(ui.querySelector('.x_table_ui_menu_toggler'), 'click', this._onTableMenuTogglerClick);
             this.editable.before(this._tableUiContainer);
         }
 
@@ -641,7 +641,7 @@ export class XRPEditor extends EventTarget {
                     description: this.options._t('Insert a rating over 3 stars'),
                     fontawesome: 'fa-star-o',
                     callback: () => {
-                        let html = '\u200B<span contenteditable="false" class="o_stars o_three_stars">';
+                        let html = '\u200B<span contenteditable="false" class="x_stars x_three_stars">';
                         html += Array(3).fill().map(() => '<i class="fa fa-star-o"></i>').join('');
                         html += '</span>\u200B';
                         this.execCommand('insert', parseHTML(this.document, html));
@@ -654,7 +654,7 @@ export class XRPEditor extends EventTarget {
                     description: this.options._t('Insert a rating over 5 stars'),
                     fontawesome: 'fa-star',
                     callback: () => {
-                        let html = '\u200B<span contenteditable="false" class="o_stars o_five_stars">';
+                        let html = '\u200B<span contenteditable="false" class="x_stars x_five_stars">';
                         html += Array(5).fill().map(() => '<i class="fa fa-star-o"></i>').join('');
                         html += '</span>\u200B';
                         this.execCommand('insert', parseHTML(this.document, html));
@@ -891,7 +891,7 @@ export class XRPEditor extends EventTarget {
             }
         }
 
-        for (const badgeEl of fontSizeDropdownEl.querySelectorAll(".o_we_font_size_badge")) {
+        for (const badgeEl of fontSizeDropdownEl.querySelectorAll(".x_we_font_size_badge")) {
             badgeEl.classList.toggle("d-none", !this.options.showResponsiveFontSizesBadges);
         }
     }
@@ -1980,7 +1980,7 @@ export class XRPEditor extends EventTarget {
             avatarElement.append(image);
             image.onload = () => avatarElement.style.removeProperty('display');
             image.setAttribute('src', clientAvatarUrl);
-            image.classList.add('o_object_fit_cover');
+            image.classList.add('x_object_fit_cover');
         }
         // Avoid re-appending the element in the dom.
         if (!avatarElement.parentElement) {
@@ -2089,13 +2089,13 @@ export class XRPEditor extends EventTarget {
      * @returns {boolean} true if a table was deselected
      */
     deselectTable() {
-        const tds = this.editable.querySelectorAll('.o_selected_table, .o_selected_td');
+        const tds = this.editable.querySelectorAll('.x_selected_table, .x_selected_td');
         if (!tds.length) {
             return false;
         }
         this.observerUnactive('deselectTable');
         for (const td of tds) {
-            td.classList.remove('o_selected_td', 'o_selected_table');
+            td.classList.remove('x_selected_td', 'x_selected_table');
             if (!td.classList.length) {
                 td.removeAttribute('class');
             }
@@ -2148,7 +2148,7 @@ export class XRPEditor extends EventTarget {
             }
         }
 
-        // we get the `columnsContainer` (.o_text_columns) in case the user added columns and is deleting them 
+        // we get the `columnsContainer` (.x_text_columns) in case the user added columns and is deleting them 
         const columnsContainers = [];
         const fullRange = this.document.getSelection().getRangeAt(0);
         const selectionCommonAncestor = fullRange.commonAncestorContainer;
@@ -2160,7 +2160,7 @@ export class XRPEditor extends EventTarget {
                 if (
                     row &&
                     row.parentElement &&
-                    row.parentElement.classList.contains("o_text_columns")
+                    row.parentElement.classList.contains("x_text_columns")
                 ) {
                     const firstColumnNode = firstLeaf(row);
                     const lastColumnNode = lastLeaf(row);
@@ -2321,9 +2321,9 @@ export class XRPEditor extends EventTarget {
             setSelection(start, nodeSize(start));
         }
         // Uncheck a list item with empty text in multi-list selection.
-        if (startLi && startLi.classList.contains('o_checked') &&
+        if (startLi && startLi.classList.contains('x_checked') &&
             ['\u200B', ''].includes(startLi.textContent) && closestElement(end, 'li') !== startLi) {
-            startLi.classList.remove('o_checked');
+            startLi.classList.remove('x_checked');
         }
         range = getDeepRange(this.editable, { sel });
         // Restore unremovables removed by extractContents.
@@ -2442,9 +2442,9 @@ export class XRPEditor extends EventTarget {
      * @returns {boolean}
      */
     deleteTableRange() {
-        const selectedTds = this.editable.querySelectorAll('.o_selected_td');
-        const fullySelectedTables = [...this.editable.querySelectorAll('.o_selected_table')].filter(table => (
-            [...table.querySelectorAll('td')].every(td => td.classList.contains('o_selected_td'))
+        const selectedTds = this.editable.querySelectorAll('.x_selected_td');
+        const fullySelectedTables = [...this.editable.querySelectorAll('.x_selected_table')].filter(table => (
+            [...table.querySelectorAll('td')].every(td => td.classList.contains('x_selected_td'))
         ));
         if (selectedTds.length && !fullySelectedTables.length) {
             this.historyPauseSteps();
@@ -2682,7 +2682,7 @@ export class XRPEditor extends EventTarget {
         for (const node of editableAreas) {
             if (!node.isContentEditable) {
                 if (isArtificialVoidElement(node) || node.nodeName === 'IMG') {
-                    node.classList.add('o_editable_media');
+                    node.classList.add('x_editable_media');
                 } else {
                     node.setAttribute('contenteditable', true);
                 }
@@ -2785,9 +2785,9 @@ export class XRPEditor extends EventTarget {
             for (const table of traversedTables) {
                 // Don't apply several nested levels of selection.
                 if (table && !ancestors(table, this.editable).some(node => [...traversedTables].includes(node))) {
-                    table.classList.toggle('o_selected_table', true);
+                    table.classList.toggle('x_selected_table', true);
                     for (const td of [...table.querySelectorAll('td')].filter(td => closestElement(td, 'table') === table)) {
-                        td.classList.toggle('o_selected_td', true);
+                        td.classList.toggle('x_selected_td', true);
                     }
                     appliedCustomSelection = true;
                 }
@@ -2833,9 +2833,9 @@ export class XRPEditor extends EventTarget {
             return;
         }
         this.observerUnactive('_selectTableCells');
-        const alreadyHadSelection = table.classList.contains('o_selected_table');
+        const alreadyHadSelection = table.classList.contains('x_selected_table');
         this.deselectTable(); // Undo previous selection.
-        table.classList.toggle('o_selected_table', true);
+        table.classList.toggle('x_selected_table', true);
         const columns = [...table.querySelectorAll('td')].filter(td => closestElement(td, 'table') === table);
         const startCol = [range.startContainer, ...ancestors(range.startContainer, this.editable)]
             .find(node => node.nodeName === 'TD' && closestElement(node, 'table') === table) || columns[0];
@@ -2852,7 +2852,7 @@ export class XRPEditor extends EventTarget {
             .map(tr => [...tr.children].filter(child => child.nodeName === 'TD'));
         for (const tds of grid.filter((_, index) => index >= minRowIndex && index <= maxRowIndex)) {
             for (const td of tds.filter((_, index) => index >= minColIndex && index <= maxColIndex)) {
-                td.classList.toggle('o_selected_td', true);
+                td.classList.toggle('x_selected_td', true);
             }
         }
         if (!alreadyHadSelection) {
@@ -2894,11 +2894,11 @@ export class XRPEditor extends EventTarget {
      *                                      false to remove the hints
      */
     _toggleTableResizeCursor(direction) {
-        this.editable.classList.remove('o_col_resize', 'o_row_resize');
+        this.editable.classList.remove('x_col_resize', 'x_row_resize');
         if (direction === 'col') {
-            this.editable.classList.add('o_col_resize');
+            this.editable.classList.add('x_col_resize');
         } else if (direction === 'row') {
-            this.editable.classList.add('o_row_resize');
+            this.editable.classList.add('x_row_resize');
         }
     }
     /**
@@ -3088,7 +3088,7 @@ export class XRPEditor extends EventTarget {
         const wrappedUi = ui.firstElementChild;
         const table = closestElement(element, 'table');
         const tableRect = table && table.getBoundingClientRect();
-        const resetTableSize = ui.querySelector('.o_reset_table_size');
+        const resetTableSize = ui.querySelector('.x_reset_table_size');
         if (table && !table.hasAttribute('style')) {
             resetTableSize.classList.add('d-none');
         } else {
@@ -3258,14 +3258,14 @@ export class XRPEditor extends EventTarget {
             return;
         }
         if (!hasTableSelection(this.editable)) {
-            if (this.editable.classList.contains('o_col_resize') || this.editable.classList.contains('o_row_resize')) {
+            if (this.editable.classList.contains('x_col_resize') || this.editable.classList.contains('x_row_resize')) {
                 show = false;
             }
             if (!sel.anchorNode) {
                 show = false;
             } else {
                 const selAncestors = [sel.anchorNode, ...ancestors(sel.anchorNode, this.editable)];
-                const isInStars = selAncestors.some(node => node.classList && node.classList.contains('o_stars'));
+                const isInStars = selAncestors.some(node => node.classList && node.classList.contains('x_stars'));
                 if (isInStars) {
                     show = false;
                 }
@@ -3351,10 +3351,10 @@ export class XRPEditor extends EventTarget {
         const block = closestBlock(sel.anchorNode);
         let activeLabel = undefined;
         for (const [style, cssSelector, isList] of [
-            // TODO we might want to review this list to not mention o_xxx
+            // TODO we might want to review this list to not mention x_xxx
             // classes but be a setting instead? Probably after current
             // refactorings being made in master.
-            ['paragraph', 'p:not(.small, .lead, .o_small)', false],
+            ['paragraph', 'p:not(.small, .lead, .x_small)', false],
             ['pre', 'pre', false],
             ['heading1', 'h1:not(.display-1, .display-2, .display-3, .display-4)', false],
             ['heading2', 'h2', false],
@@ -3367,10 +3367,10 @@ export class XRPEditor extends EventTarget {
             ['display-3', 'h1.display-3', false],
             ['display-4', 'h1.display-4', false],
             ['blockquote', 'blockquote', false],
-            // Note: this button will apply the "o_small" class but as an
+            // Note: this button will apply the "x_small" class but as an
             // approximation, we display "Small" if this actually use the
             // Bootstrap "small" class.
-            ['small', '.small, .o_small', false],
+            ['small', '.small, .x_small', false],
             ['light', '.lead', false],
             ['unordered', 'UL', true],
             ['ordered', 'OL', true],
@@ -3478,7 +3478,7 @@ export class XRPEditor extends EventTarget {
         const selAncestors = [sel.anchorNode, ...ancestors(sel.anchorNode, this.editable)];
         // If a table is selected, we want to position the toolbar in function
         // of the table, rather than follow the DOM selection.
-        const selectedTable = selAncestors.find(node => node.classList && node.classList.contains('o_selected_table'));
+        const selectedTable = selAncestors.find(node => node.classList && node.classList.contains('x_selected_table'));
         if (selectedTable) {
             correctedSelectionRect = selectedTable.getBoundingClientRect();
         }
@@ -3551,7 +3551,7 @@ export class XRPEditor extends EventTarget {
         container.append(parseHTML(this.document, clipboardData));
 
         for (const tableElement of container.querySelectorAll('table')) {
-            tableElement.classList.add('table', 'table-bordered', 'o_table');
+            tableElement.classList.add('table', 'table-bordered', 'x_table');
         }
 
         const progId = container.querySelector('meta[name="ProgId"]')
@@ -3683,9 +3683,9 @@ export class XRPEditor extends EventTarget {
                 const checklist = node.closest('ul');
                 const closestLi = node.closest('li');
                 if (checklist) {
-                    checklist.classList.add('o_checklist');
+                    checklist.classList.add('x_checklist');
                     if (node.getAttribute('alt') === 'checked') {
-                        closestLi.classList.add('o_checked');
+                        closestLi.classList.add('x_checked');
                     }
                     node.remove();
                     node = checklist;
@@ -3805,7 +3805,7 @@ export class XRPEditor extends EventTarget {
         // triggered, to solve the problem we can use this hack where we stop the propagation
         // and trigger manually the input event to simulate the correct flow.
         if (ev.inputType ==="insertParagraph") {
-            const banner = closestElement(ev.target, ".o_editor_banner");
+            const banner = closestElement(ev.target, ".x_editor_banner");
             if (banner && closestElement(banner, "ul, ol")) {
                 ev.preventDefault();
                 this._onInput(ev);
@@ -3915,8 +3915,8 @@ export class XRPEditor extends EventTarget {
                 // we need to change the selection to focus only on the anchor cell. This can't be done in `oEnter`
                 // because `deleteRange` responsible for removing content, execute before `oEnter` in `_applyRawCommand`.
                 // Therefore, the anchor cell selection should be adjusted before `_applyRawCommand` is called.
-                const anchorTD = closestElement(newSelection.anchorNode, '.o_selected_td');
-                const focusTD = closestElement(newSelection.focusNode, '.o_selected_td');
+                const anchorTD = closestElement(newSelection.anchorNode, '.x_selected_td');
+                const focusTD = closestElement(newSelection.focusNode, '.x_selected_td');
                 if (anchorTD && focusTD && closestElement(anchorTD, 'table') === closestElement(focusTD, 'table')) {
                     this.deselectTable();
                     setSelection(anchorTD.firstChild, 0, anchorTD.lastChild, nodeSize(anchorTD.lastChild));
@@ -4006,7 +4006,7 @@ export class XRPEditor extends EventTarget {
                         textNode.textContent = textNode.textContent.substring(1, textNode.textContent.length - 1);
                         // Insert code element.
                         const codeElement = this.document.createElement('code');
-                        codeElement.classList.add('o_inline_code');
+                        codeElement.classList.add('x_inline_code');
                         textNode.before(codeElement);
                         codeElement.append(textNode);
                         if (!codeElement.previousSibling || codeElement.previousSibling.nodeType !== Node.TEXT_NODE) {
@@ -4066,12 +4066,12 @@ export class XRPEditor extends EventTarget {
             // cell that is itself selected, or if all its own cells are
             // selected.
             const isTableFullySelected =
-                table.parentElement && !!closestElement(table.parentElement, 'td.o_selected_td') ||
+                table.parentElement && !!closestElement(table.parentElement, 'td.x_selected_td') ||
                 [...table.querySelectorAll('td')]
                     .filter(td => closestElement(td, 'table') === table)
-                    .every(td => td.classList.contains('o_selected_td'));
+                    .every(td => td.classList.contains('x_selected_td'));
             if (!isTableFullySelected) {
-                for (const td of tableClone.querySelectorAll('td:not(.o_selected_td)')) {
+                for (const td of tableClone.querySelectorAll('td:not(.x_selected_td)')) {
                     if (closestElement(td, 'table') === tableClone) { // ignore nested
                         td.remove();
                     }
@@ -4336,7 +4336,7 @@ export class XRPEditor extends EventTarget {
             const codeElement = anchorNode && closestElement(anchorNode, 'code');
             const siblingProperty = `${side}Sibling`;
             if (
-                codeElement?.classList.contains('o_inline_code') &&
+                codeElement?.classList.contains('x_inline_code') &&
                 (
                     (side === 'previous' && !anchorOffset) ||
                     (side === 'next' && anchorOffset === nodeSize(anchorNode))
@@ -4418,8 +4418,8 @@ export class XRPEditor extends EventTarget {
             // selection was moved and the moment the event is triggered.
             return;
         }
-        const startTd = closestElement(selection.anchorNode, '.o_selected_td');
-        const endTd = closestElement(selection.focusNode, '.o_selected_td');
+        const startTd = closestElement(selection.anchorNode, '.x_selected_td');
+        const endTd = closestElement(selection.focusNode, '.x_selected_td');
         if (!(startTd && startTd === endTd) || currentKeyPress) {
             // Prevent deselecting single cell unless selection changes
             // through keyboard.
@@ -4522,7 +4522,7 @@ export class XRPEditor extends EventTarget {
     }
 
     /**
-     * Apply the o_link_in_selection class if the selection is in a single link,
+     * Apply the x_link_in_selection class if the selection is in a single link,
      * remove it otherwise.
      */
     _resetLinkInSelection() {
@@ -4534,11 +4534,11 @@ export class XRPEditor extends EventTarget {
             .map(node => closestElement(node, 'a:not(.btn)'));
         const singleLinkInSelection = anchorLink === focusLink && anchorLink && isLinkEligibleForZwnbsp(this.editable, anchorLink) && anchorLink;
         if (singleLinkInSelection) {
-            singleLinkInSelection.classList.add('o_link_in_selection');
+            singleLinkInSelection.classList.add('x_link_in_selection');
         }
-        for (const link of this.editable.querySelectorAll('.o_link_in_selection')) {
+        for (const link of this.editable.querySelectorAll('.x_link_in_selection')) {
             if (link !== singleLinkInSelection) {
-                link.classList.remove('o_link_in_selection');
+                link.classList.remove('x_link_in_selection');
             }
         };
     }
@@ -4570,7 +4570,7 @@ export class XRPEditor extends EventTarget {
         let selectionInBlockRoot;
         let currentNode = closestElement(selection.anchorNode);
         while (
-            !currentNode.classList.contains('o_editable') &&
+            !currentNode.classList.contains('x_editable') &&
             !currentNode.classList.contains('xrp-editor-editable') &&
             !selectionInBlockRoot
             ) {
@@ -4699,9 +4699,9 @@ export class XRPEditor extends EventTarget {
 
         sanitize(element);
 
-        // Remove o_link_in_selection class
-        for (const link of element.querySelectorAll('.o_link_in_selection')) {
-            link.classList.remove('o_link_in_selection');
+        // Remove x_link_in_selection class
+        for (const link of element.querySelectorAll('.x_link_in_selection')) {
+            link.classList.remove('x_link_in_selection');
         }
 
         // Remove all FEFF within a `prepareUpdate` to make sure to make <br>
@@ -4963,7 +4963,7 @@ export class XRPEditor extends EventTarget {
                 ev.offsetY <= style1.bottom;
 
             if (isMouseInsideCheckboxBox) {
-                toggleClass(node, 'o_checked');
+                toggleClass(node, 'x_checked');
                 this.historyStep();
                 if (!document.getSelection().isCollapsed) {
                     this._updateToolbar(true);
@@ -4976,7 +4976,7 @@ export class XRPEditor extends EventTarget {
             el.classList.contains('fa-star') || el.classList.contains('fa-star-o')
         );
         if (isStar(node) &&
-            node.parentElement && node.parentElement.className.includes('o_stars')) {
+            node.parentElement && node.parentElement.className.includes('x_stars')) {
             const previousStars = getAdjacentPreviousSiblings(node, isStar);
             const nextStars = getAdjacentNextSiblings(node, isStar);
             if (nextStars.length || previousStars.length) {
@@ -5051,17 +5051,17 @@ export class XRPEditor extends EventTarget {
         }
 
         // Handle emoji popover
-        const isEmojiPopover = document.querySelector('.o-EmojiPicker');
+        const isEmojiPopover = document.querySelector('.x-EmojiPicker');
         if (isEmojiPopover && ev.target !== isEmojiPopover) {
             isEmojiPopover.remove();
         }
     }
 
     _onScroll(ev) {
-        if (this._rowUiTarget && !this._rowUi.classList.contains('o_open')) {
+        if (this._rowUiTarget && !this._rowUi.classList.contains('x_open')) {
             this._positionTableUi(this._rowUiTarget);
         }
-        if (this._columnUiTarget && !this._columnUi.classList.contains('o_open')) {
+        if (this._columnUiTarget && !this._columnUi.classList.contains('x_open')) {
             this._positionTableUi(this._columnUiTarget);
         }
     }
@@ -5115,7 +5115,7 @@ export class XRPEditor extends EventTarget {
         if (this._currentMouseState === 'mousedown' && !this._isResizingTable) {
             this._handleSelectionInTable(ev);
         }
-        if (!this._rowUi.classList.contains('o_open') && !this._columnUi.classList.contains('o_open')) {
+        if (!this._rowUi.classList.contains('x_open') && !this._columnUi.classList.contains('x_open')) {
             const column = closestElement(ev.target, 'td');
             if (this._isResizingTable || !column || !column.isContentEditable || !ev.target || ev.target.nodeType !== Node.ELEMENT_NODE) {
                 this._toggleTableUi(false, false);
@@ -5141,8 +5141,8 @@ export class XRPEditor extends EventTarget {
 
     _onDocumentClick(ev) {
         // Close Table UI.
-        this._rowUi.classList.remove('o_open');
-        this._columnUi.classList.remove('o_open');
+        this._rowUi.classList.remove('x_open');
+        this._columnUi.classList.remove('x_open');
     }
 
     /**
@@ -5205,7 +5205,7 @@ export class XRPEditor extends EventTarget {
             imageNode.classList.add('img-fluid');
             // Mark images as having to be saved as attachments.
             if (this.options.dropImageAsAttachment) {
-                imageNode.classList.add('o_b64_image_to_save');
+                imageNode.classList.add('x_b64_image_to_save');
             }
             imageNode.dataset.fileName = imageFile.name;
             promises.push(getImageUrl(imageFile).then(url => {
@@ -5501,27 +5501,27 @@ export class XRPEditor extends EventTarget {
         }
     }
     _onTableMenuTogglerClick(ev) {
-        const uiWrapper = ev.target.closest('.o_table_ui');
-        uiWrapper.classList.toggle('o_open');
+        const uiWrapper = ev.target.closest('.x_table_ui');
+        uiWrapper.classList.toggle('x_open');
 
         if (this.options.direction === 'rtl') {
-            const menuRowEl = this._tableUiContainer.querySelector('.o_row_ui .o_table_ui_menu')
+            const menuRowEl = this._tableUiContainer.querySelector('.x_row_ui .x_table_ui_menu')
             const menuRowRect = menuRowEl.getBoundingClientRect();
             menuRowEl.style.position = 'absolute';
             menuRowEl.style.left = `-${menuRowRect.width}px`;
             menuRowEl.style.margin = `0px`;
         }
 
-        if (uiWrapper.classList.contains('o_column_ui')) {
+        if (uiWrapper.classList.contains('x_column_ui')) {
             const columnIndex = getColumnIndex(this._columnUiTarget);
-            uiWrapper.querySelector('.o_move_left').classList.toggle('o_hide', columnIndex === 0);
+            uiWrapper.querySelector('.x_move_left').classList.toggle('x_hide', columnIndex === 0);
             const shouldHideRight = columnIndex === [...this._columnUiTarget.parentElement.children].filter(child => child.nodeName === 'TD').length - 1;
-            uiWrapper.querySelector('.o_move_right').classList.toggle('o_hide', shouldHideRight);
+            uiWrapper.querySelector('.x_move_right').classList.toggle('x_hide', shouldHideRight);
         } else {
             const rowIndex = getRowIndex(this._rowUiTarget);
-            uiWrapper.querySelector('.o_move_up').classList.toggle('o_hide', rowIndex === 0);
+            uiWrapper.querySelector('.x_move_up').classList.toggle('x_hide', rowIndex === 0);
             const shouldHideDown = rowIndex === [...this._rowUiTarget.parentElement.children].filter(child => child.nodeName === 'TR').length - 1;
-            uiWrapper.querySelector('.o_move_down').classList.toggle('o_hide', shouldHideDown);
+            uiWrapper.querySelector('.x_move_down').classList.toggle('x_hide', shouldHideDown);
         }
         ev.stopPropagation();
     }
@@ -5574,7 +5574,7 @@ export class XRPEditor extends EventTarget {
         const rows = [...closestElement(this._columnUiTarget, 'tr').parentElement.children].filter(child => child.nodeName === 'TR');
         this.execCommand('removeColumn', this._columnUiTarget);
         if (rows.every(row => !row.parentElement)) {
-            this.execCommand('deleteTable', this.editable.querySelector('.o_selected_table'));
+            this.execCommand('deleteTable', this.editable.querySelector('.x_selected_table'));
         }
         this.historyUnpauseSteps();
         this.historyStep();
@@ -5584,7 +5584,7 @@ export class XRPEditor extends EventTarget {
         const rows = [...this._rowUiTarget.parentElement.children].filter(child => child.nodeName === 'TR');
         this.execCommand('removeRow', this._rowUiTarget);
         if (rows.every(row => !row.parentElement)) {
-            this.execCommand('deleteTable', this.editable.querySelector('.o_selected_table'));
+            this.execCommand('deleteTable', this.editable.querySelector('.x_selected_table'));
         }
         this.historyUnpauseSteps();
         this.historyStep();

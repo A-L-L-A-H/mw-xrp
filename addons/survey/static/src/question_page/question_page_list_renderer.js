@@ -15,7 +15,7 @@ export class QuestionPageListRenderer extends ListRenderer {
         useEffect(
             (table) => {
                 if (table) {
-                    table.classList.add("o_section_list_view");
+                    table.classList.add("x_section_list_view");
                 }
             },
             () => [this.tableRef.el]
@@ -44,7 +44,7 @@ export class QuestionPageListRenderer extends ListRenderer {
     getRowClass(record) {
         const classNames = super.getRowClass(record).split(" ");
         if (this.isSection(record)) {
-            classNames.push(`o_is_section`, `fw-bold`);
+            classNames.push(`x_is_section`, `fw-bold`);
         }
         return classNames.join(" ");
     }

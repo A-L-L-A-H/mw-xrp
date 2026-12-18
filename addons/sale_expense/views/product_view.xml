@@ -10,7 +10,7 @@
                 <group string="Invoicing">
                     <field name="expense_policy" widget="radio"/>
                     <label for="expense_policy_tooltip" string=""/>
-                    <div class="o_row">
+                    <div class="x_row">
                         <field name="expense_policy_tooltip" class="fst-italic text-muted"/>
                     </div>
                 </group>

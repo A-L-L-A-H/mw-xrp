@@ -16,13 +16,13 @@ export class MrpDocumentsKanbanRecord extends KanbanRecord {
      * Override to open the preview upon clicking the image, if compatible.
      */
     onGlobalClick(ev) {
-        if (ev.target.closest(CANCEL_GLOBAL_CLICK) && !ev.target.classList.contains("o_mrp_download")) {
+        if (ev.target.closest(CANCEL_GLOBAL_CLICK) && !ev.target.classList.contains("x_mrp_download")) {
             return;
         }
-        if (ev.target.classList.contains("o_mrp_download")) {
+        if (ev.target.classList.contains("x_mrp_download")) {
             window.location = `/web/content/mrp.document/${this.props.record.resId}/datas?download=true`;
             return;
-        } else if (ev.target.closest(".o_kanban_previewer")) {
+        } else if (ev.target.closest(".x_kanban_previewer")) {
             const attachment = this.store.Attachment.insert({
                 id: this.props.record.data.ir_attachment_id[0],
                 filename: this.props.record.data.name,

@@ -93,7 +93,7 @@
             }</field>
             <field name="domain">[]</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No data yet!
                 </p><p>
                     Start scheduling activities on your opportunities
@@ -108,7 +108,7 @@
             <field name="context">{'search_default_team_id': active_id}</field>
             <field name="domain">[]</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No data yet!
                 </p><p>
                     Start scheduling activities on your opportunities

@@ -7,8 +7,8 @@
         </t>
         <t t-else="">
             <input
-                class="o_input"
-                t-att-class="{'o_field_translate': isTranslatable}"
+                class="x_input"
+                t-att-class="{'x_field_translate': isTranslatable}"
                 t-att-id="props.id"
                 t-att-type="props.isPassword ? 'password' : 'text'"
                 t-att-autocomplete="props.autocomplete or (props.isPassword ? 'new-password' : 'off')"

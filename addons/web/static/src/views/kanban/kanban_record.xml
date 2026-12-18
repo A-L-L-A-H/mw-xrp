@@ -15,9 +15,9 @@
     </t>
     <t t-name="web.KanbanRecordMenu">
         <t t-if="showMenu">
-            <Dropdown class="'o_dropdown_kanban bg-transparent position-absolute end-0'"
+            <Dropdown class="'x_dropdown_kanban bg-transparent position-absolute end-0'"
                       menuClass="'dropdown-menu'"
-                      togglerClass="'btn o-no-caret rounded-0'"
+                      togglerClass="'btn x-no-caret rounded-0'"
                       position="'bottom-end'"
                       title="'Dropdown menu'">
                 <t t-set-slot="toggler">

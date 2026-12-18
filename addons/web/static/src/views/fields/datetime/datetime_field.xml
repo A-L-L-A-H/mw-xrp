@@ -9,7 +9,7 @@
             </t>
             <t t-elif="!props.required and !props.alwaysRange and isEmpty(startDateField) and !isEmpty(endDateField)">
                 <button
-                    class="o_add_date o_add_start_date btn btn-secondary btn-sm w-100"
+                    class="x_add_date x_add_start_date btn btn-secondary btn-sm w-100"
                     t-on-click="() => this.addDate(0)"
                 >
                     <i class="fa fa-plus me-2" />
@@ -21,7 +21,7 @@
                     t-ref="start-date"
                     type="text"
                     t-att-id="showSeparator ? props.endDateField and props.id : props.id"
-                    class="o_input cursor-pointer"
+                    class="x_input cursor-pointer"
                     autocomplete="off"
                     t-att-placeholder="props.placeholder"
                     t-att-data-field="startDateField"
@@ -46,7 +46,7 @@
                 </t>
                 <t t-elif="!props.required and !props.alwaysRange and !isEmpty(startDateField) and isEmpty(endDateField)">
                     <button
-                        class="o_add_date o_add_end_date btn btn-secondary btn-sm w-100"
+                        class="x_add_date x_add_end_date btn btn-secondary btn-sm w-100"
                         t-on-click="() => this.addDate(1)"
                     >
                         <i class="fa fa-plus me-2" />
@@ -58,7 +58,7 @@
                         t-ref="end-date"
                         type="text"
                         t-att-id="props.startDateField and props.id"
-                        class="o_input cursor-pointer"
+                        class="x_input cursor-pointer"
                         autocomplete="off"
                         t-att-placeholder="props.placeholder"
                         t-att-data-field="endDateField"

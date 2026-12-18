@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
 
-    <div t-name="mrp.BomOverviewTable" class="o_content">
-        <div class="o_mrp_bom_report_page py-3 py-lg-5 px-0 overflow-auto border-bottom bg-view">
+    <div t-name="mrp.BomOverviewTable" class="x_content">
+        <div class="x_mrp_bom_report_page py-3 py-lg-5 px-0 overflow-auto border-bottom bg-view">
             <div t-if="!!data.components || !!data.lines || !!data.operations" class="container-fluid">
                 <div class="d-flex mb-5">
                     <div class="me-auto">
@@ -23,7 +23,7 @@
                         <span t-esc="data.leftover_date"/>
                     </div>
                 </div>
-                <table class="o_mrp_bom_expandable table">
+                <table class="x_mrp_bom_expandable table">
                     <thead>
                         <tr>
                             <th name="th_mrp_bom_h">Product</th>

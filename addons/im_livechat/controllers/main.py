@@ -202,8 +202,8 @@ class LivechatController(http.Controller):
 
     def _post_feedback_message(self, channel, rating, reason):
         body = Markup('''
-            <div class="o_mail_notification o_hide_author">
-                %(rating)s: <img class="o_livechat_emoji_rating" src="%(rating_url)s" alt="rating"/>%(reason)s
+            <div class="x_mail_notification x_hide_author">
+                %(rating)s: <img class="x_livechat_emoji_rating" src="%(rating_url)s" alt="rating"/>%(reason)s
             </div>
         ''') % {
             'rating': _('Rating'),

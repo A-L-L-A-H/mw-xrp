@@ -142,7 +142,7 @@ export class Chatter extends Component {
                     this.state.isAttachmentBoxOpened = true;
                 }
             },
-            "o-mail-Chatter-dropzone"
+            "x-mail-Chatter-dropzone"
         );
 
         onMounted(() => {

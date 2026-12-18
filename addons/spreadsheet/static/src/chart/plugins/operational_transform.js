@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 const { inverseCommandRegistry, otRegistry } = spreadsheet.registries;
 
 function identity(cmd) {

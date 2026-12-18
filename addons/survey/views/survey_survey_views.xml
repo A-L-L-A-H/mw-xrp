@@ -5,7 +5,7 @@
         <field name="name">survey.survey.view.form</field>
         <field name="model">survey.survey</field>
         <field name="arch" type="xml">
-            <form string="Survey" class="o_survey_form">
+            <form string="Survey" class="x_survey_form">
                 <field name="id" invisible="1"/>
                 <field name="session_state" invisible="1"/>
                 <field name="question_ids" invisible="1"/>
@@ -106,7 +106,7 @@
                                     <field name="users_login_required"/>
                                     <label for="is_attempts_limited" string="Limit Attempts"
                                            invisible="survey_type == 'live_session' or access_mode == 'public' and not users_login_required"/>
-                                    <div class="o_checkbox_optional_field"
+                                    <div class="x_checkbox_optional_field"
                                         invisible="survey_type == 'live_session' or access_mode == 'public' and not users_login_required">
                                         <field name="is_attempts_limited" nolabel="1"/>
                                         <div invisible="not is_attempts_limited">
@@ -118,7 +118,7 @@
                                     <!-- Time -->
                                     <label for="is_time_limited" string="Survey Time Limit"
                                            invisible="survey_type == 'live_session'"/>
-                                    <div class="o_checkbox_optional_field"
+                                    <div class="x_checkbox_optional_field"
                                          invisible="survey_type == 'live_session'">
                                         <field name="is_time_limited" nolabel="1"/>
                                         <div invisible="not is_time_limited">
@@ -130,7 +130,7 @@
                                     <field name="scoring_success_min" invisible="scoring_type == 'no_scoring'" />
                                     <label for="certification"
                                            invisible="survey_type == 'live_session' or scoring_type == 'no_scoring'"/>
-                                    <div class="o_checkbox_optional_field"
+                                    <div class="x_checkbox_optional_field"
                                          invisible="survey_type == 'live_session'">
                                         <field name="certification" invisible="scoring_type == 'no_scoring'"/>
                                         <div invisible="not certification" class="w-100">
@@ -145,7 +145,7 @@
                                         invisible="not certification"/>
                                     <label for="certification_give_badge"
                                            invisible="not certification or not users_login_required"/>
-                                    <div class="float-start o_checkbox_optional_field"
+                                    <div class="float-start x_checkbox_optional_field"
                                         invisible="not certification or not users_login_required">
                                         <field name="certification_give_badge"/>
                                         <div invisible="not certification_give_badge">
@@ -236,9 +236,9 @@
                     <div t-name="kanban-box"
                         t-attf-class="oe_kanban_color_#{kanban_getcolor(record.color.raw_value)}
                                       oe_kanban_card oe_kanban_global_click
-                                      o_survey_kanban_card #{record.certification.raw_value ? 'o_survey_kanban_card_certification' : ''}">
+                                      x_survey_kanban_card #{record.certification.raw_value ? 'x_survey_kanban_card_certification' : ''}">
                         <!-- displayed in ungrouped mode -->
-                        <div class="o_survey_kanban_card_ungrouped row mx-0">
+                        <div class="x_survey_kanban_card_ungrouped row mx-0">
                             <widget name="web_ribbon" title="Archived"
                                 bg_color="text-bg-danger"
                                 invisible="active"/>
@@ -283,7 +283,7 @@
                                 </a>
                             </div>
                             <div t-if="!selection_mode" class="col-lg-1 col-sm-4 col-6 py-0 my-2"
-                                 name="o_survey_kanban_card_section_success">
+                                 name="x_survey_kanban_card_section_success">
                                  <a t-if="record.scoring_type.raw_value != 'no_scoring'"
                                    type="object"
                                    name="action_survey_user_input_certified"
@@ -327,16 +327,16 @@
                             </div>
                         </div>
                         <!-- displayed in grouped mode -->
-                        <div class="o_survey_kanban_card_grouped">
+                        <div class="x_survey_kanban_card_grouped">
                             <widget name="web_ribbon" title="Archived"
                                 bg_color="text-bg-danger"
                                 invisible="active"/>
-                            <div class="o_kanban_record_top">
-                                <h4 class="o_kanban_record_title p-0 mb4"><field name="title" /></h4>
+                            <div class="x_kanban_record_top">
+                                <h4 class="x_kanban_record_title p-0 mb4"><field name="title" /></h4>
                             </div>
                             <div class="row g-0">
                                 <div class="col-10 p-0 pb-1">
-                                    <div class="container o_kanban_card_content" t-if="record.answer_count.raw_value != 0">
+                                    <div class="container x_kanban_card_content" t-if="record.answer_count.raw_value != 0">
                                         <div class="row mt-4 ms-2">
                                             <div class="col-4 p-0">
                                                 <a name="action_survey_user_input" type="object" class="d-flex flex-column align-items-center">
@@ -362,7 +362,7 @@
                             </div>
                         </div>
                         <!-- Generic -->
-                        <div  t-if="!selection_mode" class="o_survey_kanban_card_bottom">
+                        <div  t-if="!selection_mode" class="x_survey_kanban_card_bottom">
                             <field name="activity_ids" widget="kanban_activity"/>
                         </div>
                     </div>
@@ -380,7 +380,7 @@
                     <div t-name="activity-box" class="d-flex w-100">
                         <field name="user_id" widget="many2one_avatar_user"/>
                         <div class="flex-grow-1">
-                            <field name="title" class="o_text_block"/>
+                            <field name="title" class="x_text_block"/>
                         </div>
                     </div>
                 </templates>
@@ -427,53 +427,53 @@
                 Ready to test? Pick a sample or create one from scratch...
             </p>
             <div class="row mb-4">
-                <div class="col-sm-3 o_survey_sample_container" action="action_load_sample_survey">
-                    <div class="o_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
+                <div class="col-sm-3 x_survey_sample_container" action="action_load_sample_survey">
+                    <div class="x_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
                         <img src="/survey/static/src/img/survey_sample_survey.png" class="img-fluid"/>
-                        <div class="o_survey_sample_tile_cover o_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
+                        <div class="x_survey_sample_tile_cover x_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
                             Gather feedbacks from your employees and customers
                         </div>
                     </div>
                     <div class="my-3">
-                        <a class="o_survey_load_sample h3 text-center text-primary">Survey</a>
+                        <a class="x_survey_load_sample h3 text-center text-primary">Survey</a>
                     </div>
-                    <a class="btn btn-outline-primary o_survey_load_sample"><span>Try It</span></a>
+                    <a class="btn btn-outline-primary x_survey_load_sample"><span>Try It</span></a>
                 </div>
-                <div class="col-sm-3 o_survey_sample_container" action="action_load_sample_assessment">
-                    <div class="o_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
+                <div class="col-sm-3 x_survey_sample_container" action="action_load_sample_assessment">
+                    <div class="x_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
                         <img src="/survey/static/src/img/survey_sample_assessment.png" class="img-fluid"/>
-                        <div class="o_survey_sample_tile_cover o_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
+                        <div class="x_survey_sample_tile_cover x_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
                             Handle quiz &amp; certifications
                         </div>
                     </div>
                     <div class="my-3">
-                        <a class="o_survey_load_sample h3 text-center text-primary">Assessment</a>
+                        <a class="x_survey_load_sample h3 text-center text-primary">Assessment</a>
                     </div>
-                    <a class="btn btn-outline-primary o_survey_load_sample"><span>Try It</span></a>
+                    <a class="btn btn-outline-primary x_survey_load_sample"><span>Try It</span></a>
                 </div>
-                <div class="col-sm-3 o_survey_sample_container" action="action_load_sample_live_session">
-                    <div class="o_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
+                <div class="col-sm-3 x_survey_sample_container" action="action_load_sample_live_session">
+                    <div class="x_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
                         <img src="/survey/static/src/img/survey_sample_live_session.png" class="img-fluid"/>
-                        <div class="o_survey_sample_tile_cover o_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
+                        <div class="x_survey_sample_tile_cover x_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
                             Add some fun to your presentations by sharing questions live
                         </div>
                     </div>
                     <div class="my-3">
-                        <a class="o_survey_load_sample h3 text-center text-primary">Live Session</a>
+                        <a class="x_survey_load_sample h3 text-center text-primary">Live Session</a>
                     </div>
-                    <a class="btn btn-outline-primary o_survey_load_sample"><span>Try It</span></a>
+                    <a class="btn btn-outline-primary x_survey_load_sample"><span>Try It</span></a>
                 </div>
-                <div class="col-sm-3 o_survey_sample_container" action="action_load_sample_custom">
-                    <div class="o_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
+                <div class="col-sm-3 x_survey_sample_container" action="action_load_sample_custom">
+                    <div class="x_survey_sample_tile position-relative w-100 d-flex align-items-center justify-content-center m-auto">
                         <img src="/survey/static/src/img/survey_sample_custom.png" class="img-fluid"/>
-                        <div class="o_survey_sample_tile_cover o_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
+                        <div class="x_survey_sample_tile_cover x_survey_load_sample w-100 h-100 position-absolute rounded-circle text-center text-white p-3">
                             Create a custom survey from scratch
                         </div>
                     </div>
                     <div class="my-3">
-                        <a class="o_survey_load_sample h3 text-center text-primary">Custom</a>
+                        <a class="x_survey_load_sample h3 text-center text-primary">Custom</a>
                     </div>
-                    <a class="btn btn-outline-primary o_survey_load_sample"><span>Try It</span></a>
+                    <a class="btn btn-outline-primary x_survey_load_sample"><span>Try It</span></a>
                 </div>
             </div>
         </field>

@@ -17,8 +17,8 @@ export class ProjectTaskStateSelection extends StateSelectionField {
             isStateButtonHighlighted: false,
         });
         this.icons = {
-            "01_in_progress": "o_status",
-            "03_approved": "o_status o_status_green",
+            "01_in_progress": "x_status",
+            "03_approved": "x_status x_status_green",
             "02_changes_requested": "fa fa-lg fa-exclamation-circle",
             "1_done": "fa fa-lg fa-check-circle",
             "1_canceled": "fa fa-lg fa-times-circle",
@@ -27,7 +27,7 @@ export class ProjectTaskStateSelection extends StateSelectionField {
         this.colorIcons = {
             "01_in_progress": "",
             "03_approved": "text-success",
-            "02_changes_requested": "o_status_changes_requested",
+            "02_changes_requested": "x_status_changes_requested",
             "1_done": "text-success",
             "1_canceled": "text-danger",
             "04_waiting_normal": "",
@@ -134,7 +134,7 @@ export class ProjectTaskStateSelection extends StateSelectionField {
         if (this.isView(['activity', 'kanban', 'list', 'calendar']) || this.env.isSmall) {
             return 'btn btn-link d-flex p-0';
         }
-        return 'o_state_button btn rounded-pill ' + this.colorButton[currentValue];
+        return 'x_state_button btn rounded-pill ' + this.colorButton[currentValue];
     }
 
     async updateRecord(value) {

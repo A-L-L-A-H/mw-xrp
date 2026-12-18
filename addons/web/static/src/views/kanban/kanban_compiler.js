@@ -154,10 +154,10 @@ export class KanbanCompiler extends ViewCompiler {
         if (display === "right") {
             classNames.push("float-end");
         } else if (display === "full") {
-            classNames.push("o_text_block");
+            classNames.push("x_text_block");
         }
         if (bold) {
-            classNames.push("o_text_bold");
+            classNames.push("x_text_bold");
         }
         if (classNames.length > 0) {
             const clsFormatted = isSpan

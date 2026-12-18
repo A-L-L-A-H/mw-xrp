@@ -7,8 +7,8 @@
                 <button t-on-click="() => this.props.print()" type="button" class="btn btn-primary">Print</button>
             </t>
             <t t-set-slot="control-panel-always-buttons">
-                <div class="o_cp_buttons">
-                    <div class="o_list_buttons o_mrp_bom_report_buttons d-xl-flex gap-xl-1">
+                <div class="x_cp_buttons">
+                    <div class="x_list_buttons x_mrp_bom_report_buttons d-xl-flex gap-xl-1">
                         <t t-if="props.showVariants">
                             <button t-on-click="() => this.props.print(true)" type="button" class="btn btn-secondary text-nowrap">Print All Variants</button>
                         </t>
@@ -23,7 +23,7 @@
                     <label class="visually-hidden" for="bom_quantity">Quantity</label>
                     <div t-attf-class="input-group align-items-center">
                         <div class="col-4 col-md-auto pe-2 fw-bold">Quantity</div>
-                        <input id="bom_quantity" type="number" step="any" t-on-change="ev => this.updateQuantity(ev)" t-on-keypress="ev => this.onKeyPress(ev)" t-att-value="props.bomQuantity" min="1" class="o_input form-control rounded-0"/>
+                        <input id="bom_quantity" type="number" step="any" t-on-change="ev => this.updateQuantity(ev)" t-on-keypress="ev => this.onKeyPress(ev)" t-att-value="props.bomQuantity" min="1" class="x_input form-control rounded-0"/>
                         <div t-if="props.showOptions.uom" t-out="props.uomName" class="d-flex align-items-center text-muted small lh-sm">Quantity</div>
                     </div>
                     <t t-if="props.showVariants">

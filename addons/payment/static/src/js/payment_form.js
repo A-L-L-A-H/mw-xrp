@@ -9,12 +9,12 @@ import { renderToMarkup } from '@web/core/utils/render';
 import { RPCError } from '@web/core/network/rpc_service';
 
 publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
-    selector: '#o_payment_form',
+    selector: '#x_payment_form',
     events: Object.assign({}, publicWidget.Widget.prototype.events, {
-        'click [name="o_payment_radio"]': '_selectPaymentOption',
-        'click [name="o_payment_delete_token"]': '_fetchTokenData',
-        'click [name="o_payment_expand_button"]': '_hideExpandButton',
-        'click [name="o_payment_submit_button"]': '_submitForm',
+        'click [name="x_payment_radio"]': '_selectPaymentOption',
+        'click [name="x_payment_delete_token"]': '_fetchTokenData',
+        'click [name="x_payment_expand_button"]': '_hideExpandButton',
+        'click [name="x_payment_submit_button"]': '_submitForm',
     }),
 
     // #=== WIDGET LIFECYCLE ===#
@@ -39,7 +39,7 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
         await this._super(...arguments);
 
         // Expand the payment form of the selected payment option if there is only one.
-        const checkedRadio = document.querySelector('input[name="o_payment_radio"]:checked');
+        const checkedRadio = document.querySelector('input[name="x_payment_radio"]:checked');
         if (checkedRadio) {
             await this._expandInlineForm(checkedRadio);
             this._enableButton(false);
@@ -126,7 +126,7 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
         ev.stopPropagation();
         ev.preventDefault();
 
-        const checkedRadio = this.el.querySelector('input[name="o_payment_radio"]:checked');
+        const checkedRadio = this.el.querySelector('input[name="x_payment_radio"]:checked');
 
         // Block the entire UI to prevent fiddling with other widgets.
         this._disableButton(true);
@@ -153,7 +153,7 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
             }
             const inlineForm = this._getInlineForm(checkedRadio);
             this.paymentContext.tokenizationRequested = inlineForm?.querySelector(
-                '[name="o_payment_tokenize_checkbox"]'
+                '[name="x_payment_tokenize_checkbox"]'
             )?.checked ?? this.paymentContext['mode'] === 'validation';
             await this._initiatePaymentFlow(providerCode, paymentOptionId, pmCode, flow);
         }
@@ -197,7 +197,7 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
      */
     _showInputs() {
         // Show the tokenization checkbox and its label.
-        const tokenizeContainer = this.el.querySelector('[name="o_payment_tokenize_container"]');
+        const tokenizeContainer = this.el.querySelector('[name="x_payment_tokenize_container"]');
         tokenizeContainer?.classList.remove('d-none');
 
         // Show the submit button.
@@ -216,7 +216,7 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
      */
     _hideInputs() {
         // Hide the tokenization checkbox and its label.
-        const tokenizeContainer = this.el.querySelector('[name="o_payment_tokenize_container"]');
+        const tokenizeContainer = this.el.querySelector('[name="x_payment_tokenize_container"]');
         tokenizeContainer?.classList.add('d-none');
 
         // Hide the submit button.
@@ -274,7 +274,7 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
      * @return {void}
      */
     _collapseInlineForms() {
-        this.el.querySelectorAll('[name="o_payment_inline_form"]').forEach(inlineForm => {
+        this.el.querySelectorAll('[name="x_payment_inline_form"]').forEach(inlineForm => {
             inlineForm.classList.add('d-none');
         });
     },
@@ -448,7 +448,7 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
         const div = document.createElement('div');
         div.innerHTML = processingValues['redirect_form_html'];
         const redirectForm = div.querySelector('form');
-        redirectForm.setAttribute('id', 'o_payment_redirect_form');
+        redirectForm.setAttribute('id', 'x_payment_redirect_form');
         redirectForm.setAttribute('target', '_top');  // Ensures redirections when in an iframe.
 
         // Submit the form.
@@ -516,8 +516,8 @@ publicWidget.registry.PaymentForm = publicWidget.Widget.extend({
      * @return {Element | null} The inline form of the selected payment option, if any.
      */
     _getInlineForm(radio) {
-        const inlineFormContainer = radio.closest('[name="o_payment_option"]');
-        return inlineFormContainer?.querySelector('[name="o_payment_inline_form"]');
+        const inlineFormContainer = radio.closest('[name="x_payment_option"]');
+        return inlineFormContainer?.querySelector('[name="x_payment_inline_form"]');
     },
 
     /**

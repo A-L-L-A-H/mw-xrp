@@ -1,4 +1,4 @@
-@keyframes o-draggable-bounce {
+@keyframes x-draggable-bounce {
     0% {
         transform: scale(1);
     }
@@ -10,16 +10,16 @@
     }
 }
 
-.o_draggable {
+.x_draggable {
     -webkit-touch-callout: none; // for iOS
 }
 
-.o_dragged {
+.x_dragged {
     z-index: 1000;
     pointer-events: none;
 }
 
-.o_touch_bounce {
-    animation: o-draggable-bounce .4s forwards;
+.x_touch_bounce {
+    animation: x-draggable-bounce .4s forwards;
     user-select: none;
 }

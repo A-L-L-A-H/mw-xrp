@@ -190,7 +190,7 @@
                         </div>
                         <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
                         <field name="active_partner" required="0" readonly="1" invisible="1"/>
-                        <div class="alert alert-info text-center o_form_header"
+                        <div class="alert alert-info text-center x_form_header"
                             invisible="active and active_partner or not active and not active_partner or active and not active_partner"
                             role="alert">
                           <a class="close" data-bs-dismiss="alert" href="#">x</a>
@@ -231,7 +231,7 @@
                                     <group string="Localization" name="preferences">
                                         <field name="active" invisible="1"/>
                                         <label for="lang" />
-                                        <div class="o_row">
+                                        <div class="x_row">
                                             <field name="lang" required="1"/>
                                             <button
                                                 type="action"
@@ -275,7 +275,7 @@
             <field name="name">res.users.kanban</field>
             <field name="model">res.users</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile">
+                <kanban class="x_kanban_mobile">
                     <field name="id"/>
                     <field name="name"/>
                     <field name="login"/>
@@ -285,7 +285,7 @@
                     <templates>
                         <t t-name="kanban-box">
                             <div t-attf-class="oe_kanban_global_click">
-                                <div class="o_kanban_image">
+                                <div class="x_kanban_image">
                                     <img alt="Avatar" t-att-src="kanban_image('res.users', 'avatar_128', record.id.raw_value)"/>
                                 </div>
                                 <div class="oe_kanban_details">
@@ -438,7 +438,7 @@
                                 </group>
                                 <group>
                                     <label for="lang"/>
-                                    <div class="o_row">
+                                    <div class="x_row">
                                         <field name="lang" required="1" readonly="0"/>
                                         <button
                                             type="action"
@@ -478,7 +478,7 @@
                                 <div class="text-muted" colspan="2">
                                     API Keys are used to connect to XRP from external tools without the need for a password or Two-factor Authentication.
                                     <a href="/doc/developer/misc/api/external_api.html#api-keys" target="_blank">
-                                        <i title="Documentation" class="fa fa-fw o_button_icon fa-info-circle"></i>
+                                        <i title="Documentation" class="fa fa-fw x_button_icon fa-info-circle"></i>
                                         Learn more
                                     </a>
                                 </div>

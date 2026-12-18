@@ -39,7 +39,7 @@
 
 export const globalFiltersFieldMatchers = {};
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 import { CommandResult } from "@spreadsheet/o_spreadsheet/cancelled_reason";
 import { checkFilterValueIsValid } from "@spreadsheet/global_filters/helpers";
 import { _t } from "@web/core/l10n/translation";

@@ -4,34 +4,34 @@
 
 // Automatically update bootstrap colors map (unused by BS itself)
 $colors: () !default;
-@each $name, $color in $o-color-palette {
-    $colors: map-merge(('#{$name}': o-color($color)), $colors);
+@each $name, $color in $x-color-palette {
+    $colors: map-merge(('#{$name}': x-color($color)), $colors);
 }
 
-$o-btn-bg-colors: () !default;
-$o-btn-border-colors: () !default;
+$x-btn-bg-colors: () !default;
+$x-btn-border-colors: () !default;
 @if not (variable-exists('prevent-backend-colors-alteration') and $prevent-backend-colors-alteration) {
-    $o-btn-bg-colors: map-merge((
-        'primary': o-color('o-cc1-btn-primary'),
-        'secondary': o-color('o-cc1-btn-secondary'),
-    ), $o-btn-bg-colors);
-    $o-btn-border-colors: map-merge((
-        'primary': o-color('o-cc1-btn-primary-border'),
-        'secondary': o-color('o-cc1-btn-secondary-border'),
-    ), $o-btn-border-colors);
+    $x-btn-bg-colors: map-merge((
+        'primary': x-color('x-cc1-btn-primary'),
+        'secondary': x-color('x-cc1-btn-secondary'),
+    ), $x-btn-bg-colors);
+    $x-btn-border-colors: map-merge((
+        'primary': x-color('x-cc1-btn-primary-border'),
+        'secondary': x-color('x-cc1-btn-secondary-border'),
+    ), $x-btn-border-colors);
 }
 
 // Automatically extend bootstrap to create theme background/text/button classes
 $theme-colors: () !default;
-@each $name, $color in $o-theme-color-palette {
-    $theme-colors: map-merge(('#{$name}': o-color($color)), $theme-colors);
+@each $name, $color in $x-theme-color-palette {
+    $theme-colors: map-merge(('#{$name}': x-color($color)), $theme-colors);
 }
 
 // Automatically extend bootstrap gray palette (the theme palette is supposed to
 // at least declare white and black)
 $grays: () !default;
-@each $name, $color in $o-gray-color-palette {
-    $grays: map-merge(('#{$name}': o-color($color)), $grays);
+@each $name, $color in $x-gray-color-palette {
+    $grays: map-merge(('#{$name}': x-color($color)), $grays);
 }
 
 // Detach colors that are used for backend UI (see comment linked to the
@@ -83,7 +83,7 @@ $gray-800: map-get($grays, '800') !default;
 $gray-900: map-get($grays, '900') !default;
 $black: map-get($grays, 'black') !default;
 
-$o-color-system-initialized: true;
+$x-color-system-initialized: true;
 
 // This was added by compatibility but it actually became a nice behavior: the
 // bootstrap default "small" behavior will use the ratio of the configured base
@@ -91,9 +91,9 @@ $o-color-system-initialized: true;
 // "small" font size. Grep: SMALLER_FONT_SIZE_RATIO.
 $small-font-size: if(
     variable-exists('font-size-base'),
-    ($o-small-font-size / $font-size-base) * 1em,
+    ($x-small-font-size / $font-size-base) * 1em,
     null
 ) !default;
-$small-twelve-font-size: ($o-small-twelve-font-size / 1rem) * 1em !default;
-$small-ten-font-size: ($o-small-ten-font-size / 1rem) * 1em !default;
-$small-eight-font-size: ($o-small-eight-font-size / 1rem) * 1em !default;
+$small-twelve-font-size: ($x-small-twelve-font-size / 1rem) * 1em !default;
+$small-ten-font-size: ($x-small-ten-font-size / 1rem) * 1em !default;
+$small-eight-font-size: ($x-small-eight-font-size / 1rem) * 1em !default;

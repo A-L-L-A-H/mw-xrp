@@ -1,10 +1,10 @@
 // ------- List renderer -------
-.o_list_renderer {
+.x_list_renderer {
     --ListRenderer-table-padding-x: #{$table-cell-padding-x-sm};
     --ListRenderer-thead-padding-y: #{map-get($spacers, 4)};
-    --ListRenderer-thead-bg-color:  #{$o-webclient-background-color};
+    --ListRenderer-thead-bg-color:  #{$x-webclient-background-color};
     --ListRenderer-thead-border-end-color: #{$border-color};
-    --ListRenderer-tfoot-bg-color: #{$o-list-footer-bg-color};
+    --ListRenderer-tfoot-bg-color: #{$x-list-footer-bg-color};
 
     margin-left: var(--ListRenderer-margin-x, unset);
     margin-right: var(--ListRenderer-margin-x, unset);
@@ -13,8 +13,8 @@
     @include media-breakpoint-up(md) {
         height: 100%;
 
-        .o_list_table thead {
-            @include o-position-sticky(0);
+        .x_list_table thead {
+            @include x-position-sticky(0);
             z-index: 1;
         }
     }
@@ -24,13 +24,13 @@
         background-clip: padding-box;
     }
 
-    .o_list_view & {
+    .x_list_view & {
         --ListRenderer-thead-padding-y: #{$table-cell-padding-y-sm};
-        --ListRenderer-table-padding-x: #{$o-horizontal-padding};
+        --ListRenderer-table-padding-x: #{$x-horizontal-padding};
     }
 
-    .o_list_table {
-        --table-bg: #{$o-view-background-color};
+    .x_list_table {
+        --table-bg: #{$x-view-background-color};
 
 
         // We need this to be collapse because we want to add a border on the rows
@@ -61,7 +61,7 @@
                 color: $headings-color;
             }
 
-            .o_list_number_th {
+            .x_list_number_th {
                 /*rtl:ignore*/
                 text-align: right;
             }
@@ -72,42 +72,42 @@
             border-top-width: 0;
         }
 
-        tbody > tr > td:not(.o_list_record_selector) {
-            &:not(.o_handle_cell):not(.o_list_button):not(.o_list_record_remove):not(.o_list_record_open_form_view) {
+        tbody > tr > td:not(.x_list_record_selector) {
+            &:not(.x_handle_cell):not(.x_list_button):not(.x_list_record_remove):not(.x_list_record_open_form_view) {
                 --fieldWidget-display: block; // Will affect inner components (see fields.scss)
 
                 display: table-cell;
                 @include text-truncate();
 
-                .o_field_priority .fa, .o_field_list_activity .fa {
-                    line-height: $o-line-size;
+                .x_field_priority .fa, .x_field_list_activity .fa {
+                    line-height: $x-line-size;
                 }
 
-                &.o_list_text {
+                &.x_list_text {
                     white-space: pre-wrap;
                 }
             }
 
-            &.o_list_number {
+            &.x_list_number {
                 /*rtl:ignore*/
                 text-align: right;
                 /*rtl:ignore*/
                 direction : ltr;
             }
-            &.o_list_text {
+            &.x_list_text {
                 word-wrap: break-word;
-                .o_field_widget textarea.o_input {
+                .x_field_widget textarea.x_input {
                     vertical-align: top;
                 }
             }
-            &.o_list_char.o_color_cell .o_field_color {
+            &.x_list_char.x_color_cell .x_field_color {
                 width: 17px;
                 height: 17px;
             }
-            &.o_color_picker_cell .o_field_color_picker .o_colorlist {
+            &.x_color_picker_cell .x_field_color_picker .x_colorlist {
                 justify-content: flex-end;
             }
-            &.o_list_button {
+            &.x_list_button {
                 white-space: nowrap;
                 > button {
                     padding: 0 5px;
@@ -118,14 +118,14 @@
             }
 
             // ------- Decrease table's inner content "visual depth" -------
-            &:first-of-type > tr:first-child:not(.o_group_header) {
+            &:first-of-type > tr:first-child:not(.x_group_header) {
                 box-shadow: inset 0px 5px 10px -4px rgba(black, 0.15);
             }
         }
-        &.o_list_computing_widths {
+        &.x_list_computing_widths {
             > tbody > tr > td {
-                &.o_list_text, // text field, className on the td
-                > .o_field_text {
+                &.x_list_text, // text field, className on the td
+                > .x_field_text {
                     // text field with widget, className inside the td
                     white-space: pre !important;
                 }
@@ -134,13 +134,13 @@
 
         tfoot {
             > tr > td {
-                color: $o-list-footer-color;
-                background-color: $o-list-footer-bg-color;
-                font-weight: $o-list-footer-font-weight;
-                @include o-text-overflow(table-cell);
+                color: $x-list-footer-color;
+                background-color: $x-list-footer-bg-color;
+                font-weight: $x-list-footer-font-weight;
+                @include x-text-overflow(table-cell);
             }
 
-            .o_list_number {
+            .x_list_number {
                 /*rtl:ignore*/
                 text-align: right;
                 /*rtl:ignore*/
@@ -148,27 +148,27 @@
             }
         }
 
-        .o_column_sortable:not(.o_handle_cell) {
+        .x_column_sortable:not(.x_handle_cell) {
             user-select: none;  // Prevent unwanted selection while sorting
         }
 
-        .o_list_record_selector {
-            width: 40px;  // Don't force to keep o_group_name width dynamic
+        .x_list_record_selector {
+            width: 40px;  // Don't force to keep x_group_name width dynamic
             vertical-align: middle;
         }
 
-        .o_list_record_remove, .o_handle_cell, .o_list_record_open_form_view {
+        .x_list_record_remove, .x_handle_cell, .x_list_record_open_form_view {
             width: 1px;  // to prevent the column to expand
         }
 
 
-        .o_list_table_ungrouped {
-            .o_list_controller {
+        .x_list_table_ungrouped {
+            .x_list_controller {
                 max-width: 35px !important;
             }
         }
 
-        .o_list_record_remove button, .o_list_record_open_form_view button {
+        .x_list_record_remove button, .x_list_record_open_form_view button {
             padding: 0px;
             background: none;
             border-style: none;
@@ -176,36 +176,36 @@
             cursor: pointer;
         }
 
-        .o_keyboard_navigation {
+        .x_keyboard_navigation {
             th:focus-within, td:focus-within {
                 --table-accent-bg: none;
-                background-color: $o-form-lightsecondary;
+                background-color: $x-form-lightsecondary;
                 outline: none;
             }
         }
 
         // It's important that this appears after the keyboard navigation.
-        // Otherwise, o_keyboard_navigation will override the background color
+        // Otherwise, x_keyboard_navigation will override the background color
         // of the focused cell.
-        .o_selected_row {
+        .x_selected_row {
             th:focus-within, td:focus-within {
                 --table-accent-bg: none;
-                background-color: $o-view-background-color;
+                background-color: $x-view-background-color;
             }
         }
 
         // Grouped list views
-        tbody > tr.o_group_header {
+        tbody > tr.x_group_header {
             > th,
             > td {
                 vertical-align: middle;
                 padding-top: 5px;
                 padding-bottom: 5px;
             }
-            .o_group_name {
-                @include o-text-overflow(table-cell);
+            .x_group_name {
+                @include x-text-overflow(table-cell);
             }
-            .o_group_buttons {
+            .x_group_buttons {
                 display: inline-block;
                 margin-left: 10px;
 
@@ -214,7 +214,7 @@
                     padding-bottom: 0;
                 }
             }
-            .o_pager {
+            .x_pager {
                 cursor: text;
                 user-select: none;
                 text-align: right;
@@ -223,18 +223,18 @@
                 margin-top: -2px;
                 margin-bottom: -2px;
 
-                .o_pager_previous,
-                .o_pager_next {
+                .x_pager_previous,
+                .x_pager_next {
                     max-height: 30px;
                     padding: 0 5px;
-                    background-color: lighten($o-brand-lightsecondary, 10%);
+                    background-color: lighten($x-brand-lightsecondary, 10%);
                     &:hover {
-                        background-color: $o-brand-lightsecondary;
+                        background-color: $x-brand-lightsecondary;
                     }
                 }
             }
-            .o_group_caret {
-                margin-inline-start: calc(var(--o-list-group-level, 0) * #{map-get($spacers, 4)});
+            .x_group_caret {
+                margin-inline-start: calc(var(--x-list-group-level, 0) * #{map-get($spacers, 4)});
             }
         }
         tbody + tbody {
@@ -242,18 +242,18 @@
         }
 
 
-        .o_data_cell.o_text_overflow,
-        .o_data_cell.o_invisible_modifier {
+        .x_data_cell.x_text_overflow,
+        .x_data_cell.x_invisible_modifier {
             // Override display: none to keep table cells aligned. Note: cannot use
             // 'initial' as it will force them to 'inline', not 'table-cell'.
             display: table-cell !important;
         }
 
-        &.o_resizing tr > :not(.o_column_resizing) {
+        &.x_resizing tr > :not(.x_column_resizing) {
             opacity: 0.5;
         }
 
-        &.o_empty_list {
+        &.x_empty_list {
             table-layout: fixed;
         }
 
@@ -261,78 +261,78 @@
             position: relative;
         }
 
-        span.o_resize {
+        span.x_resize {
             cursor: col-resize;
         }
 
-        .o_list_open_form_view {
+        .x_list_open_form_view {
             width: 64px;
             min-width: 64px
         }
 
-        .o_list_actions_header {
+        .x_list_actions_header {
             width: 32px;
             min-width: 32px;
             background-color: var(--ListRenderer-thead-bg-color);
         }
 
-        .o_data_row.o_list_no_open {
+        .x_data_row.x_list_no_open {
             cursor: default;
         }
 
-        .o_data_row:not(.o_selected_row) .o_data_cell {
+        .x_data_row:not(.x_selected_row) .x_data_cell {
             // Boolean fields in non-selected rows completely disabled.
             .form-check {
                 pointer-events: none;
             }
 
             // These widgets enable the checkbox if there is no readonly modifier.
-            &.o_boolean_button_cell,
-            &.o_boolean_favorite_cell,
-            &.o_boolean_toggle_cell,
-            &.o_toggle_button_cell {
-                > .o_field_widget:not(.o_readonly_modifier) .form-check {
+            &.x_boolean_button_cell,
+            &.x_boolean_favorite_cell,
+            &.x_boolean_toggle_cell,
+            &.x_toggle_button_cell {
+                > .x_field_widget:not(.x_readonly_modifier) .form-check {
                     pointer-events: auto;
                 }
             }
         }
 
-        .o_data_row:not(.o_selected_row) {
-            .o_list_many2one,
-            .o_list_char,
-            .o_list_activity_cell,
-            .o_list_number {
+        .x_data_row:not(.x_selected_row) {
+            .x_list_many2one,
+            .x_list_char,
+            .x_list_activity_cell,
+            .x_list_number {
                 white-space: nowrap;
-                .o_field_widget:not(.o_row_handle):not(.o_field_handle):not(.o_field_badge) {
+                .x_field_widget:not(.x_row_handle):not(.x_field_handle):not(.x_field_badge) {
                     display: inline;
-                    &.o_field_percent_pie{
-                        @include o-text-overflow(inline-flex);
-                        span.o_pie_text{
-                            @include o-text-overflow(none);
+                    &.x_field_percent_pie{
+                        @include x-text-overflow(inline-flex);
+                        span.x_pie_text{
+                            @include x-text-overflow(none);
                         }
                     }
-                    span:not(.o_m2o_avatar) {
-                        @include o-text-overflow(inline);
+                    span:not(.x_m2o_avatar) {
+                        @include x-text-overflow(inline);
                     }
                 }
             }
         }
 
-        .o_data_row.o_selected_row > .o_data_cell {
+        .x_data_row.x_selected_row > .x_data_cell {
 
-            > .o_field_widget:not(.o_readonly_modifier):not(.o_invisible_modifier) {
+            > .x_field_widget:not(.x_readonly_modifier):not(.x_invisible_modifier) {
                 width: 100%;
-                .o_input {
+                .x_input {
                     border: none;
                     padding: 0;
                     margin: 0;
                     width: 100%;
                 }
-                &.o_field_text {
+                &.x_field_text {
                     vertical-align: top;
                 }
-                .o_field_many2one_selection {
-                    .o_external_button {
+                .x_field_many2one_selection {
+                    .x_external_button {
                         padding: 0;
                         border: none;
                         background-color: inherit;
@@ -340,31 +340,31 @@
                         font-size: 12px;
                     }
                 }
-                &.o_field_monetary input {
+                &.x_field_monetary input {
                     width: 0; // override width: 100px and let flex makes this input grow
                     margin: 0 4px;
                 }
-                .o_field_many2one_avatar {
+                .x_field_many2one_avatar {
                     display: flex;
                 }
-                &.o_field_badge {
+                &.x_field_badge {
                     width: auto; // override width: 100% to keep the optimal badge width
                 }
-                .o_input_dropdown,
-                .o_datepicker {
-                    > .o_input {
+                .x_input_dropdown,
+                .x_datepicker {
+                    > .x_input {
                         padding-right: 15px; // to prevent caret overlapping
                     }
-                    > .o_dropdown_button,
-                    .o_datepicker_button {
+                    > .x_dropdown_button,
+                    .x_datepicker_button {
                         margin-right: 5px;
-                        @include o-position-absolute(0, 0);
+                        @include x-position-absolute(0, 0);
                     }
                 }
-                > input.o_field_translate,
-                textarea.o_field_translate {
+                > input.x_field_translate,
+                textarea.x_field_translate {
                     padding-right: 25px;
-                    + span.o_field_translate {
+                    + span.x_field_translate {
                         margin-left: -35px;
                         padding: 0px 1px;
                         text-align: right;
@@ -373,14 +373,14 @@
                         font-size: 12px;
                     }
                 }
-                > .o_row_handle {
+                > .x_row_handle {
                     visibility: hidden; // hide sequence when editing
                 }
             }
         }
 
-        .o_field_x2many_list_row_add,
-        .o_group_field_row_add {
+        .x_field_x2many_list_row_add,
+        .x_group_field_row_add {
             a:focus,
             a:active,
             button:focus,
@@ -397,11 +397,11 @@
         }
     }
 
-    .o_data_row.o_selected_row > .o_data_cell.o_required_modifier:not(.o_readonly_modifier) {
-        border-bottom: 1px solid $o-input-border-required;
+    .x_data_row.x_selected_row > .x_data_cell.x_required_modifier:not(.x_readonly_modifier) {
+        border-bottom: 1px solid $x-input-border-required;
     }
 
-    .o_data_row.o_selected_row > .o_data_cell.o_invalid_cell:not(.o_readonly_modifier) {
+    .x_data_row.x_selected_row > .x_data_cell.x_invalid_cell:not(.x_readonly_modifier) {
         border-bottom: 1px solid $danger;
     }
 
@@ -419,10 +419,10 @@
     So we apply some rules to have the style wanted:
     */
     // 1. we set the global separator (gray line) of the table on the row (bottom) and not on the cell (bottom)
-    .o_data_row {
+    .x_data_row {
         border-bottom-width: 1px;
 
-        &:not(.o_selected_row):not(.o_data_row_selected):focus-within > * {
+        &:not(.x_selected_row):not(.x_data_row_selected):focus-within > * {
             $-focus-bg: mix($table-color, $table-bg, percentage($table-hover-bg-factor + 0.1));
 
             --#{$variable-prefix}table-accent-bg: #{$-focus-bg};
@@ -430,15 +430,15 @@
     }
 
     // 2. we remove the bottom border (added by BS5) on all cells (this force to show the top border of selected cell)
-    .o_data_row > .o_data_cell {
+    .x_data_row > .x_data_cell {
         border-bottom-width: 0;
     }
     // 3. we add only a bottom border to selected cells (this force to show the bottom border of the selected cell)
-    .o_data_row.o_data_row_selected > .o_data_cell {
+    .x_data_row.x_data_row_selected > .x_data_cell {
         border-bottom-width: 1px;
     }
 
-    .o_data_row.o_dragged {
+    .x_data_row.x_dragged {
         display: flex;
 
         > td {
@@ -447,18 +447,18 @@
         }
     }
 
-    .o_optional_columns_dropdown .dropdown-item .o-checkbox .text-truncate {
+    .x_optional_columns_dropdown .dropdown-item .x-checkbox .text-truncate {
         max-width: 30em;
     }
 }
 
 @include media-breakpoint-down(md) {
-    .o_data_row_selected {
+    .x_data_row_selected {
         user-select: none; // Prevent text selection when editing
     }
 
-    .o_web_client.o_touch_device .o_content table.o_list_table.table tr > {
-        .o_list_record_selector:first-child {
+    .x_web_client.x_touch_device .x_content table.x_list_table.table tr > {
+        .x_list_record_selector:first-child {
             display: none;
 
             // first-child will be hidden so add left padding to second child
@@ -470,25 +470,25 @@
 }
 
 // ------- Sample mode -------
-.o_list_view .o_view_sample_data {
-    .o_list_table {
+.x_list_view .x_view_sample_data {
+    .x_list_table {
         cursor: default !important;
     }
 
-    .o_data_row,
-    .o_list_footer,
-    .o_group_header,
-    thead .o_list_record_selector {
-        @include o-sample-data-disabled;
+    .x_data_row,
+    .x_list_footer,
+    .x_group_header,
+    thead .x_list_record_selector {
+        @include x-sample-data-disabled;
     }
 }
 
-.o_list_view .o_list_buttons {
+.x_list_view .x_list_buttons {
     > * {
         margin: auto 0;
     }
 }
 
-.modal-footer .o_list_selection_box {
+.modal-footer .x_list_selection_box {
     margin-bottom: 0rem !important;
 }

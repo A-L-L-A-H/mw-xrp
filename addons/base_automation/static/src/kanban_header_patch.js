@@ -90,7 +90,7 @@ registry.category("kanban_header_config_items").add(
         label: _t("Automations"),
         method: "openAutomations",
         isVisible: ({ permissions }) => permissions.canEditAutomations,
-        class: "o_column_automations",
+        class: "x_column_automations",
     },
     { sequence: 25, force: true }
 );

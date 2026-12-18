@@ -56,7 +56,7 @@ export function getJQueryElementFromSelector(selector, $target) {
     $target = $target || $(document);
     const iframeSplit = typeof selector === "string" && selector.match(/(.*\biframe[^ ]*)(.*)/);
     if (iframeSplit && iframeSplit[2]) {
-        var $iframe = $target.find(`${iframeSplit[1]}:not(.o_ignore_in_tour)`);
+        var $iframe = $target.find(`${iframeSplit[1]}:not(.x_ignore_in_tour)`);
         if ($iframe.is('[is-ready="false"]')) {
             return $();
         }
@@ -83,7 +83,7 @@ export function getConsumeEventType(element, runCommand) {
     const tag = tagName.toLowerCase();
 
     // Many2one
-    if (classList.contains("o_field_many2one")) {
+    if (classList.contains("x_field_many2one")) {
         return "autocompleteselect";
     }
 
@@ -96,7 +96,7 @@ export function getConsumeEventType(element, runCommand) {
     ) {
         if (
             utils.isSmall() &&
-            element.closest(".o_field_widget")?.matches(".o_field_many2one, .o_field_many2many")
+            element.closest(".x_field_widget")?.matches(".x_field_many2one, .x_field_many2many")
         ) {
             return "click";
         }
@@ -117,8 +117,8 @@ export function getConsumeEventType(element, runCommand) {
             return "sort";
         }
         if (
-            (/^drag_and_drop_native/.test(runCommand) && classList.contains("o_draggable")) ||
-            element.closest(".o_draggable")
+            (/^drag_and_drop_native/.test(runCommand) && classList.contains("x_draggable")) ||
+            element.closest(".x_draggable")
         ) {
             return "pointerdown";
         }
@@ -450,7 +450,7 @@ export const stepUtils = {
     showAppsMenuItem() {
         return {
             edition: "community",
-            trigger: ".o_navbar_apps_menu button",
+            trigger: ".x_navbar_apps_menu button",
             auto: true,
             position: "bottom",
         };
@@ -459,7 +459,7 @@ export const stepUtils = {
     toggleHomeMenu() {
         return {
             edition: "enterprise",
-            trigger: ".o_main_navbar .o_menu_toggle",
+            trigger: ".x_main_navbar .x_menu_toggle",
             content: markup(_t("Click on the <i>Home icon</i> to navigate across apps.")),
             position: "bottom",
         };
@@ -467,11 +467,11 @@ export const stepUtils = {
 
     autoExpandMoreButtons(extra_trigger) {
         return {
-            trigger: ".o-form-buttonbox",
+            trigger: ".x-form-buttonbox",
             extra_trigger: extra_trigger,
             auto: true,
             run: (actions) => {
-                const $more = $(".o-form-buttonbox .o_button_more");
+                const $more = $(".x-form-buttonbox .x_button_more");
                 if ($more.length) {
                     actions.click($more);
                 }
@@ -482,7 +482,7 @@ export const stepUtils = {
     goBackBreadcrumbsMobile(description, ...extraTrigger) {
         return extraTrigger.map((element) => ({
             mobile: true,
-            trigger: ".o_back_button",
+            trigger: ".x_back_button",
             extra_trigger: element,
             content: description,
             position: "bottom",
@@ -498,13 +498,13 @@ export const stepUtils = {
         return [
             this.showAppsMenuItem(),
             {
-                trigger: `.o_app[data-menu-xmlid="${dataMenuXmlid}"]`,
+                trigger: `.x_app[data-menu-xmlid="${dataMenuXmlid}"]`,
                 content: description,
                 position: "right",
                 edition: "community",
             },
             {
-                trigger: `.o_app[data-menu-xmlid="${dataMenuXmlid}"]`,
+                trigger: `.x_app[data-menu-xmlid="${dataMenuXmlid}"]`,
                 content: description,
                 position: "bottom",
                 edition: "enterprise",
@@ -517,7 +517,7 @@ export const stepUtils = {
     openBurgerMenu(extraTrigger) {
         return {
             mobile: true,
-            trigger: ".o_mobile_menu_toggle",
+            trigger: ".x_mobile_menu_toggle",
             extra_trigger: extraTrigger,
             content: _t("Open bugger menu."),
             position: "bottom",
@@ -530,17 +530,17 @@ export const stepUtils = {
             {
                 mobile: true,
                 auto: true,
-                trigger: ".o_statusbar_buttons",
+                trigger: ".x_statusbar_buttons",
                 extra_trigger: extraTrigger,
                 run: (actions) => {
-                    const $action = $(".o_statusbar_buttons .btn.dropdown-toggle:contains(Action)");
+                    const $action = $(".x_statusbar_buttons .btn.dropdown-toggle:contains(Action)");
                     if ($action.length) {
                         actions.click($action);
                     }
                 },
             },
             {
-                trigger: `.o_statusbar_buttons button:enabled:contains('${innerTextButton}')`,
+                trigger: `.x_statusbar_buttons button:enabled:contains('${innerTextButton}')`,
                 content: description,
                 position: "bottom",
             },
@@ -560,8 +560,8 @@ export const stepUtils = {
     simulateEnterKeyboardInSearchModal() {
         return {
             mobile: true,
-            trigger: ".o_searchview_input",
-            extra_trigger: ".modal:not(.o_inactive_modal) .dropdown-menu.o_searchview_autocomplete",
+            trigger: ".x_searchview_input",
+            extra_trigger: ".modal:not(.x_inactive_modal) .dropdown-menu.x_searchview_autocomplete",
             position: "bottom",
             run: (action) => {
                 const keyEventEnter = new KeyboardEvent("keydown", {
@@ -580,20 +580,20 @@ export const stepUtils = {
         return [
             {
                 mobile: true,
-                trigger: `.o_control_panel_navigation .btn .fa-search`,
+                trigger: `.x_control_panel_navigation .btn .fa-search`,
                 position: "bottom",
             },
             {
                 mobile: true,
-                trigger: ".o_searchview_input",
-                extra_trigger: `.modal:not(.o_inactive_modal) .modal-title:contains('${modalTitle}')`,
+                trigger: ".x_searchview_input",
+                extra_trigger: `.modal:not(.x_inactive_modal) .modal-title:contains('${modalTitle}')`,
                 position: "bottom",
                 run: `text ${valueSearched}`,
             },
             this.simulateEnterKeyboardInSearchModal(),
             {
                 mobile: true,
-                trigger: `.o_kanban_record .o_kanban_record_title :contains('${valueSearched}')`,
+                trigger: `.x_kanban_record .x_kanban_record_title :contains('${valueSearched}')`,
                 position: "bottom",
             },
         ].map((step) =>
@@ -614,14 +614,14 @@ export const stepUtils = {
         return [
             {
                 content: options.content || "save form",
-                trigger: ".o_form_button_save",
+                trigger: ".x_form_button_save",
                 extra_trigger: options.extra_trigger,
                 run: "click",
                 auto: true,
             },
             {
                 content: "wait for save completion",
-                trigger: ".o_form_readonly, .o_form_saved",
+                trigger: ".x_form_readonly, .x_form_saved",
                 run() {},
                 auto: true,
             },
@@ -637,7 +637,7 @@ export const stepUtils = {
         return [
             {
                 content: options.content || "exit the form",
-                trigger: ".o_form_button_cancel",
+                trigger: ".x_form_button_cancel",
                 extra_trigger: options.extra_trigger,
                 run: "click",
                 auto: true,
@@ -645,7 +645,7 @@ export const stepUtils = {
             {
                 content: "wait for cancellation to complete",
                 trigger:
-                    ".o_view_controller.o_list_view, .o_form_view > div > div > .o_form_readonly, .o_form_view > div > div > .o_form_saved",
+                    ".x_view_controller.x_list_view, .x_form_view > div > div > .x_form_readonly, .x_form_view > div > div > .x_form_saved",
                 run() {},
                 auto: true,
             },

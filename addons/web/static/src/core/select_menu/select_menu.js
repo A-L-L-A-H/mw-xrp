@@ -153,7 +153,7 @@ export class SelectMenu extends Component {
     onStateChanged({ open }) {
         this.isOpen = open;
         if (open) {
-            const selectedElement = document.querySelector(".o_select_active");
+            const selectedElement = document.querySelector(".x_select_active");
             if (selectedElement) {
                 scrollTo(selectedElement);
             }
@@ -169,9 +169,9 @@ export class SelectMenu extends Component {
 
     getItemClass(choice) {
         if (this.isOptionSelected(choice)) {
-            return "o_select_menu_item mb-1 o_select_active bg-primary fw-bolder fst-italic";
+            return "x_select_menu_item mb-1 x_select_active bg-primary fw-bolder fst-italic";
         } else {
-            return "o_select_menu_item mb-1";
+            return "x_select_menu_item mb-1";
         }
     }
 
@@ -196,7 +196,7 @@ export class SelectMenu extends Component {
     onSearchKeydown(ev) {
         if (ev.key === "ArrowDown" || ev.key === "Enter") {
             // Focus the first choice when navigating from the input using the arrow down key
-            const target = ev.target.parentElement.querySelector(".o_select_menu_item");
+            const target = ev.target.parentElement.querySelector(".x_select_menu_item");
             ev.target.classList.remove("focus");
             target?.classList.add("focus");
             target?.focus();
@@ -204,7 +204,7 @@ export class SelectMenu extends Component {
         }
         if (ev.key === "Enter" && this.state.choices.length === 1) {
             // When there is only one displayed option, the enter key selects the value
-            ev.target.parentElement.querySelector(".o_select_menu_item").click();
+            ev.target.parentElement.querySelector(".x_select_menu_item").click();
         }
     }
 

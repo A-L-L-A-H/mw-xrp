@@ -50,7 +50,7 @@
                         <a class="dropdown-item" href="#" id="light" data-call="setTag" data-arg1="p,lead" data-extended-text-style="">Light</a>
                     </li>
                     <li id="small-dropdown-item">
-                        <a class="dropdown-item" href="#" id="small" data-call="setTag" data-arg1="p,o_small" data-extended-text-style="">Small</a>
+                        <a class="dropdown-item" href="#" id="small" data-call="setTag" data-arg1="p,x_small" data-extended-text-style="">Small</a>
                     </li>
                     <li id="pre-dropdown-item">
                         <a class="dropdown-item" href="#" id="pre" data-call="setTag" data-arg1="pre">Code</a>
@@ -101,21 +101,21 @@
                     </button>
                     <ul class="dropdown-menu">
                         <!-- See `FONT_SIZE_CLASSES` -->
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-1-font-size" data-apply-class="display-1-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 1</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-2-font-size" data-apply-class="display-2-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 2</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-3-font-size" data-apply-class="display-3-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 3</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-4-font-size" data-apply-class="display-4-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 4</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h1-font-size" data-apply-class="h1-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 1</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h2-font-size" data-apply-class="h2-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 2</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h3-font-size" data-apply-class="h3-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 3</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h4-font-size" data-apply-class="h4-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 4</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h5-font-size" data-apply-class="h5-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 5</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h6-font-size" data-apply-class="h6-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 6</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="font-size-base" data-apply-class="base-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Normal</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-font-size" data-apply-class="o_small-fs" href="#">? <span class="d-none o_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Small</span></a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-twelve-font-size" data-apply-class="o_small_twelve-fs" href="#"> </a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-ten-font-size" data-apply-class="o_small_ten-fs" href="#"> </a></li>
-                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-eight-font-size" data-apply-class="o_small_eight-fs" href="#"> </a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-1-font-size" data-apply-class="display-1-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 1</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-2-font-size" data-apply-class="display-2-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 2</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-3-font-size" data-apply-class="display-3-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 3</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="display-4-font-size" data-apply-class="display-4-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Display 4</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h1-font-size" data-apply-class="h1-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 1</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h2-font-size" data-apply-class="h2-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 2</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h3-font-size" data-apply-class="h3-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 3</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h4-font-size" data-apply-class="h4-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 4</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h5-font-size" data-apply-class="h5-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 5</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="h6-font-size" data-apply-class="h6-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Heading 6</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="font-size-base" data-apply-class="base-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Normal</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-font-size" data-apply-class="x_small-fs" href="#">? <span class="d-none x_we_font_size_badge badge rounded-pill text-bg-dark ms-4">Small</span></a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-twelve-font-size" data-apply-class="x_small_twelve-fs" href="#"> </a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-ten-font-size" data-apply-class="x_small_ten-fs" href="#"> </a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" data-dynamic-value="small-eight-font-size" data-apply-class="x_small_eight-fs" href="#"> </a></li>
                     </ul>
                 </div>
             </t>
@@ -225,7 +225,7 @@
                 <div id="image-transform" class="btn editor-ignore fa fa-object-ungroup"
                     title="Transform the picture (click twice to reset transformation)"></div>
                 <span class="oe-toolbar-separator d-flex"/>
-                <div id="media-replace" title="Replace media" class="btn o_we_bg_success editor-ignore">Replace</div>
+                <div id="media-replace" title="Replace media" class="btn x_we_bg_success editor-ignore">Replace</div>
                 <span class="oe-toolbar-separator d-flex"/>
                 <div id="image-delete" class="btn btn-link text-danger editor-ignore fa fa-trash" title="Remove (DELETE)"></div>
             </div>
@@ -255,15 +255,15 @@
     <!-- <t t-inherit="web_editor.toolbar" t-inherit-mode="extension">
         <xpath expr="//div[@id='checklist']" position="replace">aoeu</xpath>
         <xpath expr="//div[@id='list']" position="inside">
-            <div title="Animate text" class="btn fa fa-play fa-fw o_we_animate_text"/>coucou4
+            <div title="Animate text" class="btn fa fa-play fa-fw x_we_animate_text"/>coucou4
         </xpath>
     </t> -->
 
     <t t-name="web_editor.toolbar.table-options">
-        <we-customizeblock-options id="o-we-editor-table-container">
+        <we-customizeblock-options id="x-we-editor-table-container">
             <we-title>
                 <span>Table Options</span>
-                <div id="oe-table-delete-table" data-call="deleteTable" class="o_we_hover_danger">
+                <div id="oe-table-delete-table" data-call="deleteTable" class="x_we_hover_danger">
                     <i class="fa fa-trash"/>
                 </div>
             </we-title>
@@ -327,12 +327,12 @@
 
     <!-- Background position option overlay -->
     <t t-name="web_editor.background_position_overlay">
-        <div class="o_we_background_position_overlay oe_overlay">
-            <div class="o_we_overlay_content position-absolute">
-                <div class="o_overlay_background"/>
-                <div class="o_we_overlay_buttons position-absolute d-flex m-1" style="top: 0">
-                    <button class="btn btn-primary me-1 o_btn_apply">Apply</button>
-                    <button class="btn btn-danger o_btn_discard">Discard</button>
+        <div class="x_we_background_position_overlay oe_overlay">
+            <div class="x_we_overlay_content position-absolute">
+                <div class="x_overlay_background"/>
+                <div class="x_we_overlay_buttons position-absolute d-flex m-1" style="top: 0">
+                    <button class="btn btn-primary me-1 x_btn_apply">Apply</button>
+                    <button class="btn btn-danger x_btn_discard">Discard</button>
                 </div>
             </div>
         </div>

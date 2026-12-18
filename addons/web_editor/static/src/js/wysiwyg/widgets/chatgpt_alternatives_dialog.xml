@@ -25,13 +25,13 @@
                 </div>
                 <t t-foreach="[...state.messages].reverse()" t-as="message" t-key="message.id">
                     <t t-if="message.isError">
-                        <div class="list-group-item o-chatgpt-alternative border-danger bg-danger o-message-error"
+                        <div class="list-group-item x-chatgpt-alternative border-danger bg-danger x-message-error"
                             t-att-class="{ 'text-muted': state.currentBatchId != message.batchId }">
                             <t t-out="message.text"/>
                         </div>
                     </t>
                     <t t-else="">
-                        <button type="button" class="list-group-item list-group-item-action o-chatgpt-alternative"
+                        <button type="button" class="list-group-item list-group-item-action x-chatgpt-alternative"
                             t-on-click="selectMessage"
                             t-att-data-message-id="message.id"
                             t-att-class="{

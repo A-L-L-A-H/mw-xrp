@@ -17,8 +17,8 @@
                         <div class="me-auto p-2 bd-highlight"><h3>Apps to Uninstall</h3></div>
                         <div class="p-2 bd-highlight"><field name="show_all"/> Show All</div>
                     </div>
-                    <field name="module_ids" mode="kanban" class="o_modules_field">
-                        <kanban create="false" class="o_modules_kanban">
+                    <field name="module_ids" mode="kanban" class="x_modules_field">
+                        <kanban create="false" class="x_modules_kanban">
                             <field name="icon"/>
                             <field name="state"/>
                             <field name="summary"/>
@@ -28,7 +28,7 @@
                                             <t t-set="installed" t-value="record.state.raw_value == 'installed'" />
                                             <img t-attf-src="#{record.icon.value}" class="oe_module_icon" alt="Icon" />
                                             <div class="oe_module_desc" t-att-title="record.shortdesc.value">
-                                                <h4 class="o_kanban_record_title">
+                                                <h4 class="x_kanban_record_title">
                                                     <field name="shortdesc" />&amp;nbsp;
                                                 </h4>
                                                 <p class="oe_module_name">

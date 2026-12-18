@@ -6,7 +6,7 @@
         <field name="name">Form view for survey question</field>
         <field name="model">survey.question</field>
         <field name="arch" type="xml">
-            <form string="Survey Question" create="false" class="o_survey_question_view_form">
+            <form string="Survey Question" create="false" class="x_survey_question_view_form">
                 <field name="is_placed_before_trigger" invisible="1"/>
                 <div class="alert alert-warning text-center" role="alert" invisible="not is_placed_before_trigger">
                     ⚠️ This question is positioned before some or all of its triggers and could be skipped.
@@ -27,7 +27,7 @@
                         <field name="title" placeholder="e.g. &quot;What is the...&quot;" colspan="4"/>
                         <field name="questions_selection" invisible="1"/>
                     </div>
-                    <group class="o_label_nowrap" invisible="not is_page or questions_selection == 'all'">
+                    <group class="x_label_nowrap" invisible="not is_page or questions_selection == 'all'">
                         <field name="random_questions_count"/>
                     </group>
                     <group invisible="is_page">
@@ -35,22 +35,22 @@
                             <field name="question_type" widget="radio" required="not is_page" />
                         </group>
                         <group>
-                            <div class="mx-lg-auto w-lg-50 d-none d-sm-block o_preview_questions bg-light" colspan="2">
+                            <div class="mx-lg-auto w-lg-50 d-none d-sm-block x_preview_questions bg-light" colspan="2">
                                 <!-- Multiple choice: only one answer -->
                                 <div invisible="question_type != 'simple_choice'" role="img" aria-label="Multiple choice with one answer"
                                     title="Multiple choice with one answer">
                                     <span>Which is yellow?</span><br/>
-                                    <div class="o_preview_questions_choice mb-2"><i class="fa fa-circle-o  fa-lg me-2"/>answer</div>
-                                    <div class="o_preview_questions_choice mb-2"><i class="fa fa-dot-circle-o fa-lg me-2"/>answer</div>
-                                    <div class="o_preview_questions_choice"><i class="fa fa-circle-o  fa-lg me-2"/>answer</div>
+                                    <div class="x_preview_questions_choice mb-2"><i class="fa fa-circle-o  fa-lg me-2"/>answer</div>
+                                    <div class="x_preview_questions_choice mb-2"><i class="fa fa-dot-circle-o fa-lg me-2"/>answer</div>
+                                    <div class="x_preview_questions_choice"><i class="fa fa-circle-o  fa-lg me-2"/>answer</div>
                                 </div>
                                 <!-- Multiple choice: multiple answers allowed -->
                                 <div invisible="question_type != 'multiple_choice'" role="img" aria-label="Multiple choice with multiple answers"
                                     title="Multiple choice with multiple answers">
                                     <span>Which are yellow?</span><br/>
-                                    <div class="o_preview_questions_choice mb-2"><i class="fa fa-square-o fa-lg me-2"/>answer</div>
-                                    <div class="o_preview_questions_choice mb-2"><i class="fa fa-check-square-o fa-lg me-2"/>answer</div>
-                                    <div class="o_preview_questions_choice"><i class="fa fa-check-square-o fa-lg me-2"/>answer</div>
+                                    <div class="x_preview_questions_choice mb-2"><i class="fa fa-square-o fa-lg me-2"/>answer</div>
+                                    <div class="x_preview_questions_choice mb-2"><i class="fa fa-check-square-o fa-lg me-2"/>answer</div>
+                                    <div class="x_preview_questions_choice"><i class="fa fa-check-square-o fa-lg me-2"/>answer</div>
                                 </div>
                                 <!-- Multiple Lines Text Zone -->
                                 <div invisible="question_type != 'text_box'">
@@ -71,38 +71,38 @@
                                 <!-- Date -->
                                 <div invisible="question_type != 'date'">
                                     <span>When is Christmas?</span><br/>
-                                    <p class="o_datetime border-0" >YYYY-MM-DD
+                                    <p class="x_datetime border-0" >YYYY-MM-DD
                                         <i class="fa fa-calendar" role="img" aria-label="Calendar" title="Calendar"/>
                                     </p>
                                 </div>
                                 <!-- Date and Time -->
                                 <div invisible="question_type != 'datetime'">
                                     <span>When does ... start?</span><br/>
-                                    <p class="o_datetime border-0">YYYY-MM-DD hh:mm:ss
+                                    <p class="x_datetime border-0">YYYY-MM-DD hh:mm:ss
                                         <i class="fa fa-calendar" role="img" aria-label="Calendar" title="Calendar"/>
                                     </p>
                                 </div>
                                 <!-- Matrix -->
                                 <div invisible="question_type != 'matrix'">
-                                    <div class="row o_matrix_head">
+                                    <div class="row x_matrix_head">
                                         <div class="col-3"></div>
                                         <div class="col-3">ans</div>
                                         <div class="col-3">ans</div>
                                         <div class="col-3">ans</div>
                                     </div>
-                                    <div class="row o_matrix_row">
+                                    <div class="row x_matrix_row">
                                         <div class="col-3">Row1</div>
                                         <div class="col-3"><i class="fa fa-circle-o fa-lg" role="img" aria-label="Not checked" title="Not checked"/></div>
                                         <div class="col-3"><i class="fa fa-dot-circle-o fa-lg" role="img" aria-label="Checked" title="Checked"/></div>
                                         <div class="col-3"><i class="fa fa-circle-o fa-lg" role="img" aria-label="Not checked" title="Not checked"/></div>
                                     </div>
-                                    <div class="row o_matrix_row">
+                                    <div class="row x_matrix_row">
                                         <div class="col-3">Row2</div>
                                         <div class="col-3"><i class="fa fa-circle-o fa-lg" role="img" aria-label="Not checked" title="Not checked"/></div>
                                         <div class="col-3"><i class="fa fa-circle-o fa-lg" role="img" aria-label="Not checked" title="Not checked"/></div>
                                         <div class="col-3"><i class="fa fa-dot-circle-o fa-lg" role="img" aria-label="Checked" title="Checked"/></div>
                                     </div>
-                                    <div class="row o_matrix_row">
+                                    <div class="row x_matrix_row">
                                         <div class="col-3">Row3</div>
                                         <div class="col-3"><i class="fa fa-dot-circle-o fa-lg" role="img" aria-label="Checked" title="Checked"/></div>
                                         <div class="col-3"><i class="fa fa-circle-o fa-lg" role="img" aria-label="Not checked" title="Not checked"/></div>
@@ -172,13 +172,13 @@
                                     <!-- Global validation setting -->
                                     <field name="validation_required"
                                            invisible="question_type not in ['char_box', 'numerical_box', 'date', 'datetime']"/>
-                                    <div class="o_wrap_label o_form_label" invisible="not validation_required">Min/Max Limits</div>
-                                    <div class="o_survey_question_validation_parameters" invisible="not validation_required">
+                                    <div class="x_wrap_label x_form_label" invisible="not validation_required">Min/Max Limits</div>
+                                    <div class="x_survey_question_validation_parameters" invisible="not validation_required">
                                         <!-- Minima -->
-                                        <field name="validation_length_min" class="o_survey_question_validation_inline" nolabel="1" placeholder="Minimum"
+                                        <field name="validation_length_min" class="x_survey_question_validation_inline" nolabel="1" placeholder="Minimum"
                                                invisible="question_type != 'char_box'"
                                                required="validation_required and question_type == 'char_box'"/>
-                                        <field name="validation_min_float_value" class="o_survey_question_validation_inline" nolabel="1" placeholder="Minimum"
+                                        <field name="validation_min_float_value" class="x_survey_question_validation_inline" nolabel="1" placeholder="Minimum"
                                                invisible="question_type != 'numerical_box'"
                                                required="validation_required and question_type == 'numerical_box'"/>
                                         <field name="validation_min_date" nolabel="1" placeholder="Minimum"
@@ -190,10 +190,10 @@
 
                                         <i class="fa fa-long-arrow-right mx-2" aria-label="Arrow icon" title="Arrow"/>
                                         <!-- Maxima -->
-                                        <field name="validation_length_max" class="o_survey_question_validation_inline" nolabel="1" placeholder="Maximum"
+                                        <field name="validation_length_max" class="x_survey_question_validation_inline" nolabel="1" placeholder="Maximum"
                                                invisible="question_type != 'char_box'"
                                                required="validation_required and question_type == 'char_box'"/>
-                                        <field name="validation_max_float_value" class="o_survey_question_validation_inline" nolabel="1" placeholder="Maximum"
+                                        <field name="validation_max_float_value" class="x_survey_question_validation_inline" nolabel="1" placeholder="Maximum"
                                                invisible="question_type != 'numerical_box'"
                                                required="validation_required and question_type == 'numerical_box'"/>
                                         <field name="validation_max_date" nolabel="1" placeholder="Maximum"
@@ -288,7 +288,7 @@
         <field name="context">{'search_default_group_by_page': True, 'show_survey_field': True}</field>
         <field name="domain">[('is_page', '=', False)]</field>
         <field name="help" type="html">
-          <p class="o_view_nocontent_empty_folder">
+          <p class="x_view_nocontent_empty_folder">
             No Questions yet!
           </p><p>
             Come back once you have added questions to your Surveys.
@@ -356,7 +356,7 @@
         <field name="search_view_id" ref="survey_question_answer_view_search"/>
         <field name="context">{'search_default_group_by_question': True}</field>
         <field name="help" type="html">
-          <p class="o_view_nocontent_empty_folder">
+          <p class="x_view_nocontent_empty_folder">
             No survey labels found
           </p>
         </field>

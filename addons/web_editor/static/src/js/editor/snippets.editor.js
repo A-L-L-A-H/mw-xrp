@@ -47,8 +47,8 @@ var SnippetEditor = Widget.extend({
     events: {
         'click .oe_snippet_remove': '_onRemoveClick',
         'wheel': '_onMouseWheel',
-        'click .o_send_back': '_onSendBackClick',
-        'click .o_bring_front': '_onBringFrontClick',
+        'click .x_send_back': '_onSendBackClick',
+        'click .x_bring_front': '_onBringFrontClick',
     },
     custom_events: {
         'option_update': '_onOptionUpdate',
@@ -56,8 +56,8 @@ var SnippetEditor = Widget.extend({
         'snippet_option_visibility_update': '_onSnippetOptionVisibilityUpdate',
     },
     layoutElementsSelector: [
-        '.o_we_shape',
-        '.o_we_bg_filter',
+        '.x_we_shape',
+        '.x_we_bg_filter',
     ].join(','),
 
     /**
@@ -89,7 +89,7 @@ var SnippetEditor = Widget.extend({
         this.isTargetMovable = false;
         this.$scrollingElement = $().getScrollingElement(this.$editable[0].ownerDocument);
         if (!this.$scrollingElement[0]) {
-            this.$scrollingElement = $(this.ownerDocument).find('.o_editable');
+            this.$scrollingElement = $(this.ownerDocument).find('.x_editable');
         }
         this.displayOverlayOptions = false;
         this._$toolbarContainer = $();
@@ -109,7 +109,7 @@ var SnippetEditor = Widget.extend({
         defs.push(this._initializeOptions());
         var $customize = this._customize$Elements[this._customize$Elements.length - 1];
 
-        this.isTargetParentEditable = this.$target.parent().is(':o_editable');
+        this.isTargetParentEditable = this.$target.parent().is(':x_editable');
         this.isTargetMovable = this.isTargetParentEditable && this.isTargetMovable && !this.$target.hasClass('oe_unmovable');
         this.isTargetRemovable = this.isTargetParentEditable && !this.$target.parent().is('[data-oe-type="image"]') && !isUnremovable(this.$target[0]);
         this.displayOverlayOptions = this.displayOverlayOptions || this.isTargetMovable || !this.isTargetParentEditable;
@@ -117,18 +117,18 @@ var SnippetEditor = Widget.extend({
         // Initialize move/clone/remove buttons
         if (this.isTargetMovable) {
             this.dropped = false;
-            this.draggableComponent = this._initDragAndDrop(".o_move_handle", ".oe_overlay", this.el);
+            this.draggableComponent = this._initDragAndDrop(".x_move_handle", ".oe_overlay", this.el);
             if (!this.$target[0].matches("section")) {
                 // Allow the user to drag the image itself to move the target.
-                // Note that the o_draggable class will be added by the
+                // Note that the x_draggable class will be added by the
                 // _initDragAndDrop function. So adding it here is probably
                 // useless. To check. The fact that that class is added in any
                 // case should probably reviewed in master anyway (TODO).
-                this.$target[0].classList.add("o_draggable");
-                this.draggableComponentImgs = this._initDragAndDrop("img", ".o_draggable", this.$target[0]);
+                this.$target[0].classList.add("x_draggable");
+                this.draggableComponentImgs = this._initDragAndDrop("img", ".x_draggable", this.$target[0]);
             }
         } else {
-            this.$('.o_overlay_move_options').addClass('d-none');
+            this.$('.x_overlay_move_options').addClass('d-none');
             const cloneButtonEl = $customize[0].querySelector(".oe_snippet_clone");
             cloneButtonEl.classList.toggle("d-none", !this.forceDuplicateButton);
         }
@@ -228,9 +228,9 @@ var SnippetEditor = Widget.extend({
         if (this.isDestroyed()) {
             return;
         }
-        await this.toggleTargetVisibility(!this.$target.hasClass('o_snippet_invisible')
-            && !this.$target.hasClass('o_snippet_mobile_invisible')
-            && !this.$target.hasClass('o_snippet_desktop_invisible'));
+        await this.toggleTargetVisibility(!this.$target.hasClass('x_snippet_invisible')
+            && !this.$target.hasClass('x_snippet_mobile_invisible')
+            && !this.$target.hasClass('x_snippet_desktop_invisible'));
         const proms = Object.values(this.styles).map((option) => {
             return option.cleanForSave();
         });
@@ -301,7 +301,7 @@ var SnippetEditor = Widget.extend({
 
         const transform = window.getComputedStyle(targetEl).getPropertyValue('transform');
         const transformOrigin = window.getComputedStyle(targetEl).getPropertyValue('transform-origin');
-        targetEl.classList.add('o_transform_removal');
+        targetEl.classList.add('x_transform_removal');
 
         // Now cover the element
         const offset = $target.offset();
@@ -319,15 +319,15 @@ var SnippetEditor = Widget.extend({
             transform,
             'transform-origin': transformOrigin,
         });
-        this.$('.o_handles').css('height', $target.outerHeight());
+        this.$('.x_handles').css('height', $target.outerHeight());
 
-        targetEl.classList.remove('o_transform_removal');
+        targetEl.classList.remove('x_transform_removal');
 
         const editableOffsetTop = this.$editable.offset().top - manipulatorOffset.top;
-        this.$el.toggleClass('o_top_cover', offset.top - editableOffsetTop < 25);
+        this.$el.toggleClass('x_top_cover', offset.top - editableOffsetTop < 25);
         // If the element covered by the overlay has a scrollbar, we remove its
         // right border as it interferes with proper scrolling. (e.g. modal)
-        const handleEReadonlyEl = this.$el[0].querySelector('.o_handle.e.readonly');
+        const handleEReadonlyEl = this.$el[0].querySelector('.x_handle.e.readonly');
         if (handleEReadonlyEl) {
             handleEReadonlyEl.style.width = $(targetEl).hasScrollableContent() ? 0 : '';
         }
@@ -374,7 +374,7 @@ var SnippetEditor = Widget.extend({
      * @returns {boolean}
      */
     isSticky: function () {
-        return this.$el && this.$el.hasClass('o_we_overlay_sticky');
+        return this.$el && this.$el.hasClass('x_we_overlay_sticky');
     },
     /**
      * @returns {boolean}
@@ -395,7 +395,7 @@ var SnippetEditor = Widget.extend({
         await this.toggleOptions(false);
         // If it is an invisible element, we must close it before deleting it
         // (e.g. modal).
-        await this.toggleTargetVisibility(!this.$target.hasClass('o_snippet_invisible'));
+        await this.toggleTargetVisibility(!this.$target.hasClass('x_snippet_invisible'));
         this.trigger_up('will_remove_snippet', {$target: this.$target});
 
         // Call the onRemove of all internal options
@@ -429,7 +429,7 @@ var SnippetEditor = Widget.extend({
         while (previousSibling && !isVisible(previousSibling)) {
             previousSibling = previousSibling.previousElementSibling;
         }
-        if ($(parent).is('.o_editable:not(body)')) {
+        if ($(parent).is('.x_editable:not(body)')) {
             // If we target the editable, we want to reset the selection to the
             // body. If the editable has options, we do not want to show them.
             parent = $(parent).closest('body');
@@ -456,7 +456,7 @@ var SnippetEditor = Widget.extend({
         // Must be done here and not in a dedicated onRemove method because
         // onRemove is called before actually removing the element and it
         // should be the case in order to resize the grid.
-        if (this.$target[0].classList.contains('o_grid_item')) {
+        if (this.$target[0].classList.contains('x_grid_item')) {
             gridUtils._resizeGrid($parent[0]);
         }
 
@@ -509,7 +509,7 @@ var SnippetEditor = Widget.extend({
 
         // Clean editor if they are image or table in deleted content
         this.$body.find('.note-control-selection').hide();
-        this.$body.find('.o_table_handler').remove();
+        this.$body.find('.x_table_handler').remove();
 
         this.trigger_up('snippet_removed');
         // FIXME that whole Promise should be awaited before the DOM removal etc
@@ -543,14 +543,14 @@ var SnippetEditor = Widget.extend({
         if (previewMode) {
             // In preview mode, the sticky classes are left untouched, we only
             // add/remove the preview class when toggling/untoggling
-            this.$el.toggleClass('o_we_overlay_preview', show);
+            this.$el.toggleClass('x_we_overlay_preview', show);
         } else {
             // In non preview mode, the preview class is always removed, and the
             // sticky class is added/removed when toggling/untoggling
-            this.$el.removeClass('o_we_overlay_preview');
-            this.$el.toggleClass('o_we_overlay_sticky', show);
+            this.$el.removeClass('x_we_overlay_preview');
+            this.$el.toggleClass('x_we_overlay_sticky', show);
             if (!this.displayOverlayOptions) {
-                this.$el.find('.o_overlay_options_wrap').addClass('o_we_hidden_overlay_options');
+                this.$el.find('.x_overlay_options_wrap').addClass('x_we_hidden_overlay_options');
             }
         }
 
@@ -639,7 +639,7 @@ var SnippetEditor = Widget.extend({
      */
     toggleOverlayVisibility: function (show) {
         if (this.$el && !this.scrollingTimeout) {
-            this.$el.toggleClass('o_overlay_hidden', (!show || this.$target[0].matches('.o_animating:not(.o_animate_on_scroll)')) && this.isShown());
+            this.$el.toggleClass('x_overlay_hidden', (!show || this.$target[0].matches('.x_animating:not(.x_animate_on_scroll)')) && this.isShown());
         }
     },
     /**
@@ -875,7 +875,7 @@ var SnippetEditor = Widget.extend({
             elements: elementsSelector,
             handle: handle,
             scrollingElement: $scrollable[0],
-            enable: () => !!this.$el.find('.o_move_handle:visible').length || this.dragStarted,
+            enable: () => !!this.$el.find('.x_move_handle:visible').length || this.dragStarted,
             helper: () => {
                 const cloneEl = this.$el[0].cloneNode(true);
                 cloneEl.style.width = "24px";
@@ -883,7 +883,7 @@ var SnippetEditor = Widget.extend({
                 cloneEl.style.border = "0";
                 this.$el[0].ownerDocument.body.appendChild(cloneEl);
                 cloneEl.classList.remove("d-none");
-                cloneEl.classList.remove("o_dragged");
+                cloneEl.classList.remove("x_dragged");
                 return cloneEl;
             },
             onDragStart: (args) => {
@@ -925,9 +925,9 @@ var SnippetEditor = Widget.extend({
     _toggleVisibilityStatus: function (show) {
         // TODO In master differentiate device-based visibility.
         if (this._toggleVisibilityStatusIgnoreDeviceVisibility) {
-            if (this.$target[0].matches(".o_snippet_mobile_invisible, .o_snippet_desktop_invisible")) {
+            if (this.$target[0].matches(".x_snippet_mobile_invisible, .x_snippet_desktop_invisible")) {
                 const isMobilePreview = weUtils.isMobileView(this.$target[0]);
-                const isMobileHidden = this.$target[0].classList.contains("o_snippet_mobile_invisible");
+                const isMobileHidden = this.$target[0].classList.contains("x_snippet_mobile_invisible");
                 if (isMobilePreview === isMobileHidden) {
                     // Preview mode and hidden type are the same.
                     show = false;
@@ -986,7 +986,7 @@ var SnippetEditor = Widget.extend({
         const previousDropzoneEl = this;
         const rowEl = previousDropzoneEl.parentNode;
 
-        if (rowEl.classList.contains('o_grid_mode')) {
+        if (rowEl.classList.contains('x_grid_mode')) {
             self.dragState.gridMode = false;
             const fromGridToGrid = currentDropzoneEl.classList.contains('oe_grid_zone');
             if (fromGridToGrid) {
@@ -1067,13 +1067,13 @@ var SnippetEditor = Widget.extend({
                 }
             },
         });
-        const allowGridMode = hasGridLayoutOption || rowEl.classList.contains('o_grid_mode');
+        const allowGridMode = hasGridLayoutOption || rowEl.classList.contains('x_grid_mode');
 
         // Number of grid columns and rows in the grid item (BS column).
         if (rowEl.classList.contains('row') && this.options.isWebsite) {
             if (allowGridMode) {
                 // Toggle grid mode if it is not already on.
-                if (!rowEl.classList.contains('o_grid_mode')) {
+                if (!rowEl.classList.contains('x_grid_mode')) {
                     this.options.wysiwyg.xrpEditor.observerActive('dragAndDropMoveSnippet');
                     const containerEl = rowEl.parentNode;
                     gridUtils._toggleGridMode(containerEl);
@@ -1194,7 +1194,7 @@ var SnippetEditor = Widget.extend({
             // indexes are not lost.
             for (let i = $selectorItems.length - 1; i >= 0; i--) {
                 const el = getDropzoneParent($selectorItems[i]);
-                if (el.classList.contains('o_grid_mode')) {
+                if (el.classList.contains('x_grid_mode')) {
                     $selectorItems.splice(i, 1);
                     selectorGrids.add(el);
                 }
@@ -1265,7 +1265,7 @@ var SnippetEditor = Widget.extend({
             const rowEl = $dropzone[0].parentNode;
 
             // If the column doesn't come from a grid mode snippet.
-            if (!this.$target[0].classList.contains('o_grid_item')) {
+            if (!this.$target[0].classList.contains('x_grid_item')) {
                 // Converting the column to grid.
                 this.options.wysiwyg.xrpEditor.observerActive('dragAndDropMoveSnippet');
                 const spans = gridUtils._convertColumnToGrid(rowEl, this.$target[0], this.dragState.columnWidth, this.dragState.columnHeight);
@@ -1280,7 +1280,7 @@ var SnippetEditor = Widget.extend({
             const columnRowCount = this.dragState.columnRowCount;
             // Creating the drag helper.
             const dragHelperEl = document.createElement('div');
-            dragHelperEl.classList.add('o_we_drag_helper');
+            dragHelperEl.classList.add('x_we_drag_helper');
             dragHelperEl.style.gridArea = `1 / 1 / ${1 + columnRowCount} / ${1 + columnColCount}`;
             rowEl.append(dragHelperEl);
 
@@ -1335,7 +1335,7 @@ var SnippetEditor = Widget.extend({
         const sameDropzoneAsCurrent = this.dragState.currentDropzoneEl === dropzone.el;
 
         if (sameDropzoneAsCurrent) {
-            if (rowEl.classList.contains('o_grid_mode')) {
+            if (rowEl.classList.contains('x_grid_mode')) {
                 // Removing the listener + cleaning.
                 this.dragState.gridMode = false;
                 gridUtils._gridCleanUp(rowEl, this.$target[0]);
@@ -1376,7 +1376,7 @@ var SnippetEditor = Widget.extend({
         this.options.wysiwyg.xrpEditor.unbreakableStepUnactive();
 
         const rowEl = this.$target[0].parentNode;
-        if (rowEl && rowEl.classList.contains('o_grid_mode')) {
+        if (rowEl && rowEl.classList.contains('x_grid_mode')) {
             // Case when dropping the column in a grid.
 
             // Disable dragMove handler
@@ -1404,7 +1404,7 @@ var SnippetEditor = Widget.extend({
             this.options.wysiwyg.xrpEditor.observerActive('dragAndDropMoveSnippet');
             gridUtils._resizeGrid(rowEl);
             this.options.wysiwyg.xrpEditor.observerUnactive('dragAndDropMoveSnippet');
-        } else if (this.$target[0].classList.contains('o_grid_item') && this.dropped) {
+        } else if (this.$target[0].classList.contains('x_grid_item') && this.dropped) {
             // Case when dropping a grid item in a non-grid dropzone.
             this.options.wysiwyg.xrpEditor.observerActive('dragAndDropMoveSnippet');
             gridUtils._convertToNormalColumn(this.$target[0]);
@@ -1425,7 +1425,7 @@ var SnippetEditor = Widget.extend({
 
                     // If the column doesn't come from a snippet in grid mode,
                     // convert it.
-                    if (!this.$target[0].classList.contains('o_grid_item')) {
+                    if (!this.$target[0].classList.contains('x_grid_item')) {
                         this.options.wysiwyg.xrpEditor.observerActive('dragAndDropMoveSnippet');
                         const spans = gridUtils._convertColumnToGrid(rowEl, this.$target[0], this.dragState.columnWidth, this.dragState.columnHeight);
                         this.options.wysiwyg.xrpEditor.observerUnactive('dragAndDropMoveSnippet');
@@ -1447,7 +1447,7 @@ var SnippetEditor = Widget.extend({
                         gridUtils._setElementToMaxZindex(this.$target[0], rowEl);
                     }
                 } else {
-                    if (this.$target[0].classList.contains('o_grid_item')) {
+                    if (this.$target[0].classList.contains('x_grid_item')) {
                         // Case when a grid column is dropped near a non-grid
                         // dropzone.
                         this.options.wysiwyg.xrpEditor.observerActive('dragAndDropMoveSnippet');
@@ -1515,7 +1515,7 @@ var SnippetEditor = Widget.extend({
         this.trigger_up('drag_and_drop_stop', {
             $snippet: this.$target,
         });
-        const samePositionAsStart = this.$target[0].classList.contains('o_grid_item')
+        const samePositionAsStart = this.$target[0].classList.contains('x_grid_item')
             ? (this.$target[0].parentNode === this.dragState.startingGrid
                 && this.$target[0].style.gridArea === this.dragState.prevGridArea)
             : this._dropSiblings.prev === this.$target.prev()[0] && this._dropSiblings.next === this.$target.next()[0];
@@ -1792,21 +1792,21 @@ var SnippetsMenu = Widget.extend({
     cacheSnippetTemplate: {},
     events: {
         'click .oe_snippet': '_onSnippetClick',
-        'click .o_install_btn': '_onInstallBtnClick',
-        'click .o_we_add_snippet_btn': '_onBlocksTabClick',
-        'click .o_we_customize_snippet_btn': '_onOptionsTabClick',
-        'click .o_we_invisible_entry': '_onInvisibleEntryClick',
-        'click #snippet_custom .o_rename_btn': '_onRenameBtnClick',
-        'click #snippet_custom .o_delete_btn': '_onDeleteBtnClick',
+        'click .x_install_btn': '_onInstallBtnClick',
+        'click .x_we_add_snippet_btn': '_onBlocksTabClick',
+        'click .x_we_customize_snippet_btn': '_onOptionsTabClick',
+        'click .x_we_invisible_entry': '_onInvisibleEntryClick',
+        'click #snippet_custom .x_rename_btn': '_onRenameBtnClick',
+        'click #snippet_custom .x_delete_btn': '_onDeleteBtnClick',
         'pointerdown': '_onMouseDown',
         'pointerup': '_onMouseUp',
-        'input .o_snippet_search_filter_input': '_onSnippetSearchInput',
-        'click .o_snippet_search_filter_reset': '_onSnippetSearchResetClick',
-        'click .o_we_website_top_actions button[data-action=save]': '_onSaveRequest',
-        'click .o_we_website_top_actions button[data-action=cancel]': '_onDiscardClick',
-        'click .o_we_website_top_actions button[data-action=mobile]': '_onMobilePreviewClick',
-        'click .o_we_website_top_actions button[data-action=undo]': '_onUndo',
-        'click .o_we_website_top_actions button[data-action=redo]': '_onRedo',
+        'input .x_snippet_search_filter_input': '_onSnippetSearchInput',
+        'click .x_snippet_search_filter_reset': '_onSnippetSearchResetClick',
+        'click .x_we_website_top_actions button[data-action=save]': '_onSaveRequest',
+        'click .x_we_website_top_actions button[data-action=cancel]': '_onDiscardClick',
+        'click .x_we_website_top_actions button[data-action=mobile]': '_onMobilePreviewClick',
+        'click .x_we_website_top_actions button[data-action=undo]': '_onUndo',
+        'click .x_we_website_top_actions button[data-action=redo]': '_onRedo',
     },
     custom_events: {
         'activate_insertion_zones': '_onActivateInsertionZones',
@@ -1874,18 +1874,18 @@ var SnippetsMenu = Widget.extend({
 
         this._notActivableElementsSelector = [
             '#web_editor-top-edit',
-            '.o_we_website_top_actions',
+            '.x_we_website_top_actions',
             '#oe_snippets',
             '#oe_manipulators',
-            '.o_technical_modal',
+            '.x_technical_modal',
             '.oe_drop_zone',
-            '.o_notification_manager',
-            '.o_we_no_overlay',
+            '.x_notification_manager',
+            '.x_we_no_overlay',
             '.ui-autocomplete',
             '.modal .btn-close',
-            '.o_we_crop_widget',
+            '.x_we_crop_widget',
             '.transfo-container',
-            '.o_datetime_picker',
+            '.x_datetime_picker',
         ].join(', ');
 
         this.loadingTimers = {};
@@ -1936,11 +1936,11 @@ var SnippetsMenu = Widget.extend({
         document.addEventListener("touchend", this.__onTouchEvent, true);
 
         this.customizePanel = document.createElement('div');
-        this.customizePanel.classList.add('o_we_customize_panel', 'd-none');
+        this.customizePanel.classList.add('x_we_customize_panel', 'd-none');
 
         this.options.wysiwyg.toolbarEl.classList.add('d-none');
         this._toolbarWrapperEl = document.createElement('div');
-        this._toolbarWrapperEl.classList.add('o_we_toolbar_wrapper');
+        this._toolbarWrapperEl.classList.add('x_we_toolbar_wrapper');
         class WebsiteToolbar extends Component {
             static components = { Toolbar, LinkTools };
             static template = xml`
@@ -1971,11 +1971,11 @@ var SnippetsMenu = Widget.extend({
         $(this.options.wysiwyg.xrpEditor.document.body).on('click', this._checkEditorToolbarVisibilityCallback);
 
         this.invisibleDOMPanelEl = document.createElement('div');
-        this.invisibleDOMPanelEl.classList.add('o_we_invisible_el_panel');
+        this.invisibleDOMPanelEl.classList.add('x_we_invisible_el_panel');
         this.invisibleDOMPanelEl.appendChild(
             $('<div/>', {
                 text: _t('Invisible Elements'),
-                class: 'o_panel_header',
+                class: 'x_panel_header',
             })[0]
         );
 
@@ -2052,7 +2052,7 @@ var SnippetsMenu = Widget.extend({
         // Show it again and recompute all the overlays after the scroll.
         this.$scrollingElement = $().getScrollingElement(this.$body[0].ownerDocument);
         if (!this.$scrollingElement[0]) {
-            this.$scrollingElement = $(this.ownerDocument).find('.o_editable');
+            this.$scrollingElement = $(this.ownerDocument).find('.x_editable');
         }
         this.$scrollingTarget = $().getScrollingTarget(this.$scrollingElement);
         this._onScrollingElementScroll = throttleForAnimation(() => {
@@ -2078,16 +2078,16 @@ var SnippetsMenu = Widget.extend({
             // Load the sidebar with the style tab only.
             await this._loadSnippetsTemplates();
             defs.push(this._updateInvisibleDOM());
-            this.$el.find('.o_we_website_top_actions').removeClass('d-none');
-            this.$('.o_snippet_search_filter').addClass('d-none');
-            this.$('#o_scroll').addClass('d-none');
+            this.$el.find('.x_we_website_top_actions').removeClass('d-none');
+            this.$('.x_snippet_search_filter').addClass('d-none');
+            this.$('#x_scroll').addClass('d-none');
             this.$('button[data-action="mobilePreview"]').addClass('d-none');
             this.$('#snippets_menu button').removeClass('active').prop('disabled', true);
-            this.$('.o_we_customize_snippet_btn').addClass('active').prop('disabled', false);
-            this.$('o_we_ui_loading').addClass('d-none');
+            this.$('.x_we_customize_snippet_btn').addClass('active').prop('disabled', false);
+            this.$('x_we_ui_loading').addClass('d-none');
             $(this.customizePanel).removeClass('d-none');
-            this.$('#o_we_editor_toolbar_container').hide();
-            this.$('#o-we-editor-table-container').addClass('d-none');
+            this.$('#x_we_editor_toolbar_container').hide();
+            this.$('#x-we-editor-table-container').addClass('d-none');
             return Promise.all(defs).then(() => {});
         }
 
@@ -2104,7 +2104,7 @@ var SnippetsMenu = Widget.extend({
         // Auto-selects text elements with a specific class and remove this
         // on text changes
         const alreadySelectedElements = new Set();
-        this.$body.on('click.snippets_menu', '.o_default_snippet_text', ev => {
+        this.$body.on('click.snippets_menu', '.x_default_snippet_text', ev => {
             const el = ev.currentTarget;
             if (alreadySelectedElements.has(el)) {
                 // If the element was already selected in such a way before, we
@@ -2117,7 +2117,7 @@ var SnippetsMenu = Widget.extend({
             $(el).selectContent();
         });
         this.$body.on('keyup.snippets_menu', () => {
-            // Note: we cannot listen to keyup in .o_default_snippet_text
+            // Note: we cannot listen to keyup in .x_default_snippet_text
             // elements via delegation because keyup only bubbles from focusable
             // elements which contenteditable are not.
             const selection = this.$body[0].ownerDocument.getSelection();
@@ -2125,8 +2125,8 @@ var SnippetsMenu = Widget.extend({
                 return;
             }
             const range = selection.getRangeAt(0);
-            const $defaultTextEl = $(range.startContainer).closest('.o_default_snippet_text');
-            $defaultTextEl.removeClass('o_default_snippet_text');
+            const $defaultTextEl = $(range.startContainer).closest('.x_default_snippet_text');
+            $defaultTextEl.removeClass('x_default_snippet_text');
             alreadySelectedElements.delete($defaultTextEl[0]);
         });
         const refreshSnippetEditors = debounce(() => {
@@ -2145,12 +2145,12 @@ var SnippetsMenu = Widget.extend({
         this.options.wysiwyg.xrpEditor.addEventListener('historyUndo', refreshSnippetEditors);
         this.options.wysiwyg.xrpEditor.addEventListener('historyRedo', refreshSnippetEditors);
 
-        const $autoFocusEls = $('.o_we_snippet_autofocus');
+        const $autoFocusEls = $('.x_we_snippet_autofocus');
         this._activateSnippet($autoFocusEls.length ? $autoFocusEls.first() : false);
 
         return Promise.all(defs).then(() => {
-            const $undoButton = this.$('.o_we_external_history_buttons button[data-action="undo"]');
-            const $redoButton = this.$('.o_we_external_history_buttons button[data-action="redo"]');
+            const $undoButton = this.$('.x_we_external_history_buttons button[data-action="undo"]');
+            const $redoButton = this.$('.x_we_external_history_buttons button[data-action="redo"]');
             if ($undoButton.length) {
                 const updateHistoryButtons = () => {
                     $undoButton.attr('disabled', !this.options.wysiwyg.xrpEditor.historyCanUndo());
@@ -2244,8 +2244,8 @@ var SnippetsMenu = Widget.extend({
         this.getEditableArea().find('[contentEditable]')
             .removeAttr('contentEditable')
             .removeProp('contentEditable');
-        this.getEditableArea().find('.o_we_selected_image')
-            .removeClass('o_we_selected_image');
+        this.getEditableArea().find('.x_we_selected_image')
+            .removeClass('x_we_selected_image');
         [...this.getEditableArea()].forEach(editableAreaEl => {
             editableAreaEl.querySelectorAll("[data-visibility='conditional']")
                             .forEach(invisibleEl => delete invisibleEl.dataset.invisible);
@@ -2480,7 +2480,7 @@ var SnippetsMenu = Widget.extend({
 
         // Firstly, add a dropzone after the clone (if we are not in grid mode).
         var $clone = this.$body.find('.oe_drop_clone');
-        if ($clone.length && !$clone[0].parentElement.classList.contains("o_grid_mode")) {
+        if ($clone.length && !$clone[0].parentElement.classList.contains("x_grid_mode")) {
             var $neighbor = $clone.prev();
             if (!$neighbor.length) {
                 $neighbor = $clone.next();
@@ -2498,7 +2498,7 @@ var SnippetsMenu = Widget.extend({
         }
         // If a modal or a dropdown is open, add the grid of the clone in the
         // grid selectors to still be able to drop where the drag started.
-        if ($clone.length && $open.length && $clone[0].parentElement.classList.contains("o_grid_mode")) {
+        if ($clone.length && $open.length && $clone[0].parentElement.classList.contains("x_grid_mode")) {
             selectorGrids.add($clone[0].parentElement);
         }
 
@@ -2525,7 +2525,7 @@ var SnippetsMenu = Widget.extend({
             $selectorSiblings = $(unique(($selectorSiblings || $()).add($selectorChildren.children()).get()));
         }
 
-        const noDropZonesSelector = '.o_we_no_overlay, :not(:visible)';
+        const noDropZonesSelector = '.x_we_no_overlay, :not(:visible)';
         if ($selectorSiblings) {
             $selectorSiblings.not(`.oe_drop_zone, .oe_drop_clone, ${noDropZonesSelector}`).each(function () {
                 var data;
@@ -2623,9 +2623,9 @@ var SnippetsMenu = Widget.extend({
             this.options.wysiwyg.xrpEditor.automaticStepSkipStack();
             this.invisibleDOMMap = new Map();
             const $invisibleDOMPanelEl = $(this.invisibleDOMPanelEl);
-            $invisibleDOMPanelEl.find('.o_we_invisible_entry').remove();
+            $invisibleDOMPanelEl.find('.x_we_invisible_entry').remove();
             const isMobile = this._isMobile();
-            const invisibleSelector = `.o_snippet_invisible, ${isMobile ? '.o_snippet_mobile_invisible' : '.o_snippet_desktop_invisible'}`;
+            const invisibleSelector = `.x_snippet_invisible, ${isMobile ? '.x_snippet_mobile_invisible' : '.x_snippet_desktop_invisible'}`;
             const $selector = this.options.enableTranslation ? this.$body : globalSelector.all();
             let $invisibleSnippets = $selector.find(invisibleSelector).addBack(invisibleSelector);
 
@@ -2663,10 +2663,10 @@ var SnippetsMenu = Widget.extend({
                 $invisibleSnippetEl.__force_create_editor = true;
                 const editor = await this._createSnippetEditor($invisibleSnippetEl);
                 const invisibleEntryEl = document.createElement("div");
-                invisibleEntryEl.className = `${isRootParent ? "o_we_invisible_root_parent" : ""}`;
-                invisibleEntryEl.classList.add("o_we_invisible_entry", "d-flex",
+                invisibleEntryEl.className = `${isRootParent ? "x_we_invisible_root_parent" : ""}`;
+                invisibleEntryEl.classList.add("x_we_invisible_entry", "d-flex",
                     "align-items-center", "justify-content-between");
-                invisibleEntryEl.classList.toggle("o_we_sublevel_1", isDescendant);
+                invisibleEntryEl.classList.toggle("x_we_sublevel_1", isDescendant);
                 const titleEl = document.createElement("we-title");
                 titleEl.textContent = editor.getName();
                 invisibleEntryEl.appendChild(titleEl);
@@ -2959,17 +2959,17 @@ var SnippetsMenu = Widget.extend({
             exclude = exclude.substring(forDropID.length);
         }
 
-        // The `:not(.o_editable_media)` part is handled outside of the selector
+        // The `:not(.x_editable_media)` part is handled outside of the selector
         // (see filterFunc).
         // Note: the `:not([contenteditable="true"])` part was there for that
-        // same purpose before the implementation of the o_editable_media class.
+        // same purpose before the implementation of the x_editable_media class.
         // It still make sense for potential editable areas though. Although it
         // should be reviewed if we are to handle more hierarchy of nodes being
         // editable despite their non editable environment.
         // Without the `:not(.s_social_media)`, it is no longer possible to edit
         // icons in the social media snippet. This should be fixed in a more
         // proper way to get rid of this hack.
-        exclude += `${exclude && ', '}.o_snippet_not_selectable`;
+        exclude += `${exclude && ', '}.x_snippet_not_selectable`;
 
         let filterFunc = function () {
             if (forDrop) {
@@ -2987,21 +2987,21 @@ var SnippetsMenu = Widget.extend({
                 // When noCheck is true, we only check the exclude.
                 return true;
             }
-            // `o_editable_media` bypasses the `o_not_editable` class except for
+            // `x_editable_media` bypasses the `x_not_editable` class except for
             // drag & drop.
-            if (!forDrop && this.classList.contains('o_editable_media')) {
+            if (!forDrop && this.classList.contains('x_editable_media')) {
                 return weUtils.shouldEditableMediaBeEditable(this);
             }
             if (forDrop && !isChildren) {
                 // it's a drop-in.
                 return !$(this)
-                    .is('.o_not_editable :not([contenteditable="true"]), .o_not_editable');
+                    .is('.x_not_editable :not([contenteditable="true"]), .x_not_editable');
             }
             if (isChildren) {
-                return !$(this).is('.o_not_editable *');
+                return !$(this).is('.x_not_editable *');
             }
             return !$(this)
-                .is('.o_not_editable:not(.s_social_media) :not([contenteditable="true"])');
+                .is('.x_not_editable:not(.s_social_media) :not([contenteditable="true"])');
         };
         if (target) {
             const oldFilter = filterFunc;
@@ -3071,14 +3071,14 @@ var SnippetsMenu = Widget.extend({
         var self = this;
         var $html = $(html);
         this._patchForComputeSnippetTemplates($html);
-        var $scroll = $html.siblings('#o_scroll');
+        var $scroll = $html.siblings('#x_scroll');
 
         // TODO adapt in master. This patches the BlogPostTagSelection option
         // in stable versions. Done here to avoid converting the html back to
         // a string.
-        const optionEl = $html.find('[data-js="BlogPostTagSelection"][data-selector=".o_wblog_post_page_cover"]')[0];
+        const optionEl = $html.find('[data-js="BlogPostTagSelection"][data-selector=".x_wblog_post_page_cover"]')[0];
         if (optionEl) {
-            optionEl.dataset.selector = '.o_wblog_post_page_cover[data-res-model="blog.post"]';
+            optionEl.dataset.selector = '.x_wblog_post_page_cover[data-res-model="blog.post"]';
         }
 
         this.templateOptions = [];
@@ -3142,7 +3142,7 @@ var SnippetsMenu = Widget.extend({
             return false;
         };
 
-        this.$snippets = $scroll.find('.o_panel_body').children()
+        this.$snippets = $scroll.find('.x_panel_body').children()
             .addClass('oe_snippet')
             .each((i, el) => {
                 const $snippet = $(el);
@@ -3173,9 +3173,9 @@ var SnippetsMenu = Widget.extend({
                 // Create the install button (t-install feature) if necessary
                 const moduleID = $snippet.data('moduleId');
                 if (moduleID) {
-                    el.classList.add('o_snippet_install');
+                    el.classList.add('x_snippet_install');
                     $thumbnail.append($('<button/>', {
-                        class: 'btn btn-primary o_install_btn w-100',
+                        class: 'btn btn-primary x_install_btn w-100',
                         type: 'button',
                         text: _t("Install"),
                     }));
@@ -3185,12 +3185,12 @@ var SnippetsMenu = Widget.extend({
                 if (isCustomSnippet) {
                     const btnRenameEl = document.createElement('we-button');
                     btnRenameEl.dataset.snippetId = $snippet.data('oeSnippetId');
-                    btnRenameEl.classList.add('o_rename_btn', 'fa', 'fa-pencil', 'btn', 'o_we_hover_success');
+                    btnRenameEl.classList.add('x_rename_btn', 'fa', 'fa-pencil', 'btn', 'x_we_hover_success');
                     btnRenameEl.title = _t("Rename %s", name);
                     $snippet.append(btnRenameEl);
                     const btnEl = document.createElement('we-button');
                     btnEl.dataset.snippetId = $snippet.data('oeSnippetId');
-                    btnEl.classList.add('o_delete_btn', 'fa', 'fa-trash', 'btn', 'o_we_hover_danger');
+                    btnEl.classList.add('x_delete_btn', 'fa', 'fa-trash', 'btn', 'x_we_hover_danger');
                     btnEl.title = _t("Delete %s", name);
                     $snippet.append(btnEl);
                 }
@@ -3223,7 +3223,7 @@ var SnippetsMenu = Widget.extend({
         this._makeSnippetDraggable();
         this._disableUndroppableSnippets();
 
-        this.$el.addClass('o_loaded');
+        this.$el.addClass('x_loaded');
         $(this.el.ownerDocument.body).toggleClass('editor_has_snippets', !this.folded);
     },
     /**
@@ -3245,7 +3245,7 @@ var SnippetsMenu = Widget.extend({
         const $vAlignOption = $html.find("#row_valign_snippet_option");
         $vAlignOption[0].dataset.js = "vAlignment";
 
-        // Replace the "src" attribute of iframes with "data-o-src-on-drop" to
+        // Replace the "src" attribute of iframes with "data-x-src-on-drop" to
         // prevent the iframes from loading in the snippet menu. This is a fix
         // in stable that is no longer needed in later versions, where the
         // snippets' HTML code is no longer rendered in the snippet menu.
@@ -3307,7 +3307,7 @@ var SnippetsMenu = Widget.extend({
             let editableArea = self.getEditableArea();
             snippetEditor = new SnippetEditor(parentEditor || self, $snippet, self.templateOptions, $snippet.closest('[data-oe-type="html"], .oe_structure').add(editableArea), self.options);
             self.snippetEditors.push(snippetEditor);
-            // Keep parent below its child inside the DOM as its `o_handle`
+            // Keep parent below its child inside the DOM as its `x_handle`
             // needs to be (visually) on top of the child ones.
             return snippetEditor.prependTo(self.$snippetEditorArea);
         }).then(function () {
@@ -3333,7 +3333,7 @@ var SnippetsMenu = Widget.extend({
                 : isSanitizeForbidden
                     ? (el) => !el.closest('[data-oe-sanitize]')
                     : () => true;
-            const isVisible = (el) => el.closest(".o_snippet_invisible")
+            const isVisible = (el) => el.closest(".x_snippet_invisible")
                 ? !(el.offsetHeight === 0 || el.offsetWidth === 0)
                 : true;
             const canDrop = ($els) => [...$els].some((el) => checkSanitize(el) && isVisible(el));
@@ -3352,14 +3352,14 @@ var SnippetsMenu = Widget.extend({
                 check = (cache[k]['drop-near'] || cache[k]['drop-in']);
             });
 
-            $snippet.toggleClass('o_disabled', !check);
+            $snippet.toggleClass('x_disabled', !check);
             $snippet.attr('title', check ? '' : _t("No location to drop in"));
-            const $icon = $snippet.find('.o_snippet_undroppable').remove();
+            const $icon = $snippet.find('.x_snippet_undroppable').remove();
             if (check) {
                 $icon.remove();
             } else if (!$icon.length) {
                 const imgEl = document.createElement('img');
-                imgEl.classList.add('o_snippet_undroppable');
+                imgEl.classList.add('x_snippet_undroppable');
                 imgEl.src = '/web_editor/static/src/img/snippet_disabled.svg';
                 $snippet.append(imgEl);
             }
@@ -3370,8 +3370,8 @@ var SnippetsMenu = Widget.extend({
      * @param {string} [search]
      */
     _filterSnippets(search) {
-        const searchInputEl = this.el.querySelector('.o_snippet_search_filter_input');
-        const searchInputReset = this.el.querySelector('.o_snippet_search_filter_reset');
+        const searchInputEl = this.el.querySelector('.x_snippet_search_filter_input');
+        const searchInputReset = this.el.querySelector('.x_snippet_search_filter_reset');
         if (search !== undefined) {
             searchInputEl.value = search;
         } else {
@@ -3380,9 +3380,9 @@ var SnippetsMenu = Widget.extend({
         search = search.toLowerCase();
         searchInputReset.classList.toggle('d-none', !search);
         const strMatches = str => !search || str.toLowerCase().includes(search);
-        for (const panelEl of this.el.querySelectorAll('.o_panel')) {
+        for (const panelEl of this.el.querySelectorAll('.x_panel')) {
             let hasVisibleSnippet = false;
-            const panelTitle = panelEl.querySelector('.o_panel_header').textContent;
+            const panelTitle = panelEl.querySelector('.x_panel_header').textContent;
             const isPanelTitleMatch = strMatches(panelTitle);
             for (const snippetEl of panelEl.querySelectorAll('.oe_snippet')) {
                 const matches = (isPanelTitleMatch
@@ -3480,22 +3480,22 @@ var SnippetsMenu = Widget.extend({
 
         let dragAndDropResolve;
         let $scrollingElement = $().getScrollingElement(this.$body[0].ownerDocument);
-        if (!$scrollingElement[0] || $scrollingElement.find('body.o_in_iframe').length) {
-            $scrollingElement = $(this.ownerDocument).find('.o_editable');
+        if (!$scrollingElement[0] || $scrollingElement.find('body.x_in_iframe').length) {
+            $scrollingElement = $(this.ownerDocument).find('.x_editable');
         }
 
         const dragAndDropOptions = this.options.getDragAndDropOptions({
             el: this.$el[0],
             elements: ".oe_snippet",
             scrollingElement: $scrollingElement[0],
-            handle: '.oe_snippet_thumbnail:not(.o_we_already_dragging)',
-            cancel: '.oe_snippet.o_disabled',
+            handle: '.oe_snippet_thumbnail:not(.x_we_already_dragging)',
+            cancel: '.oe_snippet.x_disabled',
             dropzones: () => {
                 return $dropZones.toArray();
             },
             helper: ({ element, elementRect, helperOffset, x, y }) => {
                 const dragSnip = element.cloneNode(true);
-                dragSnip.querySelectorAll('.o_delete_btn, .o_rename_btn').forEach(
+                dragSnip.querySelectorAll('.x_delete_btn, .x_rename_btn').forEach(
                     el => el.remove()
                 );
                 dragSnip.style.position = "fixed";
@@ -3516,7 +3516,7 @@ var SnippetsMenu = Widget.extend({
 
                 this.options.wysiwyg.xrpEditor.automaticStepUnactive();
 
-                this.$el.find('.oe_snippet_thumbnail').addClass('o_we_already_dragging');
+                this.$el.find('.oe_snippet_thumbnail').addClass('x_we_already_dragging');
                 this.options.wysiwyg.xrpEditor.observerUnactive('dragAndDropCreateSnippet');
 
                 dropped = false;
@@ -3554,7 +3554,7 @@ var SnippetsMenu = Widget.extend({
                     colorCustomizedURL.searchParams.forEach((value, key) => {
                         const match = key.match(/^c([1-5])$/);
                         if (match) {
-                            colorCustomizedURL.searchParams.set(key, weUtils.getCSSVariableValue(`o-color-${match[1]}`));
+                            colorCustomizedURL.searchParams.set(key, weUtils.getCSSVariableValue(`x-color-${match[1]}`));
                         }
                     });
                     dynamicSvg.src = colorCustomizedURL.pathname + colorCustomizedURL.search;
@@ -3562,7 +3562,7 @@ var SnippetsMenu = Widget.extend({
 
                 // The iframes must be loaded when the drag-and-drop starts and not when the snippet
                 // menu is loaded.
-                const iframeEls = $toInsert[0].querySelectorAll("iframe[data-o-src-on-drop]");
+                const iframeEls = $toInsert[0].querySelectorAll("iframe[data-x-src-on-drop]");
                 for (const iframeEl of iframeEls) {
                     iframeEl.setAttribute("src", iframeEl.dataset.oSrcOnDrop);
                     delete iframeEl.dataset.oSrcOnDrop;
@@ -3682,7 +3682,7 @@ var SnippetsMenu = Widget.extend({
                             this._disableUndroppableSnippets();
                             this.options.wysiwyg.xrpEditor.unbreakableStepUnactive();
                             this.options.wysiwyg.xrpEditor.historyStep();
-                            this.$el.find('.oe_snippet_thumbnail').removeClass('o_we_already_dragging');
+                            this.$el.find('.oe_snippet_thumbnail').removeClass('x_we_already_dragging');
                         };
                         await this.callPostSnippetDrop($target);
                     });
@@ -3691,7 +3691,7 @@ var SnippetsMenu = Widget.extend({
                     if (dragAndDropResolve) {
                         dragAndDropResolve();
                     }
-                    this.$el.find('.oe_snippet_thumbnail').removeClass('o_we_already_dragging');
+                    this.$el.find('.oe_snippet_thumbnail').removeClass('x_we_already_dragging');
                 }
                 this.trigger_up('drop_zone_stop');
             },
@@ -3699,7 +3699,7 @@ var SnippetsMenu = Widget.extend({
         this.draggableComponent = useDragAndDrop({ ref: { el: this.el }, ...dragAndDropOptions });
     },
     /**
-     * Adds the 'o_default_snippet_text' class on nodes which contain only
+     * Adds the 'x_default_snippet_text' class on nodes which contain only
      * non-empty text nodes. Those nodes are then auto-selected by the editor
      * when they are clicked.
      *
@@ -3709,7 +3709,7 @@ var SnippetsMenu = Widget.extend({
      */
     _registerDefaultTexts: function ($in) {
         if ($in === undefined) {
-            // By default, we don't want the `o_default_snippet_text` class on
+            // By default, we don't want the `x_default_snippet_text` class on
             // custom snippets. Those are most likely already ready, we don't
             // really need the auto-selection by the editor.
             $in = this.$snippets.find('.oe_snippet_body:not(.s_custom_snippet)');
@@ -3719,7 +3719,7 @@ var SnippetsMenu = Widget.extend({
             .contents()
             .filter(function () {
                 return this.nodeType === 3 && this.textContent.match(/\S/);
-            }).parent().addClass('o_default_snippet_text');
+            }).parent().addClass('x_default_snippet_text');
     },
     /**
      * Changes the content of the left panel and selects a tab.
@@ -3754,13 +3754,13 @@ var SnippetsMenu = Widget.extend({
             }
         }
 
-        this.$('.o_snippet_search_filter').toggleClass('d-none', this._currentTab !== this.tabs.BLOCKS);
-        this.$('#o_scroll').toggleClass('d-none', this._currentTab !== this.tabs.BLOCKS);
+        this.$('.x_snippet_search_filter').toggleClass('d-none', this._currentTab !== this.tabs.BLOCKS);
+        this.$('#x_scroll').toggleClass('d-none', this._currentTab !== this.tabs.BLOCKS);
         this.customizePanel.classList.toggle('d-none', this._currentTab === this.tabs.BLOCKS);
         // Remove active class of custom button (e.g. mass mailing theme selection).
         this.$('#snippets_menu button').removeClass('active');
-        this.$('.o_we_add_snippet_btn').toggleClass('active', this._currentTab === this.tabs.BLOCKS);
-        this.$('.o_we_customize_snippet_btn').toggleClass('active', this._currentTab === this.tabs.OPTIONS);
+        this.$('.x_we_add_snippet_btn').toggleClass('active', this._currentTab === this.tabs.BLOCKS);
+        this.$('.x_we_customize_snippet_btn').toggleClass('active', this._currentTab === this.tabs.OPTIONS);
     },
     /**
      * Scrolls to given snippet.
@@ -3787,7 +3787,7 @@ var SnippetsMenu = Widget.extend({
         const loaderContainer = document.createElement('div');
         const loader = document.createElement('img');
         const loaderContainerClassList = [
-            'o_we_ui_loading',
+            'x_we_ui_loading',
             'd-flex',
             'justify-content-center',
             'align-items-center',
@@ -3899,7 +3899,7 @@ var SnippetsMenu = Widget.extend({
      */
     _allowParentsEditors($snippet) {
         return !this.options.enableTranslation
-            && !$snippet[0].classList.contains("o_no_parent_editor");
+            && !$snippet[0].classList.contains("x_no_parent_editor");
     },
     /**
      * @private
@@ -3914,12 +3914,12 @@ var SnippetsMenu = Widget.extend({
      * @private
      */
     _updateDroppedSnippet($target) {
-        if ($target[0].classList.contains("o_snippet_drop_in_only")) {
+        if ($target[0].classList.contains("x_snippet_drop_in_only")) {
             // If it's a "drop in only" snippet, after dropping
             // it, we modify it so that it's no longer a
             // draggable snippet but rather simple HTML code, as
             // if the element had been created with the editor.
-            $target[0].classList.remove("o_snippet_drop_in_only");
+            $target[0].classList.remove("x_snippet_drop_in_only");
             delete $target[0].dataset.snippet;
             delete $target[0].dataset.name;
         }
@@ -3946,7 +3946,7 @@ var SnippetsMenu = Widget.extend({
         }
         var $target = $(srcElement);
         // Keep popover open if clicked inside it, but not on a button
-        if ($target.parents('.o_edit_menu_popover').length && !$target.parent('a').addBack('a').length) {
+        if ($target.parents('.x_edit_menu_popover').length && !$target.parent('a').addBack('a').length) {
             return;
         }
         this.lastElement = srcElement;
@@ -3954,7 +3954,7 @@ var SnippetsMenu = Widget.extend({
             this.lastElement = false;
         });
 
-        if (!$target.closest('we-button, we-toggler, we-select, .o_we_color_preview').length) {
+        if (!$target.closest('we-button, we-toggler, we-select, .x_we_color_preview').length) {
             this._closeWidgets();
         }
         if (!$target.closest('body > *').length || $target.is('#iframe_target')) {
@@ -4078,7 +4078,7 @@ var SnippetsMenu = Widget.extend({
         for (const snippetEditor of this.snippetEditors) {
             const targetEl = snippetEditor.$target[0];
             if (targetEl.dataset["visibility"] === "conditional" &&
-                !targetEl.classList.contains("o_conditional_hidden")) {
+                !targetEl.classList.contains("x_conditional_hidden")) {
                 visibleConditionalEls.push(targetEl);
             }
         }
@@ -4095,7 +4095,7 @@ var SnippetsMenu = Widget.extend({
         // visibility are hidden. Show the ones that were visible before the
         // drag and drop.
         for (const visibleConditionalEl of visibleConditionalEls) {
-            visibleConditionalEl.classList.remove("o_conditional_hidden");
+            visibleConditionalEl.classList.remove("x_conditional_hidden");
             delete visibleConditionalEl.dataset["invisible"];
         }
         // Update the "Invisible Elements" panel as the order of invisible
@@ -4258,11 +4258,11 @@ var SnippetsMenu = Widget.extend({
         const confirmText = _t('Confirm');
         const cancelText = _t('Cancel');
         const $input = $(`
-            <we-input class="o_we_user_value_widget w-100 mx-1">
+            <we-input class="x_we_user_value_widget w-100 mx-1">
                 <div>
                     <input type="text" autocomplete="chrome-off" value="${snippetName}" class="text-start"/>
-                    <we-button class="o_we_confirm_btn o_we_text_success fa fa-check" title="${confirmText}"></we-button>
-                    <we-button class="o_we_cancel_btn o_we_text_danger fa fa-times" title="${cancelText}"></we-button>
+                    <we-button class="x_we_confirm_btn x_we_text_success fa fa-check" title="${confirmText}"></we-button>
+                    <we-button class="x_we_cancel_btn x_we_text_danger fa fa-times" title="${cancelText}"></we-button>
                 </div>
             </we-input>
         `);
@@ -4271,8 +4271,8 @@ var SnippetsMenu = Widget.extend({
         const $textInput = $input.find('input');
         $textInput.focus();
         $textInput.select();
-        $snippet.find('.oe_snippet_thumbnail').addClass('o_we_already_dragging'); // prevent drag
-        $input.find('.o_we_confirm_btn').click(async () => {
+        $snippet.find('.oe_snippet_thumbnail').addClass('x_we_already_dragging'); // prevent drag
+        $input.find('.x_we_confirm_btn').click(async () => {
             const name = $textInput.val();
             if (name !== snippetName) {
                 this._execWithLoadingEffect(async () => {
@@ -4285,7 +4285,7 @@ var SnippetsMenu = Widget.extend({
             }
             await this._loadSnippetsTemplates(name !== snippetName);
         });
-        $input.find('.o_we_cancel_btn').click(async () => {
+        $input.find('.x_we_cancel_btn').click(async () => {
             await this._loadSnippetsTemplates(false);
         });
     },
@@ -4298,10 +4298,10 @@ var SnippetsMenu = Widget.extend({
     _onMouseDown: function (ev) {
         const $blockedArea = $('#wrapwrap'); // TODO should get that element another way
         this.options.wysiwyg.xrpEditor.automaticStepSkipStack();
-        $blockedArea.addClass('o_we_no_pointer_events');
+        $blockedArea.addClass('x_we_no_pointer_events');
         const reenable = () => {
             this.options.wysiwyg.xrpEditor.automaticStepSkipStack();
-            $blockedArea.removeClass('o_we_no_pointer_events');
+            $blockedArea.removeClass('x_we_no_pointer_events');
         };
         // Use a setTimeout fallback to avoid locking the editor if the mouseup
         // is fired over an element which stops propagation for example.
@@ -4316,8 +4316,8 @@ var SnippetsMenu = Widget.extend({
      */
     _onMouseUp(ev) {
         const snippetEl = ev.target.closest('.oe_snippet');
-        if (snippetEl && !snippetEl.querySelector(".o_we_already_dragging")
-                    && !ev.target.matches(".o_rename_btn")) {
+        if (snippetEl && !snippetEl.querySelector(".x_we_already_dragging")
+                    && !ev.target.matches(".x_rename_btn")) {
             this._showSnippetTooltip($(snippetEl));
         }
     },
@@ -4435,14 +4435,14 @@ var SnippetsMenu = Widget.extend({
 
         this.options.wysiwyg.xrpEditor.observerUnactive();
         for (const el of snippetEls) {
-            el.classList.add("o_catch_attention", "o_we_snippet_area_animation");
+            el.classList.add("x_catch_attention", "x_we_snippet_area_animation");
         }
         this.options.wysiwyg.xrpEditor.observerActive();
 
         setTimeout(() => {
             this.options.wysiwyg.xrpEditor.observerUnactive();
             for (const el of snippetEls) {
-                el.classList.remove("o_catch_attention", "o_we_snippet_area_animation");
+                el.classList.remove("x_catch_attention", "x_we_snippet_area_animation");
             }
             this.options.wysiwyg.xrpEditor.observerActive();
         }, 400);
@@ -4548,14 +4548,14 @@ var SnippetsMenu = Widget.extend({
      */
     _onUserValueWidgetOpening: function () {
         this._closeWidgets();
-        this.el.classList.add('o_we_backdrop');
+        this.el.classList.add('x_we_backdrop');
     },
     /**
      * Called when an user value widget is being closed -> rely on the fact only
      * one widget can be opened at a time: remove the backdrop.
      */
     _onUserValueWidgetClosing: function () {
-        this.el.classList.remove('o_we_backdrop');
+        this.el.classList.remove('x_we_backdrop');
     },
     /**
      * Called when search input value changed -> adapts the snippets grid.
@@ -4598,7 +4598,7 @@ var SnippetsMenu = Widget.extend({
                 break;
         }
         // Create toolbar custom container.
-        this._$toolbarContainer = $('<WE-CUSTOMIZEBLOCK-OPTIONS id="o_we_editor_toolbar_container"/>');
+        this._$toolbarContainer = $('<WE-CUSTOMIZEBLOCK-OPTIONS id="x_we_editor_toolbar_container"/>');
         const $title = $("<we-title><span>" + titleText + "</span></we-title>");
         this._$toolbarContainer.append($title);
         // In case, the snippetEditor is inside an iframe, rebind the dropdown
@@ -4630,15 +4630,15 @@ var SnippetsMenu = Widget.extend({
      * Update editor UI visibility based on the current range.
      */
     _checkEditorToolbarVisibility: function (e) {
-        const $toolbarContainer = this.$('#o_we_editor_toolbar_container');
-        const $toolbarTableContainer = this.$('#o-we-editor-table-container');
+        const $toolbarContainer = this.$('#x_we_editor_toolbar_container');
+        const $toolbarTableContainer = this.$('#x-we-editor-table-container');
         const selection = this.options.wysiwyg.xrpEditor.document.getSelection();
         const range = selection && selection.rangeCount && selection.getRangeAt(0);
         const $currentSelectionTarget = $(range && range.commonAncestorContainer);
         // Do not  toggle visibility if the target is inside the toolbar ( eg.
         // during link edition).
-        if ($currentSelectionTarget.closest('#o_we_editor_toolbar_container').length ||
-            (e && $(e.target).closest('#o_we_editor_toolbar_container').length)
+        if ($currentSelectionTarget.closest('#x_we_editor_toolbar_container').length ||
+            (e && $(e.target).closest('#x_we_editor_toolbar_container').length)
         ) {
             return;
         }
@@ -4657,8 +4657,8 @@ var SnippetsMenu = Widget.extend({
 
         const isInsideTD = !!(
             range &&
-            $(range.startContainer).closest('.o_editable td').length &&
-            $(range.endContainer).closest('.o_editable td').length
+            $(range.startContainer).closest('.x_editable td').length &&
+            $(range.endContainer).closest('.x_editable td').length
         );
         $toolbarTableContainer.toggleClass('d-none', !isInsideTD);
     },
@@ -4697,15 +4697,15 @@ var SnippetsMenu = Widget.extend({
 
             // Reload images inside grid items so that no image disappears when
             // activating mobile preview.
-            const $gridItemEls = this.getEditableArea().find('div.o_grid_item');
+            const $gridItemEls = this.getEditableArea().find('div.x_grid_item');
             for (const gridItemEl of $gridItemEls) {
                 gridUtils._reloadLazyImages(gridItemEl);
             }
 
             const isMobilePreview = weUtils.isMobileView(this.$body[0]);
-            for (const invisibleOverrideEl of this.getEditableArea().find('.o_snippet_mobile_invisible, .o_snippet_desktop_invisible')) {
-                const isMobileHidden = invisibleOverrideEl.classList.contains("o_snippet_mobile_invisible");
-                invisibleOverrideEl.classList.remove('o_snippet_override_invisible');
+            for (const invisibleOverrideEl of this.getEditableArea().find('.x_snippet_mobile_invisible, .x_snippet_desktop_invisible')) {
+                const isMobileHidden = invisibleOverrideEl.classList.contains("x_snippet_mobile_invisible");
+                invisibleOverrideEl.classList.remove('x_snippet_override_invisible');
                 if (isMobilePreview === isMobileHidden) {
                     invisibleOverrideEl.dataset.invisible = '1';
                 } else {
@@ -4718,7 +4718,7 @@ var SnippetsMenu = Widget.extend({
 
             // Updating options upon changing preview mode to avoid ghost overlay
             const enabledInvisibleOverrideEl = this.options.wysiwyg.lastElement &&
-                this.options.wysiwyg.lastElement.closest(".o_snippet_mobile_invisible, .o_snippet_desktop_invisible");
+                this.options.wysiwyg.lastElement.closest(".x_snippet_mobile_invisible, .x_snippet_desktop_invisible");
             const needDeactivate = enabledInvisibleOverrideEl && enabledInvisibleOverrideEl.dataset.invisible === "1";
 
             return new Promise(resolve => {

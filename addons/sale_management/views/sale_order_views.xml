@@ -24,7 +24,7 @@
                                 <field name="is_present" />
                             </group>
                         </form>
-                        <kanban class="o_kanban_mobile">
+                        <kanban class="x_kanban_mobile">
                             <field name="product_id"/>
                             <field name="quantity"/>
                             <field name="uom_id" groups="uom.group_uom"/>

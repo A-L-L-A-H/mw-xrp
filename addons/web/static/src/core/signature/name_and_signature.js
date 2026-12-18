@@ -62,7 +62,7 @@ export class NameAndSignature extends Component {
         useEffect(
             (el) => {
                 if (el) {
-                    this.$signatureField = $(".o_web_sign_signature");
+                    this.$signatureField = $(".x_web_sign_signature");
                     this.$signatureField.on("change", () => {
                         this.props.signature.isSignatureEmpty = this.isSignatureEmpty;
                         this.props.onSignatureChange(this.state.signMode);

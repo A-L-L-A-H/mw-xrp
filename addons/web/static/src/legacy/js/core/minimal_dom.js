@@ -74,7 +74,7 @@ export function makeAsyncHandler(fct, preventDefault, stopPropagation) {
  */
 export function makeButtonHandler(fct) {
     // TODO in master, add those as arguments. Even though buttons are probably
-    // blocked by the o_website_btn_loading and related classes, it is not
+    // blocked by the x_website_btn_loading and related classes, it is not
     // necessarily true for all event types.
     const preventDefault = this && this.__makeButtonHandler_preventDefault;
     const stopPropagation = this && this.__makeButtonHandler_stopPropagation;
@@ -126,13 +126,13 @@ export function addButtonLoadingEffect(btnEl) {
     }
     // Note that pe-none is used alongside "disabled" so that the behavior is
     // the same on links not using the "btn" class -> pointer-events disabled.
-    btnEl.classList.add('o_website_btn_loading', 'disabled', 'pe-none');
+    btnEl.classList.add('x_website_btn_loading', 'disabled', 'pe-none');
     btnEl.disabled = true;
     const loaderEl = document.createElement('span');
     loaderEl.classList.add('fa', 'fa-refresh', 'fa-spin', 'me-2');
     btnEl.prepend(loaderEl);
     return () => {
-        btnEl.classList.remove('o_website_btn_loading', 'disabled', 'pe-none');
+        btnEl.classList.remove('x_website_btn_loading', 'disabled', 'pe-none');
         btnEl.disabled = false;
         loaderEl.remove();
     };

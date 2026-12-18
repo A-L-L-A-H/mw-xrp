@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
 
 <t t-name="web.SwitchCompanyMenu">
-    <Dropdown class="'o_switch_company_menu d-none d-md-block'" position="'bottom-end'">
+    <Dropdown class="'x_switch_company_menu d-none d-md-block'" position="'bottom-end'">
         <t t-set-slot="toggler">
             <i class="fa fa-building d-lg-none"/>
             <span class="oe_topbar_name d-none d-lg-block" t-esc="companyService.currentCompany.name"/>

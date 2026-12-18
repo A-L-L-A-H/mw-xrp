@@ -5,9 +5,9 @@ import publicWidget from "@web/legacy/js/public/public_widget";
 import PortalSidebar from "@portal/js/portal_sidebar";
 
 publicWidget.registry.AccountPortalSidebar = PortalSidebar.extend({
-    selector: '.o_portal_invoice_sidebar',
+    selector: '.x_portal_invoice_sidebar',
     events: {
-        'click .o_portal_invoice_print': '_onPrintInvoice',
+        'click .x_portal_invoice_print': '_onPrintInvoice',
     },
 
     /**

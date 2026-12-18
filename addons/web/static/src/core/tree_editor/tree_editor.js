@@ -146,7 +146,7 @@ export class TreeEditor extends Component {
     }
 
     get className() {
-        return `${this.props.readonly ? "o_read_mode" : "o_edit_mode"}`;
+        return `${this.props.readonly ? "x_read_mode" : "x_edit_mode"}`;
     }
 
     get isDebugMode() {
@@ -266,7 +266,7 @@ export class TreeEditor extends Component {
     }
 
     highlightNode(target) {
-        const nodeEl = target.closest(".o_tree_editor_node");
-        nodeEl.classList.toggle("o_hovered_button");
+        const nodeEl = target.closest(".x_tree_editor_node");
+        nodeEl.classList.toggle("x_hovered_button");
     }
 }

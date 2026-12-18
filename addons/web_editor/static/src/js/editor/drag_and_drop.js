@@ -73,8 +73,8 @@ export function useNativeDraggable(hookParams, initialParams) {
     // contain the selector that should be checked and it will be transferred
     // to the makeDraggableHook function. There should not be any need to add
     // the default selector class here.
-    el.classList.add("o_draggable");
-    cleanupFunctions.push(() => el.classList.remove("o_draggable"));
+    el.classList.add("x_draggable");
+    cleanupFunctions.push(() => el.classList.remove("x_draggable"));
 
     const draggableState = makeDraggableHook({ setupHooks, ...hookParams})(currentParams);
     draggableState.enable = true;
@@ -123,7 +123,7 @@ const dragAndDropHookParams = {
         ctx.current.helper.style.position = "fixed";
         // We want the pointer events on the helper so that the cursor
         // is properly displayed.
-        ctx.current.helper.classList.remove("o_dragged");
+        ctx.current.helper.classList.remove("x_dragged");
         ctx.current.helper.style.cursor = ctx.cursor;
         ctx.current.helper.style.pointerEvents = "auto";
 
@@ -142,7 +142,7 @@ const dragAndDropHookParams = {
         return pick(ctx.current, "element", "helper");
     },
     onDrag: ({ ctx, addStyle, callHandler }) => {
-        ctx.current.helper.classList.add("o_draggable_dragging");
+        ctx.current.helper.classList.add("x_draggable_dragging");
 
         updateElementPosition(ctx.current.helper, ctx.pointer, addStyle, ctx.current.helperOffset);
         // Unfortunately, DOMRect is not an Object, so spreading operator from

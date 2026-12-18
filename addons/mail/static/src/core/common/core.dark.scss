@@ -1,8 +1,8 @@
-a.o_mail_redirect, a.o_channel_redirect {
+a.x_mail_redirect, a.x_channel_redirect {
     @include button-variant(rgba($primary, .2), rgba($primary, .2), lighten($link-color, 5%), rgba($primary, .3), rgba($primary, .3), lighten($link-color, 10%));
 }
 
-.o-mail-DiscussSystray-class {
+.x-mail-DiscussSystray-class {
     &:hover, &.show {
         background-color: $white;
     }

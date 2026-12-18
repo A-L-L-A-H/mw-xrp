@@ -5,7 +5,7 @@ import { useState, onWillUnmount, markup } from "@xrp/owl";
 import { useService } from "@web/core/utils/hooks";
 import { escapeRegExp } from "@web/core/utils/strings";
 
-export const HIGHLIGHT_CLASS = "o-mail-Message-searchHighlight";
+export const HIGHLIGHT_CLASS = "x-mail-Message-searchHighlight";
 
 /**
  * @param {string} searchTerm

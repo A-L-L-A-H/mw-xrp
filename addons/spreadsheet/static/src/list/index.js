@@ -1,7 +1,7 @@
 /** @xrp-module */
 import { _t } from "@web/core/l10n/translation";
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 import "./list_functions";
 
@@ -54,7 +54,7 @@ cellMenuRegistry.add("list_see_record", {
         const position = env.model.getters.getActivePosition();
         return SEE_RECORD_LIST_VISIBLE(position, env);
     },
-    icon: "o-spreadsheet-Icon.SEE_RECORDS",
+    icon: "x-spreadsheet-Icon.SEE_RECORDS",
 });
 
 inverseCommandRegistry

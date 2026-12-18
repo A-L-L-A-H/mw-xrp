@@ -71,7 +71,7 @@ export class KanbanMany2OneAvatarField extends Many2OneAvatarField {
     setup() {
         super.setup();
         this.popover = usePopover(Many2OneFieldPopover, {
-            popoverClass: "o_m2o_tags_avatar_field_popover",
+            popoverClass: "x_m2o_tags_avatar_field_popover",
             closeOnClickAway: (target) => !target.closest(".modal"),
         });
     }
@@ -100,7 +100,7 @@ export class KanbanMany2OneAvatarField extends Many2OneAvatarField {
 export const kanbanMany2OneAvatarField = {
     ...many2OneField,
     component: KanbanMany2OneAvatarField,
-    additionalClasses: ["o_field_many2one_avatar_kanban"],
+    additionalClasses: ["x_field_many2one_avatar_kanban"],
     extractProps(fieldInfo, dynamicInfo) {
         const props = many2OneAvatarField.extractProps(...arguments);
         props.isEditable = !dynamicInfo.readonly;

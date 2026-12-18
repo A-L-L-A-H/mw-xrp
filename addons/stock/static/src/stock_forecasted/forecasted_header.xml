@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
     <t t-name="stock.ForecastedHeader">
         <div class="d-flex flex-wrap pb-2 justify-content-between">
-            <div class="o_product_name">
+            <div class="x_product_name">
                 <h3>
                     <t t-if="props.docs.product_templates">
                         <t t-foreach="props.docs.product_templates" t-as="product_template" t-key='product_template.id'>

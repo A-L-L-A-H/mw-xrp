@@ -161,7 +161,7 @@
             }</field>
             <field name="search_view_id" ref="view_task_search_form"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No tasks found. Let's create one!
                 </p>
                 <p>
@@ -223,7 +223,7 @@
             <field name="domain">[('id', 'child_of', active_id), ('id', '!=', active_id)]</field>
             <field name="context">{'show_project_update': False, 'default_parent_id': active_id}</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No tasks found. Let's create one!
                 </p>
                 <p>
@@ -250,7 +250,7 @@
             <field name="model">project.task</field>
             <field eval="2" name="priority"/>
             <field name="arch" type="xml">
-                <form string="Task" class="o_form_project_tasks" js_class="project_task_form">
+                <form string="Task" class="x_form_project_tasks" js_class="project_task_form">
                     <field name="recurrence_id" invisible="1" />
                     <field name="allow_task_dependencies" invisible="1" />
                     <field name="rating_last_value" invisible="1"/>
@@ -274,19 +274,19 @@
                         <field name="rating_avg" invisible="1"/>
                         <field name="rating_active" invisible="1"/>
                         <button name="action_open_ratings" type="object" invisible="rating_count == 0 or not rating_active" class="oe_stat_button" groups="project.group_project_rating">
-                            <i class="fa fa-fw o_button_icon fa-smile-o text-success" invisible="rating_avg &lt; 3.66" title="Satisfied"/>
-                            <i class="fa fa-fw o_button_icon fa-meh-o text-warning" invisible="rating_avg &lt; 2.33 or rating_avg &gt;= 3.66" title="Okay"/>
-                            <i class="fa fa-fw o_button_icon fa-frown-o text-danger" invisible="rating_avg &gt;= 2.33" title="Dissatisfied"/>
-                            <div class="o_field_widget o_stat_info">
-                                <span class="o_stat_value"><field name="rating_avg_text" nolabel="1"/></span>
-                                <span class="o_stat_text">Last Rating</span>
+                            <i class="fa fa-fw x_button_icon fa-smile-o text-success" invisible="rating_avg &lt; 3.66" title="Satisfied"/>
+                            <i class="fa fa-fw x_button_icon fa-meh-o text-warning" invisible="rating_avg &lt; 2.33 or rating_avg &gt;= 3.66" title="Okay"/>
+                            <i class="fa fa-fw x_button_icon fa-frown-o text-danger" invisible="rating_avg &gt;= 2.33" title="Dissatisfied"/>
+                            <div class="x_field_widget x_stat_info">
+                                <span class="x_stat_value"><field name="rating_avg_text" nolabel="1"/></span>
+                                <span class="x_stat_text">Last Rating</span>
                             </div>
                         </button>
                         <!-- Dummy tag used to organize buttons -->
                         <span id="end_rating_buttons" invisible="1"/>
                         <button name="action_open_parent_task" type="object" class="oe_stat_button" icon="fa-tasks" invisible="not parent_id">
-                            <div class="o_stat_info">
-                                <span class="o_stat_text">Parent Task</span>
+                            <div class="x_stat_info">
+                                <span class="x_stat_text">Parent Task</span>
                             </div>
                         </button>
                         <button name="action_recurring_tasks" type="object" invisible="not active or not recurrence_id" class="oe_stat_button" icon="fa-repeat" groups="project.group_project_recurring_tasks">
@@ -295,18 +295,18 @@
                         <button name="%(project_task_action_sub_task)d" type="action" class="oe_stat_button" icon="fa-tasks"
                             invisible="not id or subtask_count == 0"
                             context="{'default_user_ids': user_ids, 'default_milestone_id': milestone_id, 'subtask_action': True}">
-                            <div class="o_field_widget o_stat_info">
+                            <div class="x_field_widget x_stat_info">
                                 <div class="d-flex align-items-baseline gap-1">
-                                    <span class="o_stat_value order-1">
+                                    <span class="x_stat_value order-1">
                                         <field name="subtask_count" widget="statinfo" nolabel="1"/>
                                     </span>
-                                    <span class="o_stat_text order-2">Sub-tasks</span>
+                                    <span class="x_stat_text order-2">Sub-tasks</span>
                                 </div>
                                 <div class="d-flex align-items-baseline gap-1">
-                                    <span class="o_stat_value">
+                                    <span class="x_stat_value">
                                         <field name="closed_subtask_count" widget="statinfo" nolabel="1"/>
                                     </span>
-                                    <span class="o_stat_text order-2">Closed</span>
+                                    <span class="x_stat_text order-2">Closed</span>
                                 </div>
                             </div>
                         </button>
@@ -321,13 +321,13 @@
                         <h1 class="d-flex justify-content-between align-items-center">
                             <div class="d-flex w-100">
                                 <field name="priority" widget="priority_switch" class="me-3"/>
-                                <field name="name" options="{'line_breaks': False}" widget="text" class="o_task_name text-truncate w-md-75 w-100 pe-2" placeholder="Task Title..."/>
+                                <field name="name" options="{'line_breaks': False}" widget="text" class="x_task_name text-truncate w-md-75 w-100 pe-2" placeholder="Task Title..."/>
                             </div>
-                            <div class="d-flex justify-content-end o_state_container" invisible="not active">
-                                <field name="state" widget="project_task_state_selection" class="o_task_state_widget" />
+                            <div class="d-flex justify-content-end x_state_container" invisible="not active">
+                                <field name="state" widget="project_task_state_selection" class="x_task_state_widget" />
                             </div>
-                            <div class="d-flex justify-content-start o_state_container w-100 w-md-50 w-lg-25" invisible="active">
-                                <field name="state" widget="project_task_state_selection" class="o_task_state_widget" />
+                            <div class="d-flex justify-content-start x_state_container w-100 w-md-50 w-lg-25" invisible="active">
+                                <field name="state" widget="project_task_state_selection" class="x_task_state_widget" />
                             </div>
                         </h1>
                     </div>
@@ -344,7 +344,7 @@
                                 context="{'default_project_id': project_id}"
                                 invisible="not project_id or not allow_milestones"/>
                             <field name="user_ids"
-                                class="o_task_user_field"
+                                class="x_task_user_field"
                                 options="{'no_open': True, 'no_quick_create': True}"
                                 required="not project_id"
                                 widget="many2many_avatar_user"/>
@@ -352,7 +352,7 @@
                         </group>
                         <group>
                             <field name="active" invisible="1"/>
-                            <field name="partner_id" nolabel="0" widget="res_partner_many2one" class="o_task_customer_field" invisible="not project_id"/>
+                            <field name="partner_id" nolabel="0" widget="res_partner_many2one" class="x_task_customer_field" invisible="not project_id"/>
                             <label for="date_deadline"/>
                             <div id="date_deadline_and_recurring_task" class="d-inline-flex w-100">
                                 <field name="date_deadline" nolabel="1" decoration-danger="date_deadline and date_deadline &lt; current_date and state not in ['1_done', '1_canceled']"/>
@@ -500,14 +500,14 @@
             <field name="model">project.task</field>
             <field name="priority">1000</field>
             <field name="arch" type="xml">
-                <form class="o_form_project_tasks">
+                <form class="x_form_project_tasks">
                     <group>
                         <field name="display_name" string= "Task Title" placeholder="e.g. Send Invitations" required="1"/>
                         <field name="project_id"
                                widget="project"
                                invisible="context.get('default_project_id', False)"
                                placeholder="Private"
-                               class="o_project_task_project_field"
+                               class="x_project_task_project_field"
                                domain="[('type_ids', 'in', context['default_stage_id'])] if context.get('default_stage_id') else []"
                         />
                         <field name="user_ids" options="{'no_open': True, 'no_quick_create': True}"
@@ -525,7 +525,7 @@
             <field name="model">project.task</field>
             <field name="arch" type="xml">
                 <form>
-                    <div class="text-muted o_row mb-3">
+                    <div class="text-muted x_row mb-3">
                         To transform a task into a sub-task, select a parent task. Alternatively, leave the parent task field blank to convert a sub-task into a standalone task.
                     </div>
                     <group>
@@ -547,7 +547,7 @@
             <field name="arch" type="xml">
                 <kanban
                     default_group_by="stage_id"
-                    class="o_kanban_small_column o_kanban_project_tasks"
+                    class="x_kanban_small_column x_kanban_project_tasks"
                     on_create="quick_create"
                     quick_create_view="project.quick_create_task_form"
                     examples="project"
@@ -586,9 +586,9 @@
                     <t t-name="kanban-box">
                         <div t-attf-class="{{!selection_mode ? 'oe_kanban_color_' + kanban_getcolor(record.color.raw_value) : ''}} oe_kanban_card oe_kanban_global_click">
                             <div class="oe_kanban_content">
-                                <div class="o_kanban_record_top" t-att-class="['1_done', '1_canceled'].includes(record.state.raw_value) ? 'opacity-50' : ''">
-                                    <div class="o_kanban_record_headings text-muted">
-                                        <strong class="o_kanban_record_title">
+                                <div class="x_kanban_record_top" t-att-class="['1_done', '1_canceled'].includes(record.state.raw_value) ? 'opacity-50' : ''">
+                                    <div class="x_kanban_record_headings text-muted">
+                                        <strong class="x_kanban_record_title">
                                             <s t-if="!record.active.raw_value">
                                                 <field name="name"/>
                                             </s>
@@ -610,7 +610,7 @@
                                         </span>
                                     </div>
                                 </div>
-                                <div class="o_kanban_record_body" t-att-class="['1_done', '1_canceled'].includes(record.state.raw_value) ? 'opacity-50' : 'text-muted'">
+                                <div class="x_kanban_record_body" t-att-class="['1_done', '1_canceled'].includes(record.state.raw_value) ? 'opacity-50' : 'text-muted'">
                                     <field name="tag_ids" widget="many2many_tags" options="{'color_field': 'color'}"/>
                                     <div t-if="record.date_deadline.raw_value" name="date_deadline" invisible="state in ['1_done', '1_canceled']">
                                         <field name="date_deadline" widget="remaining_days"/>
@@ -620,7 +620,7 @@
                                         <field name="displayed_image_id" widget="attachment_image"/>
                                     </div>
                                 </div>
-                                <div class="o_kanban_record_bottom" t-if="!selection_mode">
+                                <div class="x_kanban_record_bottom" t-if="!selection_mode">
                                     <div class="oe_kanban_bottom_left" t-att-class="['1_done', '1_canceled'].includes(record.state.raw_value) ? 'opacity-50' : ''">
                                         <field name="priority" widget="priority" style="margin-right: 5px;"/>
                                         <field name="activity_ids" widget="kanban_activity" style="padding-top: 1.5px; margin-right: 2px"/>
@@ -809,16 +809,16 @@
                     <templates>
                         <div t-name="activity-box" class="justify-content-between gap-2">
                             <div class="flex-shrink-1">
-                                <field name="name" display="full" class="o_text_block"/>
+                                <field name="name" display="full" class="x_text_block"/>
                                 <div t-att-title="record.project_id.value" invisible="context.get('default_project_id', False)">
-                                    <field t-if="record.project_id.value" name="project_id" muted="1" class="o_text_block"/>
+                                    <field t-if="record.project_id.value" name="project_id" muted="1" class="x_text_block"/>
                                     <div t-else="" class="fst-italic text-muted"><i class="fa fa-lock"/> Private</div>
                                 </div>
                             </div>
                             <div class="d-flex justify-content-end gap-2 flex-grow-1">
                                 <field name="state" widget="project_task_state_selection" class="align-self-center"
                                        options="{'is_toggle_mode': false}"/>
-                                <field name="user_ids" widget="many2many_avatar_user" class="o_many2many_avatar_user_no_wrap"/>
+                                <field name="user_ids" widget="many2many_avatar_user" class="x_many2many_avatar_user_no_wrap"/>
                             </div>
                         </div>
                     </templates>
@@ -834,7 +834,7 @@
             <field name="domain">[('project_id', '!=', False), ('display_in_project', '=', True)]</field>
             <field name="search_view_id" ref="view_task_search_form"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No tasks found. Let's create one!
                 </p>
                 <p>
@@ -932,7 +932,7 @@
             <field name="search_view_id" ref="view_task_search_form"/>
             <field name="domain">[('user_ids', 'in', uid)]</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No tasks found. Let's create one!
                 </p>
                 <p>
@@ -983,7 +983,7 @@
             <field name="context">{'search_default_open_tasks': 1, 'default_user_ids': [(4, uid)]}</field>
             <field name="search_view_id" ref="view_task_search_form"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No tasks found. Let's create one!
                 </p>
                 <p>
@@ -1067,7 +1067,7 @@
             <field name="domain">[('milestone_id', '=', active_id)]</field>
             <field name="search_view_id" ref="view_task_search_form"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No tasks found. Let's create one!
                 </p>
                 <p>

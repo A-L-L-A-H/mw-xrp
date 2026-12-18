@@ -1,46 +1,46 @@
-.o_status_bubble {
-    @extend .o_status;
+.x_status_bubble {
+    @extend .x_status;
 
-    @for $size from 2 through length($o-colors) {
+    @for $size from 2 through length($x-colors) {
         // Note: the first color is supposed to be invisible so it's ignored
-        &.o_color_bubble_#{$size - 1} {
-            background-color: nth($o-colors, $size);
+        &.x_color_bubble_#{$size - 1} {
+            background-color: nth($x-colors, $size);
         }
     }
 
-    &.o_color_bubble_20 {
-        background-color: $o-success;
+    &.x_color_bubble_20 {
+        background-color: $x-success;
     }
-    &.o_color_bubble_21 {
-        background-color: $o-info;
+    &.x_color_bubble_21 {
+        background-color: $x-info;
     }
-    &.o_color_bubble_22 {
-        background-color: $o-warning;
+    &.x_color_bubble_22 {
+        background-color: $x-warning;
     }
-    &.o_color_bubble_23 {
-        background-color: $o-danger;
+    &.x_color_bubble_23 {
+        background-color: $x-danger;
     }
-    &.o_color_bubble_24 {
+    &.x_color_bubble_24 {
         background-color: $primary;
     }
 }
 
-.o_status_with_color {
+.x_status_with_color {
     span {
         vertical-align: middle;
     }
-    &.o_field_widget {
+    &.x_field_widget {
         span {
             display: inline-block;
         }
     }
 }
 
-.o_project_update_description a[type="object"] {
+.x_project_update_description a[type="object"] {
     cursor: pointer;
 }
 
-.o_project_m2m_avatar {
+.x_project_m2m_avatar {
     width: 20px;
     height: 20px;
     margin-right: -1px;
@@ -55,15 +55,15 @@
     }
 }
 
-.o_state_container {
+.x_state_container {
     width: 20%;
     @media only screen and (max-width: 650px) {
         width: 5%;
     }
 }
 
-.o_field_project_state_selection {
-    .dropdown-toggle .o_status {
+.x_field_project_state_selection {
+    .dropdown-toggle .x_status {
         width: 19px;
         height: 19px;
         text-align: center;

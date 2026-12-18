@@ -16,11 +16,11 @@
                         groups="hr_attendance.group_hr_attendance_officer"
                         invisible="hours_last_month == 0"
                         help="Worked hours this month">
-                    <div class="o_field_widget o_stat_info">
-                        <span class="o_stat_value">
+                    <div class="x_field_widget x_stat_info">
+                        <span class="x_stat_value">
                             <field name="hours_last_month_display" widget="float_time"/> Hours
                         </span>
-                        <span class="o_stat_text">
+                        <span class="x_stat_text">
                             This Month
                         </span>
                     </div>
@@ -31,14 +31,14 @@
                         type="object"
                         invisible="total_overtime == 0.0"
                         groups="hr_attendance.group_hr_attendance_officer">
-                    <div class="o_stat_info">
-                        <span class="o_stat_value text-success" invisible="total_overtime &lt; 0">
+                    <div class="x_stat_info">
+                        <span class="x_stat_value text-success" invisible="total_overtime &lt; 0">
                             <field name="total_overtime" widget="float_time"/>
                         </span>
-                        <span class="o_stat_value text-danger" invisible="total_overtime &gt;= 0">
+                        <span class="x_stat_value text-danger" invisible="total_overtime &gt;= 0">
                             <field name="total_overtime" widget="float_time"/>
                         </span>
-                        <span class="o_stat_text">Extra Hours</span>
+                        <span class="x_stat_text">Extra Hours</span>
                     </div>
                 </button>
             </xpath>
@@ -64,11 +64,11 @@
                         type="object"
                         groups="base.group_user"
                         help="Worked hours this month">
-                    <div class="o_field_widget o_stat_info">
-                        <span class="o_stat_value">
+                    <div class="x_field_widget x_stat_info">
+                        <span class="x_stat_value">
                             <field name="hours_last_month_display" widget="float_time"/> Hours
                         </span>
-                        <span class="o_stat_text">
+                        <span class="x_stat_text">
                             This Month
                         </span>
                     </div>
@@ -83,14 +83,14 @@
                         invisible="total_overtime == 0.0 or not display_extra_hours"
                         groups="base.group_user"
                         help="Amount of extra hours">
-                    <div class="o_stat_info">
-                        <span class="o_stat_value text-success" invisible="total_overtime &lt; 0">
+                    <div class="x_stat_info">
+                        <span class="x_stat_value text-success" invisible="total_overtime &lt; 0">
                             <field name="total_overtime" widget="float_time"/>
                         </span>
-                        <span class="o_stat_value text-danger" invisible="total_overtime &gt;= 0">
+                        <span class="x_stat_value text-danger" invisible="total_overtime &gt;= 0">
                             <field name="total_overtime" widget="float_time"/>
                         </span>
-                        <span class="o_stat_text">Extra Hours</span>
+                        <span class="x_stat_text">Extra Hours</span>
                     </div>
                 </button>
             </xpath>
@@ -117,7 +117,7 @@
                 <templates>
                     <t t-name="kanban-box">
                     <div class="oe_kanban_global_click">
-                        <div class="o_kanban_image">
+                        <div class="x_kanban_image">
                             <img t-att-src="kanban_image('hr.employee.public', 'avatar_128', record.id.raw_value)" alt="Employee"/>
                         </div>
                         <div class="oe_kanban_details">
@@ -153,7 +153,7 @@
         <field name="view_id" ref="hr_employees_view_kanban"/>
         <field name="target">fullscreen</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 Create a new employee
             </p><p>
                 Add a few employees to be able to select an employee here and perform his check in / check out.

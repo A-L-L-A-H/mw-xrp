@@ -103,7 +103,7 @@ export class ChatWindow extends Component {
             ev.stopPropagation();
             return;
         }
-        if (ev.target.closest(".o-dropdown")) {
+        if (ev.target.closest(".x-dropdown")) {
             return;
         }
         ev.stopPropagation(); // not letting home menu steal my CTRL-C

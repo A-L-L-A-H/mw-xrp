@@ -33,10 +33,10 @@ export class Popover extends Component {
             right: "end",
         };
         el.classList = [
-            "o_popover popover mw-100",
+            "x_popover popover mw-100",
             `bs-popover-${directionMap[direction]}`,
-            `o-popover-${direction}`,
-            `o-popover--${position}`,
+            `x-popover-${direction}`,
+            `x-popover--${position}`,
         ].join(" ");
         if (this.props.class) {
             el.classList.add(...this.props.class.split(" "));

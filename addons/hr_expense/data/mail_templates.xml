@@ -3,7 +3,7 @@
     <data noupdate="1">
         <template id="hr_expense_template_refuse_reason">
             <p>Your Expense Report <t t-out="name"/> has been refused</p>
-            <ul class="o_timeline_tracking_value_list">
+            <ul class="x_timeline_tracking_value_list">
                 <li>Reason: <t t-out="reason"/></li>
             </ul>
         </template>

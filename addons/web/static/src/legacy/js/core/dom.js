@@ -91,7 +91,7 @@ const dom = Object.assign({}, minimalDom, {
         if (options.icon) {
             if (options.icon.substr(0, 3) === 'fa-') {
                 $button.append($('<i/>', {
-                    class: 'fa fa-fw o_button_icon ' + options.icon,
+                    class: 'fa fa-fw x_button_icon ' + options.icon,
                 }));
             } else {
                 $button.append($('<img/>', {
@@ -116,7 +116,7 @@ const dom = Object.assign({}, minimalDom, {
      */
     scrollFixedOffset(document = window.document) {
         let size = 0;
-        for (const el of document.querySelectorAll('.o_top_fixed_element')) {
+        for (const el of document.querySelectorAll('.x_top_fixed_element')) {
             size += $(el).outerHeight();
         }
         return size;
@@ -168,9 +168,9 @@ const dom = Object.assign({}, minimalDom, {
                 return $scrollable[0].scrollHeight - $scrollable[0].clientHeight;
             }
 
-            el.classList.add("o_check_scroll_position");
+            el.classList.add("x_check_scroll_position");
             let offsetTop = $el.offset().top;
-            el.classList.remove("o_check_scroll_position");
+            el.classList.remove("x_check_scroll_position");
             if (el.classList.contains('d-none')) {
                 el.classList.remove('d-none');
                 offsetTop = $el.offset().top;
@@ -205,7 +205,7 @@ const dom = Object.assign({}, minimalDom, {
                 }
                 const newScrollTop = _computeScrollTop();
                 if (Math.abs(newScrollTop - originalScrollTop) <= 1.0
-                        && (isTopOrBottomHidden || !(el.classList.contains('o_transitioning')))) {
+                        && (isTopOrBottomHidden || !(el.classList.contains('x_transitioning')))) {
                     return;
                 }
                 $scrollable.stop();

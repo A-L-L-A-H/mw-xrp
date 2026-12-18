@@ -1,4 +1,4 @@
-.o_drop_area {
+.x_drop_area {
     width: 100%;
     height: 100%;
     position: absolute;
@@ -15,10 +15,10 @@
 }
 
 .file_upload_kanban_action_a {
-  @include o-kanban-dashboard-dropdown-link($link-padding-gap: $o-kanban-dashboard-dropdown-complex-gap);
+  @include x-kanban-dashboard-dropdown-link($link-padding-gap: $x-kanban-dashboard-dropdown-complex-gap);
 }
 
-.o_widget_account_file_uploader {
+.x_widget_account_file_uploader {
   .btn-primary.oe_kanban_action_button {
     a {
       color: inherit;

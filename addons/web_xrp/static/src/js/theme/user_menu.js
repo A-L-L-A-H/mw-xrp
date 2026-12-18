@@ -16,11 +16,11 @@ patch(UserMenu.prototype, {
         });
         setTimeout(() =>{
       
-            $('.o_mobile_user_menu_btn').on('click', function (){
-                $('.o_mobile_user_menu').removeClass('d-none')
+            $('.x_mobile_user_menu_btn').on('click', function (){
+                $('.x_mobile_user_menu').removeClass('d-none')
             })
-            $('.o_mobile_user_menu_close').on('click', function (){
-                $('.o_mobile_user_menu').addClass('d-none')
+            $('.x_mobile_user_menu_close').on('click', function (){
+                $('.x_mobile_user_menu').addClass('d-none')
             })
 
         },300);

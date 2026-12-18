@@ -1,4 +1,4 @@
-.o_datetime_picker {
+.x_datetime_picker {
     --DateTimePicker__Cell-size-md: 3rem;
     --DateTimePicker__Cell-size-lg: 5rem;
     --DateTimePicker__Template-rows: 3;
@@ -6,35 +6,35 @@
     --DateTimePicker__Day-template-rows: 6;
 
     // Header
-    .o_datetime_picker_header .o_header_part {
+    .x_datetime_picker_header .x_header_part {
         text-transform: none;
     }
 
     // Day
 
-    .o_date_item_cell {
+    .x_date_item_cell {
         position: relative;
         border-radius: 0;
     }
 
-    .o_current,
-    .o_selected {
-        color: $o-component-active-color;
+    .x_current,
+    .x_selected {
+        color: $x-component-active-color;
     }
 
-    .o_selected:not(.o_select_start):not(.o_select_end) {
-        background: $o-component-active-bg;
+    .x_selected:not(.x_select_start):not(.x_select_end) {
+        background: $x-component-active-bg;
     }
 
-    .o_current,
-    .o_highlight_start:not(.o_selected),
-    .o_highlight_end:not(.o_selected),
-    .o_select_start,
-    .o_select_end {
+    .x_current,
+    .x_highlight_start:not(.x_selected),
+    .x_highlight_end:not(.x_selected),
+    .x_select_start,
+    .x_select_end {
         &:before {
             content: "";
             position: absolute;
-            box-shadow: inset 0 0 0 1px $o-component-active-border;
+            box-shadow: inset 0 0 0 1px $x-component-active-border;
             width: 100%;
             aspect-ratio: 1;
             border-radius: 100%;
@@ -42,10 +42,10 @@
         }
     }
 
-    .o_select_start,
-    .o_select_end {
+    .x_select_start,
+    .x_select_end {
         &:before {
-            background: mix(lighten($o-component-active-border, 10%), $o-component-active-bg, 15%);
+            background: mix(lighten($x-component-active-border, 10%), $x-component-active-bg, 15%);
         }
 
         &:after {
@@ -56,18 +56,18 @@
             aspect-ratio: 1/2;
         }
 
-        &:not(.o_select_end):after {
+        &:not(.x_select_end):after {
             right: 0;
-            background: $o-component-active-bg;
+            background: $x-component-active-bg;
         }
 
-        &:not(.o_select_start):after {
+        &:not(.x_select_start):after {
             right: 50%;
-            background: $o-component-active-bg;
+            background: $x-component-active-bg;
         }
     }
 
-    .o_today:not(.o_out_of_range) span {
+    .x_today:not(.x_out_of_range) span {
         position: relative;
 
         &::after {
@@ -83,11 +83,11 @@
         }
     }
 
-    .o_out_of_range {
+    .x_out_of_range {
         color: var(--gray-400);
     }
 
-    .o_time_picker_select {
+    .x_time_picker_select {
         background: none;
 
         &:focus,
@@ -98,41 +98,41 @@
 
     // Grids
 
-    .o_date_picker {
+    .x_date_picker {
         grid-template-rows: repeat(var(--DateTimePicker__Day-template-rows), 1fr);
         grid-template-columns: repeat(var(--DateTimePicker__Day-template-columns), 1fr);
     }
 
-    .o_date_item_picker {
+    .x_date_item_picker {
         grid-template-rows: repeat(var(--DateTimePicker__Template-rows), 1fr);
         grid-template-columns: repeat(var(--DateTimePicker__Template-columns), 1fr);
     }
 
     // Utilities
 
-    .o_date_item_picker .o_datetime_button {
-        &.o_selected,
+    .x_date_item_picker .x_datetime_button {
+        &.x_selected,
         &:hover,
-        &.o_today:not(.o_selected):hover {
-            &:not(.o_select_start):not(.o_select_end) {
-                background: $o-component-active-bg;
-                color: $o-component-active-color;
+        &.x_today:not(.x_selected):hover {
+            &:not(.x_select_start):not(.x_select_end) {
+                background: $x-component-active-bg;
+                color: $x-component-active-color;
             }
         }
     }
 
-    .o_center {
+    .x_center {
         display: grid;
         place-items: center;
     }
 
     // Compute  spacing  between the two month by compensating buttons size and tables gap
 
-    .o_zoom_out {
-        gap: o-to-rem($btn-border-width * 4) + o-to-rem($o-font-size-base) * 2 + $input-btn-padding-x * 4;
+    .x_zoom_out {
+        gap: x-to-rem($btn-border-width * 4) + x-to-rem($x-font-size-base) * 2 + $input-btn-padding-x * 4;
     }
 
-    .o_cell_md {
+    .x_cell_md {
         aspect-ratio: 1;
         @include media-breakpoint-up(md) {
             padding: 0.4rem;
@@ -141,16 +141,16 @@
         }
     }
 
-    .o_cell_lg {
+    .x_cell_lg {
         width: var(--DateTimePicker__Cell-size-lg);
         height: var(--DateTimePicker__Cell-size-lg);
     }
 
-    .o_text_sm {
+    .x_text_sm {
         font-size: 0.875rem;
     }
 
-    .o_time_picker {
+    .x_time_picker {
         /*rtl:ignore*/
         direction: ltr;
     }

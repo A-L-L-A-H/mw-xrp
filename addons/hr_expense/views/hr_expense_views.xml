@@ -126,11 +126,11 @@
                 <form string="Expenses" js_class="hr_expense_form_view">
                 <header>
                   <button name="action_submit_expenses" string="Create Report" type="object"
-                          class="oe_highlight o_expense_submit" invisible="nb_attachment &lt;= 0 or sheet_id" data-hotkey="v"/>
+                          class="oe_highlight x_expense_submit" invisible="nb_attachment &lt;= 0 or sheet_id" data-hotkey="v"/>
                   <button name="action_view_sheet" type="object" string="View Report" class="oe_highlight" invisible="not sheet_id or nb_attachment &lt; 1" data-hotkey="w"/>
                   <widget name="attach_document" string="Attach Receipt" action="attach_document" invisible="nb_attachment &lt; 1"/>
                   <widget name="attach_document" string="Attach Receipt" action="attach_document" highlight="1" invisible="nb_attachment &gt;= 1"/>
-                  <button name="action_submit_expenses" string="Create Report" type="object" class="o_expense_submit"
+                  <button name="action_submit_expenses" string="Create Report" type="object" class="x_expense_submit"
                           invisible="nb_attachment &gt;= 1 or sheet_id" data-hotkey="v"/>
                   <field name="state" widget="statusbar" statusbar_visible="draft,reported,submitted,approved,done"
                          invisible="state == 'refused'"/>
@@ -180,7 +180,7 @@
                                    invisible="not product_has_cost" readonly="True"/>
                             <label for="quantity" invisible="not product_has_cost"/>
                             <div invisible="not product_has_cost">
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="quantity" class="oe_inline" readonly="not is_editable"/>
                                     <field name="product_uom_id" required="1" force_save="1"
                                            options="{'no_open': True, 'no_create': True}" groups="uom.group_uom"
@@ -190,7 +190,7 @@
 
                             <!-- CASE: product has no cost defined -> user input amount (in other currency if multi-currency) -->
                             <label for="total_amount_currency" string="Total" invisible="product_has_cost" readonly="not is_editable"/>
-                            <div class="o_row" invisible="product_has_cost">
+                            <div class="x_row" invisible="product_has_cost">
                                 <field name="total_amount_currency" widget='monetary' options="{'currency_field': 'currency_id'}"
                                        readonly="not is_editable" class="oe_inline mw-50 me-0"/>
                                 <field name="currency_id" class="mw-25 ms-0" groups="base.group_multi_currency"
@@ -201,14 +201,14 @@
                             <!-- CASE: converter when currency is different than the company one -->
                             <label name="total_amount_product_cost_label" for="total_amount" string="Total" invisible="is_multiple_currency or not product_has_cost"/>
                             <label name="total_amount_multicurrency_label" for="total_amount" string="" invisible="not is_multiple_currency"/>
-                            <div class="o_row" invisible="not is_multiple_currency and not product_has_cost">
+                            <div class="x_row" invisible="not is_multiple_currency and not product_has_cost">
                                 <field name="total_amount" widget='monetary' options="{'currency_field': 'company_currency_id'}"
                                        force_save="1" readonly="not is_editable or product_has_cost" class="oe_inline"/>
                                 <field name="label_currency_rate" class="ps-0"/>
                             </div>
 
                             <label for="tax_ids"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="tax_ids"
                                        force_save="1"
                                        widget="many2many_tags"
@@ -251,7 +251,7 @@
                         <field name="description" placeholder="Notes..." readonly="not is_editable"/>
                     </div>
                 </sheet>
-                <div class="o_attachment_preview o_center_attachment"/>
+                <div class="x_attachment_preview x_center_attachment"/>
                 <div class="oe_chatter">
                     <field name="message_follower_ids"/>
                     <field name="activity_ids"/>
@@ -284,7 +284,7 @@
             <field name="name">hr.expense.kanban</field>
             <field name="model">hr.expense</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile hr_expense" sample="1" js_class="hr_expense_kanban" quick_create="false">
+                <kanban class="x_kanban_mobile hr_expense" sample="1" js_class="hr_expense_kanban" quick_create="false">
                     <field name="name"/>
                     <field name="employee_id"/>
                     <field name="total_amount_currency"/>
@@ -298,8 +298,8 @@
                             <div t-attf-class="oe_kanban_card oe_kanban_global_click">
                                 <div class="row">
                                     <div class="col-12">
-                                        <strong class="o_kanban_record_title"><span><t t-out="record.name.value"/></span></strong>
-                                        <strong class="o_kanban_record_subtitle float-end"><span class="text-end">
+                                        <strong class="x_kanban_record_title"><span><t t-out="record.name.value"/></span></strong>
+                                        <strong class="x_kanban_record_subtitle float-end"><span class="text-end">
                                             <field name="total_amount_currency" widget="monetary"/></span>
                                         </strong>
                                     </div>
@@ -434,7 +434,7 @@
                                  t-att-src="activity_image('hr.employee', 'avatar_128', record.employee_id.raw_value)"
                                  t-att-title="record.employee_id.value" t-att-alt="record.employee_id.value"/>
                             <div class="ms-2">
-                                <field name="name" display="full" class="o_text_block"/>
+                                <field name="name" display="full" class="x_text_block"/>
                                 <field name="total_amount_currency" widget="monetary" muted="1" display="full"/>
                             </div>
                         </div>
@@ -449,7 +449,7 @@
             <field name="view_mode">graph,pivot,tree,form</field>
             <field name="search_view_id" ref="hr_expense_view_search"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_empty_folder">
+                <p class="x_view_nocontent_empty_folder">
                     No data yet!
                 </p><p>
                     Create new expenses to get statistics.
@@ -482,7 +482,7 @@
             <field name="search_view_id" ref="hr_expense_view_search"/>
             <field name="context">{'search_default_my_expenses': 1}</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_expense_receipt">
+                <p class="x_view_nocontent_expense_receipt">
                     <h2 class="d-none d-md-block">
                         Drag and drop files to create expenses
                     </h2>
@@ -495,13 +495,13 @@
                 </p>
                 <p>Snap pictures of your receipts and let XRP<br/> automatically create expenses for you.</p>
                 <p class="d-none d-md-block">
-                    <a href="https://apps.apple.com/be/app/xrp/id1272543640" target="_blank" class="o_expense_mobile_app">
-                        <img alt="Apple App Store" class="img img-fluid h-100 o_expense_apple_store"
+                    <a href="https://apps.apple.com/be/app/xrp/id1272543640" target="_blank" class="x_expense_mobile_app">
+                        <img alt="Apple App Store" class="img img-fluid h-100 x_expense_apple_store"
                              src="/hr_expense/static/img/app_store.png"/>
                     </a>
                     <a href="https://play.google.com/store/apps/details?id=com.xrp.mobile" target="_blank"
-                       class="o_expense_mobile_app">
-                        <img alt="Google Play Store" class="img img-fluid h-100 o_expense_google_store"
+                       class="x_expense_mobile_app">
+                        <img alt="Google Play Store" class="img img-fluid h-100 x_expense_google_store"
                              src="/hr_expense/static/img/play_store.png"/>
                     </a>
                 </p>
@@ -641,7 +641,7 @@
             <field name="name">product.product.expense.categories.tree.view</field>
             <field name="model">product.product</field>
             <field name="arch" type="xml">
-                <tree class="o_expense_categories">
+                <tree class="x_expense_categories">
                     <field name="name" readonly="1"/>
                     <field name="default_code" optional="show" readonly="1"/>
                     <field name="description" widget="html" string="Internal Note" optional="show" readonly="1"/>
@@ -660,7 +660,7 @@
             <field name="context">{"default_can_be_expensed": 1, 'default_detailed_type': 'service'}</field>
             <field name="domain">[('can_be_expensed', '=', True)]</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 No expense categories found. Let's create one!
               </p><p>
                 Expense categories can be reinvoiced to your customers.
@@ -755,7 +755,7 @@
                             string="Submit to Manager"
                             invisible="state != 'draft'"
                             type="object"
-                            class="oe_highlight o_expense_sheet_submit"
+                            class="oe_highlight x_expense_sheet_submit"
                             data-hotkey="l"/>
                     <button name="action_approve_expense_sheets"
                             string="Approve"
@@ -763,19 +763,19 @@
                             data-hotkey="q"
                             context="{'validate_analytic': True}"
                             invisible="not can_approve or state != 'submit'"
-                            class="oe_highlight o_expense_sheet_approve"/>
+                            class="oe_highlight x_expense_sheet_approve"/>
                     <button name="action_sheet_move_create"
                             string="Post Journal Entries"
                             type="object"
                             data-hotkey="y"
-                            class="oe_highlight o_expense_sheet_post"
+                            class="oe_highlight x_expense_sheet_post"
                             invisible="state != 'approve'"
                             groups="account.group_account_invoice"/>
                     <button name="action_register_payment"
                             string="Register Payment"
                             type="object"
                             data-hotkey="w"
-                            class="oe_highlight o_expense_sheet_pay"
+                            class="oe_highlight x_expense_sheet_pay"
                             context="{'dont_redirect_to_payments': True}"
                             invisible="payment_mode == 'company_account' or state not in ('post', 'done') or payment_state in ('paid', 'in_payment')"
                             groups="account.group_account_invoice"/>
@@ -810,9 +810,9 @@
                             type="object"
                             invisible="state not in ['post', 'done'] or nb_account_move == 0"
                             groups="account.group_account_invoice">
-                            <div class="o_stat_info">
-                                <field name="nb_account_move" class="o_stat_value"/>
-                                <span class="o_stat_text">Journal Entry</span>
+                            <div class="x_stat_info">
+                                <field name="nb_account_move" class="x_stat_value"/>
+                                <span class="x_stat_text">Journal Entry</span>
                             </div>
                         </button>
                         <button name="action_open_expense_view"
@@ -919,11 +919,11 @@
                             </field>
                             <group class="oe_subtotal_footer" colspan="2" name="expense_total">
                                 <field name="untaxed_amount"/>
-                                <div class="oe_inline o_td_label">
+                                <div class="oe_inline x_td_label">
                                     <label for="total_tax_amount"/>
                                 </div>
                                 <field name="total_tax_amount" nolabel="1"/>
-                                <div class="oe_inline o_td_label">
+                                <div class="oe_inline x_td_label">
                                     <label for="total_amount"/>
                                 </div>
                                 <field name="total_amount" nolabel="1" class="oe_subtotal_footer_separator"/>
@@ -934,7 +934,7 @@
                         </page>
                      </notebook>
                 </sheet>
-                <div class="o_attachment_preview o_center_attachment"/>
+                <div class="x_attachment_preview x_center_attachment"/>
                 <div class="oe_chatter">
                     <field name="message_follower_ids"/>
                     <field name="activity_ids"/>
@@ -948,7 +948,7 @@
             <field name="name">hr.expense.sheet.kanban</field>
             <field name="model">hr.expense.sheet</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile" sample="1">
+                <kanban class="x_kanban_mobile" sample="1">
                     <field name="name"/>
                     <field name="employee_id"/>
                     <field name="total_amount"/>
@@ -960,8 +960,8 @@
                             <div t-attf-class="oe_kanban_card oe_kanban_global_click">
                                 <div class="row">
                                     <div class="col-12">
-                                        <strong class="o_kanban_record_title"><span><t t-out="record.name.value"/></span></strong>
-                                        <strong class="o_kanban_record_subtitle float-end">
+                                        <strong class="x_kanban_record_title"><span><t t-out="record.name.value"/></span></strong>
+                                        <strong class="x_kanban_record_subtitle float-end">
                                             <span class="text-end"><field name="total_amount" widget="monetary"/></span>
                                         </strong>
                                     </div>
@@ -1110,7 +1110,7 @@
                                  t-att-src="activity_image('hr.employee', 'avatar_128', record.employee_id.raw_value)"
                                  t-att-title="record.employee_id.value" t-att-alt="record.employee_id.value"/>
                             <div class="ms-2">
-                                <field name="name" display="full" class="o_text_block"/>
+                                <field name="name" display="full" class="x_text_block"/>
                                 <field name="total_amount" widget="monetary" muted="1" display="full"/>
                                 <field name="state" display="right"/>
                             </div>
@@ -1127,7 +1127,7 @@
             <field name="search_view_id" ref="hr_expense_sheet_view_search"/>
             <field name="context">{'search_default_my_reports': 1, 'search_default_not_refused_reports': 1}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 No expense report found. Let's create one!
               </p><p>
                 Once you have created your expense, submit it to your manager who will validate it.
@@ -1156,7 +1156,7 @@
             <field name="domain">[]</field>
             <field name="context">{ 'searchpanel_default_state': ["draft", "submit", "approve", "post", "done"] }</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No expense reports found. Let's create one!
                 </p><p>
                     Expense reports regroup all the expenses incurred during a specific event.
@@ -1177,7 +1177,7 @@
             }
             </field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new expense report
               </p><p>
                 Once you have created your expense, submit it to your manager who will validate it.
@@ -1192,7 +1192,7 @@
             <field name="search_view_id" ref="hr_expense_sheet_view_search"/>
             <field name="domain">[]</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new expense report
               </p><p>
                 Once you have created your expense, submit it to your manager who will validate it.
@@ -1217,7 +1217,7 @@
                 'default_department_id': active_id}
             </field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No data yet!
                 </p>
             </field>

@@ -12,7 +12,7 @@ function clickOnButton(selector) {
     }
 }
 function updatePager(position) {
-    const pager = document.body.querySelector("nav.o_pager");
+    const pager = document.body.querySelector("nav.x_pager");
     if (!pager || pager.innerText.includes("-")) {
         // we don't change pages if we are in a multi record view
         return;
@@ -21,7 +21,7 @@ function updatePager(position) {
     if (position === "first") {
         next = 1;
     } else {
-        next = parseInt(pager.querySelector(".o_pager_limit").textContent, 10);
+        next = parseInt(pager.querySelector(".x_pager_limit").textContent, 10);
     }
     let current = parseInt(pager.innerText.split('/')[0], 10);
     if (current === next) {
@@ -33,11 +33,11 @@ function updatePager(position) {
         timeout: 1000,
         steps: [
             {
-                trigger: "span.o_pager_value",
+                trigger: "span.x_pager_value",
                 action: "click"
             },
             {
-                trigger: "input.o_pager_value",
+                trigger: "input.x_pager_value",
                 action: "text",
                 value: next
             }
@@ -46,11 +46,11 @@ function updatePager(position) {
 }
 
 export const COMMANDS = {
-    "O-CMD.EDIT": () => clickOnButton(".o_form_button_edit"),
-    "O-CMD.DISCARD": () => clickOnButton(".o_form_button_cancel"),
-    "O-CMD.SAVE": () => clickOnButton(".o_form_button_save"),
-    "O-CMD.PREV": () => clickOnButton(".o_pager_previous"),
-    "O-CMD.NEXT": () => clickOnButton(".o_pager_next"),
+    "O-CMD.EDIT": () => clickOnButton(".x_form_button_edit"),
+    "O-CMD.DISCARD": () => clickOnButton(".x_form_button_cancel"),
+    "O-CMD.SAVE": () => clickOnButton(".x_form_button_save"),
+    "O-CMD.PREV": () => clickOnButton(".x_pager_previous"),
+    "O-CMD.NEXT": () => clickOnButton(".x_pager_next"),
     "O-CMD.PAGER-FIRST": () => updatePager("first"),
     "O-CMD.PAGER-LAST": () => updatePager("last"),
 };

@@ -17,11 +17,11 @@
                              if survey and survey.background_image_url and not survey_data
                              else '')"/>
             <attribute name="t-att-class"
-                       add="(('o_survey_background o_survey_background_shadow')
+                       add="(('x_survey_background x_survey_background_shadow')
                              if (question and question.background_image_url)
                              or (page and page.background_image_url)
                              or (survey and survey.background_image_url)
-                             else 'o_survey_background')"
+                             else 'x_survey_background')"
                        separator=" "/>
         </xpath>
         <xpath expr="//head/t[@t-call-assets][last()]" position="after">
@@ -36,7 +36,7 @@
         </xpath>
         <xpath expr="//footer" position="after">
             <div class="py-3 m-0 p-0 text-end">
-                <div class="o_survey_progress_wrapper d-inline-block pe-1 text-start">
+                <div class="x_survey_progress_wrapper d-inline-block pe-1 text-start">
                     <t t-call="survey.survey_progression"
                         t-if="survey and survey.questions_layout != 'one_page' and answer and answer.state == 'in_progress' and (not question or not question.is_page) and not survey_form_readonly">
                         <t t-if="survey.questions_layout == 'page_per_section'">
@@ -54,12 +54,12 @@
                         </t>
                     </t>
                 </div>
-                <div class="o_survey_brand_message float-end rounded me-3 border">
+                <div class="x_survey_brand_message float-end rounded me-3 border">
                     <div class="px-2 py-2 d-inline-block" t-call="web.brand_promotion_message">
                         <t t-set="_message"></t>
                         <t t-set="_utm_medium" t-valuef="survey"/>
                     </div>
-                    <div class="o_survey_navigation_wrapper d-inline-block d-print-none" t-call="survey.survey_navigation">
+                    <div class="x_survey_navigation_wrapper d-inline-block d-print-none" t-call="survey.survey_navigation">
                     </div>
                 </div>
             </div>
@@ -70,8 +70,8 @@
     <template id="survey_page_fill" name="Survey: main page (take survey)">
         <t t-call="survey.layout">
             <t t-if="answer.test_entry" t-call="survey.survey_button_form_view" />
-            <div class="wrap o_survey_wrap d-flex">
-                <div class="o_container_small o_survey_form d-flex flex-column mb-5">
+            <div class="wrap x_survey_wrap d-flex">
+                <div class="x_container_small x_survey_form d-flex flex-column mb-5">
                     <t t-call="survey.survey_fill_header" />
                     <t t-call="survey.survey_fill_form" />
                 </div>
@@ -80,20 +80,20 @@
     </template>
 
     <template id="survey_fill_header" name="Survey: main page header">
-        <div class="o_survey_nav pt16 mb-2">
+        <div class="x_survey_nav pt16 mb-2">
             <div class="container m-0 p-0">
                 <div class="row">
                     <div  class="col-lg-10">
                         <h1 t-if="answer.state == 'new' or survey.questions_layout != 'page_per_question'"
-                            t-esc="survey.title" class="o_survey_main_title pt-4"></h1>
+                            t-esc="survey.title" class="x_survey_main_title pt-4"></h1>
                     </div>
-                    <div class="o_survey_timer col-lg-2 pt-4">
-                        <h1 class="o_survey_timer_container timer text-end">
+                    <div class="x_survey_timer col-lg-2 pt-4">
+                        <h1 class="x_survey_timer_container timer text-end">
                         </h1>
                     </div>
                 </div>
             </div>
-            <div t-att-class="'o_survey_breadcrumb_container mt8' + (' d-none ' if answer.state != 'in_progress' else '')"
+            <div t-att-class="'x_survey_breadcrumb_container mt8' + (' d-none ' if answer.state != 'in_progress' else '')"
                  t-if="not survey.has_conditional_questions and survey.questions_layout == 'page_per_section' and answer.state != 'done'"
                 t-att-data-can-go-back="survey.users_can_go_back"
                 t-att-data-pages="json.dumps(breadcrumb_pages)" />
@@ -125,11 +125,11 @@
                 t-att-data-refresh-background="any(page.background_image for page in survey.page_ids)">
             <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
             <input type="hidden" name="token" t-att-value="answer.access_token" />
-            <div class="o_survey_error alert alert-danger d-none" role="alert">
+            <div class="x_survey_error alert alert-danger d-none" role="alert">
                 <p>There was an error during the validation of the survey.</p>
             </div>
 
-            <div class="o_survey_form_content w-100">
+            <div class="x_survey_form_content w-100">
                 <t t-if="answer.state == 'new'" t-call="survey.survey_fill_form_start"/>
                 <t t-elif="answer.state == 'in_progress'" t-call="survey.survey_fill_form_in_progress" />
                 <t t-else="" t-call="survey.survey_fill_form_done"/>
@@ -152,7 +152,7 @@
     </template>
 
     <template id="survey_fill_form_start" name="Survey: start form content">
-        <div class="wrap o_survey_start">
+        <div class="wrap x_survey_start">
             <div class='mb32'>
                 <div t-field='survey.description' class="oe_no_empty pb-5 text-break"/>
                 <t t-if="answer.is_session_answer">
@@ -176,14 +176,14 @@
                             Start Survey
                         </t>
                     </button>
-                    <span class="o_survey_enter fw-bold text-muted ms-2 d-none d-md-inline">or press Enter</span>
+                    <span class="x_survey_enter fw-bold text-muted ms-2 d-none d-md-inline">or press Enter</span>
                 </t>
             </div>
         </div>
     </template>
 
     <template id="survey_fill_form_in_progress" name="Survey: form with questions">
-        <div class="o_survey_form_content_data d-none"
+        <div class="x_survey_form_content_data d-none"
             t-att-data-question-time-limit-reached="answer.question_time_limit_reached"
             t-att-data-has-answered="bool(has_answered)"
             t-att-data-is-page-description="bool(question and question.is_page and not is_html_empty(question.description))"
@@ -192,7 +192,7 @@
             t-att-data-time-limit-minutes="time_limit_minutes"/>
         <t t-if="survey.questions_layout == 'one_page'">
             <t t-foreach='survey.question_and_page_ids' t-as='question'>
-                <h2 t-if="question.is_page" t-field='question.title' class="o_survey_title pb16 text-break"/>
+                <h2 t-if="question.is_page" t-field='question.title' class="x_survey_title pb16 text-break"/>
                 <div t-if="question.is_page" t-field='question.description' class="text-break"/>
                 <t t-if="not question.is_page and question in answer.predefined_question_ids" t-call="survey.question_container"/>
             </t>
@@ -207,7 +207,7 @@
         </t>
 
         <t t-if="survey.questions_layout == 'page_per_section'">
-            <h2 t-field='page.title' class="o_survey_title pb16 text-break" />
+            <h2 t-field='page.title' class="x_survey_title pb16 text-break" />
             <div t-field='page.description' class="oe_no_empty text-break"/>
 
             <input type="hidden" name="page_id" t-att-value="page.id" />
@@ -234,7 +234,7 @@
         An exception is made for options with images, where we always want to optimize screen space.-->
         <t t-set="minimized_display" t-value="survey.questions_layout == 'page_per_question' and not any(suggestion.value_image for suggestion in question.suggested_answer_ids)" />
         <div t-if="survey.questions_layout == 'page_per_question'"
-            t-attf-class="o_survey_page_per_question">
+            t-attf-class="x_survey_page_per_question">
             <input type="hidden" name="question_id" t-att-value="question.id" />
             <!-- User has already answered for this session -->
             <t t-if="answer.is_session_answer and (has_answered or answer.question_time_limit_reached)">
@@ -277,7 +277,7 @@
     <!-- Finished (taken and finished) survey page -->
     <template id="survey_fill_form_done" name="Survey: finished">
         <div class="wrap">
-            <div class="o_survey_finished mt32 mb32">
+            <div class="x_survey_finished mt32 mb32">
                 <h1 class="fs-2">Thank you!</h1>
                 <div t-field="survey.description_done" class="oe_no_empty" />
                 <div class="row">
@@ -301,7 +301,7 @@
                             </t>
                         </t>
                         <t t-call="survey.survey_button_retake"/>
-                        <div t-if="survey.scoring_type != 'scoring_without_answers'" class="o_survey_review">
+                        <div t-if="survey.scoring_type != 'scoring_without_answers'" class="x_survey_review">
                             If you wish, you can <a t-att-href="'/survey/print/%s?answer_token=%s&amp;review=True' % (survey.access_token, answer.access_token)">review your answers</a>
                         </div>
                     </div>
@@ -358,7 +358,7 @@
             <t t-if="question.question_type == 'simple_choice'" t-call="survey.question_simple_choice"/>
             <t t-if="question.question_type == 'multiple_choice'" t-call="survey.question_multiple_choice"/>
             <t t-if="question.question_type == 'matrix'" t-call="survey.question_matrix"/>
-            <div t-attf-class="o_survey_question_error d-flex align-items-center justify-content-between overflow-hidden
+            <div t-attf-class="x_survey_question_error d-flex align-items-center justify-content-between overflow-hidden
                  border-0 py-0 px-3 alert alert-danger mt-2 #{'slide_in' if is_skipped_question else ''}" role="alert">
                 <span t-if="is_skipped_question" t-out="question.constr_error_msg or default_constr_error_msg"/>
             </div>
@@ -366,17 +366,17 @@
     </template>
 
     <template id="question_text_box" name="Question: free text box">
-        <div class="o_survey_comment_container h-auto p-0">
-            <textarea class="form-control o_survey_question_text_box bg-transparent rounded-0 p-0" rows="3"
+        <div class="x_survey_comment_container h-auto p-0">
+            <textarea class="form-control x_survey_question_text_box bg-transparent rounded-0 p-0" rows="3"
                       t-att-name="question.id" t-att-placeholder="question.question_placeholder"
                       t-att-data-question-type="question.question_type"><t t-if="answer_lines" t-esc="answer_lines[0].value_text_box or None"/></textarea>
         </div>
     </template>
 
     <template id="question_char_box" name="Question: text box">
-        <div class="o_survey_comment_container p-0">
+        <div class="x_survey_comment_container p-0">
             <input t-att-type="'email' if question.validation_email else 'text'"
-               class="form-control o_survey_question_text_box bg-transparent rounded-0 p-0"
+               class="form-control x_survey_question_text_box bg-transparent rounded-0 p-0"
                t-att-name="question.id" t-att-placeholder="question.question_placeholder"
                t-att-value="answer_lines[0].value_char_box if answer_lines else None"
                t-att-data-question-type="question.question_type"
@@ -386,8 +386,8 @@
     </template>
 
     <template id="question_numerical_box" name="Question: numerical box">
-        <div class="o_survey_answer_wrapper p-1 rounded">
-            <input type="number" step="any" class="form-control o_survey_question_numerical_box bg-transparent rounded-0 p-0"
+        <div class="x_survey_answer_wrapper p-1 rounded">
+            <input type="number" step="any" class="form-control x_survey_question_numerical_box bg-transparent rounded-0 p-0"
                 t-att-name="question.id" t-att-placeholder="question.question_placeholder"
                 t-att-value="answer_lines[0].value_numerical_box if answer_lines else None"
                 t-att-data-question-type="question.question_type"
@@ -397,8 +397,8 @@
     </template>
 
     <template id="question_date" name="Question: date box">
-        <div class="input-group o_survey_form_date o_survey_answer_wrapper p-1 rounded">
-            <input type="text" class="form-control datetimepicker-input o_survey_question_date bg-transparent rounded-0 p-0"
+        <div class="input-group x_survey_form_date x_survey_answer_wrapper p-1 rounded">
+            <input type="text" class="form-control datetimepicker-input x_survey_question_date bg-transparent rounded-0 p-0"
                    t-att-name="question.id" t-att-placeholder="question.question_placeholder"
                    t-att-value="format_date(answer_lines[0].value_date) if answer_lines else None"
                    t-att-data-question-type="question.question_type"
@@ -410,8 +410,8 @@
     </template>
 
     <template id="question_datetime" name="Question: datetime box">
-        <div class="input-group o_survey_form_date o_survey_answer_wrapper p-1 rounded">
-            <input type="text" class="form-control datetimepicker-input o_survey_question_datetime bg-transparent rounded-0 p-0"
+        <div class="input-group x_survey_form_date x_survey_answer_wrapper p-1 rounded">
+            <input type="text" class="form-control datetimepicker-input x_survey_question_datetime bg-transparent rounded-0 p-0"
                    t-att-name="question.id" t-att-placeholder="question.question_placeholder"
                    t-att-value="format_datetime(answer_lines[0].value_datetime) if answer_lines else None"
                    t-att-data-question-type="question.question_type"
@@ -426,11 +426,11 @@
         <t t-if="label.value_image">
             <!-- Directly use field or route if the user doesn't have access rights -->
             <div t-if="not env.user.has_group('survey.group_survey_user')"
-                class="o_survey_choice_img d-flex my-3 justify-content-center">
+                class="x_survey_choice_img d-flex my-3 justify-content-center">
                 <img t-att-src="'/survey/get_question_image/%s/%s/%s/%s' % (survey.access_token, answer.access_token, question.id, label.id)" class="mw-100 h-auto"/>
             </div>
             <div t-else=""  t-field="label.value_image"
-                class="o_survey_choice_img d-flex my-3 justify-content-center"
+                class="x_survey_choice_img d-flex my-3 justify-content-center"
                 t-options="{'widget': 'image', 'alt-field': 'name', 'itemprop': 'image'}"/>
         </t>
     </template>
@@ -438,7 +438,7 @@
     <template id="question_simple_choice" name="Question: simple choice">
         <t t-set="answer_line" t-value="answer_lines.filtered(lambda line: line.suggested_answer_id)"/>
         <t t-set="comment_line" t-value="answer_lines.filtered(lambda line: line.value_char_box)"/>
-        <div class="row g-2 o_survey_answer_wrapper o_survey_form_choice"
+        <div class="row g-2 x_survey_answer_wrapper x_survey_form_choice"
              t-att-data-name="question.id"
              t-att-data-is-skipped-question="is_skipped_question or None"
              data-question-type="simple_choice_radio">
@@ -453,9 +453,9 @@
 
                 <div t-attf-class="col-sm-12 #{use_half_col_lg}">
                     <label t-att-for="str(question.id) + '_' + str(label.id)"
-                        t-attf-class="o_survey_choice_btn py-1 px-3 w-100 h-100 rounded #{answer_class} #{'o_survey_selected' if answer_selected else ''}">
+                        t-attf-class="x_survey_choice_btn py-1 px-3 w-100 h-100 rounded #{answer_class} #{'x_survey_selected' if answer_selected else ''}">
                         <t t-call="survey.survey_selection_key">
-                            <t t-set="selection_key_class" t-value="'position-relative o_survey_radio_btn float-start d-flex'"/>
+                            <t t-set="selection_key_class" t-value="'position-relative x_survey_radio_btn float-start d-flex'"/>
                         </t>
                         <t t-if="has_correct_answer and answer_selected">
                             <!-- While displaying results: change icons to have a check mark for a right answer and a cross for a wrong one -->
@@ -467,7 +467,7 @@
                             <i class="fa fa-circle-thin float-end mt-1 ms-1 position-relative"/>
                         </t>
                         <input t-att-id="str(question.id) + '_' + str(label.id)" type="radio" t-att-value='label.id'
-                            t-attf-class="o_survey_form_choice_item invisible position-absolute #{'o_survey_form_choice_item_selected' if answer_selected else ''}"
+                            t-attf-class="x_survey_form_choice_item invisible position-absolute #{'x_survey_form_choice_item_selected' if answer_selected else ''}"
                             t-att-name='question.id'
                             t-att-checked="'checked' if answer_selected else None"
                             t-att-data-selection-key="letters[item_idx] if useKeySelection else ''"/>
@@ -478,28 +478,28 @@
             </t>
             <t t-if='question.comments_allowed and question.comment_count_as_answer'>
                 <div t-attf-class="col-sm-12 #{use_half_col_lg}">
-                    <label t-attf-class="o_survey_choice_btn py-1 px-3 h-100 w-100 rounded #{'o_survey_selected' if comment_line else ''}">
+                    <label t-attf-class="x_survey_choice_btn py-1 px-3 h-100 w-100 rounded #{'x_survey_selected' if comment_line else ''}">
                         <t t-set="item_idx" t-value="item_idx + 1"/>
                         <t t-call="survey.survey_selection_key">
-                            <t t-set="selection_key_class" t-value="'position-relative o_survey_radio_btn float-start d-flex'"/>
+                            <t t-set="selection_key_class" t-value="'position-relative x_survey_radio_btn float-start d-flex'"/>
                         </t>
                         <i class="fa fa-check-circle float-end mt-1 ms-1 position-relative"/>
                         <i class="fa fa-circle-thin float-end mt-1 ms-1 position-relative"/>
-                        <input type="radio" class="o_survey_form_choice_item o_survey_js_form_other_comment invisible position-absolute" value="-1"
+                        <input type="radio" class="x_survey_form_choice_item x_survey_js_form_other_comment invisible position-absolute" value="-1"
                             t-att-name='question.id'
                             t-att-checked="comment_line and 'checked' or None"
                             t-att-data-selection-key="letters[item_idx] if useKeySelection else ''"/>
                         <span class="ms-2" t-out="question.comments_message or default_comments_message" />
                     </label>
                 </div>
-                <div t-attf-class="o_survey_comment_container mt-3 py-0 px-1 h-auto #{'d-none' if not comment_line else ''}">
-                    <textarea type="text" class="form-control o_survey_question_text_box bg-transparent rounded-0 p-0"
+                <div t-attf-class="x_survey_comment_container mt-3 py-0 px-1 h-auto #{'d-none' if not comment_line else ''}">
+                    <textarea type="text" class="form-control x_survey_question_text_box bg-transparent rounded-0 p-0"
                         t-att-disabled="None if comment_line else 'disabled'"><t t-esc="comment_line.value_char_box if comment_line else ''"/></textarea>
                 </div>
             </t>
             <div t-if='question.comments_allowed and not question.comment_count_as_answer'
-                class="mb-2 o_survey_comment_container mt-3">
-                <textarea type="text" class="col form-control o_survey_comment o_survey_question_text_box bg-transparent rounded-0 p-0"
+                class="mb-2 x_survey_comment_container mt-3">
+                <textarea type="text" class="col form-control x_survey_comment x_survey_question_text_box bg-transparent rounded-0 p-0"
                     t-att-placeholder="question.comments_message or default_comments_message if not survey_form_readonly else ''"><t t-esc="comment_line.value_char_box if comment_line else ''"/></textarea>
             </div>
         </div>
@@ -507,7 +507,7 @@
 
     <template id="question_multiple_choice" name="Question: multiple choice">
         <t t-set="comment_line" t-value="answer_lines.filtered(lambda line: line.value_char_box)"/>
-        <div class="row g-2 o_survey_answer_wrapper o_survey_form_choice o_survey_question_multiple_choice"
+        <div class="row g-2 x_survey_answer_wrapper x_survey_form_choice x_survey_question_multiple_choice"
              t-att-data-name="question.id"
              t-att-data-question-type="question.question_type">
             <t t-set="item_idx" t-value="0"/>
@@ -521,7 +521,7 @@
                 <t t-set="answer_class" t-value="'' if not has_correct_answer else 'bg-success' if label.is_correct else 'bg-danger'"/>
 
                 <div t-attf-class="col-sm-12 #{use_half_col_lg}">
-                    <label t-attf-class="o_survey_choice_btn py-1 px-3 w-100 h-100 rounded #{answer_class} #{'o_survey_selected' if answer_selected else ''}">
+                    <label t-attf-class="x_survey_choice_btn py-1 px-3 w-100 h-100 rounded #{answer_class} #{'x_survey_selected' if answer_selected else ''}">
                         <t t-call="survey.survey_selection_key">
                             <t t-set="selection_key_class" t-value="'position-relative float-start d-flex'"/>
                         </t>
@@ -532,7 +532,7 @@
                             <i class="fa fa-check-square float-end mt-1 ms-1 position-relative"/>
                             <i class="fa fa-square-o float-end mt-1 ms-1 position-relative"/>
                         </t>
-                        <input type="checkbox" t-att-value='label.id' class="o_survey_form_choice_item invisible position-absolute"
+                        <input type="checkbox" t-att-value='label.id' class="x_survey_form_choice_item invisible position-absolute"
                             t-att-name="question.id"
                             t-att-checked="'checked' if answer_line else None"
                             t-att-data-selection-key="letters[item_idx] if useKeySelection else ''"/>
@@ -543,27 +543,27 @@
             </t>
             <t t-if='question.comments_allowed and question.comment_count_as_answer'>
                 <div t-attf-class="col-sm-12 #{use_half_col_lg}">
-                    <label t-attf-class="o_survey_choice_btn py-1 px-3 h-100 w-100 rounded #{'o_survey_selected' if comment_line else ''}">
+                    <label t-attf-class="x_survey_choice_btn py-1 px-3 h-100 w-100 rounded #{'x_survey_selected' if comment_line else ''}">
                         <t t-set="item_idx" t-value="item_idx + 1"/>
                         <t t-call="survey.survey_selection_key">
                             <t t-set="selection_key_class" t-value="'position-relative float-start d-flex'"/>
                         </t>
                         <i class="fa fa-check-square float-end mt-1 ms-1 position-relative"/>
                         <i class="fa fa-square-o float-end mt-1 ms-1 position-relative"/>
-                        <input type="checkbox" class="o_survey_form_choice_item o_survey_js_form_other_comment invisible position-absolute" value="-1"
+                        <input type="checkbox" class="x_survey_form_choice_item x_survey_js_form_other_comment invisible position-absolute" value="-1"
                             t-att-name="question.id"
                             t-att-checked="comment_line and 'checked' or None"
                             t-att-data-selection-key="letters[item_idx] if useKeySelection else ''"/>
                         <span class="ms-2" t-out="question.comments_message or default_comments_message" />
                     </label>
                 </div>
-                <div t-attf-class="o_survey_comment_container mt-3 py-0 h-auto px-1 #{'d-none' if not comment_line else ''}">
-                    <textarea type="text" class="form-control o_survey_question_text_box bg-transparent rounded-0 p-0"
+                <div t-attf-class="x_survey_comment_container mt-3 py-0 h-auto px-1 #{'d-none' if not comment_line else ''}">
+                    <textarea type="text" class="form-control x_survey_question_text_box bg-transparent rounded-0 p-0"
                         t-att-disabled="None if comment_line else 'disabled'"><t t-esc="comment_line.value_char_box if comment_line else ''"/></textarea>
                 </div>
             </t>
-            <div t-if='question.comments_allowed and not question.comment_count_as_answer' class="mb-2 o_survey_comment_container mt-3">
-                <textarea type="text" class="col form-control o_survey_comment o_survey_question_text_box bg-transparent rounded-0 p-0"
+            <div t-if='question.comments_allowed and not question.comment_count_as_answer' class="mb-2 x_survey_comment_container mt-3">
+                <textarea type="text" class="col form-control x_survey_comment x_survey_question_text_box bg-transparent rounded-0 p-0"
                     t-att-placeholder="question.comments_message or default_comments_message if not survey_form_readonly else ''"><t t-esc="comment_line.value_char_box if comment_line else ''"/></textarea>
             </div>
         </div>
@@ -571,7 +571,7 @@
 
     <template id="question_matrix" name="Question: matrix">
         <t t-set="comment_line" t-value="answer_lines.filtered(lambda line: line.value_char_box)"/>
-        <table class="table table-borderless o_survey_question_matrix text-white text-center mb-0"
+        <table class="table table-borderless x_survey_question_matrix text-white text-center mb-0"
                t-att-data-name="question.id"
                t-att-data-question-type="question.question_type"
                t-att-data-sub-questions="question.matrix_row_ids.ids">
@@ -589,21 +589,21 @@
                     <th class="fw-normal text-start"><span t-field="row_label.value" /></th>
                     <t t-foreach="question.suggested_answer_ids" t-as="col_label">
                         <t t-set="answer" t-value="answer_lines.filtered(lambda line: line.suggested_answer_id == col_label and line.matrix_row_id == row_label)"/>
-                        <td t-att-class="'o_survey_matrix_btn text-primary position-relative %s'
-                        % ('o_survey_selected' if answer else '')">
+                        <td t-att-class="'x_survey_matrix_btn text-primary position-relative %s'
+                        % ('x_survey_selected' if answer else '')">
                             <input t-att-type="'checkbox' if question.matrix_subtype == 'multiple' else 'radio'"
                                    t-att-name="'%s_%s' % (question.id, row_label.id)" t-att-value='col_label.id'
                                    t-att-checked="'checked' if answer else None"
                                    t-att-data-row-id="row_label.id"
                                    t-att-data-selection-key="letters[item_idx] if useKeySelection else ''"
-                                   class="o_survey_form_choice_item d-none"/>
-                            <i t-att-class="'o_survey_matrix_empty_checkbox fa fa-%s position-relative'
+                                   class="x_survey_form_choice_item d-none"/>
+                            <i t-att-class="'x_survey_matrix_empty_checkbox fa fa-%s position-relative'
                             % ('square-o' if question.matrix_subtype == 'multiple' else 'circle-thin')"></i>
                             <i t-att-class="'fa fa-%s position-relative'
                             % ('check-square' if question.matrix_subtype == 'multiple' else 'check-circle')"></i>
                             <t t-call="survey.survey_selection_key">
                                 <t t-set="selection_key_class"
-                                   t-value="'position-absolute float-end fw-bold %s' % ('o_survey_radio_btn' if question.matrix_subtype != 'multiple' else '')"/>
+                                   t-value="'position-absolute float-end fw-bold %s' % ('x_survey_radio_btn' if question.matrix_subtype != 'multiple' else '')"/>
                             </t>
                             <t t-set="item_idx" t-value="item_idx + 1"/>
                         </td>
@@ -612,15 +612,15 @@
             </tbody>
         </table>
         <div t-if='question.comments_allowed'>
-            <textarea type="text" class="form-control o_survey_question_text_box o_survey_comment bg-transparent rounded-0 p-0 mt-3"
+            <textarea type="text" class="form-control x_survey_question_text_box x_survey_comment bg-transparent rounded-0 p-0 mt-3"
                       t-att-placeholder="question.comments_message or default_comments_message if not survey_form_readonly else ''"
                       t-att-name="'%s_%s' % (question.id, 'comment')"><t t-esc="comment_line.value_char_box if comment_line else ''"/></textarea>
         </div>
     </template>
 
     <template id="survey_selection_key">
-        <div t-if="useKeySelection" t-att-class="'o_survey_choice_key bg-white rounded %s' % selection_key_class">
-             <span class="o_survey_key text-center position-absolute bg-white rounded-start py-0 ps-2"><span class="text-primary text-center text-center w-100 position-relative">Key</span></span>
+        <div t-if="useKeySelection" t-att-class="'x_survey_choice_key bg-white rounded %s' % selection_key_class">
+             <span class="x_survey_key text-center position-absolute bg-white rounded-start py-0 ps-2"><span class="text-primary text-center text-center w-100 position-relative">Key</span></span>
              <span class="text-primary text-center w-100 position-relative" t-esc="letters[item_idx]"/>
         </div>
     </template>
@@ -629,14 +629,14 @@
         <t t-if="len(page_ids) > 1 and not survey.has_conditional_questions">
             <t t-set="percentage" t-value="round(100*(page_number/len(page_ids)))"/>
             <t t-if="survey.progression_mode == 'percent'">
-                <span class="o_survey_progress_percent" t-esc="percentage"/> % completed
+                <span class="x_survey_progress_percent" t-esc="percentage"/> % completed
             </t>
             <t t-else="">
-                <span class="o_survey_progress_number" t-esc="page_number"/> of <span t-esc="len(page_ids)"/>
+                <span class="x_survey_progress_number" t-esc="page_number"/> of <span t-esc="len(page_ids)"/>
                 <span t-if="survey.questions_layout == 'page_per_question'">answered</span>
                 <span t-else="">pages</span>
             </t>
-            <div class="o_survey_progress progress flex-grow-1">
+            <div class="x_survey_progress progress flex-grow-1">
                 <div class="progress-bar bg-primary" t-att-style="'width: ' + str(percentage) + '%'"/>
             </div>
         </t>

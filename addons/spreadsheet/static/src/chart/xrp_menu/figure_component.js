@@ -1,7 +1,7 @@
 /** @xrp-module **/
 
 import { patch } from "@web/core/utils/patch";
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 import { useService } from "@web/core/utils/hooks";
 import { navigateToXRPMenu } from "@spreadsheet/helpers/helpers";
 

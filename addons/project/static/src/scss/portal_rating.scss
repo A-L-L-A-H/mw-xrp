@@ -1,50 +1,50 @@
-.o_portal_project_rating {
+.x_portal_project_rating {
     .thumbnail{
         height: 240px;
     }
-    .o_top_partner_rating_image {
+    .x_top_partner_rating_image {
         height: 15px;
     }
-    .o_top_partner_image {
+    .x_top_partner_image {
         height: 30px;
         width: 30px;
     }
-    .o_top_partner_feedback{
+    .x_top_partner_feedback{
         word-wrap: break-word;
     }
-    .o_vertical_separator {
+    .x_vertical_separator {
         border-left: 1px solid #eeeeee
     }
-    .o_rating_progress {
+    .x_rating_progress {
         margin-bottom: 10px;
     }
-    .o_rating_count {
+    .x_rating_count {
         display: inline-block;
         min-width: 22px
     }
-    .o_smiley_no_padding_left {
+    .x_smiley_no_padding_left {
         padding-left: 0;
     }
-    .o_smiley_no_padding_right {
+    .x_smiley_no_padding_right {
         padding-right: 0;
     }
-    .o_lighter_smileys {
+    .x_lighter_smileys {
         opacity: 0.4
     }
 }
 
-.o_priority_star {
+.x_priority_star {
    display: inline-block;
 
    &.fa-star-o {
-       color: $o-main-color-muted;
+       color: $x-main-color-muted;
    }
    &.fa-star {
-       color: $o-main-favorite-color;
+       color: $x-main-favorite-color;
    }
 }
 
-.o_status {
+.x_status {
     display: block;
     background-color: map-get($grays, '200');
     height: 12px;

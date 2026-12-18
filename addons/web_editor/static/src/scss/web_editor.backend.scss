@@ -9,7 +9,7 @@
     --black: #{$black};
 }
 
-.o_field_html {
+.x_field_html {
     position: relative;
     word-wrap: break-word;
 
@@ -31,7 +31,7 @@
         min-height: -webkit-calc(100vh - 170px);
         min-height: calc(100vh - 170px);
 
-        &.o_readonly {
+        &.x_readonly {
             border: none;
         }
     }
@@ -47,20 +47,20 @@
     }
 }
 
-.o_form_view:not(.o_field_highlight) {
-    .o_field_html .note-editable {
+.x_form_view:not(.x_field_highlight) {
+    .x_field_html .note-editable {
         border: $input-border-width solid transparent;
         border-width: 0 0 $input-border-width 0;
         border-radius: 0;
 
         &:hover, &:focus {
-            border-color: var(--o-input-border-color);
+            border-color: var(--x-input-border-color);
         }
     }
 }
 
-.o_field_widgetTextHtml_fullscreen {
-    .o_field_mass_mailing_html.o_form_fullscreen_ancestor iframe {
+.x_field_widgetTextHtml_fullscreen {
+    .x_field_mass_mailing_html.x_form_fullscreen_ancestor iframe {
         position: absolute !important;
         left: 0 !important;
         right: 0 !important;
@@ -74,7 +74,7 @@
     .tooltip-field-info {
         display: none;
     }
-    .o_form_fullscreen_ancestor {
+    .x_form_fullscreen_ancestor {
         display: block !important;
         position: static !important;
         top: 0 !important;

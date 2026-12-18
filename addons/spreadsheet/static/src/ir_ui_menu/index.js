@@ -1,7 +1,7 @@
 /** @xrp-module */
 
 import { registry } from "@web/core/registry";
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 import { IrMenuPlugin } from "./ir_ui_menu_plugin";
 

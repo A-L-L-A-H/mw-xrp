@@ -126,7 +126,7 @@ function getAnchorEl(el, consumeEvent) {
         // jQuery-ui draggable triggers 'drag' events on the .ui-draggable element,
         // but the tip is attached to the .ui-draggable-handle element which may
         // be one of its children (or the element itself)
-        return el.closest(".ui-draggable, .o_draggable");
+        return el.closest(".ui-draggable, .x_draggable");
     }
     if (consumeEvent === "input" && !["textarea", "input"].includes(el.tagName.toLowerCase())) {
         return el.closest("[contenteditable='true']");
@@ -134,7 +134,7 @@ function getAnchorEl(el, consumeEvent) {
     if (consumeEvent === "sort") {
         // when an element is dragged inside a sortable container (with classname
         // 'ui-sortable'), jQuery triggers the 'sort' event on the container
-        return el.closest(".ui-sortable, .o_sortable");
+        return el.closest(".ui-sortable, .x_sortable");
     }
     return el;
 }
@@ -151,7 +151,7 @@ function canContinue(el, step) {
             ? el.ownerDocument.contains(rootNode.host)
             : el.ownerDocument.contains(el);
     const isElement = el instanceof el.ownerDocument.defaultView.Element || el instanceof Element;
-    const isBlocked = document.body.classList.contains("o_ui_blocked") || document.querySelector(".o_blockUI");
+    const isBlocked = document.body.classList.contains("x_ui_blocked") || document.querySelector(".x_blockUI");
     return (
         isInDoc &&
         isElement &&

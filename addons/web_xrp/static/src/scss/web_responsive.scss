@@ -8,21 +8,21 @@ $chatter_zone_width: 35%;
     box-shadow: none;
     display: flex;
     flex-direction: column;
-    height: calc(100vh - #{$o-navbar-height});
+    height: calc(100vh - #{$x-navbar-height});
     position: fixed;
     margin: 0;
     width: 100vw;
     z-index: 100;
     // Inline style will override our `top`, so we need !important here
-    top: $o-navbar-height !important;
+    top: $x-navbar-height !important;
     transform: none !important;
 }
 
 // Support for long titles
 @include media-breakpoint-up(md) {
 
-    // .o_form_view .oe_button_box+.oe_title,
-    // .o_form_view .oe_button_box+.oe_avatar+.oe_title {
+    // .x_form_view .oe_button_box+.oe_title,
+    // .x_form_view .oe_button_box+.oe_avatar+.oe_title {
     //     /* Button-box has a hardcoded width of 132px per button and have three columns */
     //     width: calc(100% - 450px);
     // }
@@ -30,7 +30,7 @@ $chatter_zone_width: 35%;
 
 // Main navbar (with apps menu, user menu, debug menu...)
 @include media-breakpoint-down(sm) {
-    .o_main_navbar {
+    .x_main_navbar {
         // This allows to have a sane layout for mobiles
         display: flex;
 
@@ -42,32 +42,32 @@ $chatter_zone_width: 35%;
                 color: map-get($grays, 'white');
             }
 
-            .o_menu_sections,
-            .o_menu_systray {
+            .x_menu_sections,
+            .x_menu_systray {
                 padding: 0;
             }
         }
 
         // Whitespace before systray icons
-        .o_menu_systray {
+        .x_menu_systray {
             margin-left: auto;
         }
 
         // Hide big things
-        .o_menu_brand,
-        .o_menu_sections,
+        .x_menu_brand,
+        .x_menu_sections,
         .oe_topbar_name {
             display: none;
         }
 
         // Fix toggler button padding
-        .o-menu-toggle {
+        .x-menu-toggle {
             cursor: pointer;
-            padding: 0 $o-horizontal-padding;
+            padding: 0 $x-horizontal-padding;
         }
 
         // Custom fullscreen layout when showing submenus
-        .o_menu_sections.show {
+        .x_menu_sections.show {
             @include full-screen-dropdown();
             background-color: $dropdown-bg;
 
@@ -83,8 +83,8 @@ $chatter_zone_width: 35%;
             }
 
             >li,
-            .o_menu_entry_lvl_1,
-            .o_menu_header_lvl_1 {
+            .x_menu_entry_lvl_1,
+            .x_menu_header_lvl_1 {
                 // Homogeneous background color
                 background-color: $dropdown-bg;
                 color: $dropdown-link-color;
@@ -94,8 +94,8 @@ $chatter_zone_width: 35%;
                     color: $dropdown-link-hover-color;
                 }
 
-                // Disable the .o-no-caret class effect, to display the caret
-                &.o-no-caret::after {
+                // Disable the .x-no-caret class effect, to display the caret
+                &.x-no-caret::after {
                     content: "";
                 }
 
@@ -107,11 +107,11 @@ $chatter_zone_width: 35%;
         }
 
         // Custom fullscreen layout for systray items
-        .o_mail_systray_dropdown.show {
+        .x_mail_systray_dropdown.show {
             @include full-screen-dropdown();
 
             // Fix stretchy images
-            .o_mail_preview_image {
+            .x_mail_preview_image {
                 align-items: center;
                 display: flex;
                 flex-direction: row;
@@ -133,25 +133,25 @@ $chatter_zone_width: 35%;
     }
 }
 
-.o_main_navbar {
-    color: color-yiq($o-brand-xrp);
+.x_main_navbar {
+    color: color-yiq($x-brand-xrp);
 
     >ul>li>a,
     >ul>li>label {
-        color: color-yiq($o-brand-xrp);
+        color: color-yiq($x-brand-xrp);
     }
 
     .dropdown-menu.show {
-        max-height: calc(100vh - #{$o-navbar-height});
+        max-height: calc(100vh - #{$x-navbar-height});
     }
 }
 
 // Iconized full screen apps menu
-.o_menu_apps {
+.x_menu_apps {
     user-select: none;
 
     a.full {
-        //         width: $o-navbar-height;
+        //         width: $x-navbar-height;
         text-align: center;
     }
 
@@ -168,8 +168,8 @@ $chatter_zone_width: 35%;
         transition: visibility 100ms ease, opacity 100ms ease;
         background: url("../img/home-menu-bg-overlay.svg"),
             linear-gradient(to bottom,
-                $o-brand-xrp,
-                desaturate(lighten($o-brand-xrp, 20%), 15));
+                $x-brand-xrp,
+                desaturate(lighten($x-brand-xrp, 20%), 15));
         background-size: cover;
         border-radius: 0;
         // Display apps in a grid
@@ -186,7 +186,7 @@ $chatter_zone_width: 35%;
             }
         }
 
-        .o_app {
+        .x_app {
             align-items: center;
             display: flex;
             padding: 10px 0;
@@ -219,22 +219,22 @@ $chatter_zone_width: 35%;
             }
         }
 
-        .o_app:hover img {
+        .x_app:hover img {
             transform: translateY(-3px);
 //             box-shadow: 0 9px 12px -4px rgba(map-get($grays, 'black'), 0.3);
         }
 
         // Hide app icons when searching
-        .has-results~.o_app {
+        .has-results~.x_app {
             display: none;
         }
 
-        .o-app-icon {
+        .x-app-icon {
             height: auto;
             max-width: 6rem;
         }
 
-        .o-app-name {
+        .x-app-name {
             color: map-get($grays, 'white');
             margin-top: 4px;
             font-size: 1.25rem;
@@ -246,7 +246,7 @@ $chatter_zone_width: 35%;
             width: 100%;
         }
 
-        .o-menu-search-result {
+        .x-menu-search-result {
             align-items: center;
             background-position: left;
             background-repeat: no-repeat;
@@ -337,11 +337,11 @@ $chatter_zone_width: 35%;
 }
 
 // Scroll all but top bar
-html .o_web_client .o_action_manager .o_action {
+html .x_web_client .x_action_manager .x_action {
     @include media-breakpoint-down(sm) {
         overflow: auto;
 
-        .o_content {
+        .x_content {
             overflow: auto;
         }
     }
@@ -352,19 +352,19 @@ html .o_web_client .o_action_manager .o_action {
 // Control panel (breadcrumbs, search box, buttons...)
 @include media-breakpoint-down(sm) {
 
-    .o_menu_systray .o_debug_manager a {
+    .x_menu_systray .x_debug_manager a {
         padding: 0 8px;
     }
 
-    .o_control_panel {
+    .x_control_panel {
         // Arrange buttons to use space better
         padding-left: 8px;
 
         .breadcrumb,
-        .o_cp_buttons,
-        .o_cp_left,
-        .o_cp_right,
-        .o_cp_searchview {
+        .x_cp_buttons,
+        .x_cp_left,
+        .x_cp_right,
+        .x_cp_searchview {
             flex: 1 1 100%;
 
             @include media-breakpoint-up(md) {
@@ -372,16 +372,16 @@ html .o_web_client .o_action_manager .o_action {
             }
         }
 
-        .o_cp_top {
+        .x_cp_top {
             align-items: center !important;
         }
 
-        .o_cp_top_left,
-        .o_cp_top_right {
+        .x_cp_top_left,
+        .x_cp_top_right {
             flex: 1 1 100%;
         }
 
-        .o_cp_top_left {
+        .x_cp_top_left {
             flex-basis: 80%;
             max-width: unset !important;
             white-space: nowrap;
@@ -389,22 +389,22 @@ html .o_web_client .o_action_manager .o_action {
             text-overflow: ellipsis;
         }
 
-        .o_cp_top_right {
+        .x_cp_top_right {
             flex-basis: 20%;
             min-width: unset !important;
         }
 
-        .o_cp_searchview,
-        .o_cp_right {
+        .x_cp_searchview,
+        .x_cp_right {
             flex-basis: 10%;
         }
 
-        .o_cp_left {
+        .x_cp_left {
             flex-basis: 50%;
             white-space: nowrap;
         }
 
-        .o_cp_pager {
+        .x_cp_pager {
             white-space: nowrap;
         }
 
@@ -445,36 +445,36 @@ html .o_web_client .o_action_manager .o_action {
         }
 
         // Empty sidebar should not break layout
-        .o_cp_sidebar:blank {
+        .x_cp_sidebar:blank {
             display: none;
         }
 
         // In case you install `mail`, there is a mess on BS vs inline styles
         // we need to fix
-        .o_cp_buttons .btn.d-block:not(.d-none) {
+        .x_cp_buttons .btn.d-block:not(.d-none) {
             display: inline-block !important;
         }
 
-        .o_searchview {
+        .x_searchview {
             padding: 1px 0px 3px 0px;
 
-            &.o_searchview_mobile {
+            &.x_searchview_mobile {
                 cursor: pointer;
             }
 
-            &.o_searchview_quick {
+            &.x_searchview_quick {
                 display: flex;
                 flex: 1 1 auto;
                 align-items: center;
 
-                .o_searchview_input_container {
+                .x_searchview_input_container {
                     flex: 1 1 auto;
                 }
             }
         }
 
         // Dropdown with buttons to switch the view type
-        .o_cp_switch_buttons.show {
+        .x_cp_switch_buttons.show {
             .dropdown-menu {
                 align-content: center;
                 display: flex;
@@ -496,29 +496,29 @@ html .o_web_client .o_action_manager .o_action {
 }
 
 // Normal views
-.o_content,
+.x_content,
 .modal-content {
     max-width: 100%;
 
     // Form views
-    .o_form_view {
-        .o_form_sheet {
+    .x_form_view {
+        .x_form_sheet {
             // max-width: calc(100% - 32px);
             overflow-x: auto;
             //background-color: #f9f9f9;
         }
 
-        .o_FormRenderer_chatterContainer {
+        .x_FormRenderer_chatterContainer {
             padding-top: 0;
         }
 
-        .o_chatter_topbar {
+        .x_chatter_topbar {
             height: auto;
             flex-wrap: wrap-reverse;
         }
 
         // Sticky statusbar
-        .o_form_statusbar {
+        .x_form_statusbar {
             position: sticky;
             top: 0;
             z-index: 2;
@@ -529,7 +529,7 @@ html .o_web_client .o_action_manager .o_action {
 
             // More buttons border
             .oe_button_box {
-                .o_dropdown_more {
+                .x_dropdown_more {
                     button:last-child {
                         border-right: 1px solid map-get($grays, '400');
                     }
@@ -547,23 +547,23 @@ html .o_web_client .o_action_manager .o_action {
             }
 
             // Avoid overflow on modals
-            .o_form_sheet {
+            .x_form_sheet {
                 min-width: auto;
             }
 
             // Render website inputs properly in phones
-            .o_group .o_field_widget.o_text_overflow {
+            .x_group .x_field_widget.x_text_overflow {
                 // Overrides another !important
                 width: auto !important;
             }
 
             // Make all input groups vertical
-            .o_group_col_6 {
+            .x_group_col_6 {
                 width: 100%;
             }
 
             // Statusbar buttons dropdown for mobiles
-            .o_statusbar_buttons_dropdown {
+            .x_statusbar_buttons_dropdown {
                 border: {
                     bottom: 0;
                     radius: 0;
@@ -573,7 +573,7 @@ html .o_web_client .o_action_manager .o_action {
                 height: 100%;
             }
 
-            .o_statusbar_buttons>.btn {
+            .x_statusbar_buttons>.btn {
                 border-radius: 0;
                 border: 0;
                 width: 100%;
@@ -584,18 +584,18 @@ html .o_web_client .o_action_manager .o_action {
                 }
             }
 
-            .o_statusbar_status {
+            .x_statusbar_status {
 
                 // Arrow from rightmost button exceeds allowed width
-                .o_arrow_button:first-child::before {
+                .x_arrow_button:first-child::before {
                     content: none;
                     display: none;
                 }
             }
 
             // Full width in form sheets
-            .o_form_sheet,
-            .o_FormRenderer_chatterContainer {
+            .x_form_sheet,
+            .x_FormRenderer_chatterContainer {
                 min-width: auto;
                 max-width: 100%;
             }
@@ -607,30 +607,30 @@ html .o_web_client .o_action_manager .o_action {
                 }
             }
 
-            .o_FormRenderer_chatterContainer {
+            .x_FormRenderer_chatterContainer {
                 padding-top: initial;
 
                 // Display send button on small screens
-                .o_thread_composer {
-                    padding-left: $o-mail-thread-avatar-size * 0.5;
+                .x_thread_composer {
+                    padding-left: $x-mail-thread-avatar-size * 0.5;
 
-                    .o_composer_button_send {
+                    .x_composer_button_send {
                         display: initial !important; // Forced in core
                     }
 
-                    .o_chatter_avatar {
+                    .x_chatter_avatar {
                         display: none;
                     }
                 }
 
-                .o_chatter_topbar {
-                    >.o_topbar_right_area {
+                .x_chatter_topbar {
+                    >.x_topbar_right_area {
                         flex: 1 0 auto;
                         flex-wrap: wrap;
                         max-width: 100%;
 
                         // Display followers on small screens
-                        .o_followers {
+                        .x_followers {
                             display: initial !important; // Forced in core
 
                             @include media-breakpoint-down(xs) {
@@ -646,34 +646,34 @@ html .o_web_client .o_action_manager .o_action {
 
 // Bottom chatter, if user wants
 
-.o_chatter_position_bottom{
-    .o_form_view.o_xxl_form_view {
+.x_chatter_position_bottom{
+    .x_form_view.x_xxl_form_view {
         flex-flow: column nowrap !important;
         overflow: auto !important;
 
-        .o_form_view_container, .o_FormRenderer_chatterContainer{
+        .x_form_view_container, .x_FormRenderer_chatterContainer{
             width: 100%;
         }
-        .o_FormRenderer_chatterContainer.o-aside{
+        .x_FormRenderer_chatterContainer.x-aside{
             border-left: 0;
         }
-        .o_attachment_preview > .o_attachment_preview_container > .o_attachment_preview_img{
+        .x_attachment_preview > .x_attachment_preview_container > .x_attachment_preview_img{
             position: inherit !important;
         }
     }
 }
 
-.o_ChatterContainer .o_ChatterTopbar_tools, .o_ChatterContainer .o_ChatterTopbar_tools .o_ChatterTopbar_button + div{
+.x_ChatterContainer .x_ChatterTopbar_tools, .x_ChatterContainer .x_ChatterTopbar_tools .x_ChatterTopbar_button + div{
     border-left: 0 !important;
     border-bottom: 0 !important;
 }
 
-.o_ChatterTopbar_followButton .o_FollowButton_follow{
+.x_ChatterTopbar_followButton .x_FollowButton_follow{
     padding-right: 0.75rem !important;
 }
 
-.o_form_view.o_xxl_form_view {
-    .o_form_view_container .o_cp_pager .o_pager{
+.x_form_view.x_xxl_form_view {
+    .x_form_view_container .x_cp_pager .x_pager{
         margin-right: 8px;
     }
 }
@@ -685,12 +685,12 @@ html .o_web_client .o_action_manager .o_action {
 }
 
 // Document Viewer
-// .o_web_client.o_chatter_position_sided {
-//     .o_modal_fullscreen.o_document_viewer {
+// .x_web_client.x_chatter_position_sided {
+//     .x_modal_fullscreen.x_document_viewer {
 //         // On-top of navbar
 //         z-index: 10;
 //
-//         &.o_responsive_document_viewer {
+//         &.x_responsive_document_viewer {
 //
 //             /* Show sided viewer on large screens */
 //             @include media-breakpoint-up(lg) {
@@ -700,39 +700,39 @@ html .o_web_client .o_action_manager .o_action {
 //
 //                 /* Show/Hide control buttons (next, prev, etc..) */
 //                 &:hover .arrow,
-//                 &:hover .o_viewer_toolbar {
+//                 &:hover .x_viewer_toolbar {
 //                     display: flex;
 //                 }
 //
 //                 .arrow,
-//                 .o_viewer_toolbar {
+//                 .x_viewer_toolbar {
 //                     display: none;
 //                 }
 //
-//                 .o_viewer_img_wrapper {
+//                 .x_viewer_img_wrapper {
 //                     position: relative;
 //
-//                     .o_viewer_pdf {
+//                     .x_viewer_pdf {
 //                         width: 95%;
 //                     }
 //                 }
 //             }
 //
-//             .o_minimize_btn {
+//             .x_minimize_btn {
 //                 display: none;
 //             }
 //         }
 //
-//         &:not(.o_responsive_document_viewer) {
-//             .o_maximize_btn {
+//         &:not(.x_responsive_document_viewer) {
+//             .x_maximize_btn {
 //                 display: none;
 //             }
 //         }
 //
 //         @include media-breakpoint-down(lg) {
 //
-//             .o_minimize_btn,
-//             .o_maximize_btn {
+//             .x_minimize_btn,
+//             .x_maximize_btn {
 //                 display: none;
 //             }
 //         }
@@ -740,28 +740,28 @@ html .o_web_client .o_action_manager .o_action {
 // }
 
 /* Max/Min buttons only are usefull in sided mode */
-.o_web_client:not(.o_chatter_position_sided) {
+.x_web_client:not(.x_chatter_position_sided) {
 
-    .o_minimize_btn,
-    .o_maximize_btn {
+    .x_minimize_btn,
+    .x_maximize_btn {
         display: none;
     }
 }
 
 // Apply improvements for Document Viewer on all modes
-.o_modal_fullscreen .o_viewer_content {
-    .o_viewer-header {
-        .o_image_caption {
+.x_modal_fullscreen .x_viewer_content {
+    .x_viewer-header {
+        .x_image_caption {
             display: contents;
         }
 
         // Now uses a container to have more buttons
-        .o_buttons {
+        .x_buttons {
             min-width: 35px;
             text-align: right;
 
             // Now close button ('X') it's a fa-icon
-            >.o_close_btn {
+            >.x_close_btn {
                 top: unset;
                 left: unset;
                 bottom: unset;
@@ -773,34 +773,34 @@ html .o_web_client .o_action_manager .o_action {
     }
 }
 
-.o_statusbar_buttons>button {
+.x_statusbar_buttons>button {
     min-height: 30px !important;
 }
 
 
 @media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
-    .o_control_panel .o_cp_bottom .o_cp_bottom_right {
+    .x_control_panel .x_cp_bottom .x_cp_bottom_right {
         width: none;
     }
 }
 
 @media (min-width: 320px) and (max-width: 480px) {
 
-    .o_base_settings .o_setting_container {
+    .x_base_settings .x_setting_container {
         display: block;
     }
 
-    .o_control_panel .o_cp_top {
+    .x_control_panel .x_cp_top {
         width: 100%;
         // padding: 4px 10px;
         color: #333;
     }
 
-    .o_control_panel .o_cp_top_right .o_searchview {
+    .x_control_panel .x_cp_top_right .x_searchview {
         border: 0px;
     }
 
-    .o_searchview .o_searchview_input_container {
+    .x_searchview .x_searchview_input_container {
         border-bottom: 1px solid #ddd;
     }
 
@@ -808,7 +808,7 @@ html .o_web_client .o_action_manager .o_action {
 
 @media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
 
-    .o_control_panel .o_cp_switch_buttons.show .dropdown-menu {
+    .x_control_panel .x_cp_switch_buttons.show .dropdown-menu {
         /* align-content: center; */
         /* display: -webkit-box; */
         /* display: -webkit-flex; */
@@ -819,54 +819,54 @@ html .o_web_client .o_action_manager .o_action {
     }
     
 
-    .o_form_view .o_notebook .o_notebook_headers .nav.nav-tabs {
+    .x_form_view .x_notebook .x_notebook_headers .nav.nav-tabs {
         -webkit-flex-flow: row nowrap;
         flex-flow: row nowrap;
     }
 
-    .o_form_view .o_notebook>.o_notebook_headers>.nav.nav-tabs>.nav-item {
+    .x_form_view .x_notebook>.x_notebook_headers>.nav.nav-tabs>.nav-item {
         white-space: nowrap;
     }
 
-    .o_form_view .o_notebook .o_notebook_headers {
+    .x_form_view .x_notebook .x_notebook_headers {
         overflow-x: auto;
     }
 
-    .o_form_view .o_notebook>.o_notebook_headers {
+    .x_form_view .x_notebook>.x_notebook_headers {
         margin-left: -16px;
         margin-right: -16px;
     }
 
-    .o_form_view .o_notebook>.o_notebook_headers>.nav.nav-tabs {
+    .x_form_view .x_notebook>.x_notebook_headers>.nav.nav-tabs {
         padding-left: 16px;
         border-bottom-color: #C9CCD2;
     }
 
-    .o_button_more {
+    .x_button_more {
         justify-content: center;
     }
 
-    .o_form_view .o_form_sheet_bg .oe_button_box .oe_stat_button {
+    .x_form_view .x_form_sheet_bg .oe_button_box .oe_stat_button {
         width: 20% !important;
     }
 
-    .o_form_view .o_form_sheet_bg>.o_form_sheet .oe_button_box {
+    .x_form_view .x_form_sheet_bg>.x_form_sheet .oe_button_box {
         flex: 0 0 100%;
         max-width: 100%;
         order: -1;
     }
 
-    .o_form_view .oe_button_box>.o_dropdown_more>.btn.oe_stat_button {
+    .x_form_view .oe_button_box>.x_dropdown_more>.btn.oe_stat_button {
         width: 100% !important;
         max-width: 100%;
     }
 
-    .o_form_view .oe_button_box .btn.oe_stat_button.o_button_more[aria-expanded="true"]:after {
+    .x_form_view .oe_button_box .btn.oe_stat_button.x_button_more[aria-expanded="true"]:after {
         border-bottom: 4px solid #0e7c66 !important;
         border-top: 0px !important;
     }
 
-    .o_form_view .oe_button_box .btn.oe_stat_button.o_button_more:after {
+    .x_form_view .oe_button_box .btn.oe_stat_button.x_button_more:after {
         border-top: 4px solid #0e7c66 !important;
         border-bottom: 0px !important;
     }
@@ -879,7 +879,7 @@ html .o_web_client .o_action_manager .o_action {
 
 // @media (max-width:767px) ,screen and (device-width: 768px) {
 @media (max-width:767px) {
-    .o_form_view .oe_button_box > .o_dropdown_more {
+    .x_form_view .oe_button_box > .x_dropdown_more {
         position: relative !important;
         transform: none !important;
         will-change: inherit !important;
@@ -887,32 +887,32 @@ html .o_web_client .o_action_manager .o_action {
         width: 100%;
         border-width: 0px;
     }
-    .o_form_view .o_form_sheet_bg .oe_button_box .oe_stat_button {
+    .x_form_view .x_form_sheet_bg .oe_button_box .oe_stat_button {
         flex: 12.5% !important;
 //         max-width: 12.5% !important;
 
     }
 
-    .o_mobile_search>.o_mobile_search_filter>.o_filter_menu>.o-dropdown>.o_dropdown_menu {
+    .x_mobile_search>.x_mobile_search_filter>.x_filter_menu>.x-dropdown>.x_dropdown_menu {
         top: 0px !important;
         left: 0px !important;
     }
 
-    // .o_dropdown_menu,
+    // .x_dropdown_menu,
     // .dropdown-menu {
     //     top: 0px !important;
     //     left:0px !important;
     // }
-    .o_MessagingMenu_dropdownMenu,
-    .o_mail_systray_dropdown {
+    .x_MessagingMenu_dropdownMenu,
+    .x_mail_systray_dropdown {
         top: 46px !important;
     }
 
-    .o_main_navbar .o_mail_systray_dropdown.show {
+    .x_main_navbar .x_mail_systray_dropdown.show {
         z-index: 300 !important;
     }
 
-    .o-dropdown {
+    .x-dropdown {
         color: #4c4c4c;
         cursor: pointer;
         display: inline-block;
@@ -921,10 +921,10 @@ html .o_web_client .o_action_manager .o_action {
         width: 100%;
     }
 
-    .o_pivot_header_cell_closed {
+    .x_pivot_header_cell_closed {
         padding-left: 0px !important;
 
-        .o-dropdown {
+        .x-dropdown {
             width: 0;
         }
     }
@@ -934,30 +934,30 @@ html .o_web_client .o_action_manager .o_action {
         text-align: left;
     }
 
-    .o_cp_bottom_right {
+    .x_cp_bottom_right {
         position: absolute;
         right: 0;
         margin-right: 2px;
     }
 
-    .o_cp_top_left,
-    .o_cp_top_right {
+    .x_cp_top_left,
+    .x_cp_top_right {
         flex: 0;
     }
 
-    .o_form_view .o_form_sheet_bg .oe_title h1 tr td {
+    .x_form_view .x_form_sheet_bg .oe_title h1 tr td {
         display: -webkit-inline-box;
         // width: auto;
     }
 
-    .o_form_view .o_form_sheet_bg .oe_button_box {
+    .x_form_view .x_form_sheet_bg .oe_button_box {
         margin-left: 0px !important;
         flex: 100%;
         max-width: 100%;
         width: 100%;
     }
 
-    .o_form_view .o_form_sheet_bg .o_field_image {
+    .x_form_view .x_form_sheet_bg .x_field_image {
         // order: -1;
     }
 
@@ -970,31 +970,31 @@ html .o_web_client .o_action_manager .o_action {
         text-align: center !important;
     }
 
-    .o_form_view .o_form_sheet_bg>.o_form_sheet .oe_button_box {
+    .x_form_view .x_form_sheet_bg>.x_form_sheet .oe_button_box {
         width: auto;
         margin-bottom: 20px;
     }
 
-    .o_form_sheet {
+    .x_form_sheet {
         padding-right: 0px !important;
         padding-left: 0px !important;
     }
 
     .course_info,
-    table.o_inner_group {
+    table.x_inner_group {
         padding: 0 16px;
     }
 
-    .o_button_more {
+    .x_button_more {
         justify-content: center;
     }
 
-    .o_form_view .oe_button_box .btn.oe_stat_button.o_button_more:after {
+    .x_form_view .oe_button_box .btn.oe_stat_button.x_button_more:after {
         border-top: 4px solid #0e7c66 !important;
         border-bottom: 0px !important;
     }
 
-    .o_form_view .oe_button_box>.o_dropdown_more>.btn.oe_stat_button {
+    .x_form_view .oe_button_box>.x_dropdown_more>.btn.oe_stat_button {
         border-width: 1px !important;
     }
 
@@ -1016,7 +1016,7 @@ html .o_web_client .o_action_manager .o_action {
         font-size: 20px;
     }
 
-    .o_cp_switch_buttons>ul {
+    .x_cp_switch_buttons>ul {
         left: auto !important;
         transform: translate3d(-0, 33px, 0px) !important;
 
@@ -1026,11 +1026,11 @@ html .o_web_client .o_action_manager .o_action {
         transform: translate3d(-0, 33px, 0px) !important;
     }
 
-    .o_field_widget>.disabled {
+    .x_field_widget>.disabled {
         display: none;
     }
 
-    .o_statusbar_status>button {
+    .x_statusbar_status>button {
         font-size: 14px !important;
     }
 
@@ -1038,30 +1038,30 @@ html .o_web_client .o_action_manager .o_action {
         display: none;
     }
 
-    // .o_cp_action_menus>.dropdown>.dropdown-menu {
+    // .x_cp_action_menus>.dropdown>.dropdown-menu {
     //     margin: 41px 0 0;
     // }
 
-    // .o_web_client .o_searchview.o_mobile_search > .o_mobile_search_content .o_searchview_input_container .o_searchview_facet .o_searchview_facet_label {
-    .o_mobile_search>.o_searchview_input_container>.o_searchview_facet>.o_searchview_facet_label {
+    // .x_web_client .x_searchview.x_mobile_search > .x_mobile_search_content .x_searchview_input_container .x_searchview_facet .x_searchview_facet_label {
+    .x_mobile_search>.x_searchview_input_container>.x_searchview_facet>.x_searchview_facet_label {
         border-radius: 2em 0em 0em 2em;
     }
 
-    .o_mobile_search>.o_searchview_input_container>.o_searchview_facet {
+    .x_mobile_search>.x_searchview_input_container>.x_searchview_facet {
         border: none !important;
         background-color: transparent !important;
         // background-color: $brand-primary !important;
     }
 
-    .o_mobile_search>.o_searchview_input_container>.o_searchview_facet>.o_facet_values {
+    .x_mobile_search>.x_searchview_input_container>.x_searchview_facet>.x_facet_values {
         border: 1px solid $brand-primary;
     }
 
-    .o_mobile_search>.o_searchview_input_container {
+    .x_mobile_search>.x_searchview_input_container {
         border: none;
     }
 
-    .o_mobile_search>.o_mobile_search_filter>.o_dropdown>.o-dropdown>.dropdown-toggle {
+    .x_mobile_search>.x_mobile_search_filter>.x_dropdown>.x-dropdown>.dropdown-toggle {
         text-align: center;
     }
 
@@ -1069,73 +1069,73 @@ html .o_web_client .o_action_manager .o_action {
         width: 100%;
     }
 
-    .o_input>.o_input {
+    .x_input>.x_input {
         border: none;
     }
 
-    .o_cp_pager {
+    .x_cp_pager {
         order: 1;
     }
 
-    .o_cp_action_menus {
+    .x_cp_action_menus {
         order: 0;
     }
 
-    .o_form_view .o_form_sheet_bg .course_info {
+    .x_form_view .x_form_sheet_bg .course_info {
         flex: 100 !important;
         max-width: 100% !important;
     }
 
-    .o_form_view .o_form_sheet_bg>.o_form_sheet {
+    .x_form_view .x_form_sheet_bg>.x_form_sheet {
         margin: 0px auto !important;
     }
 
-    .o_mobile_menu_NavBar>.o_mobile_search {
+    .x_mobile_menu_NavBar>.x_mobile_search {
         top: 46px !important;
     }
 
-    .o_mobile_menu_NavBar>.o_mobile_search>ul>.o_menu_sections>.o-dropdown--no-caret>button {
+    .x_mobile_menu_NavBar>.x_mobile_search>ul>.x_menu_sections>.x-dropdown--no-caret>button {
         color: #000 !important;
         width: 100% !important;
     }
 
-    .o_mobile_menu_NavBar>.o_mobile_search>ul>.o_menu_sections>.o-dropdown--no-caret>button>i {
+    .x_mobile_menu_NavBar>.x_mobile_search>ul>.x_menu_sections>.x-dropdown--no-caret>button>i {
         display: block !important;
     }
 
-    .o_mobile_menu_NavBar>.o_mobile_search>ul>.o_menu_sections>a {
+    .x_mobile_menu_NavBar>.x_mobile_search>ul>.x_menu_sections>a {
         color: #000 !important;
         // width:100% !important;
     }
 
-    .o_menu_sections {
+    .x_menu_sections {
         display: block !important;
     }
 
-    .o-popper-position {
+    .x-popper-position {
         position: relative;
     }
 
-    .o_renderer_with_searchpanel {
+    .x_renderer_with_searchpanel {
         width: 100%;
     }
 
-    // .o_mobile_search_header>.o_menu_sections>.o-dropdown--no-caret > .o-popper-position{
-    .o_mobile_menu_NavBar>.o_mobile_search>ul>.o_menu_sections>.dropdown>.dropdown-menu {
+    // .x_mobile_search_header>.x_menu_sections>.x-dropdown--no-caret > .x-popper-position{
+    .x_mobile_menu_NavBar>.x_mobile_search>ul>.x_menu_sections>.dropdown>.dropdown-menu {
         top: 0px !important;
         top: 0px !important;
         width: 100% !important;
     }
 
 
-    .o_mobile_menu_NavBar_btn,
-    .o_mobile_user_menu_btn {
+    .x_mobile_menu_NavBar_btn,
+    .x_mobile_user_menu_btn {
         color: #e3e5e7;
         font-size: 17px;
         // margin-top: 5px;
     }
 
-    .o_mobile_searchPanel_category {
+    .x_mobile_searchPanel_category {
         font-size: 17px;
     }
 
@@ -1147,61 +1147,61 @@ html .o_web_client .o_action_manager .o_action {
         margin-right: 10px;
     }
 
-    .o_mobile_menu_NavBar>.o_mobile_search>ul>.o_menu_sections>.dropdown>.o-dropdown--menu {
+    .x_mobile_menu_NavBar>.x_mobile_search>ul>.x_menu_sections>.dropdown>.x-dropdown--menu {
         top: 0px !important;
         left: 0px !important;
     }
 
-    // .o_user_menu>.o-dropdown--menu{
+    // .x_user_menu>.x-dropdown--menu{
     //     top:116px !important;
     //     left:-20px !important;
 
     // }
-    // .o_cp_action_menus>div>ul{
+    // .x_cp_action_menus>div>ul{
     //     margin:0;
     // }
-    .o_cp_bottom_left>div>div>.o-dropdown--menu {
+    .x_cp_bottom_left>div>div>.x-dropdown--menu {
         position: absolute;
         left: inherit !important;
         top: 41px !important;
     }
 
-    .o_user_menu>.o-popper-position {
+    .x_user_menu>.x-popper-position {
         position: absolute;
         left: inherit !important;
         right: 0 !important;
         top: 46px !important;
     }
 
-    .o_debug_manager>.o-dropdown--menu {
+    .x_debug_manager>.x-dropdown--menu {
         position: absolute;
         left: inherit !important;
         top: 46px !important;
     }
 
-    .o_settings_container .o_setting_box .o_setting_right_pane .o_field_widget {
+    .x_settings_container .x_setting_box .x_setting_right_pane .x_field_widget {
         width: 100%;
     }
 
-    .o_form_view .o_notebook .o_notebook_headers .nav.nav-tabs {
+    .x_form_view .x_notebook .x_notebook_headers .nav.nav-tabs {
         -webkit-flex-flow: row nowrap;
         flex-flow: row nowrap;
     }
 
-    .o_form_view .o_notebook>.o_notebook_headers>.nav.nav-tabs>.nav-item {
+    .x_form_view .x_notebook>.x_notebook_headers>.nav.nav-tabs>.nav-item {
         white-space: nowrap;
     }
 
-    .o_form_view .o_notebook .o_notebook_headers {
+    .x_form_view .x_notebook .x_notebook_headers {
         overflow-x: auto;
     }
 
-    .o_form_view .o_notebook>.o_notebook_headers {
+    .x_form_view .x_notebook>.x_notebook_headers {
         margin-left: -16px;
         margin-right: -16px;
     }
 
-    .o_form_view .o_notebook>.o_notebook_headers>.nav.nav-tabs {
+    .x_form_view .x_notebook>.x_notebook_headers>.nav.nav-tabs {
         padding-left: 16px;
         border-bottom-color: #C9CCD2;
     }
@@ -1210,15 +1210,15 @@ html .o_web_client .o_action_manager .o_action {
         border-bottom: 1px solid transparent;
     }
 
-    .o_form_view .nav-tabs>li.nav-item>a.active {
+    .x_form_view .nav-tabs>li.nav-item>a.active {
         //     border-top: none !important;
         //     box-shadow: inset 0px 1px #8b607d !important;
         //     color: #8b607d !important;
         border-left: 1px #0e7c66 !important;
     }
 
-    .o_form_view .nav-tabs>li.nav-item>a,
-    .o_form_view .nav-tabs>li.nav-item>a:focus {
+    .x_form_view .nav-tabs>li.nav-item>a,
+    .x_form_view .nav-tabs>li.nav-item>a:focus {
         border: none;
         // box-shadow: inset 1px 1px 1px 0px #0e7c66 !important;
         color: #0e7c66 !important;
@@ -1234,7 +1234,7 @@ html .o_web_client .o_action_manager .o_action {
     #apps_menu{
         overflow: auto;
     }
-    #apps_menu > .o_app_search_results{
+    #apps_menu > .x_app_search_results{
         overflow: visible;
     }
     #apps_menu > .search_home_hidden{
@@ -1245,27 +1245,27 @@ html .o_web_client .o_action_manager .o_action {
 @media only screen and (min-device-width: 768px)
   and (max-device-width: 1024px)
   and (-webkit-min-device-pixel-ratio: 1) {
-    .o_searchview .o_searchview_input_container {
+    .x_searchview .x_searchview_input_container {
         border-bottom: 1px solid #ddd;
     }
-    .o_form_view .oe_button_box > .o_dropdown_more {
+    .x_form_view .oe_button_box > .x_dropdown_more {
         transform: translate3d(0px, 55px, 0px) !important;
         left: auto !important;
     }
 }
 
-.o_web_client input:focus, .o_web_client textarea:focus, .o_web_client select:focus {
+.x_web_client input:focus, .x_web_client textarea:focus, .x_web_client select:focus {
     outline: none;
     border-bottom: 1px solid #666666;
 }
 
 
 @media only screen and (min-width : 992px) {
-    .o_form_view .o_form_sheet_bg .oe_button_box .oe_stat_button {
+    .x_form_view .x_form_sheet_bg .oe_button_box .oe_stat_button {
         flex: 12.5% !important;
         width: 12.5% !important;
     }
-    .o_form_view .oe_button_box > .o_dropdown_more {
+    .x_form_view .oe_button_box > .x_dropdown_more {
 //     position: relative !important;
         transform: translate3d(87.2%, 55px, 0px) !important;
         will-change: inherit !important;
@@ -1279,25 +1279,25 @@ html .o_web_client .o_action_manager .o_action {
 }
 
 
-.o_form_view .o_form_sheet_bg>.o_form_sheet .oe_button_box {
+.x_form_view .x_form_sheet_bg>.x_form_sheet .oe_button_box {
     flex: 0 0 100%;
     max-width: 100%;
     order: -1;
 }
-.o_form_view .oe_button_box>.o_dropdown_more>.btn.oe_stat_button {
+.x_form_view .oe_button_box>.x_dropdown_more>.btn.oe_stat_button {
     border-width: 1px !important;
 }
 
-.o_button_more {
+.x_button_more {
     justify-content: center;
 }
 
-.o_form_view .oe_button_box .btn.oe_stat_button.o_button_more[aria-expanded="true"]:after {
+.x_form_view .oe_button_box .btn.oe_stat_button.x_button_more[aria-expanded="true"]:after {
     border-bottom: 4px solid #0e7c66 !important;
     border-top: 0px !important;
 }
 
-.o_form_view .oe_button_box .btn.oe_stat_button.o_button_more:after {
+.x_form_view .oe_button_box .btn.oe_stat_button.x_button_more:after {
     border-top: 4px solid #0e7c66 !important;
     border-bottom: 0px !important;
 }

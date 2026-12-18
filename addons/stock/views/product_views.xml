@@ -244,9 +244,9 @@
                 <field name="default_code" invisible="1" position="after">
                     <field name="detailed_type" invisible="1"/>
                 </field>
-                <div name="o_kanban_price" position="after">
+                <div name="x_kanban_price" position="after">
                     <div t-if="record.detailed_type.raw_value == 'product'"
-                         name="o_kanban_qty_available">
+                         name="x_kanban_qty_available">
                         <span>On Hand: </span>
                         <field name="qty_available"/>
                         <field name="uom_id" class="ms-1" groups="uom.group_uom"/>
@@ -286,12 +286,12 @@
                                 icon="fa-cubes"
                                 type="object"
                                 invisible="not show_on_hand_qty_status_button">
-                                <div class="o_field_widget o_stat_info">
-                                        <span class="o_stat_value d-flex gap-1">
+                                <div class="x_field_widget x_stat_info">
+                                        <span class="x_stat_value d-flex gap-1">
                                             <field name="qty_available" nolabel="1" class="oe_inline"/>
                                             <field name="uom_name" class="oe_inline"/>
                                         </span>
-                                        <span class="o_stat_text">On Hand</span>
+                                        <span class="x_stat_text">On Hand</span>
                                 </div>
                             </button>
                             <button type="object"
@@ -299,12 +299,12 @@
                                 invisible="not show_forecasted_qty_status_button"
                                 context="{'default_product_id': id, 'active_model': 'product.template'}"
                                 class="oe_stat_button" icon="fa-area-chart">
-                                <div class="o_field_widget o_stat_info">
-                                    <span class="o_stat_value d-flex gap-1">
+                                <div class="x_field_widget x_stat_info">
+                                    <span class="x_stat_value d-flex gap-1">
                                         <field name="virtual_available" class="oe_inline"/>
                                         <field name="uom_name" class="oe_inline"/>
                                     </span>
-                                    <span class="o_stat_text">Forecasted</span>
+                                    <span class="x_stat_text">Forecasted</span>
                                 </div>
                             </button>
                             <button type="object"
@@ -313,13 +313,13 @@
                                 class="oe_stat_button" icon="fa-exchange"
                                 groups="stock.group_stock_user">
                                 <div class="d-flex flex-column">
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">In:</span>
-                                        <span class="o_stat_value"><field name="nbr_moves_in"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">In:</span>
+                                        <span class="x_stat_value"><field name="nbr_moves_in"/></span>
                                     </div>
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">Out:</span>
-                                        <span class="o_stat_value"><field name="nbr_moves_out"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">Out:</span>
+                                        <span class="x_stat_value"><field name="nbr_moves_out"/></span>
                                     </div>
                                 </div>
                             </button>
@@ -327,13 +327,13 @@
                                 invisible="type not in ['product', 'consu'] or nbr_reordering_rules != 1"
                                 class="oe_stat_button" icon="fa-refresh">
                                 <div class="d-flex flex-column">
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">Min:</span>
-                                        <span class="o_stat_value"><field name="reordering_min_qty"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">Min:</span>
+                                        <span class="x_stat_value"><field name="reordering_min_qty"/></span>
                                     </div>
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">Max:</span>
-                                        <span class="o_stat_value"><field name="reordering_max_qty"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">Max:</span>
+                                        <span class="x_stat_value"><field name="reordering_max_qty"/></span>
                                     </div>
                                 </div>
                             </button>
@@ -347,8 +347,8 @@
                                 name="action_open_product_lot"
                                 invisible="tracking == 'none'"
                                 class="oe_stat_button" icon="fa-bars" groups="stock.group_production_lot">
-                                <div class="o_stat_info">
-                                    <span class="o_stat_text">Lot/Serial Numbers</span>
+                                <div class="x_stat_info">
+                                    <span class="x_stat_text">Lot/Serial Numbers</span>
                                 </div>
                             </button>
                             <button type="object"
@@ -359,8 +359,8 @@
                                     'invisible_handle': True,
                                     'single_product': product_variant_count == 1,
                                 }">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Putaway Rules</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Putaway Rules</span>
                                     </div>
                              </button>
                             <button type="object" string="Storage Capacities"
@@ -408,12 +408,12 @@
                                 name="action_update_quantity_on_hand"
                                 invisible="not show_on_hand_qty_status_button"
                                 class="oe_stat_button" icon="fa-cubes">
-                                <div class="o_field_widget o_stat_info">
-                                    <span class="o_stat_value d-flex gap-1">
+                                <div class="x_field_widget x_stat_info">
+                                    <span class="x_stat_value d-flex gap-1">
                                         <field name="qty_available" nolabel="1" class="oe_inline"/>
                                         <field name="uom_name" class="oe_inline"/>
                                     </span>
-                                    <span class="o_stat_text">On Hand</span>
+                                    <span class="x_stat_text">On Hand</span>
                                 </div>
                             </button>
                             <button type="object"
@@ -421,12 +421,12 @@
                                 invisible="not show_forecasted_qty_status_button"
                                 context="{'default_product_tmpl_id': id}"
                                 class="oe_stat_button" icon="fa-area-chart">
-                                <div class="o_field_widget o_stat_info">
-                                    <span class="o_stat_value d-flex gap-1">
+                                <div class="x_field_widget x_stat_info">
+                                    <span class="x_stat_value d-flex gap-1">
                                         <field name="virtual_available" nolabel="1" class="oe_inline"/>
                                         <field name="uom_name" class="oe_inline"/>
                                     </span>
-                                    <span class="o_stat_text">Forecasted</span>
+                                    <span class="x_stat_text">Forecasted</span>
                                 </div>
                             </button>
                             <button type="object"
@@ -435,13 +435,13 @@
                                 class="oe_stat_button" icon="fa-exchange"
                                 groups="stock.group_stock_user">
                                 <div class="d-flex flex-column">
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">In:</span>
-                                        <span class="o_stat_value"><field name="nbr_moves_in"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">In:</span>
+                                        <span class="x_stat_value"><field name="nbr_moves_in"/></span>
                                     </div>
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">Out:</span>
-                                        <span class="o_stat_value"><field name="nbr_moves_out"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">Out:</span>
+                                        <span class="x_stat_value"><field name="nbr_moves_out"/></span>
                                     </div>
                                 </div>
                             </button>
@@ -450,13 +450,13 @@
                                 invisible="type != 'product' or nbr_reordering_rules != 1"
                                 class="oe_stat_button" icon="fa-refresh">
                                 <div class="d-flex flex-column">
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">Min:</span>
-                                        <span class="o_stat_value"><field name="reordering_min_qty"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">Min:</span>
+                                        <span class="x_stat_value"><field name="reordering_min_qty"/></span>
                                     </div>
-                                    <div class="o_field_widget o_stat_info align-items-baseline flex-row gap-1 me-1">
-                                        <span class="o_stat_text">Max:</span>
-                                        <span class="o_stat_value"><field name="reordering_max_qty"/></span>
+                                    <div class="x_field_widget x_stat_info align-items-baseline flex-row gap-1 me-1">
+                                        <span class="x_stat_text">Max:</span>
+                                        <span class="x_stat_value"><field name="reordering_max_qty"/></span>
                                     </div>
                                 </div>
                             </button>
@@ -471,8 +471,8 @@
                                 name="action_open_product_lot"
                                 invisible="tracking == 'none'"
                                 class="oe_stat_button" icon="fa-bars" groups="stock.group_production_lot">
-                                <div class="o_stat_info">
-                                    <span class="o_stat_text">Lot/Serial Numbers</span>
+                                <div class="x_stat_info">
+                                    <span class="x_stat_text">Lot/Serial Numbers</span>
                                 </div>
                             </button>
                             <button type="object"
@@ -483,8 +483,8 @@
                                     'invisible_handle': True,
                                     'single_product': product_variant_count == 1,
                                 }">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Putaway Rules</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Putaway Rules</span>
                                     </div>
                              </button>
                              <button type="object"
@@ -493,8 +493,8 @@
                                 invisible="type == 'service'"
                                 class="oe_stat_button"
                                 icon="fa-cubes">
-                                <div class="o_stat_info">
-                                    <span class="o_stat_text">Storage Capacities</span>
+                                <div class="x_stat_info">
+                                    <span class="x_stat_text">Storage Capacities</span>
                                 </div>
                             </button>
                         </t>
@@ -566,7 +566,7 @@
             <field name="context">{'default_detailed_type': 'product'}</field>
             <field name="domain">[('detailed_type', '=', 'product')]</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No stock to show
                 </p><p>
                     Create some storable products to see their stock info in this view.
@@ -582,7 +582,7 @@
             <field name="search_view_id" ref="product_template_search_form_view_stock"/>
             <field name="context">{"search_default_consumable": 1, 'default_detailed_type': 'product'}</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No product found. Let's create one!
                 </p><p>
                     Track your stock quantities by creating storable products.

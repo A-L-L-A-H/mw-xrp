@@ -39,7 +39,7 @@
                 </t>
             </div>
             <div class="flex-grow-1">
-                <button class="o_hr_attendance_button_dismiss align-self-center btn btn-primary btn-lg px-5 py-3" t-on-click="this.props.kioskReturn">
+                <button class="x_hr_attendance_button_dismiss align-self-center btn btn-primary btn-lg px-5 py-3" t-on-click="this.props.kioskReturn">
                     <span class="fs-2" t-if="attendance.check_out">Goodbye</span>
                     <span class="fs-2" t-else="">OK</span>
                 </button>
@@ -53,7 +53,7 @@
                 </div>
             </div>
             <div class="flex-grow-1">
-                <button class="o_hr_attendance_button_dismiss btn btn-primary btn-lg fs-2 px-5 py-3" t-on-click="this.props.kioskReturn">
+                <button class="x_hr_attendance_button_dismiss btn btn-primary btn-lg fs-2 px-5 py-3" t-on-click="this.props.kioskReturn">
                     <i class="oi oi-chevron-left me-2"/>
                     <span class="fs-2">Go back</span>
                 </button>

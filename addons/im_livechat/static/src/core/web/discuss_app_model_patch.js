@@ -10,7 +10,7 @@ patch(DiscussApp, {
     new(data) {
         const res = super.new(data);
         res.livechat = {
-            extraClass: "o-mail-DiscussSidebarCategory-livechat",
+            extraClass: "x-mail-DiscussSidebarCategory-livechat",
             id: "livechat",
             name: _t("Livechat"),
             isOpen: false,

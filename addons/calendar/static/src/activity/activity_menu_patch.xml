@@ -5,7 +5,7 @@
             <div t-if="group.type === 'meeting'">
                 <t t-set="is_next_meeting" t-value="true"/>
                 <t t-foreach="group.meetings" t-as="meeting" t-key="meeting.id">
-                    <div class="o-calendar-meeting d-flex px-2">
+                    <div class="x-calendar-meeting d-flex px-2">
                         <span class="flex-grow-1 text-truncate" t-att-class="!meeting.allday and is_next_meeting ? 'fw-bold' : ''" t-esc="meeting.name"/>
                         <span t-if="meeting.formattedStart">
                             <t t-if="meeting.allday">All Day</t>

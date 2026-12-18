@@ -1,14 +1,14 @@
-.o_hr_leave_form {
-    .o_form_sheet {
+.x_hr_leave_form {
+    .x_form_sheet {
         padding-top: 0;
         padding-right: 16px;
         padding-bottom: 0;
     }
-    .o_hr_leave_content {
-        .o_group {
+    .x_hr_leave_content {
+        .x_group {
             margin: 0;
         }
-        .o_hr_leave_title, .o_hr_leave_subtitle {
+        .x_hr_leave_title, .x_hr_leave_subtitle {
             line-height: 1.2;
             font-weight: 500;
             margin-bottom: 8px;
@@ -16,20 +16,20 @@
                 margin-bottom: 0;
             }
         }
-        .o_hr_leave_title {
+        .x_hr_leave_title {
             font-size: 1.8rem;
         }
-        .o_hr_leave_subtitle {
+        .x_hr_leave_subtitle {
             font-size: 1.2rem;
         }
-        .o_hr_leave_column {
+        .x_hr_leave_column {
             padding: 16px;
         }
         .col_right {
             background-color: map-get($grays, '200');
             padding-top: 28px;
         }
-        .o_hr_leave_date {
+        .x_hr_leave_date {
             display: flex;
             flex-direction: row;
             @include media-breakpoint-down(lg) {

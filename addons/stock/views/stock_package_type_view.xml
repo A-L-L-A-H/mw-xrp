@@ -15,7 +15,7 @@
                 <group name="delivery">
                     <group>
                         <label for="length_uom_name" string="Size"/>
-                        <div class="o_row" name="size">
+                        <div class="x_row" name="size">
                             <field name="packaging_length" placeholder="Length"/>
                             <span>&#215;</span>
                             <field name="width" placeholder="Width"/>
@@ -24,12 +24,12 @@
                             <span><field name="length_uom_name" help="Size: Length &#215; Width &#215; Height"/></span>
                         </div>
                         <label for="base_weight"/>
-                        <div class="o_row" name="base_weight">
+                        <div class="x_row" name="base_weight">
                             <field name="base_weight"/>
                             <span><field name="weight_uom_name"/></span>
                         </div>
                         <label for="max_weight"/>
-                        <div class="o_row" name="max_weight">
+                        <div class="x_row" name="max_weight">
                             <field name="max_weight"/>
                             <span><field name="weight_uom_name"/></span>
                         </div>

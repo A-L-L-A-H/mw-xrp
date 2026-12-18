@@ -17,10 +17,10 @@ import { RPCError } from "@web/core/network/rpc_service";
 var PortalComposer = publicWidget.Widget.extend({
     template: 'portal.Composer',
     events: {
-        'change .o_portal_chatter_file_input': '_onFileInputChange',
-        'click .o_portal_chatter_attachment_btn': '_onAttachmentButtonClick',
-        'click .o_portal_chatter_attachment_delete': 'async _onAttachmentDeleteClick',
-        'click .o_portal_chatter_composer_btn': 'async _onSubmitButtonClick',
+        'change .x_portal_chatter_file_input': '_onFileInputChange',
+        'click .x_portal_chatter_attachment_btn': '_onAttachmentButtonClick',
+        'click .x_portal_chatter_attachment_delete': 'async _onAttachmentDeleteClick',
+        'click .x_portal_chatter_composer_btn': 'async _onSubmitButtonClick',
     },
 
     /**
@@ -45,11 +45,11 @@ var PortalComposer = publicWidget.Widget.extend({
      */
     start: function () {
         var self = this;
-        this.$attachmentButton = this.$('.o_portal_chatter_attachment_btn');
-        this.$fileInput = this.$('.o_portal_chatter_file_input');
-        this.$sendButton = this.$('.o_portal_chatter_composer_btn');
-        this.$attachments = this.$('.o_portal_chatter_composer_input .o_portal_chatter_attachments');
-        this.$inputTextarea = this.$('.o_portal_chatter_composer_input textarea[name="message"]');
+        this.$attachmentButton = this.$('.x_portal_chatter_attachment_btn');
+        this.$fileInput = this.$('.x_portal_chatter_file_input');
+        this.$sendButton = this.$('.x_portal_chatter_composer_btn');
+        this.$attachments = this.$('.x_portal_chatter_composer_input .x_portal_chatter_attachments');
+        this.$inputTextarea = this.$('.x_portal_chatter_composer_input textarea[name="message"]');
 
         return this._super.apply(this, arguments).then(function () {
             if (self.options.default_attachment_ids) {
@@ -80,7 +80,7 @@ var PortalComposer = publicWidget.Widget.extend({
      */
     _onAttachmentDeleteClick: function (ev) {
         var self = this;
-        var attachmentId = $(ev.currentTarget).closest('.o_portal_chatter_attachment').data('id');
+        var attachmentId = $(ev.currentTarget).closest('.x_portal_chatter_attachment').data('id');
         var accessToken = this.attachments.find(attachment => attachment.id === attachmentId).access_token;
         ev.preventDefault();
         ev.stopPropagation();
@@ -162,7 +162,7 @@ var PortalComposer = publicWidget.Widget.extend({
         const error = this._onSubmitCheckContent();
         if (error) {
             this.$inputTextarea.addClass('border-danger');
-            this.$(".o_portal_chatter_composer_error").text(error).removeClass('d-none');
+            this.$(".x_portal_chatter_composer_error").text(error).removeClass('d-none');
             return Promise.reject();
         } else {
             return this._chatterPostMessage(ev.currentTarget.getAttribute('data-action'));

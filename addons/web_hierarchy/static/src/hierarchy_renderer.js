@@ -28,37 +28,37 @@ export class HierarchyRenderer extends Component {
             useHierarchyNodeDraggable({
                 ref: this.rendererRef,
                 enable: this.draggable,
-                elements: ".o_hierarchy_node_container",
-                handle: ".o_hierarchy_node",
-                rows: ".o_hierarchy_row",
+                elements: ".x_hierarchy_node_container",
+                handle: ".x_hierarchy_node",
+                rows: ".x_hierarchy_row",
                 ignore: "button",
                 onDragStart: ({ addClass, element }) => {
-                    addClass(element, "o_hierarchy_dragged");
-                    addClass(element.querySelector(".o_hierarchy_node"), "shadow");
+                    addClass(element, "x_hierarchy_dragged");
+                    addClass(element.querySelector(".x_hierarchy_node"), "shadow");
                 },
                 onDragEnd: ({ removeClass, element, row, hierarchyRow }) => {
-                    removeClass(element, "o_hierarchy_dragged");
+                    removeClass(element, "x_hierarchy_dragged");
                     if (row) {
-                        removeClass(row, "o_hierarchy_hover");
+                        removeClass(row, "x_hierarchy_hover");
                     }
                     if (hierarchyRow) {
-                        removeClass(hierarchyRow, "o_hierarchy_hover");
+                        removeClass(hierarchyRow, "x_hierarchy_hover");
                     }
                 },
                 onDrop: (params) => {
                     this.nodeDrop(params);
                 },
                 onElementEnter: ({ addClass, element }) => {
-                    addClass(element, "o_hierarchy_hover");
+                    addClass(element, "x_hierarchy_hover");
                 },
                 onElementLeave: ({ removeClass, element }) => {
-                    removeClass(element, "o_hierarchy_hover");
+                    removeClass(element, "x_hierarchy_hover");
                 },
                 onRowEnter: ({ addClass, row }) => {
-                    addClass(row, "o_hierarchy_hover");
+                    addClass(row, "x_hierarchy_hover");
                 },
                 onRowLeave: ({ removeClass, row }) => {
-                    removeClass(row, "o_hierarchy_hover");
+                    removeClass(row, "x_hierarchy_hover");
                 },
             });
         }
@@ -75,12 +75,12 @@ export class HierarchyRenderer extends Component {
         }
         const row =
             this.scrollTarget === "bottom"
-                ? this.rendererRef.el.querySelector(":scope .o_hierarchy_row:last-child")
+                ? this.rendererRef.el.querySelector(":scope .x_hierarchy_row:last-child")
                 : this.rendererRef.el
                       .querySelector(
-                          `:scope .o_hierarchy_node[data-node-id="${this.scrollTarget}"]`
+                          `:scope .x_hierarchy_node[data-node-id="${this.scrollTarget}"]`
                       )
-                      ?.closest(".o_hierarchy_row");
+                      ?.closest(".x_hierarchy_row");
         this.scrollTarget = "none";
         if (!row) {
             return;

@@ -202,7 +202,7 @@ export var Widget = Class.extend(mixins.PropertiesMixin, ServicesMixin, {
      */
     do_hide: function () {
         if (this.$el) {
-            this.$el.addClass('o_hidden');
+            this.$el.addClass('x_hidden');
         }
     },
     /**
@@ -210,7 +210,7 @@ export var Widget = Class.extend(mixins.PropertiesMixin, ServicesMixin, {
      */
     do_show: function () {
         if (this.$el) {
-            this.$el.removeClass('o_hidden');
+            this.$el.removeClass('x_hidden');
         }
     },
     /**
@@ -221,7 +221,7 @@ export var Widget = Class.extend(mixins.PropertiesMixin, ServicesMixin, {
         if (typeof display === "boolean") {
             display ? this.do_show() : this.do_hide();
         } else if (this.$el) {
-            this.$el.hasClass('o_hidden') ? this.do_show() : this.do_hide();
+            this.$el.hasClass('x_hidden') ? this.do_show() : this.do_hide();
         }
     },
     /**

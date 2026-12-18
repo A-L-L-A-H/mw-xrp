@@ -23,7 +23,7 @@
  * @typedef {import("../pivot_table.js").PivotCell} PivotCell
  */
 
-import { CorePlugin, helpers } from "@xrp/o-spreadsheet";
+import { CorePlugin, helpers } from "@xrp/x-spreadsheet";
 import { makePivotFormula } from "../pivot_helpers";
 import { getMaxObjectId } from "@spreadsheet/helpers/helpers";
 import { SpreadsheetPivotTable } from "../pivot_table";

@@ -100,7 +100,7 @@ QuestionPageOneToManyField.defaultProps = {
 export const questionPageOneToManyField = {
     ...x2ManyField,
     component: QuestionPageOneToManyField,
-    additionalClasses: [...x2ManyField.additionalClasses || [], "o_field_one2many"],
+    additionalClasses: [...x2ManyField.additionalClasses || [], "x_field_one2many"],
     
 };
 

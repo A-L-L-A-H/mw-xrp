@@ -3,10 +3,10 @@
 
     <t t-name="web.KanbanView">
         <div t-att-class="className" t-ref="root">
-            <Layout className="model.useSampleModel ? 'o_view_sample_data' : ''" display="props.display">
+            <Layout className="model.useSampleModel ? 'x_view_sample_data' : ''" display="props.display">
                 <t t-set-slot="control-panel-create-button">
                     <t t-if="canCreate and props.showButtons">
-                        <button type="button" class="btn btn-primary o-kanban-button-new" accesskey="c" t-on-click="() => this.createRecord()" data-bounce-button="">
+                        <button type="button" class="btn btn-primary x-kanban-button-new" accesskey="c" t-on-click="() => this.createRecord()" data-bounce-button="">
                             New
                         </button>
                     </t>
@@ -58,7 +58,7 @@
     </t>
 
     <t t-name="web.KanbanView.Buttons">
-        <div t-if="props.showButtons" class="o_cp_buttons d-empty-none d-flex align-items-baseline gap-1" role="toolbar" aria-label="Main actions"/>
+        <div t-if="props.showButtons" class="x_cp_buttons d-empty-none d-flex align-items-baseline gap-1" role="toolbar" aria-label="Main actions"/>
     </t>
 
 </templates>

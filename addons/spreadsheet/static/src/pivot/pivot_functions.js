@@ -3,7 +3,7 @@
 import { _t } from "@web/core/l10n/translation";
 import { sprintf } from "@web/core/utils/strings";
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 import { range } from "@web/core/utils/numbers";
 const { arg, toBoolean, toString, toNumber } = spreadsheet.helpers;
 const { functionRegistry } = spreadsheet.registries;

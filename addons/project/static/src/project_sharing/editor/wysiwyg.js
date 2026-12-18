@@ -20,7 +20,7 @@ patch(Wysiwyg.prototype, {
      */
     async _saveB64Image(el, resModel, resId) {
         if (resId) {
-            el.classList.remove('o_b64_image_to_save');
+            el.classList.remove('x_b64_image_to_save');
             const params = {
                 name: el.dataset.fileName || '',
                 data: el.getAttribute('src').split('base64,')[1],

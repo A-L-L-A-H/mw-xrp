@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import { coreTypes, CorePlugin, helpers } from "@xrp/o-spreadsheet";
+import { coreTypes, CorePlugin, helpers } from "@xrp/x-spreadsheet";
 import { omit } from "@web/core/utils/objects";
 const { deepEquals } = helpers;
 

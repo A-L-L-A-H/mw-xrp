@@ -15,7 +15,7 @@ body.f_dark_mode {
     html::before, body::before {
       background-image: none !important;
     }
-    .o_field_widget.o_field_selection{
+    .x_field_widget.x_field_selection{
         select option{
                 background: transparent !important;
                 color: #777 !important;
@@ -24,42 +24,42 @@ body.f_dark_mode {
     .alert-info .alert-link{
         color: #00639e !important;
     }
-    .o_form_label.o_field_invalid, .o_field_invalid {
+    .x_form_label.x_field_invalid, .x_field_invalid {
         color: #d91f1f !important;
-        input, .o_input{
+        input, .x_input{
             border-color: #d91f1f !important;
          }
 
     }
-    .o_list_renderer .o_list_table tr.o_data_row_selected td, .o_list_renderer .o_list_table tbody > tr.o_data_row_selected > td.o_list_number:not(.o_list_record_selector){
+    .x_list_renderer .x_list_table tr.x_data_row_selected td, .x_list_renderer .x_list_table tbody > tr.x_data_row_selected > td.x_list_number:not(.x_list_record_selector){
         background-color: #dedede !important
      }
-    .o_list_renderer .o_list_table tbody > tr.o_data_row_selected > td:not(.o_list_record_selector):not(.o_handle_cell):not(.o_list_button):not(.o_list_record_remove){
+    .x_list_renderer .x_list_table tbody > tr.x_data_row_selected > td:not(.x_list_record_selector):not(.x_handle_cell):not(.x_list_button):not(.x_list_record_remove){
             color: #333 !important;
             background-color: #dedede !important;
       }
-      .o_list_renderer .o_list_table tbody > tr.o_data_row_selected.text-muted td input{
+      .x_list_renderer .x_list_table tbody > tr.x_data_row_selected.text-muted td input{
                     background-color: transparent !important;
 
         }
-    .o_searchview .o_searchview_facet .o_searchview_facet_label{
+    .x_searchview .x_searchview_facet .x_searchview_facet_label{
         background-color:transparent;
     }
-    .o_mail_systray_item .o_notification_counter,.o_MessagingMenu_counter{
+    .x_mail_systray_item .x_notification_counter,.x_MessagingMenu_counter{
         background:transparent;
     }
 
-    .o_main_navbar {
+    .x_main_navbar {
         background:$dark-bg;
 
-        .o_menu_sections .o_nav_entry, .o_menu_sections .dropdown-toggle {
+        .x_menu_sections .x_nav_entry, .x_menu_sections .dropdown-toggle {
             background: transparent !important;
             border: none !important;
         }
 
     }
 
-    .o_menu_apps{
+    .x_menu_apps{
             background:transparent;
 
             i{
@@ -76,7 +76,7 @@ body.f_dark_mode {
 
     }
 
-    .o_list_view .o_list_table .o_data_row.o_selected_row > .o_data_cell:not(.o_readonly_modifier):not(.o_invisible_modifier){
+    .x_list_view .x_list_table .x_data_row.x_selected_row > .x_data_cell:not(.x_readonly_modifier):not(.x_invisible_modifier){
         background-color: white;
 
     }
@@ -99,7 +99,7 @@ body.f_dark_mode {
     }
 
     html *:not(input) {color: #dcdcdc !important}
-    .o_base_settings .o_setting_container .settings > .app_settings_block h2,
+    .x_base_settings .x_setting_container .settings > .app_settings_block h2,
     .app_settings_block > div > h2 ,.app_settings_block > h2,
     .app_settings_block > div > div > h2 {background-color: rgba(41, 41, 41, 0.90) !important; color: #dcdcdc; }
 
@@ -110,30 +110,30 @@ body.f_dark_mode {
 
     }
 
-    .o_setting_container .app_settings_header, .o_setting_container .bg-view, .bg-view, .o_timeoff_dashboard, .o_calendar_renderer, .bg-light{
+    .x_setting_container .app_settings_header, .x_setting_container .bg-view, .bg-view, .x_timeoff_dashboard, .x_calendar_renderer, .bg-light{
         background-color: transparent !important;
     }
-    .o_knowledge_sidebar.bg-view{
+    .x_knowledge_sidebar.bg-view{
           background-color: #fff !important;
           .text-muted{
               color: #1b201f !important;
           }
     }
-    .o_pivot table .o_pivot_measure_row:hover, .o_pivot table .o_pivot_origin_row:hover, .o_pivot table .o_pivot_header_cell_closed:hover, .o_pivot table .o_pivot_header_cell_opened:hover {
+    .x_pivot table .x_pivot_measure_row:hover, .x_pivot table .x_pivot_origin_row:hover, .x_pivot table .x_pivot_header_cell_closed:hover, .x_pivot table .x_pivot_header_cell_opened:hover {
             color: #1b201f !important;
     }
-    .o_notebook .nav {
+    .x_notebook .nav {
         background-color: #1b201f !important;
     }
 
-    .o_main_navbar .o_navbar_apps_menu, .o_main_navbar .o_menu_brand {
+    .x_main_navbar .x_navbar_apps_menu, .x_main_navbar .x_menu_brand {
         background: transparent !important;
     }
 
-    .o_main_navbar .dropdown-toggle:hover, .o_main_navbar .o_nav_entry:hover {
+    .x_main_navbar .dropdown-toggle:hover, .x_main_navbar .x_nav_entry:hover {
         background-color: #464646 !important;
     }
-    .o-dropdown button.dropdown-toggle:active, .show > .btn-outline-secondary.dropdown-toggle{
+    .x-dropdown button.dropdown-toggle:active, .show > .btn-outline-secondary.dropdown-toggle{
         color: #1b201f !important;
         background-color: #fff;
         border-color: #fff !important;
@@ -152,19 +152,19 @@ body.f_dark_mode {
     }
     :before {color: #6c757d !important}
 
-    .o_form_view_container{
+    .x_form_view_container{
         :before {color: #fff !important}
     }
 
     :link:not(cite), :link *:not(cite) {color: #fff !important}
 
-    .breadcrumb-item.active, .o_search_panel_label{
+    .breadcrumb-item.active, .x_search_panel_label{
         color: #dcdcdc !important;
     }
-    .o_form_sheet, .o_control_panel, .o_form_statusbar, .o_FormRenderer_chatterContainer,
-    .o_Chatter_scrollPanel,.o_Chatter, .o_Chatter_fixedPanel, .o_MessageList, .o_Message,
-    .o_search_panel, .o_dropdown_menu , .o_searchview , .dropdown-menu, .o_searchview , .dropdown-menu .o_dropdown_title,
-    .o_data_row,.o_form_view,.o_facet_values, .o_search_panel_category_value, .o_form_view.o_xxs_form_view .o_form_label{
+    .x_form_sheet, .x_control_panel, .x_form_statusbar, .x_FormRenderer_chatterContainer,
+    .x_Chatter_scrollPanel,.x_Chatter, .x_Chatter_fixedPanel, .x_MessageList, .x_Message,
+    .x_search_panel, .x_dropdown_menu , .x_searchview , .dropdown-menu, .x_searchview , .dropdown-menu .x_dropdown_title,
+    .x_data_row,.x_form_view,.x_facet_values, .x_search_panel_category_value, .x_form_view.x_xxs_form_view .x_form_label{
         background-color:  #1b201f !important;
         color: #dcdcdc !important;
     }
@@ -180,14 +180,14 @@ body.f_dark_mode {
         box-shadow: inset 0 -2px 0 #dcdcdc !important;
         color:#dcdcdc !important;
     }
-    .o_notebook_headers .nav-tabs > li.nav-item > a{
+    .x_notebook_headers .nav-tabs > li.nav-item > a{
         -webkit-box-shadow: none !important;
         box-shadow: none !important;
     }
-    .o_form_uri{
+    .x_form_uri{
         color: #355cca !important;
     }
-    .o_form_sheet_bg{
+    .x_form_sheet_bg{
         background-color: #1b201f !important;
     }
     .settings > h2 {
@@ -199,30 +199,30 @@ body.f_dark_mode {
     .btn-link {
         color: #dcdcdc;
     }
-    .o_MessageList_separatorLabel{
+    .x_MessageList_separatorLabel{
         background-color: #1b201f !important;
     }
-    .o_group_by_menu{
-        .o_add_custom_group_menu option{
+    .x_group_by_menu{
+        .x_add_custom_group_menu option{
             background: inherit !important;
             color: inherit !important;
          }
     }
-    .o_company_onboarding_form_view .o_field_widget .o_input{
+    .x_company_onboarding_form_view .x_field_widget .x_input{
         color: #dcdcdc !important;
      }
-    .o_required_modifier.o_field_monetary {
+    .x_required_modifier.x_field_monetary {
         border-bottom: 1px solid #fff !important;
-        .o_input{
+        .x_input{
             background-color: transparent !important;
         }
     }
-    .o_payment_provider_desc{
+    .x_payment_provider_desc{
         h4{
             color: inherit !important;
         }
     }
-    .o_input, .o_input .o_input {
+    .x_input, .x_input .x_input {
         background-color: transparent !important;
         //border: none;
         border-radius: 0;
@@ -243,19 +243,19 @@ body.f_dark_mode {
             transition-duration: 0.4s;
         }
     }
-    input, .o_action_manager{
+    input, .x_action_manager{
         background-color:  #1b201f !important;
         color: #dcdcdc !important;
     }
-    .o-form-buttonbox .btn.oe_stat_button > .o_stat_info .o_stat_value, .o-form-buttonbox .btn.oe_stat_button > .o_field_statinfo .o_stat_value, .o_stat_text,.breadcrumb{
+    .x-form-buttonbox .btn.oe_stat_button > .x_stat_info .x_stat_value, .x-form-buttonbox .btn.oe_stat_button > .x_field_statinfo .x_stat_value, .x_stat_text,.breadcrumb{
         background-color:  #1b201f !important;
         color: #dcdcdc !important;
     }
-    .o_kanban_record_title, .bg-100, .text-900, .o_form_label, .btn-outline-secondary, .btn-light, .o_form_view .o_statusbar_status .o_arrow_button:not(.disabled), .btn-outline-primary{
+    .x_kanban_record_title, .bg-100, .text-900, .x_form_label, .btn-outline-secondary, .btn-light, .x_form_view .x_statusbar_status .x_arrow_button:not(.disabled), .btn-outline-primary{
         color: #dcdcdc !important;
         background: transparent;
     }
-    .o_DiscussSidebarMailbox.bg-200, .bg-100{
+    .x_DiscussSidebarMailbox.bg-200, .bg-100{
         color: #dcdcdc !important;
         background: transparent !important;
     }
@@ -266,37 +266,37 @@ body.f_dark_mode {
         background: #f0f0f0 !important;
         color: #333 !important;
     }
-    .o_Message_date {
+    .x_Message_date {
         color: #adb5bd !important;
     }
-    .btn-light, .o_form_view .o_statusbar_status .o_arrow_button:not(.disabled){
+    .btn-light, .x_form_view .x_statusbar_status .x_arrow_button:not(.disabled){
         background-color: transparent !important;
 //         background-color: #fff !important;
     }
-    .o_form_view .o_form_statusbar .o_statusbar_status > .o_arrow_button {
+    .x_form_view .x_form_statusbar .x_statusbar_status > .x_arrow_button {
         background-color: #777777;
         //color: #dcdcdc !important;
         //color: #333 !important;
 
         &:hover{
-            background: $o-brand-primary !important;
+            background: $x-brand-primary !important;
         }
     }
-    .o_required_modifier.o_input{
+    .x_required_modifier.x_input{
         background-color: #1b201f !important;
         color: #dcdcdc !important;
     }
-    .o_required_modifier.o_field_many2one,.o_input_dropdown > input {
+    .x_required_modifier.x_field_many2one,.x_input_dropdown > input {
         color: #dcdcdc !important;
     }
-    select, .o_kanban_view, .o_kanban_record, .o_statusbar_status > button.btn-secondary{
+    select, .x_kanban_view, .x_kanban_record, .x_statusbar_status > button.btn-secondary{
         background-color:  #1b201f !important;
         color: #dcdcdc !important;
     }
-    .o_kanban_renderer .o_kanban_record > div, .o_kanban_renderer .o_kanban_quick_create, .o_kanban_renderer.o_kanban_grouped .o_kanban_group{
+    .x_kanban_renderer .x_kanban_record > div, .x_kanban_renderer .x_kanban_quick_create, .x_kanban_renderer.x_kanban_grouped .x_kanban_group{
         background-color: transparent !important;
     }
-    .o_statusbar_status > button.btn-primary{
+    .x_statusbar_status > button.btn-primary{
         background-color: #777777 !important;
         color: #dcdcdc !important;
     }
@@ -317,7 +317,7 @@ body.f_dark_mode {
             color: #333 !important;
     }
 
-    .o_field_widget.o_field_many2manytags .o_tag_color_0{
+    .x_field_widget.x_field_many2manytags .x_tag_color_0{
         color: #777777 !important;
     }
 
@@ -327,10 +327,10 @@ body.f_dark_mode {
     .nav-link.active{
         color: #dcdcdc !important;
     }
-    .o_dropdown_menu > li > a ,.dropdown-item, .dropdown-header{
+    .x_dropdown_menu > li > a ,.dropdown-item, .dropdown-header{
         color: #dcdcdc !important;
     }
-    .o_list_table > tbody > tr{
+    .x_list_table > tbody > tr{
          background-color:  #1b201f !important;
 
          .text-900{
@@ -344,32 +344,32 @@ body.f_dark_mode {
     #apps_menu{
        //background-color:#1b201f !important;
        background-image: linear-gradient(-225deg, #000000 0%, #545e66 100%);
-       .o_app{
-            .o_app_name{
+       .x_app{
+            .x_app_name{
                 color:#fff !important;
             }
 
             &:hover{
-                .o_app_name{
+                .x_app_name{
                     //color:#333 !important;
                     color:#908c8c !important;
                 }
             }
        }
     }
-    .o_main_navbar .o_menu_apps #apps_menu .o_apps_container .o_app .o_app_name{
+    .x_main_navbar .x_menu_apps #apps_menu .x_apps_container .x_app .x_app_name{
        //color:#fff;
     }
-    .o_main_navbar > ul > li > a:hover, .o_main_navbar > ul > li > label:hover{
+    .x_main_navbar > ul > li > a:hover, .x_main_navbar > ul > li > label:hover{
         background-color:#464646 !important
     }
-    .o_main_navbar .show .dropdown-toggle,.o_main_navbar > a:hover{
+    .x_main_navbar .show .dropdown-toggle,.x_main_navbar > a:hover{
         background-color: #464646 !important;
     }
-    .o_searchview .o_searchview_input_container .o_searchview_facet .o_searchview_facet_label{
+    .x_searchview .x_searchview_input_container .x_searchview_facet .x_searchview_facet_label{
         color:#333 !important;
     }
-    .o_view_nocontent .o_nocontent_help > p:first-of-type{
+    .x_view_nocontent .x_nocontent_help > p:first-of-type{
         color: #fff !important;
     }
     .modal-header, .modal-footer, .modal-body{
@@ -384,15 +384,15 @@ body.f_dark_mode {
         .form-switch .form-check-input{
             background-color: transparent !important;
         }
-        .o_domain_selector_debug_container{
+        .x_domain_selector_debug_container{
             .text-body{
                 color: inherit !important;
            }
          }
-        .o-autocomplete{
+        .x-autocomplete{
             background-color: transparent !important;
          }
-        .o_model_field_selector_chain_part{
+        .x_model_field_selector_chain_part{
             background-color: transparent !important;
             border-color: transparent !important;
          }
@@ -401,19 +401,19 @@ body.f_dark_mode {
          }
     }
 
-     .o_list_table{
+     .x_list_table{
          [data-tooltip="Draft"], [data-tooltip="Nothing to Bill"]{
-            .o_field_badge span{
+            .x_field_badge span{
                  color: #fff !important;
                 background-color: #7c7c7c !important;
             }
          }
      }
-    .o_kanban_header.position-sticky.z-index-1{
+    .x_kanban_header.position-sticky.z-index-1{
         background: $dark-bg;
         z-index: 5 !important;
      }
-    .o_view_nocontent .o_nocontent_help > p:first-of-type{
+    .x_view_nocontent .x_nocontent_help > p:first-of-type{
         color: inherit !important;
     }
     .dropdown-pos-config{
@@ -421,36 +421,36 @@ body.f_dark_mode {
             color: inherit !important;
         }
     }
-    .o_model_field_selector_popover .o_model_field_selector_popover_header, .o_model_field_selector_popover .o_model_field_selector_popover_footer{
+    .x_model_field_selector_popover .x_model_field_selector_popover_header, .x_model_field_selector_popover .x_model_field_selector_popover_footer{
         background-color: $dark-bg;
 
      }
-     .o_popover_field_selector.o-popover-bottom > .popover-arrow::after {
+     .x_popover_field_selector.x-popover-bottom > .popover-arrow::after {
         border-bottom-color:  $dark-bg;
     }
     .modal-title{
         color: #fff !important;
     }
-    .o_kanban_quick_create .o_inner_group .o_input{
+    .x_kanban_quick_create .x_inner_group .x_input{
             background-color: #1b201f !important;
     }
-    .note-editable,.o_purchase_dashboard{
+    .note-editable,.x_purchase_dashboard{
         background-color: #1b201f !important;
         color: #dcdcdc !important;
     }
-    .dropdown-item:hover, .o_search_panel_label:hover{
+    .dropdown-item:hover, .x_search_panel_label:hover{
         color: #dcdcdc !important;
         background-color: #464646 !important;
     }
-    .o_switch_view, .o_column_folded{
+    .x_switch_view, .x_column_folded{
         color: #1b201f !important;
     }
-    .o_switch_view.active{
+    .x_switch_view.active{
         background-color: #dee2e6;
         color: #1b201f !important;
     }
-    .o_required_modifier {
-        &.o_input, .o_input {
+    .x_required_modifier {
+        &.x_input, .x_input {
             background-color: #1b201f !important;
             border-bottom: 2px solid #666666;
         }
@@ -458,15 +458,15 @@ body.f_dark_mode {
     .badge{
         color: #fff !important;
     }
-    .o_tag.o_tag_color_0 {
+    .x_tag.x_tag_color_0 {
         color: #777777 !important;
     }
-    .o_horizontal_separator{
+    .x_horizontal_separator{
         color: #dcdcdc !important;
     }
-    .o_field_widget {
-        &.o_field_many2one .o_external_button {
-            color: lighten($o-brand-primary, 30%);
+    .x_field_widget {
+        &.x_field_many2one .x_external_button {
+            color: lighten($x-brand-primary, 30%);
             background-color: transparent !important;
         }
     }
@@ -489,7 +489,7 @@ body.f_dark_mode {
         }
     }
 
-    .o_kanban_card_survey_successed {
+    .x_kanban_card_survey_successed {
         background-image: linear-gradient(#469408, #469408), url(/survey/static/src/img/trophy-solid.svg);
     }
 
@@ -497,25 +497,25 @@ body.f_dark_mode {
         background-color: transparent;
     }
 
-    .o_form_sheet .o_hr_skills_group .o_resume_group_header{
+    .x_form_sheet .x_hr_skills_group .x_resume_group_header{
          background-color: transparent !important;
     }
 
-    .o_form_sheet{
-        .o_list_view .o_list_table{
+    .x_form_sheet{
+        .x_list_view .x_list_table{
             background-color: transparent;
         }
     }
 
-    .o_ChatterTopbar_button:hover, .o_FollowButton_follow:hover,
-    .o_FollowButton_unfollow:hover,.o_FollowerListMenu_buttonFollowers:hover{
+    .x_ChatterTopbar_button:hover, .x_FollowButton_follow:hover,
+    .x_FollowButton_unfollow:hover,.x_FollowerListMenu_buttonFollowers:hover{
         background-color: #dee2e6 !important;
         color: #1b201f !important;
     }
     .custom-checkbox .custom-control-input:disabled:checked ~ .custom-control-label::before{
         background-color: #dcdcdc !important;
     }
-    .o_form_view .oe_button_box{
+    .x_form_view .oe_button_box{
         border-bottom: 1px solid #555;
     }
     .f-theme-customizer-panel {
@@ -526,41 +526,41 @@ body.f_dark_mode {
             color: #dcdcdc !important;
         }
     }
-    .o_DiscussSidebar{
+    .x_DiscussSidebar{
         background-color: #1b201f !important;
         color: #dcdcdc !important;
     }
 
-    .o_component_with_search_panel .list-group-item{
+    .x_component_with_search_panel .list-group-item{
         color: #dcdcdc;
         background-color: transparent;
     }
-    .o_searchview .o_searchview_facet .o_facet_remove{
+    .x_searchview .x_searchview_facet .x_facet_remove{
         border: 0;
     }
-    .o_calendar_sidebar_container{
+    .x_calendar_sidebar_container{
         background-color: transparent;
     }
-    .o_data_row_selected td{
+    .x_data_row_selected td{
         color: #333 !important;
 
     }
-    .o_kanban_dashboard:not(.o_legacy_kanban_view) .o_kanban_record > div .o_kanban_card_header_title .o_primary, .o_kanban_dashboard:not(.o_legacy_kanban_view) .o_kanban_record > div .o_kanban_primary_left .o_primary > span:first-child, .o_kanban_dashboard:not(.o_legacy_kanban_view) .o_kanban_record > div .oe_kanban_content > .o_title > h3, .o_kanban_dashboard:not(.o_legacy_kanban_view) .o_kanban_record > div .oe_kanban_content > .o_title > .h3{
+    .x_kanban_dashboard:not(.x_legacy_kanban_view) .x_kanban_record > div .x_kanban_card_header_title .x_primary, .x_kanban_dashboard:not(.x_legacy_kanban_view) .x_kanban_record > div .x_kanban_primary_left .x_primary > span:first-child, .x_kanban_dashboard:not(.x_legacy_kanban_view) .x_kanban_record > div .oe_kanban_content > .x_title > h3, .x_kanban_dashboard:not(.x_legacy_kanban_view) .x_kanban_record > div .oe_kanban_content > .x_title > .h3{
         color: #dcdcdc;
     }
-    .o_kanban_dashboard .o_kanban_renderer .o_kanban_card_manage_title{
+    .x_kanban_dashboard .x_kanban_renderer .x_kanban_card_manage_title{
         color: #fff;
     }
-    .o_upload_media_url_button, .o_upload_media_button, .badge.bg-200{
+    .x_upload_media_url_button, .x_upload_media_button, .badge.bg-200{
         color:  #1b201f !important;
     }
-    .o_tree_editor .o_tree_editor_node .o_tree_editor_node_control_panel > button{
+    .x_tree_editor .x_tree_editor_node .x_tree_editor_node_control_panel > button{
         opacity: 1 !important;
     }
-    .o_base_settings_view .o_form_renderer .o_setting_container .settings > .app_settings_block h3, .o_base_settings_view .o_form_renderer .o_setting_container .settings > .app_settings_block .h3{
+    .x_base_settings_view .x_form_renderer .x_setting_container .settings > .app_settings_block h3, .x_base_settings_view .x_form_renderer .x_setting_container .settings > .app_settings_block .h3{
         color: #fff;
     }
-    .o_base_settings_view .o_form_renderer .o_setting_container .settings_tab{
+    .x_base_settings_view .x_form_renderer .x_setting_container .settings_tab{
          background-color: #1b201f !important;
 
          .tab{
@@ -571,7 +571,7 @@ body.f_dark_mode {
             }
          }
     }
-    .o_base_settings_view .o_form_renderer .o_setting_container .settings_tab .selected{
+    .x_base_settings_view .x_form_renderer .x_setting_container .settings_tab .selected{
         color:  #1b201f !important;
     }
     .preloader-select{
@@ -588,11 +588,11 @@ body.f_dark_mode {
         background-color: #1b201f;
     }
 
-    .o_list_renderer .o_list_table tbody > tr > td:not(.o_list_record_selector):not(.o_handle_cell):not(.o_list_button):not(.o_list_record_remove){
+    .x_list_renderer .x_list_table tbody > tr > td:not(.x_list_record_selector):not(.x_handle_cell):not(.x_list_button):not(.x_list_record_remove){
        color: #333 !important;
     }
 
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):disabled:not(.o_arrow_button_current), .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):disabled:not(.o_arrow_button_current), .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):disabled:not(.o_arrow_button_current):hover, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):disabled:not(.o_arrow_button_current):focus{
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):disabled:not(.x_arrow_button_current), .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):disabled:not(.x_arrow_button_current), .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):disabled:not(.x_arrow_button_current):hover, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):disabled:not(.x_arrow_button_current):focus{
         color: #fff !important;
         border-right-color: transparent !important;
     }
@@ -613,7 +613,7 @@ body.f_dark_mode {
     }
 }
 
-.o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none).o_arrow_button_current:disabled, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none).o_arrow_button_current:disabled, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first), .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first){
+.x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none).x_arrow_button_current:disabled, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none).x_arrow_button_current:disabled, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first), .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first){
     //color:$brand-primary !important;
 }
 
@@ -630,14 +630,14 @@ body.f_dark_mode{
         //color:#333 !important;
     }
 
-    .o_form_sheet_bg{
-        .o_field_text > div > textarea{
+    .x_form_sheet_bg{
+        .x_field_text > div > textarea{
             color:#fff !important;
         }
     }
 
-    .o-mail-Chatter{
-        .o_form_view{
+    .x-mail-Chatter{
+        .x_form_view{
             color:#333 !important;
         }
 
@@ -653,7 +653,7 @@ body.f_dark_mode{
         }
     }
 
-    .ui-autocomplete,.o-autocomplete{
+    .ui-autocomplete,.x-autocomplete{
         background:#1b201f !important;
         color:#fff !important;
 
@@ -670,46 +670,46 @@ body.f_dark_mode{
         }
     }
 
-    .o-mail-Chatter-top{
+    .x-mail-Chatter-top{
         background:transparent !important;
     }
 
-    .o-mail-Form-chatter{
+    .x-mail-Form-chatter{
         .btn-primary,.btn-secondary{
             //color:#333 !important;
         }
     }
 
-    .o_field_widget.o_field_many2many_tags .badge .o_tag_badge_text {
+    .x_field_widget.x_field_many2many_tags .badge .x_tag_badge_text {
         color:#333;
     }
 
-    .o_action_manager{
+    .x_action_manager{
         .btn-light{
             background:transparent !important;
             border:1px solid !important;
         }
     }
-    .o_data_row_selected{
-        .o_list_button{
+    .x_data_row_selected{
+        .x_list_button{
             color: #333 !important;
             background-color: #dedede !important;
             }
      }
-//     .o_list_renderer .o_list_table tbody > tr > td:not(.o_list_record_selector).o_list_button,
-//     .o_list_renderer .o_list_table .o_list_record_selector{
+//     .x_list_renderer .x_list_table tbody > tr > td:not(.x_list_record_selector).x_list_button,
+//     .x_list_renderer .x_list_table .x_list_record_selector{
 //         background:transparent !important;
 //     }
 
-    .o_form_view .o_notebook > .tab-content > .tab-pane > :first-child:not(.o_group) .o_field_x2many.o_field_x2many_list .o_list_renderer tr > :first-child.o_handle_cell,
-    .o_list_renderer .o_list_table .o_list_record_remove{
+    .x_form_view .x_notebook > .tab-content > .tab-pane > :first-child:not(.x_group) .x_field_x2many.x_field_x2many_list .x_list_renderer tr > :first-child.x_handle_cell,
+    .x_list_renderer .x_list_table .x_list_record_remove{
          background:transparent !important;
     }
-    .o_data_row td{
+    .x_data_row td{
         background-color: transparent !important;
     }
-    .o_popover{
-        .o_avatar_card{
+    .x_popover{
+        .x_avatar_card{
             .card-body{
                 a,span{
                     color:#333 !important;
@@ -717,17 +717,17 @@ body.f_dark_mode{
             }
         }
 
-        .o_datetime_picker{
+        .x_datetime_picker{
             .bg-100{
                 color:#333 !important;
             }
         }
 
-        .o_datetime_picker .o_datetime_picker_header .o_header_part{
+        .x_datetime_picker .x_datetime_picker_header .x_header_part{
             color: inherit !important;
         }
 
-        .o-mail-ActivityMarkAsDone{
+        .x-mail-ActivityMarkAsDone{
             .btn-primary {
                  color:#333 !important;
             }
@@ -739,24 +739,24 @@ body.f_dark_mode{
             }
         }
     }
-    .o_onboarding_step_title{
+    .x_onboarding_step_title{
         color: inherit !important;
     }
-    .o_form_sheet .oe_title h1 span{
+    .x_form_sheet .oe_title h1 span{
         color: #fff;
     }
-    .o_list_renderer .o_list_table tbody > tr > td:not(.o_list_record_selector).o_list_number{
+    .x_list_renderer .x_list_table tbody > tr > td:not(.x_list_record_selector).x_list_number{
         background:transparent !important;
     }
 
-    .o-mail-Form-chatter{
+    .x-mail-Form-chatter{
         .btn-link {
             color: #dcdcdc !important;
             border: none;
         }
     }
 
-    .o_menu_systray{
+    .x_menu_systray{
         button{
             border:none !important;
         }
@@ -764,71 +764,71 @@ body.f_dark_mode{
 
 }
 
-body.f_dark_mode .o_list_renderer .o_list_table tbody > tr > td:not(.o_list_record_selector):not(.o_handle_cell):not(.o_list_button):not(.o_list_record_remove) {
+body.f_dark_mode .x_list_renderer .x_list_table tbody > tr > td:not(.x_list_record_selector):not(.x_handle_cell):not(.x_list_button):not(.x_list_record_remove) {
     background:#1b201f !important;
     color:#fff !important;
 }
 
 body.f_dark_mode{
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_first):before,
-    .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_first):before,
-    .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none).o_arrow_button_current:disabled:after,
-    .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_first):after,
-    o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_last):after{
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_first):before,
+    .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_first):before,
+    .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none).x_arrow_button_current:disabled:after,
+    .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_first):after,
+    x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_last):after{
         border-left: 1em solid #1b201f;
     }
 
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_first):before, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_first):before, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_first):after, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_first):after, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_last):before, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_last):before, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_last):after, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):not(.o_last):after{
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_first):before, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_first):before, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_first):after, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_first):after, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_last):before, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_last):before, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_last):after, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):not(.x_last):after{
         border-left: 1em solid #1b201f;
     }
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button.o_arrow_button_current:not(.d-none):disabled:before, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button.o_arrow_button_current:not(.d-none):disabled:before, .o_field_statusbar > .o_statusbar_status > .o_arrow_button.o_arrow_button_current:not(.d-none):disabled + .btn:before, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button.o_arrow_button_current:not(.d-none):disabled + .btn:before, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first):before, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first):before, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first) + .btn:before, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first) + .btn:before{
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button.x_arrow_button_current:not(.d-none):disabled:before, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button.x_arrow_button_current:not(.d-none):disabled:before, .x_field_statusbar > .x_statusbar_status > .x_arrow_button.x_arrow_button_current:not(.d-none):disabled + .btn:before, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button.x_arrow_button_current:not(.d-none):disabled + .btn:before, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first):before, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first):before, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first) + .btn:before, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first) + .btn:before{
         border-left-color: #777;
     }
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button.o_first{
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button.x_first{
         border-right-color: #777 !important;
     }
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button.o_last{
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button.x_last{
         border-right-color: transparent !important;
     }
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button.o_arrow_button_current:not(.d-none):disabled{
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button.x_arrow_button_current:not(.d-none):disabled{
         //border-right-color: transparent !important;
     }
 
 
-    .o_form_view.o_form_nosheet, .o_form_view .o_form_nosheet {
+    .x_form_view.x_form_nosheet, .x_form_view .x_form_nosheet {
         background:#555555 !important;
     }
 
-    .o_searchview_facet_label {
+    .x_searchview_facet_label {
         background-color: #fff !important;
     }
 
-    .o_onboarding_main .o_onboarding_step .o_onboarding_step_action{
+    .x_onboarding_main .x_onboarding_step .x_onboarding_step_action{
         color: #fff;
     }
 
-    .o-mail-ChatterContainer, .o-mail-Form-chatter,
-    .o-mail-Thread-jumpPresent{
+    .x-mail-ChatterContainer, .x-mail-Form-chatter,
+    .x-mail-Thread-jumpPresent{
            background-color: #1b201f !important;
     }
 
-    .o_kanban_renderer,.o_onboarding_wrap{
+    .x_kanban_renderer,.x_onboarding_wrap{
              background-color:$dark-bg !important;
     }
 
-    .o_field_statusbar > .o_statusbar_status > .o_arrow_button.o_arrow_button_current:not(.d-none):disabled, .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button.o_arrow_button_current:not(.d-none):disabled, .o_field_statusbar > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first), .o_field_statusbar_duration > .o_statusbar_status > .o_arrow_button:not(.d-none):active:not(.o_first){
+    .x_field_statusbar > .x_statusbar_status > .x_arrow_button.x_arrow_button_current:not(.d-none):disabled, .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button.x_arrow_button_current:not(.d-none):disabled, .x_field_statusbar > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first), .x_field_statusbar_duration > .x_statusbar_status > .x_arrow_button:not(.d-none):active:not(.x_first){
         background-color: transparent!important;
         border-color: #777777 !important;
         color: #fff !important;
 
     }
 
-    .o_error_dialog .modal-header {
+    .x_error_dialog .modal-header {
            margin-bottom:0rem;
     }
 
-    .o_kanban_view{
-        .o_form_view.o_xxs_form_view .o_form_label {
+    .x_kanban_view{
+        .x_form_view.x_xxs_form_view .x_form_label {
             background-color:#555 !important;
         }
     }
@@ -837,64 +837,64 @@ body.f_dark_mode{
         color:#333 !important;
     }
 
-    .o-mail-Chatter-topbar{
+    .x-mail-Chatter-topbar{
          .btn.px-0.my-2{
                 padding-right: 20px !important;
          }
     }
 
-    .o_setting_right_pane button.btn-link:first-child {
+    .x_setting_right_pane button.btn-link:first-child {
         padding: revert-layer;
     }
 
-    .o_payment_kanban_info{
+    .x_payment_kanban_info{
         .badge {
             color: #333 !important;
         }
     }
 
 
-    .o_switch_company_menu{
+    .x_switch_company_menu{
         .alert-primary{
                background-color: unset !important;
         }
     }
 
     @media (min-width: 768px) {
-        .o_kanban_renderer .o_kanban_group.o_column_folded .o_column_title {
+        .x_kanban_renderer .x_kanban_group.x_column_folded .x_column_title {
                color: #fff !important;
         }
-        .o_kanban_renderer .o_kanban_group.o_column_folded button.o_column_unfold {
+        .x_kanban_renderer .x_kanban_group.x_column_folded button.x_column_unfold {
             padding: 0 !important;
         }
 
     }
 
-    .o_website_dashboard_content .o_demo_background{
+    .x_website_dashboard_content .x_demo_background{
         .btn-primary{
             color: #333 !important;
         }
     }
 
-    .o_list_renderer.o_renderer.table-responsive.o_list_renderer_4 > table > tbody > tr > td.o_data_cell.cursor-pointer.o_field_cell.o_list_char.o_open_move_widget_cell.o_readonly_modifier > div > a{
+    .x_list_renderer.x_renderer.table-responsive.x_list_renderer_4 > table > tbody > tr > td.x_data_cell.cursor-pointer.x_field_cell.x_list_char.x_open_move_widget_cell.x_readonly_modifier > div > a{
         color: #333 !important;
     }
 
-    .o_list_renderer .o_list_table tbody > tr.o_data_row_selected > td:not(.o_list_record_selector):not(.o_handle_cell):not(.o_list_button):not(.o_list_record_remove) {
+    .x_list_renderer .x_list_table tbody > tr.x_data_row_selected > td:not(.x_list_record_selector):not(.x_handle_cell):not(.x_list_button):not(.x_list_record_remove) {
         a{
             color:#333 !important;
         }
     }
 
-    .o_switch_company_menu.d-none.d-md-block.o-dropdown--no-caret > button > span{
+    .x_switch_company_menu.d-none.d-md-block.x-dropdown--no-caret > button > span{
         color: #6c757d !important;
     }
 
-    .o-mail-NotificationItem-text,.o-mail-NotificationItem-name.text-truncate.fw-bold{
+    .x-mail-NotificationItem-text,.x-mail-NotificationItem-name.text-truncate.fw-bold{
         color:#fff !important;
     }
 
-    .o-mail-ActivityMenu{
+    .x-mail-ActivityMenu{
         .list-group-item-action:hover,{
             color:#fff !important;
             .text-muted {
@@ -908,7 +908,7 @@ body.f_dark_mode{
     }
 
 
-    .o_timeoff_calendar{
+    .x_timeoff_calendar{
         background:#1b201f !important;
          .fc-day-top.fc-sat.fc-past,
          .fc-day-top.fc-sun.fc-past{
@@ -916,20 +916,20 @@ body.f_dark_mode{
         }
     }
 
-    .o_calendar_renderer .o_calendar_widget .fc-dayGridMonth-view .fc-content-skeleton .fc-day-top .fc-day-number{
+    .x_calendar_renderer .x_calendar_widget .fc-dayGridMonth-view .fc-content-skeleton .fc-day-top .fc-day-number{
         color:unset !important;
     }
 
-    .o_calendar_renderer .o_calendar_widget .o_calendar_disabled{
+    .x_calendar_renderer .x_calendar_widget .x_calendar_disabled{
         background-color: transparent !important;
     }
 
-    .o_hr_holidays_hierarchy .o_hr_holidays_plan_level_container .o_kanban_renderer.o_kanban_ungrouped .o_kanban_record .o_hr_holidays_body .o_hr_holidays_card .content{
+    .x_hr_holidays_hierarchy .x_hr_holidays_plan_level_container .x_kanban_renderer.x_kanban_ungrouped .x_kanban_record .x_hr_holidays_body .x_hr_holidays_card .content{
         background:$dark-bg !important;
         border: 1px solid;
     }
 
-    .o_hr_holidays_hierarchy .o_hr_holidays_plan_level_container .o_kanban_renderer.o_kanban_ungrouped .o_kanban_record .o_hr_holidays_body .o_hr_holidays_timeline{
+    .x_hr_holidays_hierarchy .x_hr_holidays_plan_level_container .x_kanban_renderer.x_kanban_ungrouped .x_kanban_record .x_hr_holidays_body .x_hr_holidays_timeline{
         color:#333;
     }
 
@@ -938,7 +938,7 @@ body.f_dark_mode{
 
 }
 
-body.f_dark_mode .btn-light, body.f_dark_mode .o_form_view .o_statusbar_status .o_arrow_button:not(.disabled){
+body.f_dark_mode .btn-light, body.f_dark_mode .x_form_view .x_statusbar_status .x_arrow_button:not(.disabled){
     background-color:$dark-bg !important;
 
 }

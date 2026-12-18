@@ -62,7 +62,7 @@ Many2ManyAttendee.components = {
 export const many2ManyAttendee = {
     ...many2ManyTagsAvatarField,
     component: Many2ManyAttendee,
-    additionalClasses: ["o_field_many2many_tags_avatar", "w-100"],
+    additionalClasses: ["x_field_many2many_tags_avatar", "w-100"],
 };
 
 registry.category("fields").add("many2manyattendee", many2ManyAttendee);

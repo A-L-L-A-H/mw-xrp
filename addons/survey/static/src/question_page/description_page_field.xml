@@ -6,15 +6,15 @@
             <t t-else="">
                 <div class="input-group">
                     <t t-call="web.CharField"/>
-                    <button type="button" title="Open section" class="btn oe_edit_only o_icon_button" t-on-click.stop="onExternalBtnClick">
-                        <i class="fa fa-fw o_button_icon fa-external-link"/>
+                    <button type="button" title="Open section" class="btn oe_edit_only x_icon_button" t-on-click.stop="onExternalBtnClick">
+                        <i class="fa fa-fw x_button_icon fa-external-link"/>
                     </button>
                 </div>
             </t>
         </xpath>
         <xpath expr="//span[@t-esc='formattedValue']" position="after">
             <t t-if="props.record.data.is_page">
-                <i class="fa fa-fw o_button_icon fa-pencil"/>
+                <i class="fa fa-fw x_button_icon fa-pencil"/>
             </t>
         </xpath>
     </t>

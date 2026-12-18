@@ -8,7 +8,7 @@ export class CalendarMobileFilterPanel extends Component {
         return this.props.sideBarShown ? "down" : "left";
     }
     getFilterColor(filter) {
-        return `o_color_${getColor(filter.colorIndex)}`;
+        return `x_color_${getColor(filter.colorIndex)}`;
     }
     getFilterTypePriority(type) {
         return ["user", "record", "dynamic", "all"].indexOf(type);

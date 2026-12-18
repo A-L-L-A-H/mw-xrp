@@ -3,7 +3,7 @@
 import publicWidget from "@web/legacy/js/public/public_widget";
 
 publicWidget.registry.SaleUpdateLineButton = publicWidget.Widget.extend({
-    selector: '.o_portal_sale_sidebar',
+    selector: '.x_portal_sale_sidebar',
     events: {
         'click a.js_update_line_json': '_onClickOptionQuantityButton',
         'click a.js_add_optional_products': '_onClickAddOptionalProduct',

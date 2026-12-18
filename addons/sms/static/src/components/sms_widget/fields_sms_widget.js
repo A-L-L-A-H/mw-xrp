@@ -122,8 +122,8 @@ export const smsWidget = {
     component: SmsWidget,
     additionalClasses: [
         ...(emojisTextField.additionalClasses || []),
-        "o_field_text",
-        "o_field_text_emojis",
+        "x_field_text",
+        "x_field_text_emojis",
     ],
 };
 

@@ -154,7 +154,7 @@ export class Message extends Component {
                     a:hover, a *:hover {
                         color: ${this.constructor.SHADOW_LINK_HOVER_COLOR} !important;
                     }
-                    .o-mail-Message-searchHighlight {
+                    .x-mail-Message-searchHighlight {
                         background: ${this.constructor.SHADOW_HIGHLIGHT_COLOR} !important;
                     }
                 `;
@@ -190,13 +190,13 @@ export class Message extends Component {
     get attClass() {
         return {
             [this.props.className]: true,
-            "o-highlighted bg-view shadow-lg": this.props.highlighted,
-            "o-selfAuthored": this.message.isSelfAuthored && !this.env.messageCard,
-            "o-selected": this.props.messageToReplyTo?.isSelected(
+            "x-highlighted bg-view shadow-lg": this.props.highlighted,
+            "x-selfAuthored": this.message.isSelfAuthored && !this.env.messageCard,
+            "x-selected": this.props.messageToReplyTo?.isSelected(
                 this.props.thread,
                 this.props.message
             ),
-            "o-squashed pb-1": this.props.squashed,
+            "x-squashed pb-1": this.props.squashed,
             "py-1": !this.props.squashed,
             "mt-2": !this.props.squashed && this.props.thread && !this.env.messageCard,
             "px-3": !this.props.isInChatWindow && !this.env.messageCard,
@@ -210,8 +210,8 @@ export class Message extends Component {
 
     get authorAvatarAttClass() {
         return {
-            o_object_fit_contain: this.props.message.author?.is_company,
-            o_object_fit_cover: !this.props.message.author?.is_company,
+            x_object_fit_contain: this.props.message.author?.is_company,
+            x_object_fit_cover: !this.props.message.author?.is_company,
         };
     }
 
@@ -435,7 +435,7 @@ export class Message extends Component {
     enterEditMode() {
         const body = document.createElement("span");
         body.innerHTML = this.props.message.body;
-        const mentionedChannelElements = body.querySelectorAll(".o_channel_redirect");
+        const mentionedChannelElements = body.querySelectorAll(".x_channel_redirect");
         const mentionedChannels = Array.from(mentionedChannelElements).map((el) =>
             this.store.Thread.insert({
                 id: el.dataset.oeId,

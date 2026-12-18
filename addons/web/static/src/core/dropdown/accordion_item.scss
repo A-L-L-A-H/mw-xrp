@@ -1,4 +1,4 @@
-.o_accordion_toggle {
+.x_accordion_toggle {
     @include caret();
 
     &.open {
@@ -6,7 +6,7 @@
     }
 
     &::after {
-        @include o-position-absolute($top: 0, $right: 0);
+        @include x-position-absolute($top: 0, $right: 0);
         transform: translate(-0.6em, 0.8em) /*rtl:translate(0.6em, 0.8em) scaleX(-1)*/;
     }
 }

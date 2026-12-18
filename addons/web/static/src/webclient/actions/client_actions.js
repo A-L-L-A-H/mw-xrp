@@ -38,7 +38,7 @@ class InvalidAction extends Component {
         this.notification.add(message, { type: "danger" });
     }
 }
-InvalidAction.template = xml`<div class="o_invalid_action"></div>`;
+InvalidAction.template = xml`<div class="x_invalid_action"></div>`;
 
 registry.category("actions").add("invalid_action", InvalidAction);
 

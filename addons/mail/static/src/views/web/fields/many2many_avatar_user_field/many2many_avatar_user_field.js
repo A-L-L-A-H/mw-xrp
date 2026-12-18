@@ -61,7 +61,7 @@ export class Many2ManyTagsAvatarUserField extends WithUserChatter(Many2ManyTagsA
 export const many2ManyTagsAvatarUserField = {
     ...many2ManyTagsAvatarField,
     component: Many2ManyTagsAvatarUserField,
-    additionalClasses: ["o_field_many2many_tags_avatar"],
+    additionalClasses: ["x_field_many2many_tags_avatar"],
 };
 
 registry.category("fields").add("many2many_avatar_user", many2ManyTagsAvatarUserField);
@@ -85,7 +85,7 @@ export class KanbanMany2ManyTagsAvatarUserField extends WithUserChatter(
 export const kanbanMany2ManyTagsAvatarUserField = {
     ...kanbanMany2ManyTagsAvatarField,
     component: KanbanMany2ManyTagsAvatarUserField,
-    additionalClasses: ["o_field_many2many_tags_avatar", "o_field_many2many_tags_avatar_kanban"],
+    additionalClasses: ["x_field_many2many_tags_avatar", "x_field_many2many_tags_avatar_kanban"],
 };
 registry.category("fields").add("kanban.many2many_avatar_user", kanbanMany2ManyTagsAvatarUserField);
 
@@ -106,7 +106,7 @@ export class ListMany2ManyTagsAvatarUserField extends WithUserChatter(
 export const listMany2ManyTagsAvatarUserField = {
     ...listMany2ManyTagsAvatarField,
     component: ListMany2ManyTagsAvatarUserField,
-    additionalClasses: ["o_field_many2many_tags_avatar", "o_field_many2many_tags_avatar_list"],
+    additionalClasses: ["x_field_many2many_tags_avatar", "x_field_many2many_tags_avatar_list"],
 };
 
 registry.category("fields").add("list.many2many_avatar_user", listMany2ManyTagsAvatarUserField);

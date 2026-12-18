@@ -37,7 +37,7 @@ export const scrollerService = {
                     }
                     let matchingEl = null;
                     try {
-                        matchingEl = document.querySelector(`.o_content #${href.value.substr(1)}`);
+                        matchingEl = document.querySelector(`.x_content #${href.value.substr(1)}`);
                     } catch {
                         // Invalid selector: not an anchor anyway
                     }

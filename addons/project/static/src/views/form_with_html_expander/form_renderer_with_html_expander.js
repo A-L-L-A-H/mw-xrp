@@ -42,6 +42,6 @@ export class FormRendererWithHtmlExpander extends FormRenderer {
     }
 
     get getHTMLFieldContainerQuerySelector() {
-        return ".o_form_sheet";
+        return ".x_form_sheet";
     }
 }

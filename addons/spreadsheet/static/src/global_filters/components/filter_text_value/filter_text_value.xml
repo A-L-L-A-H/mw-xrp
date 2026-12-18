@@ -3,7 +3,7 @@
     <t t-name="spreadsheet.TextFilterValue">
         <select t-if="props.options?.length"
             t-on-change="(e) => props.onValueChanged(e.target.value)"
-            class="o_input me-3"
+            class="x_input me-3"
             required="true"
         >
             <option value="">Choose a value...</option>
@@ -21,7 +21,7 @@
         </select>
         <input type="text"
             t-else=""
-            class="o_input o-global-filter-text-value text-truncate"
+            class="x_input x-global-filter-text-value text-truncate"
             t-att-placeholder="translate(props.label)"
             t-att-value="props.value"
             t-on-change="(e) => props.onValueChanged(e.target.value)" />

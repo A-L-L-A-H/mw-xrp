@@ -41,9 +41,9 @@ paymentForm.include({
         this._setPaymentFlow('direct');
 
         // Extract and deserialize the inline form values.
-        const radio = document.querySelector('input[name="o_payment_radio"]:checked');
+        const radio = document.querySelector('input[name="x_payment_radio"]:checked');
         const inlineForm = this._getInlineForm(radio);
-        const stripeInlineForm = inlineForm.querySelector('[name="o_stripe_element_container"]');
+        const stripeInlineForm = inlineForm.querySelector('[name="x_stripe_element_container"]');
         this.stripeInlineFormValues = JSON.parse(
             stripeInlineForm.dataset['stripeInlineFormValues']
         );
@@ -93,7 +93,7 @@ paymentForm.include({
         paymentElement.mount(stripeInlineForm);
 
         const tokenizationCheckbox = inlineForm.querySelector(
-            'input[name="o_payment_tokenize_checkbox"]'
+            'input[name="x_payment_tokenize_checkbox"]'
         );
         if (tokenizationCheckbox) {
             // Display tokenization-specific inputs when the tokenization checkbox is checked.

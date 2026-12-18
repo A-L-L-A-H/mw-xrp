@@ -25,8 +25,8 @@ export class Widget extends Component {
 
     get classNames() {
         const classNames = {
-            o_widget: true,
-            [`o_widget_${this.props.name}`]: true,
+            x_widget: true,
+            [`x_widget_${this.props.name}`]: true,
             [this.props.className]: Boolean(this.props.className),
         };
         if (this.widget.additionalClasses) {

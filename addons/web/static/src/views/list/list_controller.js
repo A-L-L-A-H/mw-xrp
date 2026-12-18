@@ -83,7 +83,7 @@ export class ListController extends Component {
         onMounted(() => {
             const { rendererScrollPositions } = this.props.state || {};
             if (rendererScrollPositions) {
-                const renderer = this.rootRef.el.querySelector(".o_list_renderer");
+                const renderer = this.rootRef.el.querySelector(".x_list_renderer");
                 renderer.scrollLeft = rendererScrollPositions.left;
                 renderer.scrollTop = rendererScrollPositions.top;
             }
@@ -115,7 +115,7 @@ export class ListController extends Component {
                 }
             },
             getLocalState: () => {
-                const renderer = this.rootRef.el.querySelector(".o_list_renderer");
+                const renderer = this.rootRef.el.querySelector(".x_list_renderer");
                 return {
                     modelState: this.model.exportState(),
                     rendererScrollPositions: {
@@ -306,7 +306,7 @@ export class ListController extends Component {
 
     onPageChangeScroll() {
         if (this.rootRef && this.rootRef.el) {
-            this.rootRef.el.querySelector(".o_content").scrollTop = 0;
+            this.rootRef.el.querySelector(".x_content").scrollTop = 0;
         }
     }
 
@@ -624,7 +624,7 @@ export class ListController extends Component {
                     record: editedRecord,
                 };
 
-                const focusedCellBeforeDialog = document.activeElement.closest(".o_data_cell");
+                const focusedCellBeforeDialog = document.activeElement.closest(".x_data_cell");
                 this.dialogService.add(ListConfirmationDialog, dialogProps, {
                     onClose: () => {
                         if (focusedCellBeforeDialog) {

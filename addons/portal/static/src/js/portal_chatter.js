@@ -18,8 +18,8 @@ import { Component, markup } from "@xrp/owl";
 var PortalChatter = publicWidget.Widget.extend({
     template: 'portal.Chatter',
     events: {
-        'click .o_portal_chatter_pager_btn': '_onClickPager',
-        'click .o_portal_chatter_js_is_internal': 'async _onClickUpdateIsInternal',
+        'click .x_portal_chatter_pager_btn': '_onClickPager',
+        'click .x_portal_chatter_js_is_internal': 'async _onClickUpdateIsInternal',
     },
 
     /**
@@ -166,7 +166,7 @@ var PortalChatter = publicWidget.Widget.extend({
         }
         if (this.options.display_composer) {
             this._composer = this._createComposerWidget();
-            await this._composer.appendTo(this.$('.o_portal_chatter_composer'));
+            await this._composer.appendTo(this.$('.x_portal_chatter_composer'));
         }
     },
     /**
@@ -261,13 +261,13 @@ var PortalChatter = publicWidget.Widget.extend({
         };
     },
     _renderMessages: function () {
-        this.$('.o_portal_chatter_messages').empty().append(renderToElement("portal.chatter_messages", {widget: this}));
+        this.$('.x_portal_chatter_messages').empty().append(renderToElement("portal.chatter_messages", {widget: this}));
     },
     _renderMessageCount: function () {
-        this.$('.o_message_counter').replaceWith(renderToElement("portal.chatter_message_count", {widget: this}));
+        this.$('.x_message_counter').replaceWith(renderToElement("portal.chatter_message_count", {widget: this}));
     },
     _renderPager: function () {
-        this.$('.o_portal_chatter_pager').replaceWith(renderToElement("portal.pager", {widget: this}));
+        this.$('.x_portal_chatter_pager').replaceWith(renderToElement("portal.pager", {widget: this}));
     },
 
     //--------------------------------------------------------------------------
@@ -307,18 +307,18 @@ var PortalChatter = publicWidget.Widget.extend({
         }).then(function (result) {
             $elem.data('is-internal', result);
             if (result === true) {
-                $elem.addClass('o_portal_message_internal_on');
-                $elem.removeClass('o_portal_message_internal_off');
+                $elem.addClass('x_portal_message_internal_on');
+                $elem.removeClass('x_portal_message_internal_off');
             } else {
-                $elem.addClass('o_portal_message_internal_off');
-                $elem.removeClass('o_portal_message_internal_on');
+                $elem.addClass('x_portal_message_internal_off');
+                $elem.removeClass('x_portal_message_internal_on');
             }
         });
     },
 });
 
 publicWidget.registry.portalChatter = publicWidget.Widget.extend({
-    selector: '.o_portal_chatter',
+    selector: '.x_portal_chatter',
 
     /**
      * @override

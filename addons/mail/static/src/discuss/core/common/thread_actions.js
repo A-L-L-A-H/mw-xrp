@@ -81,7 +81,7 @@ threadActionsRegistry
                 (!component.props.chatWindow || component.props.chatWindow.isOpen)
             );
         },
-        panelOuterClass: "o-discuss-ChannelInvitation",
+        panelOuterClass: "x-discuss-ChannelInvitation",
         icon: "fa fa-fw fa-user-plus",
         iconLarge: "fa fa-fw fa-lg fa-user-plus",
         name: _t("Add Users"),
@@ -121,7 +121,7 @@ threadActionsRegistry
                 },
             };
         },
-        panelOuterClass: "o-discuss-ChannelMemberList",
+        panelOuterClass: "x-discuss-ChannelMemberList",
         icon: "fa fa-fw fa-users",
         iconLarge: "fa fa-fw fa-lg fa-users",
         name: _t("Show Member List"),

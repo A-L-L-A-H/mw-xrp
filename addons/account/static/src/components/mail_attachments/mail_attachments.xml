@@ -5,8 +5,8 @@
        t-inherit="web.Many2ManyBinaryField.attachment_preview"
        t-inherit-mode="primary">
         <!-- Remove the download on hover for placeholder. -->
-        <xpath expr="//div[hasclass('o_image_box', 'float-start')]" position="replace">
-            <div class="o_image_box float-start"
+        <xpath expr="//div[hasclass('x_image_box', 'float-start')]" position="replace">
+            <div class="x_image_box float-start"
                  t-att="{
                     'data-tooltip': !file.placeholder ? `Download ${file.name}` : undefined,
                  }"
@@ -17,7 +17,7 @@
                     'download': !file.placeholder ? '' : undefined,
                    }"
                 >
-                    <span class="o_image o_hover"
+                    <span class="x_image x_hover"
                           style="height:15px;width:30px;"
                           t-att-data-mimetype="file.mimetype"
                           t-att-data-ext="ext"
@@ -45,7 +45,7 @@
         <!-- Add Icon on the right of the Attachment -->
         <xpath expr="//div[@name='attachment']" position="inside">
             <div class="float-start" t-if="file.tooltip">
-                <i class="fa fa-fw o_button_icon fa-warning" t-att-data-tooltip="file.tooltip"></i>
+                <i class="fa fa-fw x_button_icon fa-warning" t-att-data-tooltip="file.tooltip"></i>
             </div>
         </xpath>
     </t>
@@ -54,7 +54,7 @@
         <t t-set="data" t-value="getRenderedValue()"/>
 
         <div t-attf-class="oe_fileupload" aria-atomic="true">
-            <div class="o_attachments">
+            <div class="x_attachments">
                 <t t-foreach="data" t-as="file" t-key="file.id">
                     <t t-if="!file.skip">
                         <t t-call="account.mail_attachment_file"/>
@@ -67,7 +67,7 @@
                     onUpload.bind="onFileUploaded"
                     resModel="props.record.resModel"
                     resId="props.record.resId or 0">
-                    <button class="btn btn-secondary o_attach" data-tooltip="Attach">
+                    <button class="btn btn-secondary x_attach" data-tooltip="Attach">
                         <span class="fa fa-paperclip" aria-label="Attach"/> Attachments
                     </button>
                 </FileInput>

@@ -68,7 +68,7 @@ export const boardView = {
         const board = new BoardArchParser().parse(arch, info.customViewId);
         return {
             ...genericProps,
-            className: "o_dashboard",
+            className: "x_dashboard",
             board,
         };
     },

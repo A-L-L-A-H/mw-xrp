@@ -5,7 +5,7 @@
             <t t-if="props.aggregateOn">
                 <span class="text-900 text-nowrap cursor-default"
                      t-att-title="props.aggregateOn.title">
-                    /<span class="o_column_progress_aggregated_on" t-out="props.aggregateOn.value"/>
+                    /<span class="x_column_progress_aggregated_on" t-out="props.aggregateOn.value"/>
                 </span>
             </t>
         </AnimatedNumber>

@@ -57,7 +57,7 @@ export class LivechatButton extends Component {
         useMovable({
             cursor: "grabbing",
             ref: this.ref,
-            elements: ".o-livechat-LivechatButton",
+            elements: ".x-livechat-LivechatButton",
             onDrop: ({ top, left }) => {
                 this.state.hasAlreadyMovedOnce = true;
                 this.position.left = `${left}px`;

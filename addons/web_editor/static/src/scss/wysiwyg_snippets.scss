@@ -21,11 +21,11 @@
 .oe_snippet {
     // No root because can be drag and drop (and the helper is in the body)
     position: relative;
-    z-index: $o-we-zindex;
+    z-index: $x-we-zindex;
     width: 77px;
-    background-color: $o-we-sidebar-blocks-content-snippet-bg;
+    background-color: $x-we-sidebar-blocks-content-snippet-bg;
 
-    &.o_draggable_dragging {
+    &.x_draggable_dragging {
         transform: rotate(-3deg) scale(1.2);
         box-shadow: 0 5px 25px -10px black;
         transition: transform 0.3s, box-shadow 0.3s;
@@ -52,8 +52,8 @@
         display: none;
     }
 
-    &:not(:hover):not(.o_disabled):not(.o_snippet_install) {
-        background-color: rgba($o-we-sidebar-blocks-content-snippet-bg, .9);
+    &:not(:hover):not(.x_disabled):not(.x_snippet_install) {
+        background-color: rgba($x-we-sidebar-blocks-content-snippet-bg, .9);
 
         .oe_snippet_thumbnail {
             filter: saturate(.7);
@@ -63,14 +63,14 @@
 }
 
 @mixin we-svg-icon(
-        $graphic: $o-we-sidebar-content-field-color,
-        $subdle: $o-we-sidebar-content-field-color,
+        $graphic: $x-we-sidebar-content-field-color,
+        $subdle: $x-we-sidebar-content-field-color,
         $subdle-opacity: 0.5) {
     svg {
-        .o_graphic {
+        .x_graphic {
             fill: $graphic;
         }
-        .o_subdle {
+        .x_subdle {
             fill: rgba($subdle, $subdle-opacity);
         }
     }
@@ -79,7 +79,7 @@
 %we-generic-clickable {
     outline: none;
     text-decoration: none;
-    line-height: $o-we-sidebar-content-field-height - 2 * $o-we-sidebar-content-field-border-width;
+    line-height: $x-we-sidebar-content-field-height - 2 * $x-we-sidebar-content-field-border-width;
     cursor: pointer;
 
     &[disabled] {
@@ -87,28 +87,28 @@
     }
 
     &:not([disabled]) {
-        &.active:not(.o_we_no_toggle):not(.o_we_checkbox_wrapper), &:hover {
-            color: $o-we-sidebar-content-field-pressed-color;
+        &.active:not(.x_we_no_toggle):not(.x_we_checkbox_wrapper), &:hover {
+            color: $x-we-sidebar-content-field-pressed-color;
         }
 
         $-hover-colors: (
-            'success': $o-we-color-success,
-            'info': $o-we-color-info,
-            'warning': $o-we-color-warning,
-            'danger': $o-we-color-danger,
-            'brand_primary': $o-brand-primary,
+            'success': $x-we-color-success,
+            'info': $x-we-color-info,
+            'warning': $x-we-color-warning,
+            'danger': $x-we-color-danger,
+            'brand_primary': $x-brand-primary,
         );
 
         @each $name, $color in $-hover-colors {
-            &.o_we_text_#{$name} {
+            &.x_we_text_#{$name} {
                 color: $color;
             }
 
-            &.o_we_hover_#{$name}:hover {
+            &.x_we_hover_#{$name}:hover {
                 color: $color;
             }
 
-            &.o_we_bg_#{$name} {
+            &.x_we_bg_#{$name} {
                 color: white;
                 background-color: $color;
 
@@ -121,35 +121,35 @@
 }
 
 %we-generic-link {
-    color: $o-we-sidebar-content-field-color;
+    color: $x-we-sidebar-content-field-color;
     @include we-svg-icon();
     @extend %we-generic-clickable;
 
     &:not([disabled]) {
         &.active, &:hover {
-            @include we-svg-icon($o-we-sidebar-content-field-pressed-color, $subdle-opacity: .75);
+            @include we-svg-icon($x-we-sidebar-content-field-pressed-color, $subdle-opacity: .75);
         }
     }
 }
 
 %we-generic-button {
     @extend %we-generic-clickable;
-    @include o-text-overflow(block);
-    @include we-svg-icon($o-we-sidebar-content-field-clickable-color, $o-we-sidebar-content-field-clickable-color);
+    @include x-text-overflow(block);
+    @include we-svg-icon($x-we-sidebar-content-field-clickable-color, $x-we-sidebar-content-field-clickable-color);
 
-    padding: 0 $o-we-sidebar-content-field-button-group-button-spacing;
-    border: $o-we-sidebar-content-field-border-width solid $o-we-sidebar-content-field-border-color;
-    border-radius: $o-we-sidebar-content-field-border-radius;
-    background-color: $o-we-sidebar-content-field-clickable-bg;
-    color: $o-we-sidebar-content-field-clickable-color;
+    padding: 0 $x-we-sidebar-content-field-button-group-button-spacing;
+    border: $x-we-sidebar-content-field-border-width solid $x-we-sidebar-content-field-border-color;
+    border-radius: $x-we-sidebar-content-field-border-radius;
+    background-color: $x-we-sidebar-content-field-clickable-bg;
+    color: $x-we-sidebar-content-field-clickable-color;
     text-align: center;
 
-    &:not([disabled]):hover, &.active:not(.o_we_no_toggle) {
-        @include we-svg-icon($o-we-sidebar-content-field-pressed-color, $subdle-opacity: .75);
+    &:not([disabled]):hover, &.active:not(.x_we_no_toggle) {
+        @include we-svg-icon($x-we-sidebar-content-field-pressed-color, $subdle-opacity: .75);
     }
 
-    &.active:not(.o_we_no_toggle, .o_we_collapse_toggler) {
-        background-color: $o-we-sidebar-content-field-pressed-bg;
+    &.active:not(.x_we_no_toggle, .x_we_collapse_toggler) {
+        background-color: $x-we-sidebar-content-field-pressed-bg;
     }
 }
 
@@ -165,28 +165,28 @@
     font-weight: normal;
 
     > span {
-        @include o-text-overflow(inline-block);
-        $-r: $o-we-sidebar-tabs-size-ratio;
+        @include x-text-overflow(inline-block);
+        $-r: $x-we-sidebar-tabs-size-ratio;
         padding: (0.6em * $-r) (0.4em * $-r) (0.5em * $-r);
     }
     &.active > span {
-        color: $o-we-sidebar-content-field-colorpicker-dropdown-active-color;
-        box-shadow: inset 0 ($o-we-sidebar-tabs-active-border-width * -1) 0 $o-we-sidebar-tabs-active-border-color;
+        color: $x-we-sidebar-content-field-colorpicker-dropdown-active-color;
+        box-shadow: inset 0 ($x-we-sidebar-tabs-active-border-width * -1) 0 $x-we-sidebar-tabs-active-border-color;
     }
 }
 
 %we-generic-text-input {
     > div {
-        border: $o-we-sidebar-content-field-border-width solid $o-we-sidebar-content-field-border-color;
-        border-radius: $o-we-sidebar-content-field-border-radius;
-        background-color: $o-we-sidebar-content-field-input-bg;
+        border: $x-we-sidebar-content-field-border-width solid $x-we-sidebar-content-field-border-color;
+        border-radius: $x-we-sidebar-content-field-border-radius;
+        background-color: $x-we-sidebar-content-field-input-bg;
 
         &:focus-within {
-            border-color: $o-we-sidebar-content-field-input-border-color;
+            border-color: $x-we-sidebar-content-field-input-border-color;
         }
         input {
             box-sizing: content-box;
-            padding: 0 $o-we-sidebar-content-field-clickable-spacing;
+            padding: 0 $x-we-sidebar-content-field-clickable-spacing;
             border: none;
             border-radius: 0;
             background-color: transparent;
@@ -204,38 +204,38 @@
 
 // SNIPPET PANEL
 #oe_snippets {
-    @include o-input-number-no-arrows();
-    @include o-position-absolute(var(--o-we-toolbar-height), 0, 0, auto);
+    @include x-input-number-no-arrows();
+    @include x-position-absolute(var(--x-we-toolbar-height), 0, 0, auto);
     position: fixed;
-    z-index: $o-we-zindex;
+    z-index: $x-we-zindex;
     display: flex;
     flex-flow: column nowrap;
-    width: $o-we-sidebar-width;
+    width: $x-we-sidebar-width;
 
-    border-left: $o-we-sidebar-border-width solid $o-we-sidebar-border-color;
-    background-color: $o-we-sidebar-bg;
-    color: $o-we-sidebar-color;
-    font-family: $o-we-font-family;
-    font-size: $o-we-sidebar-font-size;
+    border-left: $x-we-sidebar-border-width solid $x-we-sidebar-border-color;
+    background-color: $x-we-sidebar-bg;
+    color: $x-we-sidebar-color;
+    font-family: $x-we-font-family;
+    font-size: $x-we-sidebar-font-size;
     font-weight: 400;
 
     transition: transform 400ms ease 0s;
     transform: translateX(100%);
 
     *::selection {
-        background: lighten($o-we-accent, 9);
-        color: $o-we-bg-darkest;
+        background: lighten($x-we-accent, 9);
+        color: $x-we-bg-darkest;
     }
 
     // EDITOR TOP BAR AND POPOVER
-    .o_we_website_top_actions {
+    .x_we_website_top_actions {
         display: flex;
         justify-content: flex-start;
-        width: $o-we-sidebar-width;
-        height: $o-we-sidebar-top-height;
+        width: $x-we-sidebar-width;
+        height: $x-we-sidebar-top-height;
         // Firefox css fix
-        min-height: $o-we-sidebar-top-height;
-        background-color: $o-we-sidebar-tabs-bg;
+        min-height: $x-we-sidebar-top-height;
+        background-color: $x-we-sidebar-tabs-bg;
 
         .btn-group, .btn {
             height: 100%;
@@ -245,18 +245,18 @@
             border: none;
             border-radius: 0;
             padding: 0.375rem 0.75rem;
-            font-size: $o-we-font-size;
+            font-size: $x-we-font-size;
             font-weight: 400;
             line-height: 1;
 
             &:not(.fa) {
-                font-family: $o-we-font-family;
+                font-family: $x-we-font-family;
             }
             &.btn-primary {
-                @include button-variant($o-brand-primary, $o-brand-primary);
+                @include button-variant($x-brand-primary, $x-brand-primary);
             }
             &.btn-secondary {
-                @include button-variant($o-we-sidebar-tabs-bg, $o-we-sidebar-tabs-bg);
+                @include button-variant($x-we-sidebar-tabs-bg, $x-we-sidebar-tabs-bg);
             }
             &:focus, &:active, &:focus:active {
                 outline: none;
@@ -270,19 +270,19 @@
         }
     }
 
-    %o_we_sublevel > we-title::before {
+    %x_we_sublevel > we-title::before {
         content: "└"; // TODO The size and look of this depends on the
                       // browser default font, we should use a SVG instead.
         display: inline-block;
         margin-right: 0.4em;
 
-        .o_rtl & {
+        .x_rtl & {
             transform: scaleX(-1);
         }
     }
     @for $level from 1 through 3 {
-        .o_we_sublevel_#{$level} {
-            @extend %o_we_sublevel;
+        .x_we_sublevel_#{$level} {
+            @extend %x_we_sublevel;
 
             @if $level > 1 {
                 > we-title {
@@ -296,10 +296,10 @@
         flex: 0 0 auto;
         display: flex;
         align-items: end;
-        background-color: $o-we-sidebar-tabs-bg;
-        box-shadow: $o-we-item-standup-top rgba($o-we-item-standup-color-light, .2);
-        color: $o-we-sidebar-tabs-color;
-        height: $o-we-sidebar-tabs-height;
+        background-color: $x-we-sidebar-tabs-bg;
+        box-shadow: $x-we-item-standup-top rgba($x-we-item-standup-color-light, .2);
+        color: $x-we-sidebar-tabs-color;
+        height: $x-we-sidebar-tabs-height;
 
         > button {
             @extend %we-generic-tab-button;
@@ -311,97 +311,97 @@
     }
 
     // Snippet filter input
-    .o_snippet_search_filter {
+    .x_snippet_search_filter {
         position: relative;
-        box-shadow: $o-we-item-standup-bottom $o-we-item-standup-color-dark, 0 10px 10px rgba($o-we-item-standup-color-dark, .2);
+        box-shadow: $x-we-item-standup-bottom $x-we-item-standup-color-dark, 0 10px 10px rgba($x-we-item-standup-color-dark, .2);
         z-index: 2;
 
-        &, .o_snippet_search_filter_input {
+        &, .x_snippet_search_filter_input {
             width: 100%;
         }
 
-        .o_snippet_search_filter_input {
-            background-color: $o-we-sidebar-content-field-input-bg;
-            padding: $o-we-sidebar-blocks-content-spacing 2em $o-we-sidebar-blocks-content-spacing $o-we-sidebar-blocks-content-spacing;
+        .x_snippet_search_filter_input {
+            background-color: $x-we-sidebar-content-field-input-bg;
+            padding: $x-we-sidebar-blocks-content-spacing 2em $x-we-sidebar-blocks-content-spacing $x-we-sidebar-blocks-content-spacing;
             border: 0;
-            border-bottom: $o-we-sidebar-content-field-border-width solid $o-we-sidebar-content-field-border-color;
-            color: $o-we-fg-lighter;
+            border-bottom: $x-we-sidebar-content-field-border-width solid $x-we-sidebar-content-field-border-color;
+            color: $x-we-fg-lighter;
 
             &::placeholder {
                 font-style: italic;
-                color: $o-we-sidebar-content-field-control-item-color;
+                color: $x-we-sidebar-content-field-control-item-color;
             }
 
             &:focus {
-                background-color: $o-we-bg-lighter;
+                background-color: $x-we-bg-lighter;
                 outline: none;
             }
         }
 
-        .o_snippet_search_filter_reset {
-            @include o-position-absolute($o-we-sidebar-blocks-content-spacing, $o-we-sidebar-blocks-content-spacing, $o-we-sidebar-blocks-content-spacing);
+        .x_snippet_search_filter_reset {
+            @include x-position-absolute($x-we-sidebar-blocks-content-spacing, $x-we-sidebar-blocks-content-spacing, $x-we-sidebar-blocks-content-spacing);
             display: flex;
             justify-content: center;
             align-items: center;
-            padding: 0 $o-we-sidebar-content-field-clickable-spacing;
-            @include o-hover-text-color($o-we-sidebar-content-field-control-item-color, $o-we-fg-lighter);
+            padding: 0 $x-we-sidebar-content-field-clickable-spacing;
+            @include x-hover-text-color($x-we-sidebar-content-field-control-item-color, $x-we-fg-lighter);
             cursor: pointer;
         }
     }
 
-    > #o_scroll, > .o_we_customize_panel {
+    > #x_scroll, > .x_we_customize_panel {
         min-height: 0;
         overflow: auto;
     }
 
-    > #o_scroll {
-        background-color: $o-we-sidebar-blocks-content-bg;
-        padding: 0 $o-we-sidebar-blocks-content-spacing;
+    > #x_scroll {
+        background-color: $x-we-sidebar-blocks-content-bg;
+        padding: 0 $x-we-sidebar-blocks-content-spacing;
         height: 100%; // give enough space for tips pointing at snippets after a snippet search
         z-index: 1;
 
-        .o_panel, .o_panel_header {
-            padding: $o-we-sidebar-blocks-content-spacing 0;
+        .x_panel, .x_panel_header {
+            padding: $x-we-sidebar-blocks-content-spacing 0;
         }
 
-        .o_panel_body {
+        .x_panel_body {
             display: flex; // Needed for too long snippet names
             flex-wrap: wrap;
-            margin-left: -$o-we-sidebar-blocks-content-snippet-spacing;
+            margin-left: -$x-we-sidebar-blocks-content-snippet-spacing;
 
             > .oe_snippet {
                 flex: 0 0 auto;
                 width: percentage(1 / 3);
                 background-clip: padding-box;
-                border-left: $o-we-sidebar-blocks-content-snippet-spacing solid transparent;
-                margin-bottom: $o-we-sidebar-blocks-content-snippet-spacing;
+                border-left: $x-we-sidebar-blocks-content-snippet-spacing solid transparent;
+                margin-bottom: $x-we-sidebar-blocks-content-snippet-spacing;
                 user-select: none;
-                @include o-grab-cursor;
+                @include x-grab-cursor;
 
                 .oe_snippet_thumbnail_title {
-                    @include o-text-overflow(block);
+                    @include x-text-overflow(block);
                     white-space: normal;
-                    padding: $o-we-sidebar-blocks-content-spacing / 2;
+                    padding: $x-we-sidebar-blocks-content-spacing / 2;
                     text-align: center;
                 }
 
-                &.o_disabled .o_snippet_undroppable {
-                    @include o-position-absolute(8px, 6px, auto, auto);
+                &.x_disabled .x_snippet_undroppable {
+                    @include x-position-absolute(8px, 6px, auto, auto);
                 }
 
-                &.o_snippet_install {
-                    .btn.o_install_btn {
-                        @include o-position-absolute($top: 10px);
+                &.x_snippet_install {
+                    .btn.x_install_btn {
+                        @include x-position-absolute($top: 10px);
                         @include text-truncate();
                     }
 
-                    &:not(:hover) .btn.o_install_btn {
+                    &:not(:hover) .btn.x_install_btn {
                         display: none;
                     }
                 }
 
-                &.o_disabled, &.o_snippet_install {
-                    background-color: rgba($o-we-sidebar-blocks-content-snippet-bg, .2);
+                &.x_disabled, &.x_snippet_install {
+                    background-color: rgba($x-we-sidebar-blocks-content-snippet-bg, .2);
 
                     .oe_snippet_thumbnail_img {
                         opacity: .4;
@@ -440,7 +440,7 @@
             &:not(:hover) .btn {
                 display: none;
             }
-            we-input.o_we_user_value_widget {
+            we-input.x_we_user_value_widget {
                 @extend %we-generic-text-input;
                 cursor: pointer;
                 > div {
@@ -453,7 +453,7 @@
                     @extend %we-generic-clickable;
                     cursor: pointer;
                     flex: 1 1 auto;
-                    padding: 0 $o-we-sidebar-content-field-button-group-button-spacing;
+                    padding: 0 $x-we-sidebar-content-field-button-group-button-spacing;
                     line-height: 17px;
                     text-align: center;
 
@@ -465,13 +465,13 @@
         }
     }
 
-    > .o_we_customize_panel {
+    > .x_we_customize_panel {
         position: relative;
         flex: 1;
 
-        @mixin we-icon-button($icon, $color: $o-we-sidebar-content-field-control-item-color, $align: right) {
+        @mixin we-icon-button($icon, $color: $x-we-sidebar-content-field-control-item-color, $align: right) {
             @extend %we-icon-button;
-            padding-#{$align}: 2 * $o-we-sidebar-content-field-control-item-spacing + $o-we-sidebar-content-field-control-item-size;
+            padding-#{$align}: 2 * $x-we-sidebar-content-field-control-item-spacing + $x-we-sidebar-content-field-control-item-size;
 
             &::after {
                 content: $icon;
@@ -479,14 +479,14 @@
 
                 @if $align == left {
                     right: auto;
-                    left: $o-we-sidebar-content-field-control-item-spacing;
+                    left: $x-we-sidebar-content-field-control-item-spacing;
                 }
             }
         }
 
         @mixin large-component() {
             flex: 1 1 auto;
-            width: $o-we-sidebar-content-available-room * .6;
+            width: $x-we-sidebar-content-available-room * .6;
         }
 
         we-button, we-toggler {
@@ -500,8 +500,8 @@
         .oe-toolbar {
             position: relative;
             background: transparent;
-            margin-top: $o-we-sidebar-content-field-spacing;
-            padding: 0 $o-we-sidebar-content-padding-base 0 $o-we-sidebar-content-indent;
+            margin-top: $x-we-sidebar-content-field-spacing;
+            padding: 0 $x-we-sidebar-content-padding-base 0 $x-we-sidebar-content-indent;
             grid-template-areas:
                 "typo typo style style colors"
                 "size align list list link"
@@ -511,14 +511,14 @@
                 "options3 options3 options3 options3 options3";
             grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
             grid-template-rows:
-                minmax($o-we-sidebar-content-field-height, auto)
-                minmax($o-we-sidebar-content-field-height, auto)
-                minmax($o-we-sidebar-content-field-height, auto)
+                minmax($x-we-sidebar-content-field-height, auto)
+                minmax($x-we-sidebar-content-field-height, auto)
+                minmax($x-we-sidebar-content-field-height, auto)
                 auto
                 auto
                 auto;
-            row-gap: $o-we-sidebar-content-field-spacing;
-            column-gap: $o-we-sidebar-content-field-multi-spacing;
+            row-gap: $x-we-sidebar-content-field-spacing;
+            column-gap: $x-we-sidebar-content-field-multi-spacing;
             width: 100%;
 
             &::before {
@@ -526,43 +526,43 @@
             }
 
             .fa {
-                font-size: $o-we-sidebar-font-size;
+                font-size: $x-we-sidebar-font-size;
             }
 
             .btn {
                 @extend %we-generic-button;
                 display: flex;
-                padding: ($o-we-sidebar-content-field-height * .12) ($o-we-sidebar-content-field-button-group-button-spacing - 2.5);
+                padding: ($x-we-sidebar-content-field-height * .12) ($x-we-sidebar-content-field-button-group-button-spacing - 2.5);
             }
 
             .dropdown-menu {
-                border-color: $o-we-sidebar-content-field-dropdown-border-color;
+                border-color: $x-we-sidebar-content-field-dropdown-border-color;
                 padding: 0;
 
                 > li ~ li {
-                    border-top: $o-we-sidebar-content-field-dropdown-item-spacing solid transparent;
+                    border-top: $x-we-sidebar-content-field-dropdown-item-spacing solid transparent;
                 }
             }
 
             .dropdown-item {
                 @include we-icon-button('', $align: left); // Always a padding on the left
-                background-color: $o-we-sidebar-content-field-dropdown-item-bg;
-                color: $o-we-sidebar-content-field-dropdown-item-color;
+                background-color: $x-we-sidebar-content-field-dropdown-item-bg;
+                color: $x-we-sidebar-content-field-dropdown-item-color;
                 border-radius: 0;
                 padding-top: 5px;
                 padding-bottom: 5px;
 
                 &:hover, &:focus {
-                    background: $o-we-dropdown-item-bg-hover;
-                    color: $o-we-dropdown-item-hover-color;
+                    background: $x-we-dropdown-item-bg-hover;
+                    color: $x-we-dropdown-item-hover-color;
                 }
                 &.active {
-                    background: $o-we-dropdown-item-active-bg;
-                    color: $o-we-dropdown-item-active-color;
+                    background: $x-we-dropdown-item-active-bg;
+                    color: $x-we-dropdown-item-active-color;
                 }
             }
 
-            .o_we_font_size_badge {
+            .x_we_font_size_badge {
                 opacity: 0.6;
             }
 
@@ -575,7 +575,7 @@
 
                     input {
                         padding: 0 !important;
-                        width: calc(2ch + #{$o-we-sidebar-content-field-clickable-spacing * 2} - #{$o-we-sidebar-content-field-border-width * 2});
+                        width: calc(2ch + #{$x-we-sidebar-content-field-clickable-spacing * 2} - #{$x-we-sidebar-content-field-border-width * 2});
                     }
                 }
                 &.dropdown-toggle::after {
@@ -588,7 +588,7 @@
                     color: unset;
                     padding: 0;
                     text-align: center;
-                    width: calc(2ch + #{$o-we-sidebar-content-field-clickable-spacing * 2});
+                    width: calc(2ch + #{$x-we-sidebar-content-field-clickable-spacing * 2});
                 }
             }
 
@@ -598,17 +598,17 @@
                 padding-right: 0;
 
                 we-title {
-                    &.o_short_title {
+                    &.x_short_title {
                         width: unset !important;
                         padding-right: 0 !important;
                     }
-                    &.o_long_title {
+                    &.x_long_title {
                         width: fit-content !important;
                         padding-right: 10px !important;
                         flex: 1 1 auto;
                     }
                 }
-                we-button .o_switch {
+                we-button .x_switch {
                     min-width: fit-content;
                 }
                 .highlighted-text {
@@ -632,18 +632,18 @@
                         position: absolute !important;
                         padding: 0;
                         width: 100%;
-                        border-color: $o-we-dropdown-border-color;
+                        border-color: $x-we-dropdown-border-color;
 
                         &[data-popper-placement$="start"] {
-                            left: -$o-we-sidebar-content-padding-base !important;
+                            left: -$x-we-sidebar-content-padding-base !important;
                         }
 
                         we-button:not(.fa) {
                             display: flex;
                             align-items: center;
-                            height: $o-we-sidebar-content-field-dropdown-item-height;
+                            height: $x-we-sidebar-content-field-dropdown-item-height;
                             text-align: left;
-                            font-family: $o-we-font-family;
+                            font-family: $x-we-font-family;
                             font-size: 12px;
                             font-weight: 400;
 
@@ -660,7 +660,7 @@
                 input::placeholder {
                     font-style: italic;
                 }
-                we-input:not(.o_we_small_input) {
+                we-input:not(.x_we_small_input) {
                     &, div, input {
                         width: 100% !important;
                     }
@@ -755,7 +755,7 @@
                     padding: 0;
 
                     .btn {
-                        padding:$o-we-sidebar-content-field-height * .3 $o-we-sidebar-content-field-height * .5;
+                        padding:$x-we-sidebar-content-field-height * .3 $x-we-sidebar-content-field-height * .5;
                         border-width: 0;
 
                         &:hover {
@@ -780,17 +780,17 @@
             }
             #chatgpt, #animate, #highlight {
                 .fa {
-                    margin-right: $o-we-item-spacing * 0.25;
+                    margin-right: $x-we-item-spacing * 0.25;
                 }
             }
 
             .dropdown-menu.colorpicker-menu {
                 min-width: 0;
                 max-height: none;
-                left: $o-we-sidebar-content-indent;
-                right: $o-we-sidebar-content-padding-base;
-                border: $o-we-sidebar-content-field-dropdown-border-width solid $o-we-sidebar-content-field-dropdown-border-color;
-                border-radius: $o-we-item-border-radius;
+                left: $x-we-sidebar-content-indent;
+                right: $x-we-sidebar-content-padding-base;
+                border: $x-we-sidebar-content-field-dropdown-border-width solid $x-we-sidebar-content-field-dropdown-border-color;
+                border-radius: $x-we-item-border-radius;
                 padding: 0;
             }
 
@@ -829,7 +829,7 @@
             }
         }
 
-        we-button.o_we_link {
+        we-button.x_we_link {
             @extend %we-generic-link;
             margin-top: 0;
             border: 0;
@@ -840,7 +840,7 @@
         we-toggler {
             @include we-icon-button('\f0d7');
 
-            &.o_we_toggler_pager {
+            &.x_we_toggler_pager {
                 @include we-icon-button('\f105');
             }
 
@@ -852,10 +852,10 @@
 
             + * {
                 display: none;
-                border: $o-we-sidebar-content-field-dropdown-border-width solid $o-we-sidebar-content-field-dropdown-border-color;
-                border-radius: $o-we-item-border-radius;
-                background-color: $o-we-sidebar-content-field-dropdown-bg;
-                box-shadow: $o-we-sidebar-content-field-dropdown-shadow;
+                border: $x-we-sidebar-content-field-dropdown-border-width solid $x-we-sidebar-content-field-dropdown-border-color;
+                border-radius: $x-we-item-border-radius;
+                background-color: $x-we-sidebar-content-field-dropdown-bg;
+                box-shadow: $x-we-sidebar-content-field-dropdown-shadow;
             }
             &.active {
                 @include we-icon-button('\f0d8');
@@ -863,7 +863,7 @@
                     display: block;
                 }
 
-                + .o_we_has_pager {
+                + .x_we_has_pager {
                     display: flex;
                     flex-direction: column;
                 }
@@ -873,9 +873,9 @@
             position: relative;
 
             &::after {
-                @include o-position-absolute(50%, $o-we-sidebar-content-field-control-item-spacing);
+                @include x-position-absolute(50%, $x-we-sidebar-content-field-control-item-spacing);
                 transform: translateY(-50%);
-                width: $o-we-sidebar-content-field-control-item-size;
+                width: $x-we-sidebar-content-field-control-item-size;
                 text-align: center;
                 font-family: FontAwesome;
             }
@@ -897,23 +897,23 @@
         we-customizeblock-options {
             position: relative;
             display: block;
-            padding: 0 0 ($o-we-sidebar-content-block-spacing * 1.5) 0;
-            background-color: $o-we-bg-lighter;
+            padding: 0 0 ($x-we-sidebar-content-block-spacing * 1.5) 0;
+            background-color: $x-we-bg-lighter;
 
             > we-title {
                 display: flex;
                 align-items: center;
-                padding: $o-we-sidebar-content-block-spacing * .3 $o-we-sidebar-content-padding-base 0 $o-we-sidebar-content-indent;
-                background-color: $o-we-bg-light;
-                font-size: $o-we-sidebar-content-main-title-font-size;
+                padding: $x-we-sidebar-content-block-spacing * .3 $x-we-sidebar-content-padding-base 0 $x-we-sidebar-content-indent;
+                background-color: $x-we-bg-light;
+                font-size: $x-we-sidebar-content-main-title-font-size;
 
                 > span {
-                    @include o-text-overflow();
+                    @include x-text-overflow();
                     flex: 1 1 auto; // Make it full-width so that it is easier to click on
                     cursor: pointer;
 
-                    color: $o-we-sidebar-content-main-title-color !important;
-                    line-height: $o-we-sidebar-content-main-title-height;
+                    color: $x-we-sidebar-content-main-title-color !important;
+                    line-height: $x-we-sidebar-content-main-title-height;
                 }
 
                 > we-top-button-group {
@@ -931,14 +931,14 @@
                     }
                     we-button {
                         margin-top: 0 !important;
-                        margin-left: $o-we-sidebar-content-field-multi-spacing;
-                        padding: 0 $o-we-sidebar-content-field-multi-spacing !important;
+                        margin-left: $x-we-sidebar-content-field-multi-spacing;
+                        padding: 0 $x-we-sidebar-content-field-multi-spacing !important;
 
-                        &.fa, &.o_we_icon_button {
+                        &.fa, &.x_we_icon_button {
                             box-sizing: content-box;
                             width: 1.29em; // Fix width and override potential fa-fw
                             padding: 0 0.15em !important;
-                            margin-left: $o-we-sidebar-content-field-label-spacing;
+                            margin-left: $x-we-sidebar-content-field-label-spacing;
                             text-align: center;
                             justify-content: center;
                         }
@@ -946,7 +946,7 @@
                 }
             }
 
-            &.o_we_outdated_block_options {
+            &.x_we_outdated_block_options {
                 // Outdated block options
                 padding: 0 !important;
 
@@ -966,7 +966,7 @@
         we-customizeblock-option {
             position: relative;
             display: block;
-            padding: 0 $o-we-sidebar-content-padding-base 0 $o-we-sidebar-content-indent;
+            padding: 0 $x-we-sidebar-content-padding-base 0 $x-we-sidebar-content-indent;
 
             .dropdown-menu {
                 // FIXME temporary fix for m2o option for example
@@ -974,35 +974,35 @@
             }
 
             > we-alert {
-                background-color: $o-we-color-info;
+                background-color: $x-we-color-info;
                 display: block;
-                padding: $o-we-sidebar-content-field-label-spacing;
+                padding: $x-we-sidebar-content-field-label-spacing;
 
                 we-title {
-                    margin-bottom: $o-we-sidebar-content-field-label-spacing;
+                    margin-bottom: $x-we-sidebar-content-field-label-spacing;
                     text-transform: uppercase;
                     font-weight: bold;
                 }
             }
 
             > we-title {
-                margin-bottom: $o-we-sidebar-content-field-spacing * -0.5;
-                font-size: $o-we-sidebar-font-size + 1;
-                color: $o-we-fg-lighter;
+                margin-bottom: $x-we-sidebar-content-field-spacing * -0.5;
+                font-size: $x-we-sidebar-font-size + 1;
+                color: $x-we-fg-lighter;
                 font-weight: 500;
 
                 &:not(:first-child) {
-                    margin-top: $o-we-sidebar-content-field-spacing * 2;
+                    margin-top: $x-we-sidebar-content-field-spacing * 2;
                 }
             }
         }
 
-        .o_we_fold_icon {
-            @include o-position-absolute(0, 100%, 0, -$o-we-sidebar-content-indent);
+        .x_we_fold_icon {
+            @include x-position-absolute(0, 100%, 0, -$x-we-sidebar-content-indent);
             display: flex;
             justify-content: center;
             align-items: center;
-            width: $o-we-sidebar-content-indent;
+            width: $x-we-sidebar-content-indent;
 
             @extend %we-generic-link;
         }
@@ -1011,30 +1011,30 @@
         // User Value Widgets
         //----------------------------------------------------------------------
 
-        .o_we_user_value_widget {
-            @extend %o-we-inline;
-            margin-top: $o-we-sidebar-content-field-spacing;
+        .x_we_user_value_widget {
+            @extend %x-we-inline;
+            margin-top: $x-we-sidebar-content-field-spacing;
 
             > div {
                 display: flex;
                 align-items: center;
-                min-height: $o-we-sidebar-content-field-height;
+                min-height: $x-we-sidebar-content-field-height;
             }
         }
 
-        .o_we_large > div {
+        .x_we_large > div {
             flex: 1 1 auto !important;
             width: 100%;
         }
 
         // Buttons
-        we-button.o_we_user_value_widget {
+        we-button.x_we_user_value_widget {
             > div {
                 // Needed otherwise cannot work because of flex display
-                @include o-text-overflow(block);
-                min-height: $o-we-sidebar-content-field-height - 2 * $o-we-sidebar-content-field-border-width;
+                @include x-text-overflow(block);
+                min-height: $x-we-sidebar-content-field-height - 2 * $x-we-sidebar-content-field-border-width;
                 &, > .fa {
-                    line-height: $o-we-sidebar-content-field-height - 2 * $o-we-sidebar-content-field-border-width;
+                    line-height: $x-we-sidebar-content-field-height - 2 * $x-we-sidebar-content-field-border-width;
                 }
                 > img {
                     margin-bottom: 1px; // Not sure why but not really centered otherwise
@@ -1052,7 +1052,7 @@
 
         we-button {
             // Prevent icon buttons to shrink
-            &.o_we_icon_button, &.fa {
+            &.x_we_icon_button, &.fa {
                 flex: 0 0 auto;
             }
             // Buttons being `fa-fw`, prevent font-awesome hardcoded width
@@ -1064,8 +1064,8 @@
         }
 
         // Checkboxes
-        we-button.o_we_checkbox_wrapper.o_we_user_value_widget {
-            min-width: $o-we-sidebar-content-field-toggle-width;
+        we-button.x_we_checkbox_wrapper.x_we_user_value_widget {
+            min-width: $x-we-sidebar-content-field-toggle-width;
             padding: 0;
             border: none;
             background: none;
@@ -1076,47 +1076,47 @@
             }
             > div {
                 display: flex;
-                min-height: $o-we-sidebar-content-field-height;
-                line-height: $o-we-sidebar-content-field-height;
+                min-height: $x-we-sidebar-content-field-height;
+                line-height: $x-we-sidebar-content-field-height;
             }
             we-checkbox {
                 flex: 0 0 auto;
                 display: flex;
                 align-items: center;
-                width: $o-we-sidebar-content-field-toggle-width;
-                height: $o-we-sidebar-content-field-toggle-height;
-                background-color: $o-we-sidebar-content-field-toggle-bg;
+                width: $x-we-sidebar-content-field-toggle-width;
+                height: $x-we-sidebar-content-field-toggle-height;
+                background-color: $x-we-sidebar-content-field-toggle-bg;
                 border-radius: 10rem;
                 cursor: pointer;
 
                 &::after {
                     content: "";
                     display: block;
-                    width: $o-we-sidebar-content-field-toggle-control-width;
-                    height: $o-we-sidebar-content-field-toggle-control-height;
+                    width: $x-we-sidebar-content-field-toggle-control-width;
+                    height: $x-we-sidebar-content-field-toggle-control-height;
                     border-radius: 10rem;
-                    background-color: $o-we-sidebar-content-field-toggle-control-bg;
+                    background-color: $x-we-sidebar-content-field-toggle-control-bg;
                 }
             }
             &.active we-checkbox {
-                background-color: $o-we-sidebar-content-field-toggle-active-bg;
+                background-color: $x-we-sidebar-content-field-toggle-active-bg;
                 justify-content: flex-end;
             }
             &.active, &:hover {
-                color: $o-we-sidebar-content-field-clickable-color;
+                color: $x-we-sidebar-content-field-clickable-color;
             }
         }
 
         // Selection (select and button groups)
         we-selection-items {
-            .o_we_user_value_widget {
+            .x_we_user_value_widget {
                 margin-top: 0;
                 flex-grow: 1;
             }
         }
 
         // Selects
-        we-select.o_we_user_value_widget {
+        we-select.x_we_user_value_widget {
             position: relative;
 
             &[data-disabled] {
@@ -1126,35 +1126,35 @@
                 }
             }
 
-            &:not(.o_we_icon_select) we-toggler {
+            &:not(.x_we_icon_select) we-toggler {
                 @include large-component();
             }
-            &:not(.o_we_select_pager).o_we_widget_opened .o_we_dropdown_caret {
+            &:not(.x_we_select_pager).x_we_widget_opened .x_we_dropdown_caret {
                 position: relative;
                 display: block;
                 align-self: flex-end;
 
                 &::before, &::after {
                     content: '';
-                    $-toggler-caret-size: 2 * $o-we-sidebar-content-field-control-item-spacing + $o-we-sidebar-content-field-control-item-size;
-                    @include o-position-absolute(100%, $-toggler-caret-size);
+                    $-toggler-caret-size: 2 * $x-we-sidebar-content-field-control-item-spacing + $x-we-sidebar-content-field-control-item-size;
+                    @include x-position-absolute(100%, $-toggler-caret-size);
                     z-index: $zindex-dropdown + 1;
                     transform: translateX(50%);
-                    margin-top: $o-we-dropdown-caret-spacing;
-                    border-bottom: ($o-we-item-spacing + $o-we-sidebar-content-field-dropdown-border-width - $o-we-dropdown-caret-spacing) solid $o-we-dropdown-border-color;
-                    border-left: $o-we-item-spacing solid transparent;
-                    border-right: $o-we-item-spacing solid transparent;
+                    margin-top: $x-we-dropdown-caret-spacing;
+                    border-bottom: ($x-we-item-spacing + $x-we-sidebar-content-field-dropdown-border-width - $x-we-dropdown-caret-spacing) solid $x-we-dropdown-border-color;
+                    border-left: $x-we-item-spacing solid transparent;
+                    border-right: $x-we-item-spacing solid transparent;
                 }
                 &::after {
-                    border-bottom-color: $o-we-sidebar-content-field-dropdown-item-bg;
-                    border-left-width: ($o-we-item-spacing - 1px);
-                    border-right-width: ($o-we-item-spacing - 1px);
+                    border-bottom-color: $x-we-sidebar-content-field-dropdown-item-bg;
+                    border-left-width: ($x-we-item-spacing - 1px);
+                    border-right-width: ($x-we-item-spacing - 1px);
                 }
             }
             // Special buttons (e.g. remove/position) next to the we-select
             // should be toned down. Also makes sure that only one button is
             // targeted, and that should be the last one.
-            &:not(.o_we_so_color_palette) ~ we-button:not(:hover):not(.o_we_image_shape_remove):last-child {
+            &:not(.x_we_so_color_palette) ~ we-button:not(:hover):not(.x_we_image_shape_remove):last-child {
                 background: none;
             }
 
@@ -1162,72 +1162,72 @@
                 content: attr(data-placeholder-text);
             }
             we-selection-items {
-                &:not(.o_we_has_pager)  {
-                    @include o-position-absolute(100%, 0, auto, 0);
+                &:not(.x_we_has_pager)  {
+                    @include x-position-absolute(100%, 0, auto, 0);
                     z-index: $zindex-dropdown;
                     max-height: 600px;
                     overflow-y: auto;
                 }
-                &.o_we_has_pager {
-                    $o-offset-total-topbar: calc(#{$o-we-sidebar-top-height} + #{$o-we-sidebar-tabs-height});
+                &.x_we_has_pager {
+                    $x-offset-total-topbar: calc(#{$x-we-sidebar-top-height} + #{$x-we-sidebar-tabs-height});
 
-                    width: $o-we-sidebar-width;
-                    max-height: calc(100% - #{$o-offset-total-topbar});
-                    margin-top: $o-offset-total-topbar;
+                    width: $x-we-sidebar-width;
+                    max-height: calc(100% - #{$x-offset-total-topbar});
+                    margin-top: $x-offset-total-topbar;
 
                     we-title {
-                        padding: $o-we-sidebar-content-block-spacing * .3 $o-we-sidebar-content-padding-base 0 $o-we-sidebar-content-indent;
-                        background-color: $o-we-bg-light;
-                        line-height: $o-we-sidebar-content-main-title-height;
+                        padding: $x-we-sidebar-content-block-spacing * .3 $x-we-sidebar-content-padding-base 0 $x-we-sidebar-content-indent;
+                        background-color: $x-we-bg-light;
+                        line-height: $x-we-sidebar-content-main-title-height;
                     }
-                    .o_pager_nav {
-                        background-color: $o-we-bg-light;
+                    .x_pager_nav {
+                        background-color: $x-we-bg-light;
 
                         > div:first-child {
-                            padding-left: $o-we-item-spacing * 1.5;
-                            padding-top: $o-we-item-spacing;
+                            padding-left: $x-we-item-spacing * 1.5;
+                            padding-top: $x-we-item-spacing;
                         }
                     }
-                    .o_pager_nav_title {
-                        padding-left: $o-we-item-spacing * 1.5;
+                    .x_pager_nav_title {
+                        padding-left: $x-we-item-spacing * 1.5;
                     }
-                    .o_pager_nav_angle {
+                    .x_pager_nav_angle {
                         @extend %we-generic-clickable;
-                        @include button-variant($o-we-bg-light, $o-we-bg-light);
-                        padding: $o-we-item-spacing / 2;
-                        font-size: $o-we-sidebar-font-size * 1.4;
+                        @include button-variant($x-we-bg-light, $x-we-bg-light);
+                        padding: $x-we-item-spacing / 2;
+                        font-size: $x-we-sidebar-font-size * 1.4;
                     }
-                    .o_pager_nav_btn {
+                    .x_pager_nav_btn {
                         @extend %we-generic-tab-button;
 
                         &:focus {
                             box-shadow: none;
                         }
                     }
-                    .o_pager_container {
+                    .x_pager_container {
                         overflow-y: scroll;
                         scroll-behavior: smooth;
-                        background-color: $o-we-bg-lighter;
+                        background-color: $x-we-bg-lighter;
                     }
                 }
 
-                &:not(.dropdown-menu):not(.o_we_has_pager) {
-                    margin-top: $o-we-sidebar-content-field-dropdown-spacing;
+                &:not(.dropdown-menu):not(.x_we_has_pager) {
+                    margin-top: $x-we-sidebar-content-field-dropdown-spacing;
                 }
 
                 &:empty {
-                    line-height: $o-we-sidebar-content-field-dropdown-item-height;
-                    background-color: $o-we-sidebar-content-field-dropdown-item-bg;
-                    color: $o-we-sidebar-content-field-dropdown-item-color;
+                    line-height: $x-we-sidebar-content-field-dropdown-item-height;
+                    background-color: $x-we-sidebar-content-field-dropdown-item-bg;
+                    color: $x-we-sidebar-content-field-dropdown-item-color;
                     // Padding from we-icon-button mixin.
-                    padding-left: 2 * $o-we-sidebar-content-field-control-item-spacing + $o-we-sidebar-content-field-control-item-size;
+                    padding-left: 2 * $x-we-sidebar-content-field-control-item-spacing + $x-we-sidebar-content-field-control-item-size;
 
                     &::before {
                         content: attr(data-placeholder-text);
                     }
                 }
                 > we-title {
-                    line-height: $o-we-sidebar-content-field-dropdown-item-height;
+                    line-height: $x-we-sidebar-content-field-dropdown-item-height;
                 }
 
                 > we-button {
@@ -1235,8 +1235,8 @@
                     border: none;
                     background: none;
                     background-clip: padding-box;
-                    background-color: $o-we-sidebar-content-field-dropdown-item-bg;
-                    color: $o-we-sidebar-content-field-dropdown-item-color;
+                    background-color: $x-we-sidebar-content-field-dropdown-item-bg;
+                    color: $x-we-sidebar-content-field-dropdown-item-color;
                     border-radius: 0;
                     text-align: left;
 
@@ -1245,14 +1245,14 @@
                     }
 
                     > div, > we-title {
-                        line-height: $o-we-sidebar-content-field-dropdown-item-height;
+                        line-height: $x-we-sidebar-content-field-dropdown-item-height;
 
                         img, svg {
                             max-width: 100%;
                         }
                     }
 
-                    &.o_we_badge_at_end > div {
+                    &.x_we_badge_at_end > div {
                         display: flex;
                         width: 100%;
                         justify-content: space-between;
@@ -1264,20 +1264,20 @@
                         // option preview should switch from the first button's
                         // option to the second one without reset to selected
                         // state in between.
-                        border-top: $o-we-sidebar-content-field-dropdown-item-spacing solid transparent;
+                        border-top: $x-we-sidebar-content-field-dropdown-item-spacing solid transparent;
                     }
 
                     &:hover {
-                        background-color: $o-we-sidebar-content-field-dropdown-item-bg-hover;
-                        color: $o-we-sidebar-content-field-dropdown-item-hover-color;
+                        background-color: $x-we-sidebar-content-field-dropdown-item-bg-hover;
+                        color: $x-we-sidebar-content-field-dropdown-item-hover-color;
                     }
                     &.active {
                         @include we-icon-button('\f00c', $align: left);
-                        background-color: $o-we-sidebar-content-field-dropdown-item-active-bg;
-                        color: $o-we-sidebar-content-field-dropdown-item-active-color;
+                        background-color: $x-we-sidebar-content-field-dropdown-item-active-bg;
+                        color: $x-we-sidebar-content-field-dropdown-item-active-color;
 
                         &:after {
-                            color: $o-we-accent;
+                            color: $x-we-accent;
                         }
                     }
                 }
@@ -1285,27 +1285,27 @@
 
             // When the dropdown or the colorpicker is displayed above the
             // selector.
-            &.o_we_select_dropdown_up {
+            &.x_we_select_dropdown_up {
 
                 we-selection-items {
                     top: auto !important;
                     bottom: 100% !important;
-                    margin-bottom: $o-we-sidebar-content-field-dropdown-spacing !important;
+                    margin-bottom: $x-we-sidebar-content-field-dropdown-spacing !important;
                 }
-                .o_we_dropdown_caret {
+                .x_we_dropdown_caret {
                     align-self: flex-start !important;
 
                     &::before, &::after {
                         top: auto !important;
                         bottom: 100% !important;
-                        margin-bottom: $o-we-dropdown-caret-spacing;
+                        margin-bottom: $x-we-dropdown-caret-spacing;
                         transform: rotate(180deg) translateX(-50%) !important;
                     }
                 }
-                &.o_we_so_color_palette .o_we_dropdown_caret {
+                &.x_we_so_color_palette .x_we_dropdown_caret {
 
                     &::before, &::after {
-                        margin-bottom: $o-we-dropdown-caret-spacing / 2;
+                        margin-bottom: $x-we-dropdown-caret-spacing / 2;
                     }
                 }
             }
@@ -1313,13 +1313,13 @@
             we-select-page {
                 display: grid;
                 grid-template-columns: repeat(4, 1fr);
-                gap: $o-we-item-spacing / 2;
-                padding: $o-we-item-spacing;
-                background-color: $o-we-bg-lighter;
+                gap: $x-we-item-spacing / 2;
+                padding: $x-we-item-spacing;
+                background-color: $x-we-bg-lighter;
 
                 we-button {
-                    @extend %o-preview-alpha-background;
-                    padding: $o-we-item-spacing;
+                    @extend %x-preview-alpha-background;
+                    padding: $x-we-item-spacing;
                     background-color: transparent;
                 }
                 // For background shapes
@@ -1333,9 +1333,9 @@
                     }
                 }
                 we-button.active {
-                    outline: 4px solid $o-we-color-success;
+                    outline: 4px solid $x-we-color-success;
                     outline-offset: -4px;
-                    background-color: rgba($o-we-color-success, 0.2);
+                    background-color: rgba($x-we-color-success, 0.2);
                 }
                 img {
                     width: 100%;
@@ -1344,27 +1344,27 @@
                 }
             }
             // A modifier applied on `<we-select/>` to give it a grid appearance.
-            &.o_we_select_grid {
+            &.x_we_select_grid {
                 we-selection-items {
                     we-button {
-                        padding: $o-we-sidebar-content-padding-base * 2 $o-we-sidebar-content-padding-base / 2;
-                        border: $o-we-item-border-width solid $o-we-bg-darkest;
+                        padding: $x-we-sidebar-content-padding-base * 2 $x-we-sidebar-content-padding-base / 2;
+                        border: $x-we-item-border-width solid $x-we-bg-darkest;
                         border-radius: 2px;
                         justify-content: center;
 
                         &.active {
-                            border: 2px solid $o-we-color-success !important;
+                            border: 2px solid $x-we-color-success !important;
                         }
                         // Text highlight related style.
                         &[data-set-text-highlight] {
                             --text-highlight-width: .15em;
-                            --text-highlight-color: #{$o-we-fg-light};
+                            --text-highlight-color: #{$x-we-fg-light};
 
                             > div {
                                 flex: none;
                                 position: relative;
                                 width: 60%;
-                                font-size: $o-we-sidebar-font-size * 1.3;
+                                font-size: $x-we-sidebar-font-size * 1.3;
                                 font-weight: bold;
                                 overflow: visible;
                                 isolation: isolate;
@@ -1379,63 +1379,63 @@
             }
         }
 
-        we-button.o_we_image_shape_remove {
+        we-button.x_we_image_shape_remove {
             div {
                 display: flex;
             }
         }
 
         // Button groups
-        we-button-group.o_we_user_value_widget {
+        we-button-group.x_we_user_value_widget {
             we-selection-items {
                 display: flex;
                 flex-grow: 1;
                 max-width: 100%;
 
                 we-button {
-                    padding: 0 $o-we-sidebar-content-field-button-group-button-spacing;
+                    padding: 0 $x-we-sidebar-content-field-button-group-button-spacing;
                     border-radius: 0;
 
                     + we-button {
                         border-left: none;
                     }
                     &:first-child, .active:first-child {
-                        @include border-start-radius($o-we-sidebar-content-field-border-radius);
+                        @include border-start-radius($x-we-sidebar-content-field-border-radius);
                     }
                     &:last-child, .active:last-child {
-                        @include border-end-radius($o-we-sidebar-content-field-border-radius);
+                        @include border-end-radius($x-we-sidebar-content-field-border-radius);
                     }
                 }
             }
         }
         // Only when main option (not in a we-row or something like that...)
-        we-customizeblock-option > we-button-group.o_we_user_value_widget we-selection-items {
+        we-customizeblock-option > we-button-group.x_we_user_value_widget we-selection-items {
             @include large-component();
 
             we-button {
                 display: flex;
                 justify-content: center;
                 flex: 1 1 percentage(1/4);
-                padding: ($o-we-sidebar-content-field-button-group-button-spacing / 4) ($o-we-sidebar-content-field-button-group-button-spacing / 3);
+                padding: ($x-we-sidebar-content-field-button-group-button-spacing / 4) ($x-we-sidebar-content-field-button-group-button-spacing / 3);
             }
         }
 
         // Inputs
-        we-input.o_we_user_value_widget {
+        we-input.x_we_user_value_widget {
             @extend %we-generic-text-input;
             > div {
                 flex: 0 1 auto;
-                width: $o-we-sidebar-content-field-input-max-width;
+                width: $x-we-sidebar-content-field-input-max-width;
             }
             input {
                 flex: 1 1 auto;
                 width: 0;
                 min-width: 2ch;
-                height: $o-we-sidebar-content-field-height - 2 * $o-we-sidebar-content-field-border-width;
-                font-family: $o-we-sidebar-content-field-input-font-family;
+                height: $x-we-sidebar-content-field-height - 2 * $x-we-sidebar-content-field-border-width;
+                font-family: $x-we-sidebar-content-field-input-font-family;
 
                 &::placeholder {
-                    color: $o-we-sidebar-content-field-control-item-color;
+                    color: $x-we-sidebar-content-field-control-item-color;
                 }
                 &.datetimepicker-input.text-primary {
                     color: inherit !important;
@@ -1443,42 +1443,42 @@
             }
             span {
                 flex: 0 0 auto;
-                padding-right: $o-we-sidebar-content-field-label-spacing;
-                font-size: $o-we-sidebar-content-field-input-unit-font-size;
-                color: $o-we-sidebar-content-field-control-item-color;
+                padding-right: $x-we-sidebar-content-field-label-spacing;
+                font-size: $x-we-sidebar-content-field-input-unit-font-size;
+                color: $x-we-sidebar-content-field-control-item-color;
             }
         }
 
         // Color Pickers
-        .o_we_so_color_palette.o_we_user_value_widget {
-            .o_we_color_preview {
-                @extend %o-preview-alpha-background;
+        .x_we_so_color_palette.x_we_user_value_widget {
+            .x_we_color_preview {
+                @extend %x-preview-alpha-background;
                 flex: 0 0 auto;
                 display: block;
-                width: $o-we-sidebar-content-field-colorpicker-size;
-                height: $o-we-sidebar-content-field-colorpicker-size;
-                border: $o-we-sidebar-content-field-border-width solid $o-we-bg-darkest;
+                width: $x-we-sidebar-content-field-colorpicker-size;
+                height: $x-we-sidebar-content-field-colorpicker-size;
+                border: $x-we-sidebar-content-field-border-width solid $x-we-bg-darkest;
                 border-radius: 10rem;
                 cursor: pointer;
 
                 &::after {
-                    box-shadow: $o-we-sidebar-content-field-colorpicker-shadow;
+                    box-shadow: $x-we-sidebar-content-field-colorpicker-shadow;
                 }
             }
 
-            &.o_we_widget_opened {
+            &.x_we_widget_opened {
 
-                .o_we_color_preview {
-                    border: 2px solid $o-we-accent;
+                .x_we_color_preview {
+                    border: 2px solid $x-we-accent;
                 }
 
                 // "span" added to make the selector more specific
-                span.o_we_dropdown_caret {
+                span.x_we_dropdown_caret {
                     &::before, &::after {
-                        right: $o-we-sidebar-content-field-colorpicker-size / 2;
+                        right: $x-we-sidebar-content-field-colorpicker-size / 2;
                     }
                     &::after {
-                        border-bottom-width: ($o-we-item-spacing + $o-we-sidebar-content-field-dropdown-border-width - $o-we-dropdown-caret-spacing) + 1px; // 1px = colorpicker inset box-shadow...
+                        border-bottom-width: ($x-we-item-spacing + $x-we-sidebar-content-field-dropdown-border-width - $x-we-dropdown-caret-spacing) + 1px; // 1px = colorpicker inset box-shadow...
                     }
                 }
             }
@@ -1503,13 +1503,13 @@
                         color: inherit;
                         height: 100%;
 
-                        &.o_we_matrix_remove_col, &.o_we_matrix_remove_row {
+                        &.x_we_matrix_remove_col, &.x_we_matrix_remove_row {
                             display: none;
                         }
                     }
                     input {
-                        border: $o-we-sidebar-content-field-border-width solid $o-we-sidebar-content-field-border-color;
-                        background-color: $o-we-sidebar-content-field-input-bg;
+                        border: $x-we-sidebar-content-field-border-width solid $x-we-sidebar-content-field-border-color;
+                        background-color: $x-we-sidebar-content-field-input-bg;
                         color: inherit;
                         font-size: 12px;
                         width: 100%;
@@ -1525,20 +1525,20 @@
         }
 
         // Progress bar widget
-        we-range.o_we_user_value_widget {
+        we-range.x_we_user_value_widget {
             &[data-display-range-value] {
                 input[type="range"] {
                     // Needed because without it the output overflows to the right
                     // and makes a horizontal scrollbar appear on
-                    // 'o_we_customize_panel' if 'o_we_customize_panel' already has
+                    // 'x_we_customize_panel' if 'x_we_customize_panel' already has
                     // a vertical scrollbar.
                     min-width: 0;
                 }
             }
             input[type="range"] {
                 @include large-component();
-                height: $o-we-sidebar-content-field-height;
-                padding: 0 $o-we-item-border-width 0 0;
+                height: $x-we-sidebar-content-field-height;
+                padding: 0 $x-we-item-border-width 0 0;
                 background-color: transparent;
                 appearance: none;
 
@@ -1553,25 +1553,25 @@
                     border: 0;
                 }
                 &::-webkit-slider-thumb {
-                    width: $o-we-sidebar-content-field-progress-control-height;
-                    height: $o-we-sidebar-content-field-progress-control-height;
-                    margin-top: ($o-we-sidebar-content-field-progress-height - $o-we-sidebar-content-field-progress-control-height) / 2;
+                    width: $x-we-sidebar-content-field-progress-control-height;
+                    height: $x-we-sidebar-content-field-progress-control-height;
+                    margin-top: ($x-we-sidebar-content-field-progress-height - $x-we-sidebar-content-field-progress-control-height) / 2;
                     border: none;
                     border-radius: 10rem;
-                    background-color: $o-we-sidebar-content-field-progress-active-color;
+                    background-color: $x-we-sidebar-content-field-progress-active-color;
                     box-shadow: none;
                     appearance: none;
 
                     &:active {
-                        background-color: $o-we-sidebar-content-field-progress-active-color;
+                        background-color: $x-we-sidebar-content-field-progress-active-color;
                     }
                 }
                 &::-webkit-slider-runnable-track {
                     width: 100%;
-                    height: $o-we-sidebar-content-field-progress-height;
+                    height: $x-we-sidebar-content-field-progress-height;
                     cursor: pointer;
                     // Unfortunately, Chrome does not support customizing the lower part of the track
-                    background-color: $o-we-sidebar-content-field-progress-color;
+                    background-color: $x-we-sidebar-content-field-progress-color;
                     border-color: transparent;
                     border-radius: 10rem;
                     box-shadow: none;
@@ -1580,82 +1580,82 @@
                     // z-index: 1000;
                 }
                 &::-moz-range-thumb {
-                    width: $o-we-sidebar-content-field-progress-control-height;
-                    height: $o-we-sidebar-content-field-progress-control-height;
+                    width: $x-we-sidebar-content-field-progress-control-height;
+                    height: $x-we-sidebar-content-field-progress-control-height;
                     border: none;
                     border-radius: 10rem;
-                    background-color: $o-we-sidebar-content-field-progress-active-color;
+                    background-color: $x-we-sidebar-content-field-progress-active-color;
                     box-shadow: none;
                     appearance: none;
 
                     &:active {
-                        background-color: $o-we-sidebar-content-field-progress-active-color;
+                        background-color: $x-we-sidebar-content-field-progress-active-color;
                     }
                 }
                 &::-moz-range-track {
                     width: 100%;
-                    height: $o-we-sidebar-content-field-progress-height;
+                    height: $x-we-sidebar-content-field-progress-height;
                     cursor: pointer;
-                    background-color: $o-we-sidebar-content-field-progress-color;
+                    background-color: $x-we-sidebar-content-field-progress-color;
                     border-color: transparent;
                     border-radius: 10rem;
                     box-shadow: none;
                 }
                 &::-moz-range-progress {
-                    background-color: $o-we-sidebar-content-field-progress-active-color;
-                    height: $o-we-sidebar-content-field-progress-height;
+                    background-color: $x-we-sidebar-content-field-progress-active-color;
+                    height: $x-we-sidebar-content-field-progress-height;
                     border-color: transparent;
                     border-radius: 10rem;
                 }
                 &::-ms-thumb {
-                    width: $o-we-sidebar-content-field-progress-control-height;
-                    height: $o-we-sidebar-content-field-progress-control-height;
+                    width: $x-we-sidebar-content-field-progress-control-height;
+                    height: $x-we-sidebar-content-field-progress-control-height;
                     margin-top: 0;
                     margin-right: 0;
                     margin-left: 0;
                     border: none;
                     border-radius: 10rem;
-                    background-color: $o-we-sidebar-content-field-progress-active-color;
+                    background-color: $x-we-sidebar-content-field-progress-active-color;
                     box-shadow: none;
                     appearance: none;
 
                     &:active {
-                        background-color: $o-we-sidebar-content-field-progress-active-color;
+                        background-color: $x-we-sidebar-content-field-progress-active-color;
                     }
                 }
                 &::-ms-track {
                     width: 100%;
-                    height: $o-we-sidebar-content-field-progress-height;
+                    height: $x-we-sidebar-content-field-progress-height;
                     cursor: pointer;
                     background-color: transparent;
                     border-color: transparent;
-                    border-width: $o-we-sidebar-content-field-progress-control-height / 2;
+                    border-width: $x-we-sidebar-content-field-progress-control-height / 2;
                     box-shadow: none;
                 }
                 &::-ms-fill-lower {
-                    background-color: $o-we-sidebar-content-field-progress-active-color;
+                    background-color: $x-we-sidebar-content-field-progress-active-color;
                     border-radius: 10rem;
                     @include border-radius($form-range-track-border-radius);
                 }
                 &::-ms-fill-upper {
-                    background-color: $o-we-sidebar-content-field-progress-color;
+                    background-color: $x-we-sidebar-content-field-progress-color;
                     border-radius: 10rem;
                 }
 
-                &.o_we_inverted_range {
+                &.x_we_inverted_range {
                     transform: rotate(180deg);
 
                     &::-moz-range-track {
-                        background-color: $o-we-sidebar-content-field-progress-active-color;
+                        background-color: $x-we-sidebar-content-field-progress-active-color;
                     }
                     &::-moz-range-progress {
-                        background-color: $o-we-sidebar-content-field-progress-color;
+                        background-color: $x-we-sidebar-content-field-progress-color;
                     }
                     &::-ms-fill-lower {
-                        background-color: $o-we-sidebar-content-field-progress-color;
+                        background-color: $x-we-sidebar-content-field-progress-color;
                     }
                     &::-ms-fill-upper {
-                        background-color: $o-we-sidebar-content-field-progress-active-color;
+                        background-color: $x-we-sidebar-content-field-progress-active-color;
                     }
                 }
             }
@@ -1666,7 +1666,7 @@
             > div {
                 flex-flow: row wrap;
             }
-            .o_we_table_wrapper {
+            .x_we_table_wrapper {
                 width: 100%;
                 max-height: 200px;
                 overflow-y: auto;
@@ -1674,19 +1674,19 @@
                 table {
                     table-layout: auto;
                     width: 100%;
-                    margin-bottom: $o-we-sidebar-content-field-spacing / 2;
+                    margin-bottom: $x-we-sidebar-content-field-spacing / 2;
 
                     &:empty {
                         margin-bottom: 0;
                     }
                     input {
                         width: 100%;
-                        border: $o-we-sidebar-content-field-border-width solid $o-we-sidebar-content-field-border-color;
-                        border-radius: $o-we-sidebar-content-field-border-radius;
-                        padding: 0 $o-we-sidebar-content-field-clickable-spacing;
-                        background-color: $o-we-sidebar-content-field-input-bg;
+                        border: $x-we-sidebar-content-field-border-width solid $x-we-sidebar-content-field-border-color;
+                        border-radius: $x-we-sidebar-content-field-border-radius;
+                        padding: 0 $x-we-sidebar-content-field-clickable-spacing;
+                        background-color: $x-we-sidebar-content-field-input-bg;
                         color: inherit;
-                        font-family: $o-we-sidebar-content-field-input-font-family;
+                        font-family: $x-we-sidebar-content-field-input-font-family;
                     }
                     tr {
                         // Since the sortable list's <tr> loses its connection with
@@ -1699,25 +1699,25 @@
                     }
                     td {
                         flex-grow: 1;
-                        padding-bottom: $o-we-sidebar-content-field-spacing / 2;
+                        padding-bottom: $x-we-sidebar-content-field-spacing / 2;
 
-                        &:not(.o_we_list_record_name) {
+                        &:not(.x_we_list_record_name) {
                             flex-grow: 0;
                         }
 
-                        we-button.o_we_checkbox_wrapper {
+                        we-button.x_we_checkbox_wrapper {
                             margin: 0 0 0 0.3em;
                         }
                     }
                 }
             }
-            .o_we_user_value_widget {
+            .x_we_user_value_widget {
                 flex: 1 1 auto;
             }
         }
 
         // Multi widgets
-        we-multi.o_we_user_value_widget {
+        we-multi.x_we_user_value_widget {
             margin-top: 0;
 
             > div {
@@ -1730,13 +1730,13 @@
         }
 
         // Many2one search
-        .o_we_m2o_search {
-            background-color: $o-we-dropdown-item-bg;
+        .x_we_m2o_search {
+            background-color: $x-we-dropdown-item-bg;
             flex-grow: 1 !important;
             display: flex;
             align-items: center;
             margin-bottom: 1px;
-            border-radius: $o-we-sidebar-content-field-border-radius;
+            border-radius: $x-we-sidebar-content-field-border-radius;
             padding: .25em .5em;
 
             &::before {
@@ -1749,38 +1749,38 @@
             input {
                 flex: 1 1 auto;
                 color: inherit;
-                border: $o-we-sidebar-content-field-border-width solid $o-we-sidebar-content-field-border-color;
-                border-radius: $o-we-sidebar-content-field-border-radius;
-                background-color: $o-we-sidebar-content-field-input-bg;
-                padding: 1px $o-we-sidebar-content-field-clickable-spacing;
+                border: $x-we-sidebar-content-field-border-width solid $x-we-sidebar-content-field-border-color;
+                border-radius: $x-we-sidebar-content-field-border-radius;
+                background-color: $x-we-sidebar-content-field-input-bg;
+                padding: 1px $x-we-sidebar-content-field-clickable-spacing;
 
                 &:focus {
                     outline: none;
-                    border-color: $o-we-sidebar-content-field-input-border-color;
+                    border-color: $x-we-sidebar-content-field-input-border-color;
                 }
                 &::placeholder {
-                    color: $o-we-sidebar-content-field-control-item-color;
+                    color: $x-we-sidebar-content-field-control-item-color;
                 }
             }
         }
 
         // Many2one search more indicator
-        .o_we_m2o_search_more {
-            color: var(--o-cc1-btn-primary);
+        .x_we_m2o_search_more {
+            color: var(--x-cc1-btn-primary);
             margin-top: 1px;
             width: 100%;
             cursor: pointer;
             padding-left: 2em;
-            line-height: $o-we-sidebar-content-field-height - 2 * $o-we-sidebar-content-field-border-width;
+            line-height: $x-we-sidebar-content-field-height - 2 * $x-we-sidebar-content-field-border-width;
         }
 
         // Many2one create
-        .o_we_m2o_create {
+        .x_we_m2o_create {
             margin-top: 1px;
         }
 
         // Many2many
-        .o_we_m2m {
+        .x_we_m2m {
             we-list, we-list > div, we-list we-select {
                 margin-top: 0;
                 max-width: 100%;
@@ -1796,20 +1796,20 @@
 
         we-row {
             position: relative;
-            @extend %o-we-inline;
-            margin-top: $o-we-sidebar-content-field-spacing;
+            @extend %x-we-inline;
+            margin-top: $x-we-sidebar-content-field-spacing;
 
-            .o_we_user_value_widget {
+            .x_we_user_value_widget {
                 margin-top: 0;
                 min-width: 4em; // Ideally rely on actual natural min-width, but does not work...
             }
-            we-button, .o_we_so_color_palette, we-button-group {
-                &.o_we_user_value_widget {
+            we-button, .x_we_so_color_palette, we-button-group {
+                &.x_we_user_value_widget {
                     min-width: auto; // ... except for these ones
                 }
             }
 
-            &.o_we_header_font_row > div {
+            &.x_we_header_font_row > div {
                 justify-content: space-between;
 
                 we-select {
@@ -1824,27 +1824,27 @@
                 align-items: center;
 
                 > :not(.d-none) ~ * {
-                    margin-left: $o-we-sidebar-content-field-multi-spacing;
+                    margin-left: $x-we-sidebar-content-field-multi-spacing;
                 }
             }
 
-            we-select.o_we_user_value_widget {
+            we-select.x_we_user_value_widget {
                 position: static;
             }
 
-            &.o_we_full_row > div {
+            &.x_we_full_row > div {
                 flex: 1 1 auto;
             }
 
-            &.o_short_title we-title, .o_short_title we-title {
+            &.x_short_title we-title, .x_short_title we-title {
                 width: unset !important;
                 padding-right: 0 !important;
             }
-            &.o_long_title we-title, .o_long_title we-title {
+            &.x_long_title we-title, .x_long_title we-title {
                 width: fit-content !important;
                 padding-right: 10px !important;
             }
-            &.o_design_tab_title {
+            &.x_design_tab_title {
                 margin-top: 15px;
 
                 we-title {
@@ -1855,13 +1855,13 @@
             // Add a margin between color pickers and button groups / widgets
             // when next to another without impacting the margin of sibling
             // color pickers
-            .o_we_so_color_palette.o_we_user_value_widget + .o_we_user_value_widget:not(.o_we_so_color_palette) {
-                margin-left: $o-we-sidebar-content-field-multi-spacing * 4 !important;
+            .x_we_so_color_palette.x_we_user_value_widget + .x_we_user_value_widget:not(.x_we_so_color_palette) {
+                margin-left: $x-we-sidebar-content-field-multi-spacing * 4 !important;
             }
 
             // For layout having button-group + we-select, to avoid the long
             // text to overflow the row.
-            &:has(div > we-button-group + we-select.o_grid) {
+            &:has(div > we-button-group + we-select.x_grid) {
                 we-button-group we-selection-items {
                     display: grid !important;
                     grid-template-columns: auto auto;
@@ -1869,7 +1869,7 @@
             }
         }
 
-        %o-we-inline {
+        %x-we-inline {
             display: flex;
             flex-flow: row wrap;
 
@@ -1879,26 +1879,26 @@
             > div {
                 flex: 1 1 auto;
                 min-width: 0;
-                margin-top: $o-we-sidebar-content-field-spacing;
+                margin-top: $x-we-sidebar-content-field-spacing;
 
                 svg {
                     margin: 0 auto;
                 }
             }
 
-            &:not(.o_we_fw) {
+            &:not(.x_we_fw) {
                 flex-flow: row nowrap;
                 align-items: center;
 
-                &:not(we-input):not(.o_we_so_color_palette) {
+                &:not(we-input):not(.x_we_so_color_palette) {
                     flex-grow: 1;
                 }
 
                 > we-title {
                     flex: 0 0 auto;
-                    @include o-text-overflow();
-                    width: $o-we-sidebar-content-field-label-width;
-                    padding-right: $o-we-sidebar-content-field-label-spacing;
+                    @include x-text-overflow();
+                    width: $x-we-sidebar-content-field-label-width;
+                    padding-right: $x-we-sidebar-content-field-label-spacing;
                 }
                 > div {
                     margin-top: 0;
@@ -1909,24 +1909,24 @@
         we-collapse {
             position: relative;
             display: block;
-            padding-left: $o-we-sidebar-content-indent;
-            padding-right: $o-we-sidebar-content-padding-base;
-            margin-right: -$o-we-sidebar-content-padding-base;
-            margin-left: -$o-we-sidebar-content-indent;
+            padding-left: $x-we-sidebar-content-indent;
+            padding-right: $x-we-sidebar-content-padding-base;
+            margin-right: -$x-we-sidebar-content-padding-base;
+            margin-left: -$x-we-sidebar-content-indent;
             // Allow inner margin to be considered inside the block + Visual space after/before previous/next widget + No flickering on opening
-            $-inner-spacing: ceil($o-we-sidebar-content-field-spacing / 2);
-            border-top: ($o-we-sidebar-content-field-spacing - $-inner-spacing) solid transparent;
-            padding-bottom: ($o-we-sidebar-content-field-spacing - $-inner-spacing);
-            margin-bottom: -($o-we-sidebar-content-field-spacing - $-inner-spacing);
+            $-inner-spacing: ceil($x-we-sidebar-content-field-spacing / 2);
+            border-top: ($x-we-sidebar-content-field-spacing - $-inner-spacing) solid transparent;
+            padding-bottom: ($x-we-sidebar-content-field-spacing - $-inner-spacing);
+            margin-bottom: -($x-we-sidebar-content-field-spacing - $-inner-spacing);
             background-clip: padding-box;
 
-            > :first-child, .o_we_collapse_toggler {
+            > :first-child, .x_we_collapse_toggler {
                 margin-top: $-inner-spacing;
             }
-            we-toggler.o_we_collapse_toggler {
-                @include o-position-absolute($top: 0, $left: 0);
-                width: $o-we-sidebar-content-indent;
-                height: $o-we-sidebar-content-field-height;
+            we-toggler.x_we_collapse_toggler {
+                @include x-position-absolute($top: 0, $left: 0);
+                width: $x-we-sidebar-content-indent;
+                height: $x-we-sidebar-content-field-height;
                 display: flex;
                 align-items: center;
                 justify-content: center;
@@ -1939,7 +1939,7 @@
                     position: static;
                     transform: none;
 
-                    .o_rtl & {
+                    .x_rtl & {
                         transform: scaleX(-1);
                     }
                 }
@@ -1958,133 +1958,133 @@
             }
             &.active {
                 we-collapse.active {
-                    &, we-toggler.o_we_collapse_toggler {
-                        background-color: $o-we-bg-lighter;
+                    &, we-toggler.x_we_collapse_toggler {
+                        background-color: $x-we-bg-lighter;
                     }
                 }
-                &, we-collapse.active we-collapse.active, we-collapse.active we-collapse.active .o_we_collapse_toggler {
-                        background-color: $o-we-sidebar-content-fold-block-bg;
+                &, we-collapse.active we-collapse.active, we-collapse.active we-collapse.active .x_we_collapse_toggler {
+                        background-color: $x-we-sidebar-content-fold-block-bg;
                 }
             }
-            .o_we_collapse_toggler {
+            .x_we_collapse_toggler {
                 cursor: pointer;
             }
         }
 
-        .o_we_image_weight {
-            margin-left: $o-we-sidebar-content-field-label-spacing * 2;
+        .x_we_image_weight {
+            margin-left: $x-we-sidebar-content-field-label-spacing * 2;
         }
 
-        we-button + .o_we_image_weight {
-            margin-left: $o-we-sidebar-content-field-label-spacing;
+        we-button + .x_we_image_weight {
+            margin-left: $x-we-sidebar-content-field-label-spacing;
         }
 
-        .o_we_tag {
-            background-color: $o-we-bg-darkest;
+        .x_we_tag {
+            background-color: $x-we-bg-darkest;
             white-space: nowrap;
-            padding: ($o-we-sidebar-content-field-label-spacing / 4) ($o-we-sidebar-content-field-label-spacing / 2);
+            padding: ($x-we-sidebar-content-field-label-spacing / 4) ($x-we-sidebar-content-field-label-spacing / 2);
             border-radius: 3px;
             font-size: 0.85em;
         }
     }
 
-    > .o_we_invisible_el_panel {
+    > .x_we_invisible_el_panel {
         flex: 0 0 auto;
         max-height: 220px;
         overflow-y: auto;
         margin-top: auto;
-        padding: $o-we-sidebar-blocks-content-spacing;
-        background-color: $o-we-sidebar-blocks-content-bg;
-        box-shadow: $o-we-item-standup-top rgba($o-we-item-standup-color-light, .2);
+        padding: $x-we-sidebar-blocks-content-spacing;
+        background-color: $x-we-sidebar-blocks-content-bg;
+        box-shadow: $x-we-item-standup-top rgba($x-we-item-standup-color-light, .2);
 
-        .o_panel_header {
-            padding: $o-we-sidebar-content-field-spacing 0;
+        .x_panel_header {
+            padding: $x-we-sidebar-content-field-spacing 0;
         }
 
-        .o_we_invisible_entry {
-            padding: $o-we-sidebar-content-field-spacing $o-we-sidebar-content-field-clickable-spacing;
+        .x_we_invisible_entry {
+            padding: $x-we-sidebar-content-field-spacing $x-we-sidebar-content-field-clickable-spacing;
             cursor: pointer;
 
             &:hover {
-                background-color: $o-we-sidebar-bg;
+                background-color: $x-we-sidebar-bg;
             }
         }
 
-        div.o_we_invisible_root_parent {
+        div.x_we_invisible_root_parent {
             padding-bottom: 3px;
         }
 
         ul {
             list-style: none;
             padding-inline-start: 15px;
-            margin-bottom: $o-we-sidebar-content-field-spacing - 3px;
+            margin-bottom: $x-we-sidebar-content-field-spacing - 3px;
 
-            div.o_we_invisible_entry {
+            div.x_we_invisible_entry {
                 padding-top: 3px;
                 padding-bottom: 3px;
             }
         }
     }
 
-    &.o_we_backdrop {
-        > .o_we_customize_panel {
+    &.x_we_backdrop {
+        > .x_we_customize_panel {
             // Ensure the panel takes full height so that an opened dropdown
             // does not make a scrollbar appear for no reason
             flex: 1 1 auto;
 
-            // The backdrop is not added for "o_we_select_pager". This is
+            // The backdrop is not added for "x_we_select_pager". This is
             // because it covers the entire panel, making it unnecessary.
-            // Additionally, using the backdrop with an "o_we_select_pager"
+            // Additionally, using the backdrop with an "x_we_select_pager"
             // causes a CSS bug on Safari.
-            &:not(:has(.o_we_select_pager.o_we_widget_opened))::after {
+            &:not(:has(.x_we_select_pager.x_we_widget_opened))::after {
                 content: "";
                 // We use a "sticky" position because it ensures that the
                 // backdrop covers the entire "customize panel" element, even
                 // when it has a vertical scrollbar and is scrolled to the
                 // bottom.
-                @include o-position-sticky(auto, 0, 0, 0);
+                @include x-position-sticky(auto, 0, 0, 0);
                 display: block;
                 height: 100vh;
                 margin-top: -100vh;
                 pointer-events: none;
-                background: $o-we-sidebar-content-backdrop-bg;
+                background: $x-we-sidebar-content-backdrop-bg;
             }
         }
 
-        .o_we_widget_opened {
+        .x_we_widget_opened {
             z-index: $zindex-dropdown;
         }
     }
 }
 
-.o_we_cc_preview_wrapper {
-    @extend %o-preview-alpha-background;
+.x_we_cc_preview_wrapper {
+    @extend %x-preview-alpha-background;
     font-family: sans-serif !important;
     font-size: 15px !important;
-    padding: $o-we-sidebar-content-field-spacing $o-we-sidebar-content-field-spacing $o-we-sidebar-content-field-spacing*.8;
+    padding: $x-we-sidebar-content-field-spacing $x-we-sidebar-content-field-spacing $x-we-sidebar-content-field-spacing*.8;
 }
-.o_we_cc_preview_wrapper > * {
+.x_we_cc_preview_wrapper > * {
     margin-bottom: 0 !important;
     line-height: 1 !important;
 }
-.o_we_color_combination_btn_text {
+.x_we_color_combination_btn_text {
     color: inherit !important;
     font-family: inherit !important;
     font-size: 0.8em !important;
     margin-top: .5em!important;
 }
-.o_we_color_combination_btn_title {
+.x_we_color_combination_btn_title {
     margin-top: 0 !important;
     font-size: 1.3em !important;
 }
-.o_we_color_combination_btn_btn {
+.x_we_color_combination_btn_btn {
     padding: 0.2em 3px 0.3em !important;
     border-radius: 2px !important;
     font-size: 0.8em !important;
 }
 
 // SNIPPET OPTIONS
-.o_we_border_preview {
+.x_we_border_preview {
     display: inline-block;
     width: 999px;
     max-width: 100%;
@@ -2092,35 +2092,35 @@
     border-width: 4px;
     border-bottom: none !important;
 }
-we-select.o_we_border_preview_aligned_select {
-    width: $o-we-sidebar-content-field-input-max-width;
+we-select.x_we_border_preview_aligned_select {
+    width: $x-we-sidebar-content-field-input-max-width;
 }
 #oe_snippets .colorpicker {
-    $-wb-txt: $o-we-sidebar-content-field-colorpicker-dropdown-color;
+    $-wb-txt: $x-we-sidebar-content-field-colorpicker-dropdown-color;
 
-    --bg: #{$o-we-sidebar-content-field-colorpicker-dropdown-bg};
+    --bg: #{$x-we-sidebar-content-field-colorpicker-dropdown-bg};
     --text-rgb: #{red($-wb-txt)}, #{green($-wb-txt)}, #{blue($-wb-txt)};
     --border-rgb: var(--text-rgb);
 
     --tab-border-top: rgba(255, 255, 255, .2);
-    --tab-border-bottom: #{$o-we-bg-dark};
+    --tab-border-bottom: #{$x-we-bg-dark};
 
-    --btn-color-active: inset 0 0 0 1px #{$o-we-sidebar-content-field-colorpicker-dropdown-bg},
-                        inset 0 0 0 3px #{$o-we-accent},
+    --btn-color-active: inset 0 0 0 1px #{$x-we-sidebar-content-field-colorpicker-dropdown-bg},
+                        inset 0 0 0 3px #{$x-we-accent},
                         inset 0 0 0 4px white;
 
-    .o_we_colorpicker_switch_pane_btn {
+    .x_we_colorpicker_switch_pane_btn {
         @extend %we-generic-tab-button;
         flex: 0 1 auto;
     }
-    .o_colorpicker_reset {
+    .x_colorpicker_reset {
         @extend %we-generic-button;
         border: 0;
         background-color: transparent;
     }
 
-    .o_colorpicker_sections {
-        .o_we_color_combination_btn {
+    .x_colorpicker_sections {
+        .x_we_color_combination_btn {
             float: none;
             width: 100%;
             padding: 0;
@@ -2131,60 +2131,60 @@ we-select.o_we_border_preview_aligned_select {
 
             // Borders instead of margins so that the user smoothly goes from
             // one button to another without leaving them.
-            border-top: $o-we-sidebar-content-field-spacing solid transparent;
-            border-bottom: $o-we-sidebar-content-field-spacing solid transparent;
+            border-top: $x-we-sidebar-content-field-spacing solid transparent;
+            border-bottom: $x-we-sidebar-content-field-spacing solid transparent;
 
-            + .o_we_color_combination_btn {
-                margin-top: $o-we-sidebar-content-field-spacing * -.5;
+            + .x_we_color_combination_btn {
+                margin-top: $x-we-sidebar-content-field-spacing * -.5;
             }
 
             &.selected {
-                > .o_we_cc_preview_wrapper {
-                    box-shadow: 0 0 0 1px $o-we-color-success !important;
+                > .x_we_cc_preview_wrapper {
+                    box-shadow: 0 0 0 1px $x-we-color-success !important;
                 }
-                .o_we_color_combination_btn_title::before {
+                .x_we_color_combination_btn_title::before {
                     content: "\f00c";
-                    margin-right: $o-we-sidebar-content-field-spacing;
+                    margin-right: $x-we-sidebar-content-field-spacing;
                     font-size: 0.8em;
                     font-family: FontAwesome;
-                    color: $o-we-color-success;
+                    color: $x-we-color-success;
                 }
             }
 
-            .o_we_cc_preview_wrapper:after {
+            .x_we_cc_preview_wrapper:after {
                 // For some reasons, in this specific context we have to
                 // compensate a 1px gap between the flex container and the
                 // absolute positioned pseudo-element that generates the bg.
                 bottom: -1px;
             }
         }
-        .o_custom_gradient_editor {
+        .x_custom_gradient_editor {
             font-size: 12px;
 
-            .o_custom_gradient_btn {
+            .x_custom_gradient_btn {
                 color: #ffffff;
-                background-color: $o-we-sidebar-content-field-colorpicker-dropdown-bg;
+                background-color: $x-we-sidebar-content-field-colorpicker-dropdown-bg;
                 // Needed when nested inside toolbar.
                 float: none;
                 box-sizing: border-box;
             }
-            span.o_custom_gradient_input {
+            span.x_custom_gradient_input {
                 border: 1px solid black;
                 input {
                     outline: none;
                 }
                 &:focus-within {
-                    border-color: $o-we-sidebar-content-field-input-border-color;
+                    border-color: $x-we-sidebar-content-field-input-border-color;
                 }
             }
-            .o_custom_gradient_scale {
-                @extend %o-preview-alpha-background;
+            .x_custom_gradient_scale {
+                @extend %x-preview-alpha-background;
                 cursor: copy;
                 div {
                     height: 20px;
                 }
             }
-            .o_slider_multi {
+            .x_slider_multi {
                 display: grid;
 
                 input[type=range] {
@@ -2210,7 +2210,7 @@ we-select.o_we_border_preview_aligned_select {
                     }
 
                     &.active::-webkit-slider-thumb {
-                        border-color: $o-we-accent;
+                        border-color: $x-we-accent;
                     }
 
                     &::-moz-range-thumb {
@@ -2225,7 +2225,7 @@ we-select.o_we_border_preview_aligned_select {
                     }
 
                     &.active::-moz-range-thumb {
-                        border-color: $o-we-accent;
+                        border-color: $x-we-accent;
                     }
 
                     &::-ms-thumb {
@@ -2239,11 +2239,11 @@ we-select.o_we_border_preview_aligned_select {
                     }
 
                     &.active::-ms-thumb {
-                        border-color: $o-we-accent;
+                        border-color: $x-we-accent;
                     }
                 }
             }
-            .o_remove_color {
+            .x_remove_color {
                 font-size: 14px !important;
                 text-align: center !important;
                 padding: 0;
@@ -2255,62 +2255,62 @@ we-select.o_we_border_preview_aligned_select {
 // DROPZONES
 @keyframes dropZoneInsert {
     to {
-        box-shadow: inset 0 0 $o-we-dropzone-size 0 scale-color($o-we-dropzone-accent-color, $alpha: -50%);
+        box-shadow: inset 0 0 $x-we-dropzone-size 0 scale-color($x-we-dropzone-accent-color, $alpha: -50%);
     }
 }
 
 .oe_drop_zone {
-    background: $o-we-dropzone-bg-color;
+    background: $x-we-dropzone-bg-color;
     animation: dropZoneInsert 1s linear 0s infinite alternate;
 
     &.oe_insert {
         position: relative;
         width: 100%;
         border-radius: $border-radius-lg;
-        outline: $o-we-dropzone-border-width dashed $o-we-dropzone-accent-color;
-        outline-offset: -$o-we-dropzone-border-width;
-        z-index: $o-we-overlay-zindex;
+        outline: $x-we-dropzone-border-width dashed $x-we-dropzone-accent-color;
+        outline-offset: -$x-we-dropzone-border-width;
+        z-index: $x-we-overlay-zindex;
     }
 }
 
 .oe_drop_zone:not(.oe_grid_zone) {
     &.oe_insert {
-        min-width: $o-we-dropzone-size;
-        height: $o-we-dropzone-size;
-        min-height: $o-we-dropzone-size;
-        margin: (-$o-we-dropzone-size/2) 0;
+        min-width: $x-we-dropzone-size;
+        height: $x-we-dropzone-size;
+        min-height: $x-we-dropzone-size;
+        margin: (-$x-we-dropzone-size/2) 0;
         padding: 0;
 
         &.oe_vertical {
-            width: $o-we-dropzone-size;
+            width: $x-we-dropzone-size;
             float: left;
-            margin: 0 (-$o-we-dropzone-size/2);
+            margin: 0 (-$x-we-dropzone-size/2);
         }
     }
     &.oe_drop_zone_danger {
-        background-color: rgba($o-we-color-danger, 0.15);
-        color: $o-we-color-danger;
-        border-color: $o-we-color-danger;
+        background-color: rgba($x-we-color-danger, 0.15);
+        color: $x-we-color-danger;
+        border-color: $x-we-color-danger;
     }
 }
 
 // MANIPULATORS
 #oe_manipulators {
     position: relative;
-    z-index: $o-we-overlay-zindex;
+    z-index: $x-we-overlay-zindex;
     pointer-events: none;
 
     // SNIPPET MANIPULATORS
     .oe_overlay {
-        @include o-position-absolute;
+        @include x-position-absolute;
         display: none;
-        border-color: $o-we-handles-accent-color;
+        border-color: $x-we-handles-accent-color;
         background: transparent;
         text-align: center;
         font-size: 16px;
         transition: opacity 400ms linear 0s;
 
-        &.o_overlay_hidden {
+        &.x_overlay_hidden {
             opacity: 0 !important;
             transition: none;
         }
@@ -2320,22 +2320,22 @@ we-select.o_we_border_preview_aligned_select {
         }
 
         // HANDLES
-        > .o_handles {
-            @include o-position-absolute(-$o-we-handles-offset-to-hide, 0, auto, 0);
+        > .x_handles {
+            @include x-position-absolute(-$x-we-handles-offset-to-hide, 0, auto, 0);
             border-color: inherit;
             pointer-events: auto;
 
-            > .o_handle {
+            > .x_handle {
                 position: absolute;
 
-                &.o_side_y {
-                    height: $o-we-handle-edge-size;
+                &.x_side_y {
+                    height: $x-we-handle-edge-size;
                 }
-                &.o_side_x {
-                    width: $o-we-handle-edge-size;
+                &.x_side_x {
+                    width: $x-we-handle-edge-size;
                 }
                 &.w {
-                    inset: $o-we-handles-offset-to-hide auto $o-we-handles-offset-to-hide * -1 $o-we-handle-border-width * 0.5;
+                    inset: $x-we-handles-offset-to-hide auto $x-we-handles-offset-to-hide * -1 $x-we-handle-border-width * 0.5;
                     transform: translateX(-50%);
                     cursor: ew-resize;
 
@@ -2344,7 +2344,7 @@ we-select.o_we_border_preview_aligned_select {
                     }
                 }
                 &.e {
-                    inset: $o-we-handles-offset-to-hide $o-we-handle-border-width * 0.5 $o-we-handles-offset-to-hide * -1 auto;
+                    inset: $x-we-handles-offset-to-hide $x-we-handle-border-width * 0.5 $x-we-handles-offset-to-hide * -1 auto;
                     transform: translateX(50%);
                     cursor: ew-resize;
 
@@ -2353,31 +2353,31 @@ we-select.o_we_border_preview_aligned_select {
                     }
                 }
                 &.n {
-                    inset: $o-we-handles-offset-to-hide 0 auto 0;
+                    inset: $x-we-handles-offset-to-hide 0 auto 0;
                     cursor: ns-resize;
 
-                    &.o_grid_handle {
+                    &.x_grid_handle {
                         transform: translateY(-50%);
 
                         &:before {
-                            transform: translateY($o-we-handle-border-width * 0.5);
+                            transform: translateY($x-we-handle-border-width * 0.5);
                         }
                     }
                 }
                 &.s {
-                    inset: auto 0 $o-we-handles-offset-to-hide * -1 0;
+                    inset: auto 0 $x-we-handles-offset-to-hide * -1 0;
                     cursor: ns-resize;
 
-                    &.o_grid_handle {
+                    &.x_grid_handle {
                         transform: translateY(50%);
 
                         &:before {
-                            transform: translateY($o-we-handle-border-width * -0.5);
+                            transform: translateY($x-we-handle-border-width * -0.5);
                         }
                     }
                 }
                 &.ne {
-                    inset: ($o-we-handles-offset-to-hide + $o-we-handle-border-width * 0.5) $o-we-handle-border-width * 0.5 auto auto;
+                    inset: ($x-we-handles-offset-to-hide + $x-we-handle-border-width * 0.5) $x-we-handle-border-width * 0.5 auto auto;
                     transform: translate(50%, -50%);
                     cursor: nesw-resize;
                     body[is-rtl-backend="true"] & {
@@ -2385,7 +2385,7 @@ we-select.o_we_border_preview_aligned_select {
                     }
                 }
                 &.se {
-                    inset: auto $o-we-handle-border-width * 0.5 ($o-we-handles-offset-to-hide * -1 + $o-we-handle-border-width * 0.5) auto;
+                    inset: auto $x-we-handle-border-width * 0.5 ($x-we-handles-offset-to-hide * -1 + $x-we-handle-border-width * 0.5) auto;
                     transform: translate(50%, 50%);
                     cursor: nwse-resize;
                     body[is-rtl-backend="true"] & {
@@ -2393,7 +2393,7 @@ we-select.o_we_border_preview_aligned_select {
                     }
                 }
                 &.sw {
-                    inset: auto auto ($o-we-handles-offset-to-hide * -1 + $o-we-handle-border-width * 0.5) $o-we-handle-border-width * 0.5;
+                    inset: auto auto ($x-we-handles-offset-to-hide * -1 + $x-we-handle-border-width * 0.5) $x-we-handle-border-width * 0.5;
                     transform: translate(-50%, 50%);
                     cursor: nesw-resize;
                     body[is-rtl-backend="true"] & {
@@ -2401,46 +2401,46 @@ we-select.o_we_border_preview_aligned_select {
                     }
                 }
                 &.nw {
-                    inset: ($o-we-handles-offset-to-hide + $o-we-handle-border-width * 0.5) auto auto $o-we-handle-border-width * 0.5;
+                    inset: ($x-we-handles-offset-to-hide + $x-we-handle-border-width * 0.5) auto auto $x-we-handle-border-width * 0.5;
                     transform: translate(-50%, -50%);
                     cursor: nwse-resize;
                     body[is-rtl-backend="true"] & {
                         cursor: nesw-resize;
                     }
                 }
-                .o_handle_indicator {
+                .x_handle_indicator {
                     position: absolute;
-                    inset: $o-we-handles-btn-size * -0.5;
+                    inset: $x-we-handles-btn-size * -0.5;
                     display: block;
-                    width: $o-we-handles-btn-size;
-                    height: $o-we-handles-btn-size;
+                    width: $x-we-handles-btn-size;
+                    height: $x-we-handles-btn-size;
                     margin: auto;
-                    border: solid $o-we-handle-border-width $o-we-handles-accent-color;
-                    border-radius: $o-we-handles-btn-size;
-                    background: $o-we-fg-lighter;
-                    outline: $o-we-handle-inside-line-width solid $o-we-fg-lighter;
-                    outline-offset: -($o-we-handles-btn-size * 0.5);
+                    border: solid $x-we-handle-border-width $x-we-handles-accent-color;
+                    border-radius: $x-we-handles-btn-size;
+                    background: $x-we-fg-lighter;
+                    outline: $x-we-handle-inside-line-width solid $x-we-fg-lighter;
+                    outline-offset: -($x-we-handles-btn-size * 0.5);
                     transition: $transition-base;
 
                     &::before {
                         content: '';
                         position: absolute;
-                        inset: -$o-we-handles-btn-size;
+                        inset: -$x-we-handles-btn-size;
                         display: block;
                         border-radius: inherit;
                     }
                 }
 
-                &.o_column_handle.o_side_y {
-                    background-color: rgba($o-we-handles-accent-color, .1);
+                &.x_column_handle.x_side_y {
+                    background-color: rgba($x-we-handles-accent-color, .1);
 
                     &::after {
                         content: '';
                         position: absolute;
-                        height: $o-we-handles-btn-size;
+                        height: $x-we-handles-btn-size;
                     }
                     &.n {
-                        border-bottom: dashed $o-we-handle-border-width * 0.5 rgba($o-we-handles-accent-color, 0.5);
+                        border-bottom: dashed $x-we-handle-border-width * 0.5 rgba($x-we-handles-accent-color, 0.5);
 
                         &::after {
                             inset: 0 0 auto 0;
@@ -2448,7 +2448,7 @@ we-select.o_we_border_preview_aligned_select {
                         }
                     }
                     &.s {
-                        border-top: dashed $o-we-handle-border-width * 0.5 rgba($o-we-handles-accent-color, 0.5);
+                        border-top: dashed $x-we-handle-border-width * 0.5 rgba($x-we-handles-accent-color, 0.5);
 
                         &::after {
                             inset: auto 0 0 0;
@@ -2456,28 +2456,28 @@ we-select.o_we_border_preview_aligned_select {
                         }
                     }
                 }
-                &.o_side {
+                &.x_side {
                     &::before {
                         content: '';
                         position: absolute;
                         inset: 0;
-                        background: $o-we-handles-accent-color;
+                        background: $x-we-handles-accent-color;
                     }
-                    &.o_side_x {
+                    &.x_side_x {
 
                         &::before {
-                            width: $o-we-handle-border-width;
+                            width: $x-we-handle-border-width;
                             margin: 0 auto;
                         }
                     }
-                    &.o_side_y {
+                    &.x_side_y {
 
                         &::before {
-                            height: $o-we-handle-border-width;
+                            height: $x-we-handle-border-width;
                             margin: auto 0;
                         }
                     }
-                    &.o_column_handle {
+                    &.x_column_handle {
 
                         &.n::before {
                             margin: 0 auto auto;
@@ -2493,52 +2493,52 @@ we-select.o_we_border_preview_aligned_select {
                     cursor: default;
                     pointer-events: none;
 
-                    &.o_column_handle.o_side_y {
+                    &.x_column_handle.x_side_y {
                         border: none;
                         background: none;
                     }
 
-                    &::after, .o_handle_indicator {
+                    &::after, .x_handle_indicator {
                         display: none;
                     }
                 }
             }
 
-            > .o_overlay_options_wrap {
-                @include o-position-absolute($o-we-handles-offset-to-hide, $left: 50%);
+            > .x_overlay_options_wrap {
+                @include x-position-absolute($x-we-handles-offset-to-hide, $left: 50%);
                 transform: translate(-50%, -150%);
 
-                &.o_we_hidden_overlay_options {
+                &.x_we_hidden_overlay_options {
                     display: none;
                 }
-                &, > .o_overlay_move_options, .o_overlay_edit_options {
+                &, > .x_overlay_move_options, .x_overlay_edit_options {
                     display: flex;
                 }
-                .o_overlay_move_options > *, .o_overlay_edit_options > *:not(span), .o_overlay_edit_options > span > *, > we-button {
+                .x_overlay_move_options > *, .x_overlay_edit_options > *:not(span), .x_overlay_edit_options > span > *, > we-button {
                     @extend %we-generic-button;
                     margin: 0 1px 0;
                     min-width: 22px;
-                    padding: 0 $o-we-sidebar-content-field-button-group-button-spacing * .5;
-                    color: $o-we-fg-lighter;
+                    padding: 0 $x-we-sidebar-content-field-button-group-button-spacing * .5;
+                    color: $x-we-fg-lighter;
                     &.oe_snippet_remove {
-                        background-color: mix($o-we-color-danger, $o-we-sidebar-content-field-clickable-bg);
+                        background-color: mix($x-we-color-danger, $x-we-sidebar-content-field-clickable-bg);
                     }
                 }
-                > .o_overlay_move_options > .o_move_handle {
+                > .x_overlay_move_options > .x_move_handle {
                     cursor: move;
                     width: 30px;
                     height: 22px;
                     background-position: center;
                     background-repeat: no-repeat;
                 }
-                > .o_overlay_move_options > .o_send_back {
+                > .x_overlay_move_options > .x_send_back {
                     width: 30px;
                     height: 22px;
                     background-image: url('/web_editor/static/src/img/snippets_options/bring-backward.svg');
                     background-position: center;
                     background-repeat: no-repeat;
                 }
-                > .o_overlay_move_options > .o_bring_front {
+                > .x_overlay_move_options > .x_bring_front {
                     width: 30px;
                     height: 22px;
                     background-image: url('/web_editor/static/src/img/snippets_options/bring-forward.svg');
@@ -2546,53 +2546,53 @@ we-select.o_we_border_preview_aligned_select {
                     background-repeat: no-repeat;
                 }
                 &:hover {
-                    .o_overlay_move_options > *, .o_overlay_edit_options > *:not(span), > we-button {
-                        @include o-hover-opacity(.6);
+                    .x_overlay_move_options > *, .x_overlay_edit_options > *:not(span), > we-button {
+                        @include x-hover-opacity(.6);
                     }
                 }
             }
         }
 
-        &.o_top_cover > .o_handles > .o_overlay_options_wrap {
+        &.x_top_cover > .x_handles > .x_overlay_options_wrap {
             top: auto;
-            bottom: -$o-we-handles-offset-to-hide;
+            bottom: -$x-we-handles-offset-to-hide;
             transform: translate(-50%, 110%);
         }
 
-        &.o_we_overlay_preview {
+        &.x_we_overlay_preview {
             pointer-events: none;
 
-            > .o_handles {
+            > .x_handles {
 
-                > .o_handle::after, .o_overlay_options_wrap {
+                > .x_handle::after, .x_overlay_options_wrap {
                     display: none;
                 }
             }
         }
 
         // Background position overlay
-        &.o_we_background_position_overlay {
+        &.x_we_background_position_overlay {
             background-color: rgba(0,0,0,.7);
             pointer-events: auto;
 
-            .o_we_overlay_content {
-                @include o-grab-cursor;
+            .x_we_overlay_content {
+                @include x-grab-cursor;
 
-                .o_we_grabbing {
+                .x_we_grabbing {
                     cursor: grabbing;
                 }
             }
 
-            .o_we_overlay_buttons {
+            .x_we_overlay_buttons {
                 .btn-primary {
-                    @include button-variant($o-brand-primary, $o-brand-primary);
+                    @include button-variant($x-brand-primary, $x-brand-primary);
                 }
                 .btn-secondary {
-                    @include button-variant($o-we-color-danger, $o-we-color-danger);
+                    @include button-variant($x-we-color-danger, $x-we-color-danger);
                 }
             }
 
-            .o_overlay_background > * {
+            .x_overlay_background > * {
                 display: block !important;
                 top: 0 !important;
                 right: 0 !important;
@@ -2606,58 +2606,58 @@ we-select.o_we_border_preview_aligned_select {
         }
 
         // HANDLES - ACTIVE AND HOVER STATES
-        // By using `o_handlers_idle` class, we can avoid hovering another
+        // By using `x_handlers_idle` class, we can avoid hovering another
         // handle when we're already dragging another one.
-        &.o_handlers_idle .o_handle:hover, .o_handle:active {
+        &.x_handlers_idle .x_handle:hover, .x_handle:active {
 
-            .o_handle_indicator {
-                outline-color: $o-we-handles-accent-color;
+            .x_handle_indicator {
+                outline-color: $x-we-handles-accent-color;
             }
         }
 
-        &.o_handlers_idle .o_corner_handle:hover, .o_corner_handle:active {
+        &.x_handlers_idle .x_corner_handle:hover, .x_corner_handle:active {
 
-            .o_handle_indicator {
+            .x_handle_indicator {
                 transform: scale(1.25);
             }
         }
 
-        &.o_handlers_idle .o_column_handle.o_side_y:hover, .o_column_handle.o_side_y:active {
+        &.x_handlers_idle .x_column_handle.x_side_y:hover, .x_column_handle.x_side_y:active {
             background: repeating-linear-gradient(
                             45deg,
-                            rgba($o-we-handles-accent-color, .1),
-                            rgba($o-we-handles-accent-color, .1) 5px,
-                            darken(rgba($o-we-handles-accent-color, .25), 5%) 5px,
-                            darken(rgba($o-we-handles-accent-color, .25), 5%) 10px
+                            rgba($x-we-handles-accent-color, .1),
+                            rgba($x-we-handles-accent-color, .1) 5px,
+                            darken(rgba($x-we-handles-accent-color, .25), 5%) 5px,
+                            darken(rgba($x-we-handles-accent-color, .25), 5%) 10px
                         );
         }
 
-        &.o_handlers_idle .o_side_x:hover, .o_side_x:active {
+        &.x_handlers_idle .x_side_x:hover, .x_side_x:active {
 
             &::before {
-                width: $o-we-handle-border-width * 2;
+                width: $x-we-handle-border-width * 2;
             }
-            .o_handle_indicator {
-                height: $o-we-handles-btn-size * 2;
+            .x_handle_indicator {
+                height: $x-we-handles-btn-size * 2;
             }
         }
 
-        &.o_handlers_idle .o_side_y:hover, .o_side_y:active {
+        &.x_handlers_idle .x_side_y:hover, .x_side_y:active {
 
             &::before {
-                height: $o-we-handle-border-width * 2;
+                height: $x-we-handle-border-width * 2;
             }
-            .o_handle_indicator {
-                width: $o-we-handles-btn-size * 2;
+            .x_handle_indicator {
+                width: $x-we-handles-btn-size * 2;
             }
         }
     }
 
-    .o_edit_menu_popover {
+    .x_edit_menu_popover {
         pointer-events: auto;
     }
 }
-.oe_overlay.o_draggable_dragging .o_handles {
+.oe_overlay.x_draggable_dragging .x_handles {
     display: none;
 }
 
@@ -2669,7 +2669,7 @@ we-select.o_we_border_preview_aligned_select {
 }
 /* rtl:end:ignore */
 
-.dropdown-menu label .o_switch {
+.dropdown-menu label .x_switch {
     margin: 0;
     padding: 2px 0;
 }
@@ -2696,7 +2696,7 @@ we-select.o_we_border_preview_aligned_select {
         color: #999;
         font-size: 18px;
         font-weight: normal;
-        @include o-position-absolute($top: 10px, $left: 5px);
+        @include x-position-absolute($top: 10px, $left: 5px);
         pointer-events: none;
         transition: 0.2s ease all;
     }
@@ -2722,7 +2722,7 @@ we-select.o_we_border_preview_aligned_select {
         height: 2px;
         width: 0;
         bottom: 1px;
-        @include o-position-absolute;
+        @include x-position-absolute;
         background: #5264AE;
         transition: 0.2s ease all;
     }
@@ -2743,7 +2743,7 @@ we-select.o_we_border_preview_aligned_select {
 
     /* HIGHLIGHTER ================================== */
     .highlight {
-        @include o-position-absolute($top: 25%, $left: 0);
+        @include x-position-absolute($top: 25%, $left: 0);
         height: 60%;
         width: 100px;
         pointer-events: none;
@@ -2763,47 +2763,47 @@ we-select.o_we_border_preview_aligned_select {
 }
 
 // CONTAINER PREVIEW
-.o_container_preview {
-    outline: 2px dashed $o-we-handles-accent-color;
+.x_container_preview {
+    outline: 2px dashed $x-we-handles-accent-color;
 }
 
-.o_we_shape_animated_label {
-    @include o-position-absolute(0, 0);
+.x_we_shape_animated_label {
+    @include x-position-absolute(0, 0);
     padding: 0 4px;
-    background: $o-we-color-success;
+    background: $x-we-color-success;
     color: white;
 
     > span {
-        @include o-text-overflow(inline-block);
+        @include x-text-overflow(inline-block);
         max-width: 0;
     }
 }
 
-we-button:hover .o_we_shape_animated_label {
+we-button:hover .x_we_shape_animated_label {
     i {
-        padding-right: $o-we-item-spacing / 2;
+        padding-right: $x-we-item-spacing / 2;
     }
 
     > span {
-        max-width: $o-we-sidebar-width / 2;
+        max-width: $x-we-sidebar-width / 2;
         transition: max-width 0.5s ease 0s;
     }
 }
 
-.o_we_ui_loading {
-    @include o-position-absolute(0, 0, 0, 0);
-    z-index: $o-we-zindex;
-    background-color: $o-we-sidebar-content-backdrop-bg;
-    color: $o-we-fg-lighter;
+.x_we_ui_loading {
+    @include x-position-absolute(0, 0, 0, 0);
+    z-index: $x-we-zindex;
+    background-color: $x-we-sidebar-content-backdrop-bg;
+    color: $x-we-fg-lighter;
 }
-#oe_manipulators > .o_we_ui_loading {
+#oe_manipulators > .x_we_ui_loading {
     // hacky solution to be over the content, ideally that loader should only
     // be over the content being reloaded (with a covering similar to the editor
     // overlay covering).
     position: fixed;
 }
 
-.o_we_force_no_transition {
+.x_we_force_no_transition {
     // Note: this is forced through a CSS class instead of inline style to avoid
     // overridding existing inline styles or forgetting to restore them as the
     // code evolves. We may need to increase the CSS priority of this. It will
@@ -2812,30 +2812,30 @@ we-button:hover .o_we_shape_animated_label {
 }
 
 // GRID LAYOUT
-we-button.o_grid {
+we-button.x_grid {
     min-width: fit-content;
     padding-left: 4.5px !important;
     padding-right: 4.5px !important;
 }
 
-we-select.o_grid we-toggler {
+we-select.x_grid we-toggler {
     width: fit-content !important;
 }
 
 // Background grid.
-.o_we_background_grid {
+.x_we_background_grid {
     padding: 0 !important;
 
-    .o_we_cell {
-        fill: $o-we-fg-lighter;
+    .x_we_cell {
+        fill: $x-we-fg-lighter;
         fill-opacity: .1;
-        stroke: $o-we-bg-darkest;
+        stroke: $x-we-bg-darkest;
         stroke-opacity: .2;
         stroke-width: 1px;
         filter: drop-shadow(-1px -1px 0px rgba(255, 255, 255, 0.3));
     }
 
-    &.o_we_grid_preview {
+    &.x_we_grid_preview {
         @include media-breakpoint-down(lg) {
             // Hiding the preview in mobile view (-> no grid in mobile view). We
             // cannot use `display: none` because it would prevent the animation
@@ -2844,7 +2844,7 @@ we-select.o_grid we-toggler {
         }
         pointer-events: none;
 
-        .o_we_cell {
+        .x_we_cell {
             animation: gridPreview 2s 0.5s;
         }
     }
@@ -2858,30 +2858,30 @@ we-select.o_grid we-toggler {
     }
 }
 
-.o_we_drag_helper {
+.x_we_drag_helper {
     padding: 0;
-    border: $o-we-handle-border-width * 2 solid $o-we-accent;
-    border-radius: $o-we-item-border-radius;
+    border: $x-we-handle-border-width * 2 solid $x-we-accent;
+    border-radius: $x-we-item-border-radius;
 }
 
 // Highlight of the grid items padding.
 @keyframes highlightPadding {
     from {
-        border: solid rgba($o-we-handles-accent-color, 0.2);
+        border: solid rgba($x-we-handles-accent-color, 0.2);
         border-width: var(--grid-item-padding-y) var(--grid-item-padding-x);
     }
     to {
-        border: solid rgba($o-we-handles-accent-color, 0);
+        border: solid rgba($x-we-handles-accent-color, 0);
         border-width: var(--grid-item-padding-y) var(--grid-item-padding-x);
     }
 }
 
-.o_we_padding_highlight.o_grid_item {
+.x_we_padding_highlight.x_grid_item {
     position: relative;
 
     &::after {
         content: "";
-        @include o-position-absolute(0, 0, 0, 0);
+        @include x-position-absolute(0, 0, 0, 0);
         animation: highlightPadding 2s;
         pointer-events: none;
     }

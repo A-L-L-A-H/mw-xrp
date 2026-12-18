@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
 
     <t t-name="web.OverlayContainer">
-        <div class="o-overlay-container">
+        <div class="x-overlay-container">
             <t t-foreach="sortedOverlays" t-as="overlay" t-key="overlay.id">
                 <ErrorHandler onError="(error) => this.handleError(overlay, error)">
                     <t t-component="overlay.component" t-props="overlay.props" />

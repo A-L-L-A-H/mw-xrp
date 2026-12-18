@@ -1,4 +1,4 @@
-.o_searchview {
+.x_searchview {
     --SearchBar-background-color: #{$input-focus-bg};
     
     background-color: var(--SearchBar-background-color);
@@ -8,81 +8,81 @@
         border-color: $input-focus-border-color;
         color: $input-focus-color;
 
-        + .o-dropdown .o_searchview_dropdown_toggler {
+        + .x-dropdown .x_searchview_dropdown_toggler {
             border-top-color: $input-focus-border-color;
             border-right-color: $input-focus-border-color;
             border-bottom-color: $input-focus-border-color;
         }
     }
 
-    .o_searchview_input {
+    .x_searchview_input {
         appearance: none;
     }
 
-    .o_searchview_autocomplete {
-        @include o-position-absolute(calc(100% + #{$border-width * 3}), 0);
+    .x_searchview_autocomplete {
+        @include x-position-absolute(calc(100% + #{$border-width * 3}), 0);
         width: 100%;
 
-        .o_menu_item {
+        .x_menu_item {
             align-items: center;
             display: flex;
             padding-left: 25px;
 
-            &.o_indent {
+            &.x_indent {
                 padding-left: 50px;
             }
 
             a {
                 color: inherit;
 
-                &.o_expand {
+                &.x_expand {
                     display: flex;
                     justify-content: center;
                     width: 25px;
-                    @include o-position-absolute($left: 0);
+                    @include x-position-absolute($left: 0);
                 }
             }
         }
     }
 }
 
-.o_search_options {
+.x_search_options {
     flex-wrap: wrap;
     margin: auto 0;
     flex-grow: 1;
 }
 
 // Filter menu
-.o_filter_menu {
-    .o_filter_condition {
-        &.o_filter_condition_with_buttons {
+.x_filter_menu {
+    .x_filter_condition {
+        &.x_filter_condition_with_buttons {
             padding-right: 0;
             padding-left: $dropdown-item-padding-x*1.5;
         }
 
-        .o_or_filter {
-            @include o-position-absolute($left: $dropdown-item-padding-x*.2);
+        .x_or_filter {
+            @include x-position-absolute($left: $dropdown-item-padding-x*.2);
         }
 
-        .o_generator_menu_value {
-            color: $o-main-text-color; // avoid to inherit .dropdown-item style
+        .x_generator_menu_value {
+            color: $x-main-text-color; // avoid to inherit .dropdown-item style
 
             .datepickerbutton {
                 cursor: pointer;
-                @include o-position-absolute(3px, -20px);
+                @include x-position-absolute(3px, -20px);
             }
         }
 
-        .o_generator_menu_delete {
-            @include o-hover-opacity(0.8, 1);
-            @include o-position-absolute($dropdown-item-padding-x*.3, $dropdown-item-padding-x*.2, auto, auto);
+        .x_generator_menu_delete {
+            @include x-hover-opacity(0.8, 1);
+            @include x-position-absolute($dropdown-item-padding-x*.3, $dropdown-item-padding-x*.2, auto, auto);
             
             &:hover {
                 background-color: map-get($grays, '100');
             }
         }
     }
-    .o_add_condition {
+    .x_add_condition {
         line-height: 1.1;
 
         .fa {
@@ -91,9 +91,9 @@
     }
 }
 
-.o_web_client .o_mobile_search {
+.x_web_client .x_mobile_search {
     align-items: normal;
-    background-color: var(--mobileSearch-bg, #{$o-white});
+    background-color: var(--mobileSearch-bg, #{$x-white});
     border: none;
     bottom: 0;
     display: flex;
@@ -106,51 +106,51 @@
     width: 100%;
     z-index: $zindex-modal;
 
-    .o_mobile_search_header {
-        background-color: var(--mobileSearch__header-bg, #{$o-brand-xrp});
+    .x_mobile_search_header {
+        background-color: var(--mobileSearch__header-bg, #{$x-brand-xrp});
         display: flex;
-        min-height: $o-navbar-height;
+        min-height: $x-navbar-height;
         justify-content: space-between;
         width: 100%;
 
-        .o_mobile_search_button {
+        .x_mobile_search_button {
             color: white;
 
             &:active {
-                background-color: darken($o-brand-primary, 10%);
+                background-color: darken($x-brand-primary, 10%);
             }
         }
     }
 
-    .o_mobile_search_content {
+    .x_mobile_search_content {
         flex: auto;
         height: auto;
         overflow-y: auto;
         width: 100%;
 
-        .o_searchview_input_container {
+        .x_searchview_input_container {
             display: flex;
             padding: 15px 20px 0 20px;
             position: relative;
     
-            .o_searchview_input {
-                border-bottom: 1px solid $o-brand-secondary;
+            .x_searchview_input {
+                border-bottom: 1px solid $x-brand-secondary;
                 margin-bottom: 15px;
                 width: 100%;
-                background-color: var(--o-input-background-color, #{$input-bg});
+                background-color: var(--x-input-background-color, #{$input-bg});
             }
     
-            .o_searchview_facet {
+            .x_searchview_facet {
                 border-radius: 10px;
                 display: inline-flex;
                 order: 1;
     
-                .o_searchview_facet_label {
+                .x_searchview_facet_label {
                     border-radius: 2em 0em 0em 2em;
                 }
             }
     
-            .o_searchview_autocomplete {
+            .x_searchview_autocomplete {
                 top: 100%;
     
                 > li {
@@ -159,7 +159,7 @@
             }
         }
     
-        .o_mobile_search_filter {
+        .x_mobile_search_filter {
             padding: 8px 20px 15%;
             flex: auto;
     
@@ -194,7 +194,7 @@
         }
     }
 
-    .o_mobile_search_footer {
+    .x_mobile_search_footer {
         width: 100%;
     }
 }

@@ -3,10 +3,10 @@
 
     <t t-name="web.CustomFavoriteItem">
         <t t-set="saveCurrentSearchDescription">Save current search</t>
-        <AccordionItem class="'o_add_favorite text-truncate'" description="saveCurrentSearchDescription">
+        <AccordionItem class="'x_add_favorite text-truncate'" description="saveCurrentSearchDescription">
             <div class="px-3 py-2">
                 <input type="text"
-                    class="o_input"
+                    class="x_input"
                     t-ref="description"
                     t-model.trim="state.description"
                     t-on-keydown="onInputKeydown"
@@ -19,7 +19,7 @@
                 </CheckBox>
             </div>
             <div class="px-3 py-2">
-                <button class="o_save_favorite btn btn-primary w-100" t-on-click="saveFavorite">
+                <button class="x_save_favorite btn btn-primary w-100" t-on-click="saveFavorite">
                     Save
                 </button>
             </div>

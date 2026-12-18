@@ -48,7 +48,7 @@
             <field name="view_mode">kanban,tree,form</field>
             <field name="context">{"search_default_consumable": 1, 'default_detailed_type': 'product'}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 No product found. Let's create one!
               </p><p>
                 Define the components and finished products you wish to use in
@@ -93,12 +93,12 @@
                     <button class="oe_stat_button" name="action_view_mos" type="object"
                         groups="mrp.group_mrp_user"
                         invisible="type not in ['product', 'consu'] or bom_count == 0 or mrp_product_qty == 0" icon="fa-list-alt" help="Manufactured in the last 365 days">
-                        <div class="o_field_widget o_stat_info">
-                            <span class="o_stat_value d-flex gap-1">
+                        <div class="x_field_widget x_stat_info">
+                            <span class="x_stat_value d-flex gap-1">
                                 <field name="mrp_product_qty" widget="statinfo" nolabel="1" class="mr4"/>
                                 <field name="uom_name"/>
                             </span>
-                            <span class="o_stat_text">Manufactured</span>
+                            <span class="x_stat_text">Manufactured</span>
                         </div>
                     </button>
                 </xpath>
@@ -124,12 +124,12 @@
                     <button class="oe_stat_button" name="action_view_mos" type="object"
                         groups="mrp.group_mrp_user"
                         invisible="type not in ['product', 'consu'] or bom_count == 0 or mrp_product_qty == 0" icon="fa-list-alt" help="Manufactured in the last 365 days">
-                        <div class="o_field_widget o_stat_info">
-                            <span class="o_stat_value d-flex gap-1">
+                        <div class="x_field_widget x_stat_info">
+                            <span class="x_stat_value d-flex gap-1">
                                 <field name="mrp_product_qty" widget="statinfo" nolabel="1" class="mr4"/>
                                 <field name="uom_name"/>
                             </span>
-                            <span class="o_stat_text">Manufactured</span>
+                            <span class="x_stat_text">Manufactured</span>
                         </div>
                     </button>
                 </xpath>

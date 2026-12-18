@@ -18,15 +18,15 @@
                                 <setting id="active_user_setting">
                                     <span class="fa fa-lg fa-users" aria-label="Number of active users"/>
                                     <field name='active_user_count' class="w-auto ps-3 fw-bold"/>
-                                    <span class='o_form_label' invisible="active_user_count &gt; 1">
+                                    <span class='x_form_label' invisible="active_user_count &gt; 1">
                                         Active User
                                     </span>
-                                    <span class='o_form_label' invisible="active_user_count &lt;= 1">
+                                    <span class='x_form_label' invisible="active_user_count &lt;= 1">
                                         Active Users
                                     </span>
-                                    <a href="https://www.flectrahq.com/documentation/17.0/applications/general/users.html" title="Documentation" class="o_doc_link" target="_blank"></a>
+                                    <a href="https://www.flectrahq.com/documentation/17.0/applications/general/users.html" title="Documentation" class="x_doc_link" target="_blank"></a>
                                     <br/>
-                                    <button name="%(base.action_res_users)d" icon="oi-arrow-right" type="action" string="Manage Users" class="btn-link o_web_settings_access_rights"/>
+                                    <button name="%(base.action_res_users)d" icon="oi-arrow-right" type="action" string="Manage Users" class="btn-link x_web_settings_access_rights"/>
                                 </setting>
                             </block>
                         </div>
@@ -37,10 +37,10 @@
                                     <!-- TODO This is not an ideal solution but it looks ok on the interface -->
                                     <div class="w-50">
                                         <field name="language_count" class="w-auto ps-1 fw-bold"/>
-                                        <span class='o_form_label' invisible="language_count &gt; 1">
+                                        <span class='x_form_label' invisible="language_count &gt; 1">
                                             Language
                                         </span>
-                                        <span class='o_form_label' invisible="language_count &lt;= 1">
+                                        <span class='x_form_label' invisible="language_count &lt;= 1">
                                             Languages
                                         </span>
                                     </div>
@@ -66,10 +66,10 @@
                                 </setting>
                                 <setting id="companies_setting">
                                     <field name='company_count' nolabel="1" class="w-auto ps-1 fw-bold"/>
-                                    <span class='o_form_label' invisible="company_count &gt; 1">
+                                    <span class='x_form_label' invisible="company_count &gt; 1">
                                         Company
                                     </span>
-                                    <span class='o_form_label' invisible="company_count &lt;= 1">
+                                    <span class='x_form_label' invisible="company_count &lt;= 1">
                                         Companies
                                     </span>
                                     <br/>
@@ -80,7 +80,7 @@
                                 <setting id="document_layout_setting" string="Document Layout" help="Choose the layout of your documents" company_dependent="1">
                                     <div class="content-group">
                                         <div class="mt16" groups="base.group_no_one">
-                                            <label for="external_report_layout_id" string="Layout" class="col-3 col-lg-3 o_light_label"/>
+                                            <label for="external_report_layout_id" string="Layout" class="col-3 col-lg-3 x_light_label"/>
                                             <field name="external_report_layout_id" domain="[('type','=', 'qweb')]" class="oe_inline"/>
                                         </div>
                                             <button name="%(web.action_base_document_layout_configurator)d" string="Configure Document Layout" type="action" class="oe_link" icon="oi-arrow-right"/>

@@ -28,7 +28,7 @@ EmojisCharField.components = { ...CharField.components };
 export const emojisCharField = {
     ...charField,
     component: EmojisCharField,
-    additionalClasses: [...(charField.additionalClasses || []), "o_field_text"],
+    additionalClasses: [...(charField.additionalClasses || []), "x_field_text"],
 };
 
 registry.category("fields").add("char_emojis", emojisCharField);

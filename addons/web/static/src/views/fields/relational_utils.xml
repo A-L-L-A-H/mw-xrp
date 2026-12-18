@@ -11,23 +11,23 @@
             <t t-else="">
                 <t t-if="record.isInEdition">
                     <t t-if="canCreate">
-                        <button class="btn btn-primary o_form_button_save" t-on-click="save" data-hotkey="c">Save &amp; Close</button>
-                        <button class="btn btn-primary o_form_button_save_new" t-on-click="saveAndNew" data-hotkey="n">Save &amp; New</button>
+                        <button class="btn btn-primary x_form_button_save" t-on-click="save" data-hotkey="c">Save &amp; Close</button>
+                        <button class="btn btn-primary x_form_button_save_new" t-on-click="saveAndNew" data-hotkey="n">Save &amp; New</button>
                     </t>
                     <t t-else="">
-                        <button class="btn btn-primary o_form_button_save" t-on-click="save" data-hotkey="c">Save</button>
+                        <button class="btn btn-primary x_form_button_save" t-on-click="save" data-hotkey="c">Save</button>
                     </t>
-                    <button class="btn btn-secondary o_form_button_cancel" t-on-click="discard" data-hotkey="j">Discard</button>
+                    <button class="btn btn-secondary x_form_button_cancel" t-on-click="discard" data-hotkey="j">Discard</button>
 
                     <t t-if="props.delete">
-                        <button class="btn btn-secondary o_btn_remove" t-on-click="remove" data-hotkey="k">
+                        <button class="btn btn-secondary x_btn_remove" t-on-click="remove" data-hotkey="k">
                             <t t-if="props.deleteButtonLabel" t-out="props.deleteButtonLabel"/>
                             <t t-else="">Remove</t>
                         </button>
                     </t>
                 </t>
                 <t t-else="">
-                    <button class="btn btn-primary o_form_button_cancel" t-on-click="() => this.props.close()" data-hotkey="j">Close</button>
+                    <button class="btn btn-primary x_form_button_cancel" t-on-click="() => this.props.close()" data-hotkey="j">Close</button>
                 </t>
             </t>
         </t>
@@ -35,11 +35,11 @@
 </t>
 
 <t t-name="web.Many2XAutocomplete" >
-    <div class="o_input_dropdown" t-ref="autocomplete_container">
+    <div class="x_input_dropdown" t-ref="autocomplete_container">
         <input t-if="env.isSmall and props.dropdown"
             type="text"
             t-att-id="props.id"
-            class="o_input"
+            class="x_input"
             readonly=""
             autocomplete="off"
             t-att-placeholder="props.placeholder"
@@ -61,12 +61,12 @@
             resetOnSelect="props.value === ''"
             onCancel.bind="onCancel"
         />
-        <span class="o_dropdown_button" />
+        <span class="x_dropdown_button" />
     </div>
 </t>
 
 <t t-name="web.AvatarMany2XAutocomplete">
-    <span class="o_avatar_many2x_autocomplete o_avatar d-flex align-items-center">
+    <span class="x_avatar_many2x_autocomplete x_avatar d-flex align-items-center">
         <img t-if="option.value" class="rounded me-1"
              t-attf-src="/web/image/{{option.resModel}}/{{option.value}}/avatar_128" />
         <t t-esc="option.label" />

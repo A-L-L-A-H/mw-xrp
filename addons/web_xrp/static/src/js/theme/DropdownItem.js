@@ -15,11 +15,11 @@ patch(DropdownItem.prototype, {
         });
         this.isMobile =isMobileOS();
         if (isMobileOS()) {
-            $('.o_dropdown').on('click', function () {
+            $('.x_dropdown').on('click', function () {
                 setTimeout(() => {
-                    $('.o-dropdown--menu').addClass('o_dropdown_menu')
-                    $('.o-dropdown--menu').addClass('dropdown-menu')
-                    $('.o-dropdown--menu').addClass('show')
+                    $('.x-dropdown--menu').addClass('x_dropdown_menu')
+                    $('.x-dropdown--menu').addClass('dropdown-menu')
+                    $('.x-dropdown--menu').addClass('show')
                 }, 5)
             })
         }

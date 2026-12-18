@@ -70,7 +70,7 @@
             <field name="name">account.tax.kanban</field>
             <field name="model">account.tax</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile">
+                <kanban class="x_kanban_mobile">
                     <field name="name"/>
                     <field name="type_tax_use"/>
                     <field name="tax_scope"/>
@@ -151,7 +151,7 @@
                             <label for="amount" invisible="amount_type not in ('fixed', 'percent', 'division')"/>
                             <div invisible="amount_type not in ('fixed', 'percent', 'division')">
                                 <field name="amount" class="oe_inline" nolabel="1"/>
-                                <span class="o_form_label oe_inline" invisible="amount_type == 'fixed'">%</span>
+                                <span class="x_form_label oe_inline" invisible="amount_type == 'fixed'">%</span>
                             </div>
                         </group>
                     </group>
@@ -214,7 +214,7 @@
             <field name="context">{'search_default_sale': True, 'search_default_purchase': True, 'active_test': False}</field>
             <field name="view_id" ref="view_tax_tree"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new tax
               </p>
             </field>
@@ -287,7 +287,7 @@
             <field name="view_mode">tree,form</field>
             <field name="view_id" ref="view_tax_group_tree"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new tax group
               </p>
             </field>

@@ -6,7 +6,7 @@
         <t t-set='nRows' t-value='12'/>
         <t t-set='nCols' t-value='4'/>
         <div class="oe_structure"></div>
-        <div t-foreach="[docs[x:x + nRows * nCols] for x in range(0, len(docs), nRows * nCols)]" t-as="page_docs" class="o_label_sheet" t-att-style="'padding: 20mm 8mm'">
+        <div t-foreach="[docs[x:x + nRows * nCols] for x in range(0, len(docs), nRows * nCols)]" t-as="page_docs" class="x_label_sheet" t-att-style="'padding: 20mm 8mm'">
             <table class="my-0 table table-sm table-borderless">
                 <t t-foreach="range(nRows)" t-as="row">
                     <tr>
@@ -26,14 +26,14 @@
                                         <t name="gs1_datamatrix_lot" t-if="o.product_id.tracking == 'lot'" t-set="final_barcode" t-value="(final_barcode or '') + '10' + o.name"/>
                                         <t t-elif="o.product_id.tracking == 'serial'" t-set="final_barcode" t-value="(final_barcode or '') + '21' + o.name"/>
                                     </t>
-                                    <div t-if="o.product_id.default_code" class="o_label_4x12" t-att-style="'width:22mm' if final_barcode else ''">
-                                        <span class="o_label_4x12 lh-1">[<t t-out="o.product_id.default_code"/>]</span>
+                                    <div t-if="o.product_id.default_code" class="x_label_4x12" t-att-style="'width:22mm' if final_barcode else ''">
+                                        <span class="x_label_4x12 lh-1">[<t t-out="o.product_id.default_code"/>]</span>
                                     </div>
-                                    <div class="o_label_4x12" t-att-style="'width:22mm' if final_barcode else ''">
-                                        <span class="o_label_4x12 lh-1" t-field="o.product_id.name" >Demo Product</span>
+                                    <div class="x_label_4x12" t-att-style="'width:22mm' if final_barcode else ''">
+                                        <span class="x_label_4x12 lh-1" t-field="o.product_id.name" >Demo Product</span>
                                     </div>
-                                    <div class="o_label_4x12" name="lot_name" t-att-style="'width:22mm; ' if final_barcode else ''">
-                                        <span class="o_label_4x12 lh-1" name="lot_name" t-field="o.name">Demo Name</span>
+                                    <div class="x_label_4x12" name="lot_name" t-att-style="'width:22mm; ' if final_barcode else ''">
+                                        <span class="x_label_4x12 lh-1" name="lot_name" t-field="o.name">Demo Name</span>
                                     </div>
                                     <t t-if="env.user.has_group('stock.group_stock_lot_print_gs1')">
                                         <div t-if="final_barcode" t-att-style="'position:absolute; right:.5px; bottom:.5px'">

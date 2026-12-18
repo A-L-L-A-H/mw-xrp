@@ -23,7 +23,7 @@
                     <field name="stripe_publishable_key" required="code == 'stripe' and state != 'disabled'"/>
                     <field name="stripe_secret_key" required="code == 'stripe' and state != 'disabled'" password="True"/>
                     <label for="stripe_webhook_secret"/>
-                    <div class="o_row" col="2">
+                    <div class="x_row" col="2">
                         <field name="stripe_webhook_secret" password="True"/>
                         <button string="Generate your webhook"
                                 type="object"
@@ -41,7 +41,7 @@
             </group>
             <field name="allow_express_checkout" position="replace">
                 <label for="allow_express_checkout" invisible="not support_express_checkout or not show_allow_express_checkout"/>
-                <div class="o_row" col="2" invisible="not support_express_checkout or not show_allow_express_checkout">
+                <div class="x_row" col="2" invisible="not support_express_checkout or not show_allow_express_checkout">
                     <field name="allow_express_checkout"/>
                     <button string="Enable Apple Pay"
                             type="object"

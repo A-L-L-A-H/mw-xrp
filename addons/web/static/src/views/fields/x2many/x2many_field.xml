@@ -3,9 +3,9 @@
 
     <t t-name="web.X2ManyField">
         <div t-att-class="className">
-            <div class="o_x2m_control_panel d-empty-none mb-4">
+            <div class="x_x2m_control_panel d-empty-none mb-4">
                 <t t-if="displayControlPanelButtons">
-                    <div class="o_cp_buttons gap-1" role="toolbar" aria-label="Control panel buttons" t-ref="buttons">
+                    <div class="x_cp_buttons gap-1" role="toolbar" aria-label="Control panel buttons" t-ref="buttons">
                         <t t-foreach="creates" t-as="create" t-key="create_index">
                             <button
                                 t-if="create.type === 'create'"
@@ -28,7 +28,7 @@
                         </t>
                     </div>
                 </t>
-                <div t-if="props.record.data[props.name].count > props.record.data[props.name].limit" class="o_cp_pager" role="search">
+                <div t-if="props.record.data[props.name].count > props.record.data[props.name].limit" class="x_cp_pager" role="search">
                     <Pager t-props="pagerProps"/>
                 </div>
             </div>

@@ -155,7 +155,7 @@ export class ProductPricelistReport extends Component {
         let resModel = ev.target.getAttribute("data-model", "");
         let resId = ev.target.getAttribute("data-res-id", "");
 
-        if (classes && classes.includes("o_action") && resModel && resId) {
+        if (classes && classes.includes("x_action") && resModel && resId) {
             this.action.doAction({
                 type: 'ir.actions.act_window',
                 res_model: resModel,

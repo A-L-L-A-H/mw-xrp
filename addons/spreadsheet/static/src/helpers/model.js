@@ -1,6 +1,6 @@
 /** @xrp-module */
 import { DataSources } from "@spreadsheet/data_sources/data_sources";
-import { Model, parse, helpers, iterateAstNodes, constants } from "@xrp/o-spreadsheet";
+import { Model, parse, helpers, iterateAstNodes, constants } from "@xrp/x-spreadsheet";
 import { migrate } from "@spreadsheet/o_spreadsheet/migration";
 import { _t } from "@web/core/l10n/translation";
 import { loadBundle } from "@web/core/assets";
@@ -139,7 +139,7 @@ function exportGlobalFiltersToSheet(model, data) {
 }
 
 /**
- * copy-pasted from o-spreadsheet. Should be exported
+ * copy-pasted from x-spreadsheet. Should be exported
  * Get the id of the given item (its key in the given dictionnary).
  * If the given item does not exist in the dictionary, it creates one with a new id.
  */

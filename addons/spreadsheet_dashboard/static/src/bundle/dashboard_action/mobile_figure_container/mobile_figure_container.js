@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 import { Component, useSubEnv } from "@xrp/owl";
 import { navigateToXRPMenu } from "@spreadsheet/helpers/helpers";

@@ -54,7 +54,7 @@
                         <group name="group2">
                             <label for="amount"
                                    invisible="not can_edit_wizard or can_group_payments and not group_payment"/>
-                            <div name="amount_div" class="o_row"
+                            <div name="amount_div" class="x_row"
                                  invisible="not can_edit_wizard or can_group_payments and not group_payment">
                                 <field name="amount"/>
                                 <field name="currency_id"

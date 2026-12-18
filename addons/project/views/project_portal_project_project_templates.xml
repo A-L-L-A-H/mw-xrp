@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <xrp>
     <template id="portal_layout" name="Portal layout: project menu entry" inherit_id="portal.portal_breadcrumbs" priority="40">
-        <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+        <xpath expr="//ol[hasclass('x_portal_submenu')]" position="inside">
             <li t-if="page_name == 'project' or project" class="col-lg-2" t-attf-class="breadcrumb-item #{'active ' if not project else ''}">
                 <a t-if="project" t-attf-href="/my/projects">Projects</a>
                 <t t-else="">Projects</t>
@@ -33,7 +33,7 @@
     </template>
 
     <template id="portal_my_home" name="Show Projects / Tasks" customize_show="True" inherit_id="portal.portal_my_home" priority="40">
-        <xpath expr="//div[hasclass('o_portal_docs')]" position="before">
+        <xpath expr="//div[hasclass('x_portal_docs')]" position="before">
             <t t-set="portal_service_category_enable" t-value="True"/>
         </xpath>
         <div id="portal_service_category" position="inside">
@@ -85,7 +85,7 @@
     <template id="portal_my_project" name="My Project">
         <t t-call="portal.portal_layout">
             <t t-set="title" t-value="project.name"/>
-            <t t-set="o_portal_fullwidth_alert" groups="project.group_project_user">
+            <t t-set="x_portal_fullwidth_alert" groups="project.group_project_user">
                 <t t-call="portal.portal_back_in_edit_mode">
                     <t t-set="backend_url" t-value="'/web#model=project.project&amp;id=%s&amp;view_type=kanban' % (project.id)"/>
                 </t>

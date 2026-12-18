@@ -1,30 +1,30 @@
-.o-mail-Message {
+.x-mail-Message {
     transition: background-color .2s ease-out, opacity .5s ease-out, box-shadow .5s ease-out, transform .2s ease-out;
 
-    &.o-highlighted {
+    &.x-highlighted {
         transform: translateY(-#{map-get($spacers, 3)});
     }
 }
 
-.o-mail-Message-sidebar {
-    flex-basis: $o-mail-Message-sidebarWidth;
-    max-width: $o-mail-Message-sidebarWidth;
+.x-mail-Message-sidebar {
+    flex-basis: $x-mail-Message-sidebarWidth;
+    max-width: $x-mail-Message-sidebarWidth;
 
-    .o-mail-Message-date {
+    .x-mail-Message-date {
         font-size: 0.75rem;
     }
 }
 
-.o-mail-Message-avatarContainer {
-    width: $o-mail-Avatar-size;
-    height: $o-mail-Avatar-size;
+.x-mail-Message-avatarContainer {
+    width: $x-mail-Avatar-size;
+    height: $x-mail-Avatar-size;
 }
 
-.o-mail-Message-body {
+.x-mail-Message-body {
     & > p {
         margin-bottom: 0 !important;
     
-        &:last-of-type:has(~ .o-mail-Message-edited) {
+        &:last-of-type:has(~ .x-mail-Message-edited) {
             display: inline-block;
         }
     }
@@ -36,44 +36,44 @@
     }
 }
 
-.o-mail-ChatWindow .o-mail-Message.o-selfAuthored {
+.x-mail-ChatWindow .x-mail-Message.x-selfAuthored {
     flex-direction: row-reverse;
 
-    .o-mail-Message-core, .o-mail-Message-textContent {
+    .x-mail-Message-core, .x-mail-Message-textContent {
         flex-direction: row-reverse;
     }
-    .o-mail-Message-header {
+    .x-mail-Message-header {
         justify-content: flex-end;
     }
-    .o-mail-Message-author {
+    .x-mail-Message-author {
         display: none;
     }
 }
 
-.o-mail-Message-actions {
-    z-index: $o-mail-NavigableList-zIndex - 3;
+.x-mail-Message-actions {
+    z-index: $x-mail-NavigableList-zIndex - 3;
 
-    &.o-expanded {
-        z-index: $o-mail-NavigableList-zIndex - 2;
+    &.x-expanded {
+        z-index: $x-mail-NavigableList-zIndex - 2;
     }
 
     button:hover, .focus {
-        background-color: $o-gray-200 !important;
+        background-color: $x-gray-200 !important;
     }
 }
 
-.o-mail-Message-moreMenu {
-    z-index: $o-mail-NavigableList-zIndex;
+.x-mail-Message-moreMenu {
+    z-index: $x-mail-NavigableList-zIndex;
 }
 
-.o-mail-Message-searchHighlight {
+.x-mail-Message-searchHighlight {
     background: rgba($warning, 0.75);
 }
 
-.o-mail-Message-starred {
-    color: $o-main-favorite-color;
+.x-mail-Message-starred {
+    color: $x-main-favorite-color;
 }
 
-.o-mail-Message-translated {
-    color: $o-enterprise-action-color;
+.x-mail-Message-translated {
+    color: $x-enterprise-action-color;
 }

@@ -256,10 +256,10 @@ export class SearchPanel extends Component {
      * headers according to the state of their values.
      */
     updateGroupHeadersChecked() {
-        const groups = this.root.el.querySelectorAll(":scope .o_search_panel_filter_group");
+        const groups = this.root.el.querySelectorAll(":scope .x_search_panel_filter_group");
         for (const group of groups) {
-            const header = group.querySelector(":scope .o_search_panel_group_header input");
-            const vals = [...group.querySelectorAll(":scope .o_search_panel_filter_value input")];
+            const header = group.querySelector(":scope .x_search_panel_group_header input");
+            const vals = [...group.querySelectorAll(":scope .x_search_panel_filter_value input")];
             header.checked = false;
             header.indeterminate = false;
             if (vals.every((v) => v.checked)) {

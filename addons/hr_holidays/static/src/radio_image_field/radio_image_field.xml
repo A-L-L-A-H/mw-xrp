@@ -12,10 +12,10 @@
             </t>
             <t t-else="">
                 <t t-foreach="items" t-as="item" t-key="item[0]">
-                    <div class="form-check o_radio_item" aria-atomic="true">
+                    <div class="form-check x_radio_item" aria-atomic="true">
                         <input
                             type="radio"
-                            class="form-check-input o_radio_input"
+                            class="form-check-input x_radio_input"
                             t-att-checked="item[0] === value"
                             t-att-disabled="props.readonly"
                             t-att-name="id"
@@ -24,7 +24,7 @@
                             t-att-id="`${id}_${item[0]}`"
                             t-on-change="() => this.onChange(item)"
                         />
-                        <label class="form-check-label o_form_label" t-att-for="`${id}_${item[0]}`">
+                        <label class="form-check-label x_form_label" t-att-for="`${id}_${item[0]}`">
                             <img t-attf-src="/hr_holidays/static/src/img/icons/{{item[1]}}" width="48" height="48" />
                         </label>
                     </div>

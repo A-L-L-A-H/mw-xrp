@@ -5,7 +5,7 @@ import { attachComponent } from '@web/legacy/utils';
 
 export async function loadWysiwygFromTextarea(parent, textarea, options) {
     var loading = textarea.nextElementSibling;
-    if (loading && !loading.classList.contains('o_wysiwyg_loading')) {
+    if (loading && !loading.classList.contains('x_wysiwyg_loading')) {
         loading = null;
     }
     const $textarea = $(textarea);
@@ -25,7 +25,7 @@ export async function loadWysiwygFromTextarea(parent, textarea, options) {
         }
     }
 
-    const $wysiwygWrapper = $textarea.closest('.o_wysiwyg_textarea_wrapper');
+    const $wysiwygWrapper = $textarea.closest('.x_wysiwyg_textarea_wrapper');
     const $form = $textarea.closest('form');
 
     // hide and append the $textarea in $form so it's value will be send
@@ -41,9 +41,9 @@ export async function loadWysiwygFromTextarea(parent, textarea, options) {
 
     $form.find('.note-editable').data('wysiwyg', wysiwyg);
 
-    // o_we_selected_image has not always been removed when
+    // x_we_selected_image has not always been removed when
     // saving a post so we need the line below to remove it if it is present.
-    $form.find('.note-editable').find('img.o_we_selected_image').removeClass('o_we_selected_image');
+    $form.find('.note-editable').find('img.x_we_selected_image').removeClass('x_we_selected_image');
 
     let b64imagesPending = true;
     $form.on('click', 'button[type=submit]', (ev) => {
@@ -54,7 +54,7 @@ export async function loadWysiwygFromTextarea(parent, textarea, options) {
                 ev.currentTarget.click();
             });
         } else {
-            $form.find('.note-editable').find('img.o_we_selected_image').removeClass('o_we_selected_image');
+            $form.find('.note-editable').find('img.x_we_selected_image').removeClass('x_we_selected_image');
             // float-start class messes up the post layout OPW 769721
             $form.find('.note-editable').find('img.float-start').removeClass('float-start');
             $textarea.val(wysiwyg.getValue());

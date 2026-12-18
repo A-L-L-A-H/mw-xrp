@@ -39,8 +39,8 @@
                             <button class="oe_stat_button" name="action_get_stock_move_lines"
                                     type="object"
                                     invisible="not move_ids" icon="fa-exchange">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Product Moves</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Product Moves</span>
                                     </div>
                             </button>
                             <field name="move_ids" invisible="1"/>
@@ -53,7 +53,7 @@
                                 <field name="product_id" context="{'default_detailed_type': 'product'}" readonly="state == 'done'"/>
                                 <field name="tracking" invisible="1"/>
                                 <label for="scrap_qty"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="scrap_qty" readonly="state == 'done' or tracking == 'serial'"/>
                                     <field name="product_uom_category_id" invisible="1"/>
                                     <field name="product_uom_id" readonly="state == 'done' or tracking == 'serial'" groups="uom.group_uom" force_save="1"/>
@@ -86,7 +86,7 @@
             <field name="name">stock.scrap.kanban</field>
             <field name="model">stock.scrap</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile" sample="1">
+                <kanban class="x_kanban_mobile" sample="1">
                     <field name="name"/>
                     <field name="product_id"/>
                     <field name="date_done"/>
@@ -146,7 +146,7 @@
             <field name="res_model">stock.scrap</field>
             <field name="view_mode">tree,form,kanban,pivot,graph</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Scrap products
               </p><p>
                 Scrapping a product will remove it from your stock. The product will
@@ -166,7 +166,7 @@
                             <field name="product_id" options="{'no_create': True}" domain="[('id', 'in', context.get('product_ids', []))]" readonly="state == 'done'"/>
                             <field name="tracking" invisible="1"/>
                             <label for="scrap_qty"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="scrap_qty" readonly="tracking == 'serial'"/>
                                 <field name="product_uom_category_id" invisible="1"/>
                                 <field name="product_uom_id" readonly="tracking == 'serial'" groups="uom.group_uom"/>

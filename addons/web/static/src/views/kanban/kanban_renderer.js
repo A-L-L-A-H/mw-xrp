@@ -96,9 +96,9 @@ export class KanbanRenderer extends Component {
                 enable: () => this.canResequenceRecords,
                 // Params
                 ref: this.rootRef,
-                elements: ".o_draggable",
+                elements: ".x_draggable",
                 ignore: ".dropdown,select",
-                groups: () => this.props.list.isGrouped && ".o_kanban_group",
+                groups: () => this.props.list.isGrouped && ".x_kanban_group",
                 connectGroups: () => this.canMoveRecords,
                 cursor: "move",
                 // Hooks
@@ -117,8 +117,8 @@ export class KanbanRenderer extends Component {
                 enable: () => this.canResequenceGroups,
                 // Params
                 ref: this.rootRef,
-                elements: ".o_group_draggable",
-                handle: ".o_column_title",
+                elements: ".x_group_draggable",
+                handle: ".x_column_title",
                 cursor: "move",
                 // Hooks
                 onDragStart: (params) => {
@@ -135,11 +135,11 @@ export class KanbanRenderer extends Component {
             if (!this.props.list.count || this.props.list.model.useSampleModel) {
                 return clickedEl.matches(
                     [
-                        ".o_kanban_renderer",
-                        ".o_kanban_group",
-                        ".o_kanban_header",
-                        ".o_column_quick_create",
-                        ".o_view_nocontent_smiling_face",
+                        ".x_kanban_renderer",
+                        ".x_kanban_group",
+                        ".x_kanban_header",
+                        ".x_column_quick_create",
+                        ".x_view_nocontent_smiling_face",
                     ].join(", ")
                 );
             }
@@ -155,7 +155,7 @@ export class KanbanRenderer extends Component {
                 if (model.useSampleModel || !model.hasData()) {
                     return;
                 }
-                const firstCard = this.rootRef.el.querySelector(".o_kanban_record");
+                const firstCard = this.rootRef.el.querySelector(".x_kanban_record");
                 if (firstCard) {
                     // Focus first kanban card
                     firstCard.focus();
@@ -166,7 +166,7 @@ export class KanbanRenderer extends Component {
         useHotkey(
             "Enter",
             ({ target }) => {
-                if (!target.classList.contains("o_kanban_record")) {
+                if (!target.classList.contains("x_kanban_record")) {
                     return;
                 }
 
@@ -304,13 +304,13 @@ export class KanbanRenderer extends Component {
     getGroupClasses(group, isGroupProcessing) {
         const classes = [];
         if (!isGroupProcessing && this.canResequenceGroups && group.value) {
-            classes.push("o_group_draggable");
+            classes.push("x_group_draggable");
         }
         if (!group.count) {
-            classes.push("o_kanban_no_records");
+            classes.push("x_kanban_no_records");
         }
         if (!this.env.isSmall && group.isFolded) {
-            classes.push("o_column_folded", "flex-basis-0");
+            classes.push("x_column_folded", "flex-basis-0");
         }
         if (this.props.progressBarState && !group.isFolded) {
             const progressBarInfo = this.props.progressBarState.getGroupInfo(group);
@@ -318,7 +318,7 @@ export class KanbanRenderer extends Component {
                 const progressBar = progressBarInfo.bars.find(
                     (b) => b.value === progressBarInfo.activeBar
                 );
-                classes.push("o_kanban_group_show", `o_kanban_group_show_${progressBar.color}`);
+                classes.push("x_kanban_group_show", `x_kanban_group_show_${progressBar.color}`);
             }
         }
         return classes.join(" ");
@@ -465,12 +465,12 @@ export class KanbanRenderer extends Component {
     async sortRecordDrop(dataRecordId, dataGroupId, { element, parent, previous }) {
         if (
             !this.props.list.isGrouped ||
-            parent.classList.contains("o_kanban_hover") ||
+            parent.classList.contains("x_kanban_hover") ||
             parent.dataset.id === element.parentElement.dataset.id
         ) {
             this.toggleProcessing(dataRecordId, true);
 
-            parent?.classList.remove("o_kanban_hover");
+            parent?.classList.remove("x_kanban_hover");
             while (previous && !previous.dataset.id) {
                 previous = previous.previousElementSibling;
             }
@@ -493,7 +493,7 @@ export class KanbanRenderer extends Component {
      * @param {HTMLElement} params.group
      */
     sortRecordGroupEnter({ group }) {
-        group.classList.add("o_kanban_hover");
+        group.classList.add("x_kanban_hover");
     }
 
     /**
@@ -501,7 +501,7 @@ export class KanbanRenderer extends Component {
      * @param {HTMLElement} params.group
      */
     sortRecordGroupLeave({ group }) {
-        group.classList.remove("o_kanban_hover");
+        group.classList.remove("x_kanban_hover");
     }
 
     /**
@@ -521,7 +521,7 @@ export class KanbanRenderer extends Component {
     sortStop({ element, group }) {
         element.classList.remove("shadow");
         if (group) {
-            group.classList.remove("o_kanban_hover");
+            group.classList.remove("x_kanban_hover");
         }
     }
 
@@ -534,13 +534,13 @@ export class KanbanRenderer extends Component {
      */
     focusNextCard(area, direction) {
         const { isGrouped } = this.props.list;
-        const closestCard = document.activeElement.closest(".o_kanban_record");
+        const closestCard = document.activeElement.closest(".x_kanban_record");
         if (!closestCard) {
             return;
         }
-        const groups = isGrouped ? [...area.querySelectorAll(".o_kanban_group")] : [area];
+        const groups = isGrouped ? [...area.querySelectorAll(".x_kanban_group")] : [area];
         const cards = [...groups]
-            .map((group) => [...group.querySelectorAll(".o_kanban_record")])
+            .map((group) => [...group.querySelectorAll(".x_kanban_record")])
             .filter((group) => group.length);
 
         let iGroup;

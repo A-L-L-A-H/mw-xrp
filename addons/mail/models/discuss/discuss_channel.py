@@ -334,7 +334,7 @@ class Channel(models.Model):
         # channel_info is called before actually unpinning the channel
         channel_info['is_pinned'] = False
         self.env['bus.bus']._sendone(partner, 'discuss.channel/leave', channel_info)
-        notification = Markup('<div class="o_mail_notification">%s</div>') % _('left the channel')
+        notification = Markup('<div class="x_mail_notification">%s</div>') % _('left the channel')
         # sudo: mail.message - post as sudo since the user just unsubscribed from the channel
         self.sudo().message_post(body=notification, subtype_xmlid="mail.mt_comment", author_id=partner.id)
         self.env['bus.bus']._sendone(self, 'mail.record/insert', {
@@ -384,13 +384,13 @@ class Channel(models.Model):
                 if post_joined_message:
                     # notify existing members with a new message in the channel
                     if member.partner_id == self.env.user.partner_id:
-                        notification = Markup('<div class="o_mail_notification">%s</div>') % _('joined the channel')
+                        notification = Markup('<div class="x_mail_notification">%s</div>') % _('joined the channel')
                     else:
-                        notification = (Markup('<div class="o_mail_notification">%s</div>') % _("invited %s to the channel")) % member.partner_id._get_html_link()
+                        notification = (Markup('<div class="x_mail_notification">%s</div>') % _("invited %s to the channel")) % member.partner_id._get_html_link()
                     member.channel_id.message_post(body=notification, message_type="notification", subtype_xmlid="mail.mt_comment")
             for member in new_members.filtered(lambda member: member.guest_id):
                 if post_joined_message:
-                    member.channel_id.message_post(body=Markup('<div class="o_mail_notification">%s</div>') % _('joined the channel'),
+                    member.channel_id.message_post(body=Markup('<div class="x_mail_notification">%s</div>') % _('joined the channel'),
                         message_type="notification", subtype_xmlid="mail.mt_comment")
                 guest = member.guest_id
                 if guest:
@@ -723,7 +723,7 @@ class Channel(models.Model):
         })
         if pinned:
             notification_text = '''
-                <div data-oe-type="pin" class="o_mail_notification">
+                <div data-oe-type="pin" class="x_mail_notification">
                     %(user_pinned_a_message_to_this_channel)s
                     <a href="#" data-oe-type="pin-menu">%(see_all_pins)s</a>
                 </div>
@@ -1164,7 +1164,7 @@ class Channel(models.Model):
         new_channel = self.create(vals)
         group = self.env['res.groups'].search([('id', '=', group_id)]) if group_id else None
         new_channel.group_public_id = group.id if group else None
-        notification = Markup('<div class="o_mail_notification">%s</div>') % _("created this channel.")
+        notification = Markup('<div class="x_mail_notification">%s</div>') % _("created this channel.")
         new_channel.message_post(body=notification, message_type="notification", subtype_xmlid="mail.mt_comment")
         channel_info = new_channel._channel_info()[0]
         self.env['bus.bus']._sendone(self.env.user.partner_id, 'mail.record/insert', {"Thread": channel_info})
@@ -1277,7 +1277,7 @@ class Channel(models.Model):
             `content` is HTML, dynamic parts should be escaped by the caller.
         """
         self.env['bus.bus']._sendone(partner_to, 'discuss.channel/transient_message', {
-            'body': f"<span class='o_mail_notification'>{content}</span>",
+            'body': f"<span class='x_mail_notification'>{content}</span>",
             'model': self._name,
             'res_id': self.id,
         })

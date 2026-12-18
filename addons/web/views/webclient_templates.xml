@@ -67,13 +67,13 @@
                 <main>
                     <t t-out="0"/>
                 </main>
-                <footer t-cache="no_footer,no_copyright" t-if="not no_footer" id="bottom" data-anchor="true" t-attf-class="bg-light o_footer">
+                <footer t-cache="no_footer,no_copyright" t-if="not no_footer" id="bottom" data-anchor="true" t-attf-class="bg-light x_footer">
                     <div id="footer"/>
-                    <div t-if="not no_copyright" class="o_footer_copyright">
+                    <div t-if="not no_copyright" class="x_footer_copyright">
                         <div class="container py-3">
                             <div class="row">
                                 <div class="col-sm text-center text-sm-start text-muted">
-                                    <span class="o_footer_copyright_name me-2">Copyright &amp;copy; <span t-field="res_company.name" itemprop="name">Company name</span></span>
+                                    <span class="x_footer_copyright_name me-2">Copyright &amp;copy; <span t-field="res_company.name" itemprop="name">Company name</span></span>
                                 </div>
                                 <div class="col-sm text-center text-sm-end">
                                     <t t-call="web.brand_promotion"/>
@@ -101,7 +101,7 @@
         <t t-out="final_message % (xrp_logo, _message and ('- ' + _message) or '')"/>
     </template>
     <template id="brand_promotion" name="Brand Promotion">
-        <div class="o_brand_promotion">
+        <div class="x_brand_promotion">
             <t t-call="web.brand_promotion_message">
                 <t t-set="_message"></t>
                 <t t-set="_utm_medium" t-valuef="portal"/>
@@ -117,7 +117,7 @@
             <t t-set="no_footer" t-value="True"/>
 
             <div class="container py-5">
-                <div t-attf-class="card border-0 mx-auto bg-100 {{login_card_classes}} o_database_list" style="max-width: 300px;">
+                <div t-attf-class="card border-0 mx-auto bg-100 {{login_card_classes}} x_database_list" style="max-width: 300px;">
                     <div class="card-body">
                         <div t-attf-class="text-center pb-3 border-bottom {{'mb-3' if form_small else 'mb-4'}}">
                             <img t-attf-src="/web/binary/company_logo{{ '?dbname='+db if db else '' }}" alt="Logo" style="max-height:120px; max-width: 100%; width:auto"/>
@@ -170,7 +170,7 @@
                     <t t-if="debug">
                         <button type="submit" name="redirect" value="/web/become" class="btn btn-link btn-sm">Log in as superuser</button>
                     </t>
-                    <div class="o_login_auth"/>
+                    <div class="x_login_auth"/>
                 </div>
 
                 <input type="hidden" name="redirect" t-att-value="redirect"/>
@@ -197,7 +197,7 @@
             body {
                 position: relative; /* bootstrap-datepicker needs this */
             }
-            body:not(.debug) .modal-backdrop, body:not(.debug) .modal:not(.o_module_error), body:not(.debug) .ui-autocomplete {
+            body:not(.debug) .modal-backdrop, body:not(.debug) .modal:not(.x_module_error), body:not(.debug) .ui-autocomplete {
                 opacity: 0 !important;
             }
             #qunit-testrunner-toolbar label {
@@ -278,7 +278,7 @@
                 <t t-call="web.conditional_assets_tests"/>
             </t>
             <t t-set="head" t-value="head_web + (head or '')"/>
-            <t t-set="body_classname" t-value="'o_web_client'"/>
+            <t t-set="body_classname" t-value="'x_web_client'"/>
         </t>
     </template>
 

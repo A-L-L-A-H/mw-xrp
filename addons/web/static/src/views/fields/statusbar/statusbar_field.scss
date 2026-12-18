@@ -1,7 +1,7 @@
-.o_field_statusbar {
-    $-btn-secondary-design: map-get($o-btns-bs-override, "secondary");
+.x_field_statusbar {
+    $-btn-secondary-design: map-get($x-btns-bs-override, "secondary");
 
-    > .o_statusbar_status {
+    > .x_statusbar_status {
         display: flex;
         align-content: space-around;
         margin-left: auto;
@@ -9,40 +9,40 @@
         align-self: stretch;
         align-items: stretch;
 
-        > .o_arrow_button:not(.d-none) {
+        > .x_arrow_button:not(.d-none) {
             position: relative;
-            padding-left: $o-statusbar-arrow-width * 1.5;
+            padding-left: $x-statusbar-arrow-width * 1.5;
             border-radius: 0;
 
-            &.o_first {
+            &.x_first {
                 @include border-end-radius($border-radius);
-                padding-right: $o-horizontal-padding; // Compensate container padding
+                padding-right: $x-horizontal-padding; // Compensate container padding
                 overflow: hidden; // to prevent scroll due to last arrow
             }
 
-            &.o_last {
+            &.x_last {
                 @include border-start-radius($border-radius);
-                padding-left: $o-horizontal-padding;
+                padding-left: $x-horizontal-padding;
             }
 
-            &:not(.o_first),
-            &:not(.o_last) {
+            &:not(.x_first),
+            &:not(.x_last) {
                 &:before, &:after {
-                    @include o-position-absolute(-$border-width, -$o-statusbar-arrow-width);
+                    @include x-position-absolute(-$border-width, -$x-statusbar-arrow-width);
                     display: block;
 
-                    border-top: floor($o-statusbar-height/2) solid transparent;
-                    border-bottom: ceil($o-statusbar-height/2) solid transparent;
+                    border-top: floor($x-statusbar-height/2) solid transparent;
+                    border-bottom: ceil($x-statusbar-height/2) solid transparent;
                     border-right: none;
-                    border-left: $o-statusbar-arrow-width solid map-get($-btn-secondary-design, background);
+                    border-left: $x-statusbar-arrow-width solid map-get($-btn-secondary-design, background);
                     -moz-transform: scale(0.9999); // Smooth the triangle on firefox
                     content: " ";
                     @include transition($btn-transition);
                 }
 
                 &:before {
-                    right: calc(-#{$o-statusbar-arrow-width} - #{$border-width});
-                    border-left-color: $o-view-background-color;
+                    right: calc(-#{$x-statusbar-arrow-width} - #{$border-width});
+                    border-left-color: $x-view-background-color;
                 }
 
                 &:hover:after {
@@ -54,14 +54,14 @@
                 opacity: 1;
                 cursor: default;
 
-                &:not(.o_arrow_button_current) {
+                &:not(.x_arrow_button_current) {
                     &, &:hover, &:focus {
                         color: $text-muted;
                     }
                 }
             }
 
-            &.o_arrow_button_current:disabled, &:active:not(.o_first) {
+            &.x_arrow_button_current:disabled, &:active:not(.x_first) {
                 background-color: map-get($-btn-secondary-design, active-background);
                 border-color: map-get($-btn-secondary-design, active-border);
                 color: map-get($-btn-secondary-design, active-color);

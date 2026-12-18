@@ -12,14 +12,14 @@
                         sale_order_id=sale_order_id,
                     )"
         />
-        <div name="o_stripe_element_container"
+        <div name="x_stripe_element_container"
              t-att-data-stripe-inline-form-values="inline_form_values"
         />
     </template>
 
     <template id="express_checkout_form">
-        <div name="o_express_checkout_container"
-             t-attf-id="o_stripe_express_checkout_container_{{provider_sudo.id}}"
+        <div name="x_express_checkout_container"
+             t-attf-id="x_stripe_express_checkout_container_{{provider_sudo.id}}"
              t-att-data-provider-id="provider_sudo.id"
              t-att-data-provider-code="provider_sudo.code"
              t-att-data-stripe-publishable-key="provider_sudo._stripe_get_publishable_key()"

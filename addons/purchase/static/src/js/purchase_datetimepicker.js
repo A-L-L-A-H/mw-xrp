@@ -2,7 +2,7 @@
 import PublicWidget from "@web/legacy/js/public/public_widget";
 
 export const PurchaseDatePicker = PublicWidget.Widget.extend({
-    selector: ".o-purchase-datetimepicker",
+    selector: ".x-purchase-datetimepicker",
     init() {
         this._super(...arguments);
         this.rpc = this.bindService("rpc");

@@ -174,7 +174,7 @@ export class LinkTools extends Link {
      * @override
      */
     _doStripDomain() {
-        return this.$el.find('we-checkbox[name="do_strip_domain"]').closest('we-button.o_we_checkbox_wrapper').hasClass('active');
+        return this.$el.find('we-checkbox[name="do_strip_domain"]').closest('we-button.x_we_checkbox_wrapper').hasClass('active');
     }
     /**
      * @override
@@ -272,7 +272,7 @@ export class LinkTools extends Link {
         if (this.props.forceNewWindow) {
             return this._isFromAnotherHostName(url);
         } else {
-            return this.$el.find('we-checkbox[name="is_new_window"]').closest('we-button.o_we_checkbox_wrapper').hasClass('active');
+            return this.$el.find('we-checkbox[name="is_new_window"]').closest('we-button.x_we_checkbox_wrapper').hasClass('active');
         }
     }
     /**
@@ -354,7 +354,7 @@ export class LinkTools extends Link {
         }
 
         // Update preview.
-        const $colorPreview = this.$el.find('.link-custom-color-' + (cssProperty === 'border-color' ? 'border' : cssProperty === 'color' ? 'text' : 'fill') + ' .o_we_color_preview');
+        const $colorPreview = this.$el.find('.link-custom-color-' + (cssProperty === 'border-color' ? 'border' : cssProperty === 'color' ? 'text' : 'fill') + ' .x_we_color_preview');
         const previewClasses = weUtils.computeColorClasses(colorNames, 'bg-');
         $colorPreview[0].classList.remove(...previewClasses);
         if (isColorClass) {
@@ -416,7 +416,7 @@ export class LinkTools extends Link {
      */
     _updateLabelInput() {
         if (this.$el) {
-            this.$el[0].querySelector('#o_link_dialog_label_input').value =
+            this.$el[0].querySelector('#x_link_dialog_label_input').value =
                 weUtils.getLinkLabel(this.linkEl);
         }
     }
@@ -427,7 +427,7 @@ export class LinkTools extends Link {
 
     _onClickCheckbox(ev) {
         const $target = $(ev.target);
-        $target.closest('we-button.o_we_checkbox_wrapper').toggleClass('active');
+        $target.closest('we-button.x_we_checkbox_wrapper').toggleClass('active');
         this._adaptPreview();
     }
     _onPickSelectOption(ev) {
@@ -529,7 +529,7 @@ export class LinkTools extends Link {
             const newUrl = this.linkComponentWrapperRef.el.querySelector('input[name="url"]').value;
             const protocolLessNewUrl = newUrl.replace(/^https?:\/\/|^mailto:/i, '')
             const newContent = content.replace(protocolLessPrevUrl, protocolLessNewUrl);
-            this.linkComponentWrapperRef.el.querySelector('#o_link_dialog_label_input').value = newContent;
+            this.linkComponentWrapperRef.el.querySelector('#x_link_dialog_label_input').value = newContent;
             this._onLabelInput();
         }
     }

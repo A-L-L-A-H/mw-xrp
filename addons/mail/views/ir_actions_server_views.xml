@@ -15,7 +15,7 @@
                 <xpath expr="//group[@name='action_content']" position="after">
                     <group invisible="state != 'next_activity'">
                         <label for="activity_date_deadline_range"/>
-                        <div class="o_row">
+                        <div class="x_row">
                             <field name="activity_date_deadline_range" class="oe_inline"/>
                             <field name="activity_date_deadline_range_type" class="oe_inline" required="state == 'next_activity' and activity_date_deadline_range &gt; 0"/>
                         </div>

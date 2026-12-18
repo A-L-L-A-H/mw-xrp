@@ -38,24 +38,24 @@
 @media (max-width: 991.98px) {
     /* The purpose is to put the narration below the totals in the tab 'Invoice Lines'
     instead of above for the mobile view */
-    .o_form_view .oe_invoice_lines_tab {
+    .x_form_view .oe_invoice_lines_tab {
         display: flex;
         flex-direction: column-reverse;
     }
 
-    .o_form_view .oe_invoice_lines_tab .oe_invoice_outstanding_credits_debits {
+    .x_form_view .oe_invoice_lines_tab .oe_invoice_outstanding_credits_debits {
         min-width: initial;
         width: 50%;
     }
 }
 
 @media (max-width: 767.98px) {
-    .o_form_view .oe_invoice_lines_tab .oe_invoice_outstanding_credits_debits {
+    .x_form_view .oe_invoice_lines_tab .oe_invoice_outstanding_credits_debits {
         min-width: initial;
         width: 100%;
     }
 }
 
-.o_field_account_resequence_widget {
+.x_field_account_resequence_widget {
     width: 100%;
 }

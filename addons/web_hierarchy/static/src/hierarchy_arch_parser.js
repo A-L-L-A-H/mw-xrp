@@ -9,7 +9,7 @@ export class HierarchyArchParser {
         const archInfo = {
             activeActions: getActiveActions(xmlDoc),
             draggable: false,
-            icon: "fa-share-alt o_hierarchy_icon",
+            icon: "fa-share-alt x_hierarchy_icon",
             parentFieldName: "parent_id",
             fieldNodes: {},
             templateDocs: {},

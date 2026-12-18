@@ -1,22 +1,22 @@
 /* Common */
-.o_mail_activity {
-    &.o_field_widget {
+.x_mail_activity {
+    &.x_field_widget {
         display: block;
     }
 }
 
 /* list_activity widget */
-.o_list_view {
-    .o_list_table tbody > tr {
-        > td.o_data_cell.o_list_activity_cell {
-            .o_mail_activity {
+.x_list_view {
+    .x_list_table tbody > tr {
+        > td.x_data_cell.x_list_activity_cell {
+            .x_mail_activity {
                 display: flex;
                 max-width: 275px;
-                .o_activity_btn {
+                .x_activity_btn {
                     margin-right: 3px;
                 }
-                .o_activity_summary {
-                    @include o-text-overflow;
+                .x_activity_summary {
+                    @include x-text-overflow;
                 }
             }
         }
@@ -24,15 +24,15 @@
 }
 
 /* Kanban View */
-.o_kanban_record{
-    .o_kanban_inline_block {
+.x_kanban_record{
+    .x_kanban_inline_block {
         display: inline-block;
     }
 }
 
-.o_kanban_record, .o_view_controller{
-    .o_mail_activity {
-        .o_activity_btn {
+.x_kanban_record, .x_view_controller{
+    .x_mail_activity {
+        .x_activity_btn {
             span.fa {
                 overflow: visible;
                 line-height: 1;
@@ -40,45 +40,45 @@
             }
         }
 
-        div.o_activity {
+        div.x_activity {
             min-width: 290px;
             padding: 0px 0px;
 
-            .o_activity_log_container {
+            .x_activity_log_container {
                 max-height: 300px;
                 overflow-y: auto;
             }
 
-            ul.o_activity_log {
+            ul.x_activity_log {
                 color: $body-color;
 
                 li {
-                    .o_activity_title_entry {
+                    .x_activity_title_entry {
                         max-width: 275px;
-                        .o_activity_summary {
-                            @include o-text-overflow;
+                        .x_activity_summary {
+                            @include x-text-overflow;
                         }
                     }
 
-                    .o_edit_button {
+                    .x_edit_button {
                         opacity: 0.5;
                     }
 
-                    &:hover .o_edit_button{
+                    &:hover .x_edit_button{
                         opacity: 1;
                     }
 
-                    .o_activity_link_kanban {
+                    .x_activity_link_kanban {
                         font-size: 1.5em;
-                        @include o-hover-text-color($text-muted, map-get($theme-colors, 'success'));
-                        @include o-hover-opacity(0.5, 1);
+                        @include x-hover-text-color($text-muted, map-get($theme-colors, 'success'));
+                        @include x-hover-opacity(0.5, 1);
                     }
 
-                    &.o_activity_selected {
+                    &.x_activity_selected {
                         border-bottom: 0;
                     }
 
-                    &.o_activity_form > div {
+                    &.x_activity_form > div {
                         padding-top: 0.5em;
                         padding-bottom: 0.7em;
                     }

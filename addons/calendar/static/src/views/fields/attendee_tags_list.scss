@@ -1,23 +1,23 @@
-.o_attendee_tags_list {
+.x_attendee_tags_list {
     --Avatar-size: 24px;
 
     position: relative;
 
     .attendee_tag_status {
-        @include o-position-absolute($bottom: -0.375em, $right: -0.375em);
+        @include x-position-absolute($bottom: -0.375em, $right: -0.375em);
         aspect-ratio: 1;
-        border: 1px $o-view-background-color solid;
+        border: 1px $x-view-background-color solid;
     }
 
-    .o_attendee_status_accepted {
+    .x_attendee_status_accepted {
         background-color: tint-color($success, 80%);
         color: $success;
     }
-    .o_attendee_status_declined {
+    .x_attendee_status_declined {
         background-color: tint-color($danger, 80%);
         color: $danger;
     }
-    .o_attendee_status_tentative {
+    .x_attendee_status_tentative {
         background-color: $gray-200;
         color: $dark;
     }

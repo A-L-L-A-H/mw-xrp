@@ -329,7 +329,7 @@ export class Dropdown extends Component {
             return;
         }
 
-        if (ev.target.closest(".o_datetime_picker")) {
+        if (ev.target.closest(".x_datetime_picker")) {
             return;
         }
 

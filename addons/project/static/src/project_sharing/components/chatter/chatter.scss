@@ -1,25 +1,25 @@
-.o-mail-Form-chatter {
+.x-mail-Form-chatter {
     display: flex;
     border-color: $border-color;
 
-    .o_portal_chatter {
+    .x_portal_chatter {
         width: 100%;
 
-        .o_portal_chatter_header {
+        .x_portal_chatter_header {
             text-align: center;
             vertical-align: middle;
         }
 
-        div.o_portal_chatter_composer,
-        div.o_portal_chatter_messages {
+        div.x_portal_chatter_composer,
+        div.x_portal_chatter_messages {
             div.d-flex {
                 gap: 10px;
 
-                .o_portal_chatter_attachments {
+                .x_portal_chatter_attachments {
                     margin-bottom: 1rem;
-                    .o_portal_chatter_attachment {
+                    .x_portal_chatter_attachment {
                         > button {
-                            @include o-position-absolute($top: 0, $right: 0);
+                            @include x-position-absolute($top: 0, $right: 0);
                             opacity: 0;
                         }
 
@@ -31,34 +31,34 @@
             }
         }
 
-        .o_portal_chatter_avatar {
+        .x_portal_chatter_avatar {
             width: 45px;
             height: 45px;
         }
 
-        .o_portal_message_internal_off {
+        .x_portal_message_internal_off {
             .btn-danger {
                 display: none;
             }
         }
 
-        .o_portal_message_internal_on {
+        .x_portal_message_internal_on {
             .btn-success {
                 display: none;
             }
         }
     }
 
-    &.o-aside {
+    &.x-aside {
         flex-direction: column;
 
-        .o_portal_chatter {
-            .o_portal_chatter_header {
+        .x_portal_chatter {
+            .x_portal_chatter_header {
                 padding-top: 1rem;
                 padding-bottom: 1px;
             }
 
-            .o_portal_chatter_composer, .o_portal_chatter_messages {
+            .x_portal_chatter_composer, .x_portal_chatter_messages {
                 margin-left: 1rem;
                 margin-right: 1rem;
             }

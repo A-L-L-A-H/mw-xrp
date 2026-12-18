@@ -1,64 +1,64 @@
-.o-bg-black {
+.x-bg-black {
     background-color: rgba(0, 0, 0, var(--bg-opacity, 1));
 }
 
-.o-discuss-badge {
-    --o-discuss-badge-bg: #{$o-success}; // sync with --o-navbar-badge-bg
+.x-discuss-badge {
+    --x-discuss-badge-bg: #{$x-success}; // sync with --x-navbar-badge-bg
     color: white !important;
-    background-color: var(--o-discuss-badge-bg) !important;
+    background-color: var(--x-discuss-badge-bg) !important;
 
-    &.o-muted {
-        --o-discuss-badge-bg: #{$gray-400};
+    &.x-muted {
+        --x-discuss-badge-bg: #{$gray-400};
     }
 }
 
-.o-discuss-badge, .o-discuss-badgeShape {
+.x-discuss-badge, .x-discuss-badgeShape {
     display: flex;
     transform: translate(0, 0) !important; // cancel systray style on badge
     font-size: 0.7em !important;
 }
 
-.o-min-height-0 {
+.x-min-height-0 {
     min-height: 0;
 }
 
-.o-min-width-0 {
+.x-min-width-0 {
     min-width: 0;
 }
 
-.o-smaller {
+.x-smaller {
     font-size: smaller;
 }
 
-.o-xsmaller {
+.x-xsmaller {
     font-size: 0.65rem;
 }
 
-.o-text-white {
+.x-text-white {
     color: #FFF;
 }
 
-.o-yellow {
+.x-yellow {
     color: $yellow;
 }
 
-.o-z-index-1 {
+.x-z-index-1 {
     z-index: 1;
 }
 
-a.o_mail_redirect, a.o_channel_redirect {
+a.x_mail_redirect, a.x_channel_redirect {
     @include button-variant(rgba($primary, .2), rgba($primary, .2), darken($link-color, 5%), rgba($primary, .3), rgba($primary, .3), darken($link-color, 10%));
     @include button-size($btn-padding-y-sm, $btn-padding-x-sm, $btn-font-size-sm, $btn-border-radius-sm);
     padding: map-get($spacers, 1);
 }
 
-.o-mail-DiscussSystray {
-    --border-color: #{$o-gray-300} !important; // cancel custom border color of dropdown
+.x-mail-DiscussSystray {
+    --border-color: #{$x-gray-300} !important; // cancel custom border color of dropdown
 }
 
-.o-mail-DiscussSystray-class {
-    margin-top: - $o-navbar-padding-v; // cancel navbar padding
-    margin-bottom: - $o-navbar-padding-v; // cancel navbar padding
+.x-mail-DiscussSystray-class {
+    margin-top: - $x-navbar-padding-v; // cancel navbar padding
+    margin-bottom: - $x-navbar-padding-v; // cancel navbar padding
     display: flex;
     align-items: center;
 
@@ -67,7 +67,7 @@ a.o_mail_redirect, a.o_channel_redirect {
     }
 }
 
-.o-mail-systrayFullscreenDropdownMenu {
-    top: $o-navbar-height !important;
-    height: calc(100% - #{$o-navbar-height}); // no bottom-0 otherwise performance issue
+.x-mail-systrayFullscreenDropdownMenu {
+    top: $x-navbar-height !important;
+    height: calc(100% - #{$x-navbar-height}); // no bottom-0 otherwise performance issue
 }

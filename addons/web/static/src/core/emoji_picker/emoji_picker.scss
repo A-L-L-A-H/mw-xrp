@@ -1,45 +1,45 @@
-.popover .o-EmojiPicker {
+.popover .x-EmojiPicker {
     width: 285px;
     height: 350px;
 }
 
-.o-EmojiPicker {
-    --o-emoji-picker-active: #{$gray-200};
-    .o-active {
-        background-color: var(--o-emoji-picker-active) !important;
+.x-EmojiPicker {
+    --x-emoji-picker-active: #{$gray-200};
+    .x-active {
+        background-color: var(--x-emoji-picker-active) !important;
     }
 
-    .o-Emoji {
+    .x-Emoji {
         width: 30px;
         font-size: 0.8rem;
         &:hover {
-            background-color: var(--o-emoji-picker-active) !important;
+            background-color: var(--x-emoji-picker-active) !important;
         }
     }
 
 
-    .o-EmojiPicker-navbar {
-        .o-Emoji {
+    .x-EmojiPicker-navbar {
+        .x-Emoji {
             filter: grayscale(1);
         }
     }
 
-    .o-EmojiPicker-sectionIcon {
+    .x-EmojiPicker-sectionIcon {
         filter: grayscale(1);
     }
 
-    .o-EmojiPicker-empty {
+    .x-EmojiPicker-empty {
         font-size: 5rem !important;
         filter: grayscale(0.25);
     }
 }
 
-.o-EmojiPicker-category:before {
+.x-EmojiPicker-category:before {
     // invisible character so that category has constant height, regardless of text content.
     content: "\200b"; /* unicode zero width space character */
 }
 
-.o-EmojiPicker-search {
+.x-EmojiPicker-search {
     input {
         &:not(:focus) {
             & + .oi-search {

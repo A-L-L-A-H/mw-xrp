@@ -128,8 +128,8 @@
     Used in 'session mode' to give an easy access to the survey through the '/s' route. -->
     <template id="survey_session_code" name="Survey: Access Code page">
         <t t-call="survey.layout">
-            <div class="wrap o_survey_wrap pb16 d-flex">
-                <div class="container o_survey_quick_access d-flex flex-column">
+            <div class="wrap x_survey_wrap pb16 d-flex">
+                <div class="container x_survey_quick_access d-flex flex-column">
                     <div class="d-flex flex-grow-1 align-items-center">
                         <div class="w-100 px-4 px-md-0">
                             <div class="text-center mb32">
@@ -141,15 +141,15 @@
                                         type="text" placeholder="e.g. 4812"
                                         autocomplete="off"
                                         t-attf-value="{{session_code if session_code else ''}}"
-                                        class="form-control o_survey_question_text_box fw-bold bg-transparent text-primary text-center rounded-0 p-2 w-100"/>
+                                        class="form-control x_survey_question_text_box fw-bold bg-transparent text-primary text-center rounded-0 p-2 w-100"/>
                                 </div>
-                                <div class="col-12 col-md-4 offset-md-4 text-center o_survey_error text-danger h4 pt-2 px-0" role="alert">
-                                    <span t-attf-class="o_survey_session_error_invalid_code {{'d-none' if error != 'survey_wrong' else ''}}">Oops! No survey matches this code.</span>
-                                    <span t-attf-class="o_survey_session_error_not_launched {{'d-none' if error != 'survey_session_not_launched' else ''}}">The session did not start yet.</span>
+                                <div class="col-12 col-md-4 offset-md-4 text-center x_survey_error text-danger h4 pt-2 px-0" role="alert">
+                                    <span t-attf-class="x_survey_session_error_invalid_code {{'d-none' if error != 'survey_wrong' else ''}}">Oops! No survey matches this code.</span>
+                                    <span t-attf-class="x_survey_session_error_not_launched {{'d-none' if error != 'survey_session_not_launched' else ''}}">The session did not start yet.</span>
                                 </div>
                             </div>
                             <div class="text-center mt32 p-2">
-                                <button groups="survey.group_survey_user" type="button" t-attf-class="o_survey_launch_session btn btn-primary {{'d-none' if error != 'survey_session_not_launched' else ''}}" t-att-data-survey-id="survey_id">Launch Session</button>
+                                <button groups="survey.group_survey_user" type="button" t-attf-class="x_survey_launch_session btn btn-primary {{'d-none' if error != 'survey_session_not_launched' else ''}}" t-att-data-survey-id="survey_id">Launch Session</button>
                                 <button type="submit" t-attf-class="btn btn-primary {{'d-none' if error == 'survey_session_not_launched' and request.env.user.has_group('survey.group_survey_user') else ''}}">Join Session</button>
                             </div>
                         </div>
@@ -164,14 +164,14 @@
             <button
                 t-if="survey and survey.users_can_go_back"
                 t-att-disabled="not can_go_back"
-                type="submit" class="btn border-start p-0 shadow-none o_survey_navigation_submit" name="button_submit" value="previous" t-att-data-previous-page-id="previous_page_id">
+                type="submit" class="btn border-start p-0 shadow-none x_survey_navigation_submit" name="button_submit" value="previous" t-att-data-previous-page-id="previous_page_id">
                 <i class="oi oi-chevron-left p-2" />
             </button>
             <t t-set="can_go_forward"
                 t-value="survey and survey.questions_layout in ['page_per_question', 'page_per_section'] and answer and answer.state != 'done' and not answer.is_session_answer"/>
             <button
                 t-att-disabled="not can_go_forward"
-                type="submit" class="btn border-start p-0 shadow-none o_survey_navigation_submit" t-att-value="'next' if not survey_last else 'finish'">
+                type="submit" class="btn border-start p-0 shadow-none x_survey_navigation_submit" t-att-value="'next' if not survey_last else 'finish'">
                 <i class="oi oi-chevron-right p-2" />
             </button>
         </div>

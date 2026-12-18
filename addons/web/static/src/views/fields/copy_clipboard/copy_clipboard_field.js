@@ -27,7 +27,7 @@ class CopyClipboardField extends Component {
     }
 
     get copyButtonClassName() {
-        return `o_btn_${this.type}_copy btn-sm`;
+        return `x_btn_${this.type}_copy btn-sm`;
     }
     get fieldProps() {
         return omit(this.props, "string", "disabledExpr");
@@ -50,7 +50,7 @@ export class CopyClipboardButtonField extends CopyClipboardField {
     static components = { CopyButton };
 
     get copyButtonClassName() {
-        return `o_btn_${this.type}_copy rounded-2`;
+        return `x_btn_${this.type}_copy rounded-2`;
     }
 }
 

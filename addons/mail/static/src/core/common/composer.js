@@ -128,7 +128,7 @@ export class Composer extends Component {
             useDropzone(
                 this.props.dropzoneRef,
                 this.onDropFile,
-                "o-mail-Composer-dropzone",
+                "x-mail-Composer-dropzone",
                 () => this.allowUpload
             );
         }
@@ -345,7 +345,7 @@ export class Composer extends Component {
                         return {
                             label: suggestion.name,
                             partner: suggestion,
-                            classList: "o-mail-Composer-suggestion",
+                            classList: "x-mail-Composer-suggestion",
                         };
                     }),
                 };
@@ -357,7 +357,7 @@ export class Composer extends Component {
                         return {
                             label: suggestion.displayName,
                             thread: suggestion,
-                            classList: "o-mail-Composer-suggestion",
+                            classList: "x-mail-Composer-suggestion",
                         };
                     }),
                 };
@@ -369,7 +369,7 @@ export class Composer extends Component {
                         return {
                             label: suggestion.name,
                             help: suggestion.help,
-                            classList: "o-mail-Composer-suggestion",
+                            classList: "x-mail-Composer-suggestion",
                         };
                     }),
                 };
@@ -382,7 +382,7 @@ export class Composer extends Component {
                             cannedResponse: suggestion,
                             source: suggestion.source,
                             label: suggestion.substitution,
-                            classList: "o-mail-Composer-suggestion",
+                            classList: "x-mail-Composer-suggestion",
                         };
                     }),
                 };

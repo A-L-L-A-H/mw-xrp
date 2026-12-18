@@ -21,7 +21,7 @@
 <p>
     <span>If this was not done by you:</span>
 </p>
-<ul class="o_mail_account_security_suggestions">
+<ul class="x_mail_account_security_suggestions">
     <li t-if="suggest_password_reset">
         <span>We suggest you start by</span>
         <a t-att-href="password_reset_url">

@@ -1,29 +1,29 @@
 // ------- Pivot renderer -------
-.o_pivot table {
+.x_pivot table {
     width: var(--PivotView-width, auto);
 
     // Inform the user that he may click on a cell to be redirected to a list view of the
     // items corresponding to the clicked cell
-    &.o_enable_linking .o_pivot_cell_value:not(.o_empty) {
-        @include o-hover-text-color($body-color, $o-main-link-color);
+    &.x_enable_linking .x_pivot_cell_value:not(.x_empty) {
+        @include x-hover-text-color($body-color, $x-main-link-color);
     }
 
-    .o_pivot_measure_row,
-    .o_pivot_origin_row,
-    .o_pivot_header_cell_closed,
-    .o_pivot_header_cell_opened {
-        @include o-hover-text-color($body-color, $headings-color);
+    .x_pivot_measure_row,
+    .x_pivot_origin_row,
+    .x_pivot_header_cell_closed,
+    .x_pivot_header_cell_opened {
+        @include x-hover-text-color($body-color, $headings-color);
 
         &:hover {
             background-color: map-get($grays, "200") !important;
         }
     }
 
-    .o_pivot_cell_value.o_cell_hover {
+    .x_pivot_cell_value.x_cell_hover {
         background-color: $table-hover-bg;
     }
 
-    .o_pivot_cell_value {
+    .x_pivot_cell_value {
         /*rtl:ignore*/
         text-align: right !important;
         /*rtl:ignore*/
@@ -31,16 +31,16 @@
     }
 }
 
-.o_pivot_view {
-    .o_cp_bottom_left {
+.x_pivot_view {
+    .x_cp_bottom_left {
         display: block;
     }
 }
 
 // ------- Sample mode -------
-.o_pivot_view .o_view_sample_data {
+.x_pivot_view .x_view_sample_data {
     overflow: hidden !important;
-    .o_pivot {
-        @include o-sample-data-disabled;
+    .x_pivot {
+        @include x-sample-data-disabled;
     }
 }

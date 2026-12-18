@@ -4,7 +4,7 @@
 <!--
     The web_editor.colorpicker template regroups section of colorpicker menu for website customization
     (text foreground/background but also snippet background color option).
-    As it is presentend below, the colorpicker tag regroups a set of .o_colorpicker_section with name,
+    As it is presentend below, the colorpicker tag regroups a set of .x_colorpicker_section with name,
     icon-class and icon-content as data. These will be used to build the colorpicker dropdowns.
 
     Redefinition can edit section content, add sections or even remove them. If no section is found when
@@ -19,14 +19,14 @@
 -->
 <template id="web_editor.colorpicker" name="Color-Picker" groups="base.group_user,base.group_portal">
     <colorpicker>
-        <div class="o_colorpicker_section" data-name="theme">
-            <button data-color="o-color-1"/>
-            <button data-color="o-color-3"/>
-            <button data-color="o-color-2"/>
-            <button data-color="o-color-4" class="ms-2"/>
-            <button data-color="o-color-5"/>
+        <div class="x_colorpicker_section" data-name="theme">
+            <button data-color="x-color-1"/>
+            <button data-color="x-color-3"/>
+            <button data-color="x-color-2"/>
+            <button data-color="x-color-4" class="ms-2"/>
+            <button data-color="x-color-5"/>
         </div>
-        <div class="o_colorpicker_section" data-name="common">
+        <div class="x_colorpicker_section" data-name="common">
             <button data-color="black"></button>
             <button data-color="900"></button>
             <button data-color="800"></button>
@@ -39,7 +39,7 @@
             <button data-color="100"></button>
             <button data-color="white"></button>
         </div>
-        <div class="o_colorpicker_section" data-name="transparent_grayscale">
+        <div class="x_colorpicker_section" data-name="transparent_grayscale">
             <button data-color="black-15"></button>
             <button data-color="black-25"></button>
             <button data-color="black-50"></button>
@@ -49,7 +49,7 @@
             <button data-color="white-75"></button>
             <button data-color="white-85"></button>
         </div>
-        <div class="o_colorpicker_section" data-name="predefined_gradients">
+        <div class="x_colorpicker_section" data-name="predefined_gradients">
             <t t-set="gradients" t-value="[
                 'linear-gradient(135deg, rgb(255, 204, 51) 0%, rgb(226, 51, 255) 100%)',
                 'linear-gradient(135deg, rgb(102, 153, 255) 0%, rgb(255, 51, 102) 100%)',
@@ -64,40 +64,40 @@
                 <button class="w-50" t-attf-style="background-image: #{gradient};" t-att-data-color="gradient"/>
             </t>
         </div>
-        <div class="o_colorpicker_section o_custom_gradient_editor" data-name="custom_gradient">
-            <button class="w-50 o_custom_gradient_btn o_we_color_btn py-1 btn" title="Define a custom gradient">Custom</button>
-            <div class="o_color_picker_inputs mx-1">
+        <div class="x_colorpicker_section x_custom_gradient_editor" data-name="custom_gradient">
+            <button class="w-50 x_custom_gradient_btn x_we_color_btn py-1 btn" title="Define a custom gradient">Custom</button>
+            <div class="x_color_picker_inputs mx-1">
                 <t t-set="input_classes" t-value="'p-0 border-0 text-center font-monospace bg-transparent text-white'" />
-                <div class="d-flex justify-content-between my-2 o_type_row">
+                <div class="d-flex justify-content-between my-2 x_type_row">
                     <we-title>Type</we-title>
                     <span class="d-flex justify-content-between bg-black-50">
                         <we-button data-gradient-type="linear-gradient" class="d-flex align-items-baseline active">Linear</we-button>
                         <we-button data-gradient-type="radial-gradient" class="d-flex align-items-baseline">Radial</we-button>
                     </span>
                 </div>
-                <div class="d-flex justify-content-between my-2 o_angle_row">
+                <div class="d-flex justify-content-between my-2 x_angle_row">
                     <we-title>Angle</we-title>
-                    <span class="o_custom_gradient_input bg-black-50 px-1 d-flex align-items-baseline">
+                    <span class="x_custom_gradient_input bg-black-50 px-1 d-flex align-items-baseline">
                         <input data-name="angle" type="text" t-attf-class="{{input_classes}}" style="width: 5ch;" value="90"/>
                         <span class="flex-grow-0 ms-1 text-white-50">deg</span>
                     </span>
                 </div>
-                <div class="d-flex justify-content-between my-2 o_position_row">
+                <div class="d-flex justify-content-between my-2 x_position_row">
                     <we-title>Position</we-title>
                     <span class="d-flex">
                     <span class="me-2">X</span>
-                    <span class="o_custom_gradient_input bg-black-50 px-1 d-flex">
+                    <span class="x_custom_gradient_input bg-black-50 px-1 d-flex">
                         <input data-name="positionX" type="text" t-attf-class="{{input_classes}}" style="width: 3ch;" value="25"/>
                         <span class="flex-grow-0 ms-1 text-white-50">%</span>
                     </span>
                     <span class="me-2 ms-3">Y</span>
-                    <span class="o_custom_gradient_input bg-black-50 px-1 d-flex">
+                    <span class="x_custom_gradient_input bg-black-50 px-1 d-flex">
                         <input data-name="positionY" type="text" t-attf-class="{{input_classes}}" style="width: 3ch;" value="25"/>
                         <span class="flex-grow-0 ms-1 text-white-50">%</span>
                     </span>
                     </span>
                 </div>
-                <div class="d-flex justify-content-between my-2 o_size_row">
+                <div class="d-flex justify-content-between my-2 x_size_row">
                     <we-title>Size</we-title>
                     <span class="d-flex justify-content-between">
                         <we-button data-gradient-size="closest-side" class="d-flex align-items-baseline"
@@ -144,11 +144,11 @@
                         </we-button>
                     </span>
                 </div>
-                <div class="mx-1 o_custom_gradient_scale">
+                <div class="mx-1 x_custom_gradient_scale">
                     <div class="w-100"/>
                 </div>
-                <div class="w-100 o_slider_multi" role="group"/>
-                <we-button class="o_remove_color fa fa-fw fa-trash o_we_link o_we_hover_danger"
+                <div class="w-100 x_slider_multi" role="group"/>
+                <we-button class="x_remove_color fa fa-fw fa-trash x_we_link x_we_hover_danger"
                     title="Remove Selected Color" aria-label="Remove Selected Color"/>
             </div>
         </div>

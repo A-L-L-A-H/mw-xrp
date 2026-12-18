@@ -7,7 +7,7 @@ import { browser } from "@web/core/browser/browser";
 
 export class LinkPopoverWidget {
     static createFor(params) {
-        const noLinkPopoverClass = ".o_no_link_popover, .carousel-control-prev, .carousel-control-next, .dropdown-toggle";
+        const noLinkPopoverClass = ".x_no_link_popover, .carousel-control-prev, .carousel-control-next, .dropdown-toggle";
         // Target might already have a popover, eg cart icon in navbar
         const alreadyPopover = $(params.target).data('bs.popover');
         if (alreadyPopover || $(params.target).is(noLinkPopoverClass) || !!$(params.target).parents(noLinkPopoverClass).length) {
@@ -22,21 +22,21 @@ export class LinkPopoverWidget {
 
     template = `
         <div class="d-flex">
-            <span class="me-2 o_we_preview_favicon"><i class="fa fa-globe"></i><img class="align-baseline d-none"></img></span>
+            <span class="me-2 x_we_preview_favicon"><i class="fa fa-globe"></i><img class="align-baseline d-none"></img></span>
             <div class="w-100">
                 <div class="d-flex">
-                    <a href="#" target="_blank" class="o_we_url_link fw-bold flex-grow-1 text-truncate" title="${_t('Open in a new tab')}"></a>
-                    <a href="#" class="mx-1 o_we_copy_link text-dark" data-bs-toggle="tooltip" data-bs-placement="top" title="${_t('Copy Link')}">
+                    <a href="#" target="_blank" class="x_we_url_link fw-bold flex-grow-1 text-truncate" title="${_t('Open in a new tab')}"></a>
+                    <a href="#" class="mx-1 x_we_copy_link text-dark" data-bs-toggle="tooltip" data-bs-placement="top" title="${_t('Copy Link')}">
                         <i class="fa fa-clone"></i>
                     </a>
-                    <a href="#" class="mx-1 o_we_edit_link text-dark" data-bs-toggle="tooltip" data-bs-placement="top" title="${_t('Edit Link')}">
+                    <a href="#" class="mx-1 x_we_edit_link text-dark" data-bs-toggle="tooltip" data-bs-placement="top" title="${_t('Edit Link')}">
                         <i class="fa fa-edit"></i>
                     </a>
-                    <a href="#" class="ms-1 o_we_remove_link text-dark" data-bs-toggle="tooltip" data-bs-placement="top" title="${_t('Remove Link')}">
+                    <a href="#" class="ms-1 x_we_remove_link text-dark" data-bs-toggle="tooltip" data-bs-placement="top" title="${_t('Remove Link')}">
                         <i class="fa fa-chain-broken"></i>
                     </a>
                 </div>
-                <a href="#" target="_blank" class="o_we_full_url mt-1 text-muted d-none" title="${_t('Open in a new tab')}"></a>
+                <a href="#" target="_blank" class="x_we_full_url mt-1 text-muted d-none" title="${_t('Open in a new tab')}"></a>
             </div>
         </div>
     `;
@@ -62,21 +62,21 @@ export class LinkPopoverWidget {
      * @override
      */
     start() {
-        this.$urlLink = this.$el.find('.o_we_url_link');
-        this.$previewFaviconImg = this.$el.find('.o_we_preview_favicon img');
-        this.$previewFaviconFa = this.$el.find('.o_we_preview_favicon .fa');
-        this.$copyLink = this.$el.find('.o_we_copy_link');
-        this.$fullUrl = this.$el.find('.o_we_full_url');
+        this.$urlLink = this.$el.find('.x_we_url_link');
+        this.$previewFaviconImg = this.$el.find('.x_we_preview_favicon img');
+        this.$previewFaviconFa = this.$el.find('.x_we_preview_favicon .fa');
+        this.$copyLink = this.$el.find('.x_we_copy_link');
+        this.$fullUrl = this.$el.find('.x_we_full_url');
 
         // hide buttons for document links
         if (this.isDocument) {
-            this.$el.find('.o_we_edit_link, .o_we_remove_link, .o_we_full_url').attr('hidden', true);
+            this.$el.find('.x_we_edit_link, .x_we_remove_link, .x_we_full_url').attr('hidden', true);
         }
 
         this.$urlLink.attr('href', this.href);
         this.$fullUrl.attr('href', this.href);
-        this.$el.find(`.o_we_edit_link`).on('click', this._onEditLinkClick.bind(this));
-        this.$el.find(`.o_we_remove_link`).on('click', this._onRemoveLinkClick.bind(this));
+        this.$el.find(`.x_we_edit_link`).on('click', this._onEditLinkClick.bind(this));
+        this.$el.find(`.x_we_remove_link`).on('click', this._onRemoveLinkClick.bind(this));
 
         this.$copyLink.on("click", this._onCopyLinkClick.bind(this));
 
@@ -119,7 +119,7 @@ export class LinkPopoverWidget {
         })
         .on('inserted.bs.popover.link_popover', () => {
             const popover = Popover.getInstance(this.target);
-            popover.tip.classList.add('o_edit_menu_popover');
+            popover.tip.classList.add('x_edit_menu_popover');
         })
         .popover('show');
 
@@ -259,7 +259,7 @@ export class LinkPopoverWidget {
                 if (ogTitle || title) {
                     this.$urlLink.text(ogTitle ? ogTitle.getAttribute('content') : title.text.trim());
                 }
-                this.$fullUrl.removeClass('d-none').addClass('o_we_webkit_box');
+                this.$fullUrl.removeClass('d-none').addClass('x_we_webkit_box');
             }).catch(error => {
                 // HTML error codes should not prevent to edit the links, so we
                 // only check for proper instances of Error.
@@ -282,7 +282,7 @@ export class LinkPopoverWidget {
         this.$previewFaviconImg.addClass('d-none');
         this.$previewFaviconFa.removeClass('d-none fa-question-circle-o fa-envelope-o fa-phone').addClass('fa-globe');
         this.$urlLink.add(this.$fullUrl).text(url || _t('No URL specified')).attr('href', url || null);
-        this.$fullUrl.addClass('d-none').removeClass('o_we_webkit_box');
+        this.$fullUrl.addClass('d-none').removeClass('x_we_webkit_box');
     }
 
     //--------------------------------------------------------------------------

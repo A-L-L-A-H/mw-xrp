@@ -86,7 +86,7 @@ export class Message extends Record {
         if (this.isNotification && !this.notificationType) {
             const parser = new DOMParser();
             const htmlBody = parser.parseFromString(this.body, "text/html");
-            this.notificationType = htmlBody.querySelector(".o_mail_notification")?.dataset.oeType;
+            this.notificationType = htmlBody.querySelector(".x_mail_notification")?.dataset.oeType;
         }
     }
 

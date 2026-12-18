@@ -41,7 +41,7 @@ export class Dialog extends Component {
             "control+enter",
             () => {
                 const btns = document.querySelectorAll(
-                    ".o_dialog:not(.o_inactive_modal) .modal-footer button"
+                    ".x_dialog:not(.x_inactive_modal) .modal-footer button"
                 );
                 const firstVisibleBtn = Array.from(btns).find((btn) => {
                     const styles = getComputedStyle(btn);

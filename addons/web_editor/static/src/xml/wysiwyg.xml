@@ -19,22 +19,22 @@
     <div t-name="web_editor.LinkDialog">
         <t t-set="title">Insert a Link / Button</t>
         <Dialog size="'xl'" title="title">
-            <div  class="o_link_dialog">
+            <div  class="x_link_dialog">
                 <div class="row" t-ref="linkComponentWrapper">
                     <form class="col-lg-8">
                         <div t-attf-class="mb-3 row#{props.needLabel ? '' : ' d-none'}">
-                            <label class="col-form-label col-md-3" for="o_link_dialog_label_input">Link Label</label>
+                            <label class="col-form-label col-md-3" for="x_link_dialog_label_input">Link Label</label>
                             <div class="col-md-9">
-                                <input type="text" name="label" class="form-control" id="o_link_dialog_label_input" required="required" t-ref="inputText"/>
+                                <input type="text" name="label" class="form-control" id="x_link_dialog_label_input" required="required" t-ref="inputText"/>
                             </div>
                         </div>
-                        <div t-attf-class="mb-3 row o_url_input#{state.isButton ? ' d-none' : ''}">
-                            <label class="col-form-label col-md-3" for="o_link_dialog_url_input">URL or Email</label>
+                        <div t-attf-class="mb-3 row x_url_input#{state.isButton ? ' d-none' : ''}">
+                            <label class="col-form-label col-md-3" for="x_link_dialog_url_input">URL or Email</label>
                             <div class="col-md-9">
-                                <input type="text" name="url" class="form-control" id="o_link_dialog_url_input" required="required" t-ref="inputUrl"/>
-                                <div class="form-check o_strip_domain d-none">
-                                    <input type="checkbox" id="o_link_dialog_url_strip_domain" checked="checked" class="form-check-input"/>
-                                    <label for="o_link_dialog_url_strip_domain" class="form-check-label fw-normal">
+                                <input type="text" name="url" class="form-control" id="x_link_dialog_url_input" required="required" t-ref="inputUrl"/>
+                                <div class="form-check x_strip_domain d-none">
+                                    <input type="checkbox" id="x_link_dialog_url_strip_domain" checked="checked" class="form-check-input"/>
+                                    <label for="x_link_dialog_url_strip_domain" class="form-check-label fw-normal">
                                         Autoconvert to relative link
                                     </label>
                                 </div>
@@ -48,13 +48,13 @@
                                         <label role="button" class="m-0 me-2" t-if="colorData.type !== 'custom'">
                                             <input type="radio" name="link_style_color" class="d-none link-style" t-att-value="colorData.type"/>
                                             <span t-esc="colorData.label"
-                                                    t-attf-class="o_btn_preview btn btn-sm btn-#{colorData.btnPreview} #{colorData.type ? '' : 'px-0'}"/>
+                                                    t-attf-class="x_btn_preview btn btn-sm btn-#{colorData.btnPreview} #{colorData.type ? '' : 'px-0'}"/>
                                         </label>
                                     </t>
                                 </div>
                             </div>
                         </div>
-                        <div id="o_link_dialog_button_opts_collapse" class="collapse">
+                        <div id="x_link_dialog_button_opts_collapse" class="collapse">
                             <div class="mb-3 row">
                                 <label class="col-form-label col-md-3">Size</label>
                                 <div class="col-md-9">
@@ -82,7 +82,7 @@
                         </div>
                         <div class="mb-3 row" t-if="!state.isButton and !props.forceNewWindow">
                             <div class="offset-md-3 col-md-9">
-                                <label class="o_switch">
+                                <label class="x_switch">
                                     <input type="checkbox" name="is_new_window" t-att-checked="this.initialNewWindow ? 'checked' : undefined"/>
                                     <span/>
                                     Open in new window
@@ -90,7 +90,7 @@
                             </div>
                         </div>
                     </form>
-                    <div class="col-lg-4 o_link_dialog_preview">
+                    <div class="col-lg-4 x_link_dialog_preview">
                         <div class="mb-3 text-center">
                             <label>Preview</label>
                             <div t-attf-class="#{this.colorCombinationClass ? ('p-2 ' + this.colorCombinationClass) : ''}"
@@ -111,31 +111,31 @@
     <we-customizeblock-option t-name="web_editor.LinkTools">
         <div style="display: contents" t-ref="linkComponentWrapper">
             <we-row id="url_row" t-attf-class="#{state.isButton ? ' d-none' : ''}">
-                <we-input class="o_we_user_value_widget o_we_sublevel_1">
-                    <we-title class="o_short_title"></we-title>
-                    <div class="o_url_input">
-                        <input name="url" id="o_link_dialog_url_input" type="text" placeholder="Your URL"/>
+                <we-input class="x_we_user_value_widget x_we_sublevel_1">
+                    <we-title class="x_short_title"></we-title>
+                    <div class="x_url_input">
+                        <input name="url" id="x_link_dialog_url_input" type="text" placeholder="Your URL"/>
                     </div>
                 </we-input>
             </we-row>
-            <we-row class="o_strip_domain d-none" t-attf-class="#{state.isButton ? ' d-none' : ''}">
-                <we-button class="o_we_user_value_widget o_we_checkbox_wrapper o_we_sublevel_1 active">
-                    <we-title class="o_long_title">Autoconvert to relative link</we-title>
-                        <div class="o_switch">
+            <we-row class="x_strip_domain d-none" t-attf-class="#{state.isButton ? ' d-none' : ''}">
+                <we-button class="x_we_user_value_widget x_we_checkbox_wrapper x_we_sublevel_1 active">
+                    <we-title class="x_long_title">Autoconvert to relative link</we-title>
+                        <div class="x_switch">
                             <we-checkbox name="do_strip_domain"/>
                         </div>
                 </we-button>
             </we-row>
-            <we-row t-attf-class="o_we_sublevel_1 {{props.needLabel ? '' : 'd-none'}}">
+            <we-row t-attf-class="x_we_sublevel_1 {{props.needLabel ? '' : 'd-none'}}">
                 <we-title>Label</we-title>
-                <we-input class="o_we_user_value_widget">
+                <we-input class="x_we_user_value_widget">
                     <div>
-                        <input name="label" id="o_link_dialog_label_input" type="text"/>
+                        <input name="label" id="x_link_dialog_label_input" type="text"/>
                     </div>
                 </we-input>
             </we-row>
             <we-row>
-                <we-select class="o_we_user_value_widget o_we_sublevel_1">
+                <we-select class="x_we_user_value_widget x_we_sublevel_1">
                     <we-title>Style</we-title>
                     <div class="dropdown">
                         <button class="dropdown-toggle" data-bs-toggle="dropdown" tabindex="-1" aria-expanded="false">
@@ -148,15 +148,15 @@
                                 </we-button>
                             </t>
                         </we-selection-items>
-                        <span class="o_we_dropdown_caret"></span>
+                        <span class="x_we_dropdown_caret"></span>
                     </div>
                 </we-select>
             </we-row>
             <we-row class="link-custom-color link-custom-color-text" t-att-class="{'d-none': !state.showLinkCustomColor}">
-                <we-select title="Color" class="o_we_user_value_widget o_we_so_color_palette o_we_sublevel_2">
+                <we-select title="Color" class="x_we_user_value_widget x_we_so_color_palette x_we_sublevel_2">
                     <we-title>Text Color</we-title>
                     <div class="dropdown">
-                        <span data-bs-toggle="dropdown" data-css-property="color" class="o_we_color_preview"></span>
+                        <span data-bs-toggle="dropdown" data-css-property="color" class="x_we_color_preview"></span>
                         <we-selection-items class="dropdown-menu" name="link_text_color">
                             <ColorPalette
                                 selectedColor="colorpickerProps['color'].selectedColor"
@@ -174,10 +174,10 @@
                 </we-select>
             </we-row>
             <we-row class="link-custom-color link-custom-color-fill" t-att-class="{'d-none': !state.showLinkCustomColor}">
-                <we-select title="Color" class="o_we_user_value_widget o_we_so_color_palette o_we_sublevel_2">
+                <we-select title="Color" class="x_we_user_value_widget x_we_so_color_palette x_we_sublevel_2">
                     <we-title>Fill Color</we-title>
                     <div class="dropdown">
-                        <span data-bs-toggle="dropdown" data-css-property="background-color" class="o_we_color_preview"></span>
+                        <span data-bs-toggle="dropdown" data-css-property="background-color" class="x_we_color_preview"></span>
                         <we-selection-items class="dropdown-menu" name="link_fill_color">
                             <ColorPalette
                                 selectedColor="colorpickerProps['background-color'].selectedColor"
@@ -195,16 +195,16 @@
                     </div>
                 </we-select>
             </we-row>
-            <we-row class="link-custom-color link-custom-color-border o_we_sublevel_2" t-att-class="{'d-none': !state.showLinkCustomColor}">
+            <we-row class="link-custom-color link-custom-color-border x_we_sublevel_2" t-att-class="{'d-none': !state.showLinkCustomColor}">
                 <we-title>Border</we-title>
                 <div>
-                    <we-input class="o_we_user_value_widget" title="Border Width">
-                        <div class="o_custom_border_width_input">
+                    <we-input class="x_we_user_value_widget" title="Border Width">
+                        <div class="x_custom_border_width_input">
                             <input name="custom_border_width" type="number" class="text-end" size="2"/>
                             <span>px</span>
                         </div>
                     </we-input>
-                    <we-select class="o_we_user_value_widget" title="Border Style">
+                    <we-select class="x_we_user_value_widget" title="Border Style">
                         <div class="dropdown">
                             <button class="dropdown-toggle"
                                 data-bs-toggle="dropdown" title="" tabindex="-1"
@@ -212,16 +212,16 @@
                                 <we-toggler/>
                             </button>
                             <we-selection-items class="dropdown-menu" name="link_border_style">
-                                <we-button title="Solid" class="dropdown-item" data-value="solid"><div class="o_we_fake_img_item o_we_border_preview" style="border-style: solid;"/></we-button>
-                                <we-button title="Dashed" class="dropdown-item" data-value="dashed"><div class="o_we_fake_img_item o_we_border_preview" style="border-style: dashed;"/></we-button>
-                                <we-button title="Dotted" class="dropdown-item" data-value="dotted"><div class="o_we_fake_img_item o_we_border_preview" style="border-style: dotted;"/></we-button>
-                                <we-button title="Double" class="dropdown-item" data-value="double"><div class="o_we_fake_img_item o_we_border_preview" style="border-style: double; border-left: none; border-right: none;"/></we-button>
+                                <we-button title="Solid" class="dropdown-item" data-value="solid"><div class="x_we_fake_img_item x_we_border_preview" style="border-style: solid;"/></we-button>
+                                <we-button title="Dashed" class="dropdown-item" data-value="dashed"><div class="x_we_fake_img_item x_we_border_preview" style="border-style: dashed;"/></we-button>
+                                <we-button title="Dotted" class="dropdown-item" data-value="dotted"><div class="x_we_fake_img_item x_we_border_preview" style="border-style: dotted;"/></we-button>
+                                <we-button title="Double" class="dropdown-item" data-value="double"><div class="x_we_fake_img_item x_we_border_preview" style="border-style: double; border-left: none; border-right: none;"/></we-button>
                             </we-selection-items>
                         </div>
                     </we-select>
-                    <we-select title="Border Color" class="o_we_user_value_widget o_we_so_color_palette">
+                    <we-select title="Border Color" class="x_we_user_value_widget x_we_so_color_palette">
                         <div class="dropdown">
-                            <span data-bs-toggle="dropdown" data-css-property="border-color" class="o_we_color_preview"></span>
+                            <span data-bs-toggle="dropdown" data-css-property="border-color" class="x_we_color_preview"></span>
                             <we-selection-items class="dropdown-menu" name="link_border_color">
                                 <ColorPalette
                                     selectedColor="colorpickerProps['border-color'].selectedColor"
@@ -240,7 +240,7 @@
                 </div>
             </we-row>
             <we-row class="link-size-row" t-att-class="{'d-none': !state.showLinkSizeRow}">
-                <we-select class="o_we_user_value_widget o_we_sublevel_2">
+                <we-select class="x_we_user_value_widget x_we_sublevel_2">
                     <we-title>Size</we-title>
                     <div>
                         <div class="dropdown">
@@ -260,13 +260,13 @@
                                     Large
                                 </we-button>
                             </we-selection-items>
-                            <span class="o_we_dropdown_caret"></span>
+                            <span class="x_we_dropdown_caret"></span>
                         </div>
                     </div>
                 </we-select>
             </we-row>
             <we-row class="link-shape-row"  t-att-class="{'d-none': !state.showLinkShapeRow}">
-                <we-select class="o_we_user_value_widget o_we_sublevel_2">
+                <we-select class="x_we_user_value_widget x_we_sublevel_2">
                     <we-title>Shape</we-title>
                     <div>
                         <div class="dropdown">
@@ -289,9 +289,9 @@
                 </we-select>
             </we-row>
             <we-row  t-if="!state.isButton and !props.forceNewWindow">
-                <we-button t-attf-class="o_we_user_value_widget o_we_checkbox_wrapper o_we_sublevel_1 #{this.initialNewWindow ? 'active' : ''}">
-                    <we-title class="o_long_title">Open in new window</we-title>
-                        <div class="o_switch">
+                <we-button t-attf-class="x_we_user_value_widget x_we_checkbox_wrapper x_we_sublevel_1 #{this.initialNewWindow ? 'active' : ''}">
+                    <we-title class="x_long_title">Open in new window</we-title>
+                        <div class="x_switch">
                             <we-checkbox name="is_new_window" t-att-checked="this.initialNewWindow ? 'checked' : undefined"/>
                         </div>
                 </we-button>
@@ -300,13 +300,13 @@
     </we-customizeblock-option>
 
     <!-- ImageCrop controls (allows to crop images on the page) -->
-    <div t-name="web_editor.ImageCrop" class="o_we_crop_widget" contenteditable="false"
+    <div t-name="web_editor.ImageCrop" class="x_we_crop_widget" contenteditable="false"
         t-att-class="this.state.active ? '' : 'd-none'"
         t-ref="el"
        >
-        <div class="o_we_cropper_wrapper">
-            <img class="o_we_cropper_img"/>
-            <div class="o_we_crop_buttons text-center mt16 o_we_no_overlay" contenteditable="false">
+        <div class="x_we_cropper_wrapper">
+            <img class="x_we_cropper_img"/>
+            <div class="x_we_crop_buttons text-center mt16 x_we_no_overlay" contenteditable="false">
                 <div class="btn-group btn-group-toggle" title="Aspect Ratio" data-bs-toggle="buttons">
                     <t t-foreach="this.aspectRatios" t-as="ratio" t-key="ratio">
                         <t t-set="is_active" t-value="ratio === this.aspectRatio"/>

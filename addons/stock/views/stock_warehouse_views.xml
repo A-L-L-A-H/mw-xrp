@@ -13,8 +13,8 @@
                                     icon="fa-refresh"
                                     class="oe_stat_button"
                                     type="object">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Routes</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Routes</span>
                                     </div>
                             </button>
                         </div>
@@ -100,7 +100,7 @@
             <field name="res_model">stock.warehouse</field>
             <field name="view_id" ref="view_warehouse_tree"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Define a new warehouse
               </p>
             </field>

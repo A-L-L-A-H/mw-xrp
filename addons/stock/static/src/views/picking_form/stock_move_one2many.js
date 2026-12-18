@@ -65,7 +65,7 @@ StockMoveX2ManyField.components = { ...X2ManyField.components, ListRenderer: Mov
 export const stockMoveX2ManyField = {
     ...x2ManyField,
     component: StockMoveX2ManyField,
-    additionalClasses: [...x2ManyField.additionalClasses || [], "o_field_one2many"],
+    additionalClasses: [...x2ManyField.additionalClasses || [], "x_field_one2many"],
 };
 
 registry.category("fields").add("stock_move_one2many", stockMoveX2ManyField);

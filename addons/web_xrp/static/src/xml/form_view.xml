@@ -8,7 +8,7 @@
     <t t-name="web_responsive.MenuStatusbarButtons">
         <div class="dropdown">
             <button
-                class="o_statusbar_buttons_dropdown btn btn-primary dropdown-toggle"
+                class="x_statusbar_buttons_dropdown btn btn-primary dropdown-toggle"
                 type="button"
                 data-toggle="dropdown"
                 aria-haspopup="true"
@@ -19,31 +19,31 @@
                     <t t-set="label">Action</t>
                 </t>
             </button>
-            <!-- A div.o_statusbar_buttons.dropdown-menu
+            <!-- A div.x_statusbar_buttons.dropdown-menu
                  is appended here from JS -->
         </div>
     </t>
     <t t-extend="FormView.buttons">
         <!-- Add responsive icons to buttons -->
-        <t t-jquery=".o_form_button_edit" t-operation="inner">
+        <t t-jquery=".x_form_button_edit" t-operation="inner">
             <t t-call="web_responsive.icon_button">
                 <t t-set="icon" t-value="'pencil'" />
                 <t t-set="label">Edit</t>
             </t>
         </t>
-        <t t-jquery=".o_form_button_create" t-operation="inner">
+        <t t-jquery=".x_form_button_create" t-operation="inner">
             <t t-call="web_responsive.icon_button">
                 <t t-set="icon" t-value="'plus'" />
                 <t t-set="label">Create</t>
             </t>
         </t>
-        <t t-jquery=".o_form_button_save" t-operation="inner">
+        <t t-jquery=".x_form_button_save" t-operation="inner">
             <t t-call="web_responsive.icon_button">
                 <t t-set="icon" t-value="'check'" />
                 <t t-set="label">Save</t>
             </t>
         </t>
-        <t t-jquery=".o_form_button_cancel" t-operation="inner">
+        <t t-jquery=".x_form_button_cancel" t-operation="inner">
             <t t-call="web_responsive.icon_button">
                 <t t-set="icon" t-value="'times'" />
                 <t t-set="label">Discard</t>
@@ -61,19 +61,19 @@
     </t>
     <t t-extend="ListView.buttons">
         <!-- Add responsive icons to buttons -->
-        <t t-jquery=".o_list_button_add" t-operation="inner">
+        <t t-jquery=".x_list_button_add" t-operation="inner">
             <t t-call="web_responsive.icon_button">
                 <t t-set="icon" t-value="'plus'" />
                 <t t-set="label">Create</t>
             </t>
         </t>
-        <t t-jquery=".o_list_button_save" t-operation="inner">
+        <t t-jquery=".x_list_button_save" t-operation="inner">
             <t t-call="web_responsive.icon_button">
                 <t t-set="icon" t-value="'check'" />
                 <t t-set="label">Save</t>
             </t>
         </t>
-        <t t-jquery=".o_list_button_discard" t-operation="inner">
+        <t t-jquery=".x_list_button_discard" t-operation="inner">
             <t t-call="web_responsive.icon_button">
                 <t t-set="icon" t-value="'times'" />
                 <t t-set="label">Discard</t>
@@ -83,7 +83,7 @@
     <t t-extend="Sidebar">
         <!-- Replace some common sections by icons in mobile -->
         <t
-            t-jquery=".o_dropdown_toggler_btn t[t-esc='section.label']"
+            t-jquery=".x_dropdown_toggler_btn t[t-esc='section.label']"
             t-operation="replace"
         >
             <t t-set="label" t-value="section.label" />
@@ -108,10 +108,10 @@
         </t>
     </t>
     <t t-extend="mail.Chatter">
-        <t t-jquery=".o_chatter_topbar" t-operation="replace">
-            <div class="o_chatter_header_container">
-                <div class="o_chatter_topbar">
-                    <div class="o_topbar_right_area" />
+        <t t-jquery=".x_chatter_topbar" t-operation="replace">
+            <div class="x_chatter_header_container">
+                <div class="x_chatter_topbar">
+                    <div class="x_topbar_right_area" />
                 </div>
             </div>
         </t>

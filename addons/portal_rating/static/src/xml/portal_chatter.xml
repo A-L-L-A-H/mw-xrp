@@ -5,10 +5,10 @@
     -->
     <t t-inherit="portal.Composer" t-inherit-mode="extension">
         <xpath expr="//textarea" position="inside"><t t-esc="widget.options['default_message'] ? widget.options['default_message'].trim() : ''"/></xpath><!-- need to be one line to avoid \t in textarea -->
-        <xpath expr="//button[hasclass('o_portal_chatter_composer_btn')]" position="attributes">
+        <xpath expr="//button[hasclass('x_portal_chatter_composer_btn')]" position="attributes">
             <attribute name="t-attf-data-action">#{widget.options['force_submit_url'] || '/mail/chatter_post'}</attribute>
         </xpath>
-        <xpath expr="//*[hasclass('o_portal_chatter_composer_input')]/div[hasclass('o_portal_chatter_composer_body')]" position="before">
+        <xpath expr="//*[hasclass('x_portal_chatter_composer_input')]/div[hasclass('x_portal_chatter_composer_body')]" position="before">
             <t t-call="portal_rating.rating_star_input">
                 <t t-set="default_rating" t-value="widget.options['default_rating_value']"/>
             </t>
@@ -23,7 +23,7 @@
                 </t>
             </t>
         </xpath>
-        <xpath expr="//*[hasclass('o_portal_chatter_attachments')]" position="after">
+        <xpath expr="//*[hasclass('x_portal_chatter_attachments')]" position="after">
             <!--Only possible if a rating is link to the message, for now we can't comment if no rating
                 is link to the message (because publisher comment data
                 is on the rating.rating model - one comment max) -->
@@ -44,7 +44,7 @@
             </t>
         </xpath>
         <xpath expr="//t[@t-call='portal.chatter_messages']" position="before">
-            <div class="o_portal_chatter_messages_loading d-none">
+            <div class="x_portal_chatter_messages_loading d-none">
                 <div class="d-flex justify-content-center">
                     <div class="spinner-border text-primary" role="status">
                         <span class="visually-hidden">Loading...</span>
@@ -58,23 +58,23 @@
         New templates specific of rating in Chatter
     -->
     <t t-name="portal_rating.chatter_rating_publisher">
-        <div class="o_wrating_publisher_container">
+        <div class="x_wrating_publisher_container">
             <button t-if="is_publisher"
-                t-attf-class="btn px-2 mb-2 btn-sm border o_wrating_js_publisher_comment_btn {{ rating.publisher_comment !== '' ? 'd-none' : '' }}"
+                t-attf-class="btn px-2 mb-2 btn-sm border x_wrating_js_publisher_comment_btn {{ rating.publisher_comment !== '' ? 'd-none' : '' }}"
                 t-att-data-mes_index="rating.mes_index">
                 <i class="fa fa-comment text-muted me-1"/>Comment
             </button>
-            <div class="o_wrating_publisher_comment mt-2 mb-2">
+            <div class="x_wrating_publisher_comment mt-2 mb-2">
                 <t t-if="rating.publisher_comment" t-call="portal_rating.chatter_rating_publisher_comment"/>
             </div>
         </div>
     </t>
 
     <t t-name="portal_rating.chatter_rating_publisher_comment">
-        <div class="d-flex o_portal_chatter_message gap-2">
-            <img class="o_avatar o_portal_chatter_avatar" t-att-src="rating.publisher_avatar" alt="avatar"/>
+        <div class="d-flex x_portal_chatter_message gap-2">
+            <img class="x_avatar x_portal_chatter_avatar" t-att-src="rating.publisher_avatar" alt="avatar"/>
             <div class="flex-grow-1">
-                <div class="o_portal_chatter_message_title">
+                <div class="x_portal_chatter_message_title">
                     <div class="d-inline-block">
                         <h5 class="mb-1"><t t-esc="rating.publisher_name"/></h5>
                     </div>
@@ -83,10 +83,10 @@
                             <i class="fa fa-ellipsis-v"/>
                         </button>
                         <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                            <button class="dropdown-item o_wrating_js_publisher_comment_edit" t-att-data-mes_index="rating.mes_index">
+                            <button class="dropdown-item x_wrating_js_publisher_comment_edit" t-att-data-mes_index="rating.mes_index">
                                 <i class="fa fa-fw fa-pencil me-1"/>Edit
                             </button>
-                            <button class="dropdown-item o_wrating_js_publisher_comment_delete" t-att-data-mes_index="rating.mes_index">
+                            <button class="dropdown-item x_wrating_js_publisher_comment_delete" t-att-data-mes_index="rating.mes_index">
                                 <i class="fa fa-fw fa-trash-o me-1"/>Delete
                             </button>
                         </div>
@@ -98,22 +98,22 @@
         </div>
     </t>
     <t t-name="portal_rating.chatter_rating_publisher_form">
-        <div t-if="is_publisher" class="d-flex o_portal_chatter_message shadow bg-white rounded px-3 py-3 my-1 gap-2">
-            <img class="o_avatar o_portal_chatter_avatar" t-att-src="rating.publisher_avatar" alt="avatar"/>
+        <div t-if="is_publisher" class="d-flex x_portal_chatter_message shadow bg-white rounded px-3 py-3 my-1 gap-2">
+            <img class="x_avatar x_portal_chatter_avatar" t-att-src="rating.publisher_avatar" alt="avatar"/>
             <div class="flex-grow-1">
-                <div class="o_portal_chatter_message_title">
+                <div class="x_portal_chatter_message_title">
                     <h5 class='mb-1'><t t-esc="rating.publisher_name"/></h5>
                 </div>
-                <textarea rows="3" class="form-control o_portal_rating_comment_input"><t t-esc="rating.publisher_comment"/></textarea>
+                <textarea rows="3" class="form-control x_portal_rating_comment_input"><t t-esc="rating.publisher_comment"/></textarea>
                 <div>
-                    <button class="btn btn-primary mt-2 o_wrating_js_publisher_comment_submit me-1" t-att-data-mes_index="rating.mes_index">
+                    <button class="btn btn-primary mt-2 x_wrating_js_publisher_comment_submit me-1" t-att-data-mes_index="rating.mes_index">
                         <t t-if="rating.publisher_comment === ''">
                             Post comment
                         </t><t t-else="">
                             Update comment
                         </t>
                     </button>
-                    <button class="border btn btn-light mt-2 bg-white o_wrating_js_publisher_comment_cancel" t-att-data-mes_index="rating.mes_index">
+                    <button class="border btn btn-light mt-2 bg-white x_wrating_js_publisher_comment_cancel" t-att-data-mes_index="rating.mes_index">
                         Cancel
                     </button>
                 </div>

@@ -2,11 +2,11 @@
 <templates xml:space="preserve">
 
     <t t-name="web.TreeEditor">
-        <div class="o_tree_editor w-100" aria-atomic="true" t-att-class="className">
-            <div t-attf-class="o_tree_editor_node d-flex flex-column #{props.readonly ? 'gap-2' : 'gap-1'}">
+        <div class="x_tree_editor w-100" aria-atomic="true" t-att-class="className">
+            <div t-attf-class="x_tree_editor_node d-flex flex-column #{props.readonly ? 'gap-2' : 'gap-1'}">
                 <t t-set="node" t-value="tree" />
-                <div class="o_tree_editor_row d-flex align-items-center">
-                    <div class="o_tree_editor_connector d-flex flex-grow-1 align-items-center">
+                <div class="x_tree_editor_row d-flex align-items-center">
+                    <div class="x_tree_editor_connector d-flex flex-grow-1 align-items-center">
                         <t t-if="node.children.length">
                             <span>Match</span>
                             <t t-if="node.children.length > 1">
@@ -27,7 +27,7 @@
                 </div>
                 <t t-if="node.children.length" t-call="web.TreeEditor.connector.children" />
                 <t t-if="!props.readonly">
-                    <div class="o_tree_editor_row d-flex align-items-center">
+                    <div class="x_tree_editor_row d-flex align-items-center">
                         <a href="#" role="button" t-on-click="() => this.insertRootLeaf(node)">New Rule</a>
                     </div>
                 </t>
@@ -36,7 +36,7 @@
     </t>
 
     <t t-name="web.TreeEditor.controls">
-        <div class="o_tree_editor_node_control_panel d-flex" role="toolbar" aria-label="Domain node">
+        <div class="x_tree_editor_node_control_panel d-flex" role="toolbar" aria-label="Domain node">
             <button
                 class="btn px-2 fs-4"
                 role="button"
@@ -108,7 +108,7 @@
 
     <t t-name="web.TreeEditor.connector.children">
         <t t-foreach="node.children" t-as="child" t-key="child.type + '_' + child_index">
-            <div class="o_tree_editor_node" t-att-class="{ 'ps-4': addPadding }">
+            <div class="x_tree_editor_node" t-att-class="{ 'ps-4': addPadding }">
                 <t t-call="web.TreeEditor.{{ child.type }}">
                     <t t-set="parent" t-value="node" />
                     <t t-set="node" t-value="child" />
@@ -118,8 +118,8 @@
     </t>
 
     <t t-name="web.TreeEditor.connector">
-        <div class="o_tree_editor_row d-flex align-items-center">
-            <div class="o_tree_editor_connector d-flex flex-grow-1">
+        <div class="x_tree_editor_row d-flex align-items-center">
+            <div class="x_tree_editor_connector d-flex flex-grow-1">
                 <t t-call="web.TreeEditor.connector.dropdown" />
                 <span>of:</span>
             </div>
@@ -133,7 +133,7 @@
     </t>
 
     <t t-name="web.TreeEditor.condition">
-        <div class="o_tree_editor_row d-flex align-items-center">
+        <div class="x_tree_editor_row d-flex align-items-center">
             <t t-if="props.readonly">
                 <t t-call="web.TreeEditor.condition:readonly" />
             </t>
@@ -146,7 +146,7 @@
 
     <t t-name="web.TreeEditor.condition:readonly">
         <t t-set="description" t-value="getDescription(node)" />
-        <div class="o_tree_editor_condition d-flex gap-1 px-2 border bg-100">
+        <div class="x_tree_editor_condition d-flex gap-1 px-2 border bg-100">
             <ModelFieldSelector path="node.path" resModel="props.resModel" readonly="true" />
             <span class="fst-italic" t-esc="description.operatorDescription" />
             <t t-if="description.valueDescription">
@@ -165,8 +165,8 @@
 
     <t t-name="web.TreeEditor.Editor">
         <t t-if="!info.isSupported(value)">
-            <div t-attf-class="o_tree_editor_editor #{_classes}">
-                <div class="o_input d-flex align-items-center">
+            <div t-attf-class="x_tree_editor_editor #{_classes}">
+                <div class="x_input d-flex align-items-center">
                     <span class="flex-grow-1 text-truncate" t-esc="info.stringify(value)" />
                     <i role="alert" class="fa fa-exclamation-triangle text-warning mx-2" t-att-title="(typeof info.message === 'function') ? info.message(value) : info.message" />
                     <i class="fa fa-times" title="Clear" t-on-click="() => update(info.defaultValue())" />
@@ -174,14 +174,14 @@
             </div>
         </t>
         <t t-elif="info.component">
-            <div t-attf-class="o_tree_editor_editor #{_classes}">
+            <div t-attf-class="x_tree_editor_editor #{_classes}">
                 <t t-component="info.component" t-props="info.extractProps({ update, value })" />
             </div>
         </t>
     </t>
 
     <t t-name="web.TreeEditor.condition:editable">
-        <div class="o_tree_editor_condition d-flex flex-grow-1 align-items-end gap-2">
+        <div class="x_tree_editor_condition d-flex flex-grow-1 align-items-end gap-2">
             <t t-call="web.TreeEditor.Editor">
                 <t t-set="_classes" t-value="'col col-md-4 pe-0'" />
                 <t t-set="info" t-value="props.getPathEditorInfo(node)" />
@@ -204,9 +204,9 @@
     </t>
 
     <t t-name="web.TreeEditor.complex_condition">
-        <div class="o_tree_editor_row d-flex align-items-center">
-            <div class="o_tree_editor_complex_condition flex-grow-1">
-                <input class="o_input w-100" t-att-value="node.value" t-att-readonly="props.readonly or !isDebugMode" t-on-change="(ev) => this.updateComplexCondition(node, ev.target.value)" />
+        <div class="x_tree_editor_row d-flex align-items-center">
+            <div class="x_tree_editor_complex_condition flex-grow-1">
+                <input class="x_input w-100" t-att-value="node.value" t-att-readonly="props.readonly or !isDebugMode" t-on-change="(ev) => this.updateComplexCondition(node, ev.target.value)" />
             </div>
             <t t-call="web.TreeEditor.controls" />
         </div>

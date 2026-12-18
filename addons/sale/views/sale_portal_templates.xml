@@ -2,7 +2,7 @@
 <xrp>
 
     <template id="portal_my_home_menu_sale" name="Portal layout : sales menu entries" inherit_id="portal.portal_breadcrumbs" priority="20">
-        <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+        <xpath expr="//ol[hasclass('x_portal_submenu')]" position="inside">
             <li id="portal_breadcrumbs_sale" t-if="page_name == 'quote' or sale_order and sale_order.state in ('sent', 'cancel')" t-attf-class="breadcrumb-item #{'active ' if not sale_order else ''}">
                 <a t-if="sale_order" t-attf-href="/my/quotes?{{ keep_query() }}">Quotations</a>
                 <t t-else="">Quotations</t>
@@ -19,7 +19,7 @@
     </template>
 
     <template id="portal_my_home_sale" name="Show Quotations / Sales Orders" customize_show="True" inherit_id="portal.portal_my_home" priority="20">
-        <xpath expr="//div[hasclass('o_portal_docs')]" position="before">
+        <xpath expr="//div[hasclass('x_portal_docs')]" position="before">
             <t t-set="portal_client_category_enable" t-value="True"/>
             <t t-set="portal_alert_category_enable" t-value="True"/>
         </xpath>
@@ -126,13 +126,13 @@
 
     <!-- Complete page of the sale_order -->
     <template id="sale_order_portal_template" name="Sales Order" inherit_id="portal.portal_sidebar" primary="True">
-        <xpath expr="//div[hasclass('o_portal_sidebar')]" position="inside">
-            <t t-set="o_portal_fullwidth_alert" groups="sales_team.group_sale_salesman">
+        <xpath expr="//div[hasclass('x_portal_sidebar')]" position="inside">
+            <t t-set="x_portal_fullwidth_alert" groups="sales_team.group_sale_salesman">
                 <!-- Uses backend_url provided in rendering values -->
                 <t t-call="portal.portal_back_in_edit_mode"/>
             </t>
 
-            <div class="row o_portal_sale_sidebar">
+            <div class="row x_portal_sale_sidebar">
                 <!-- Sidebar -->
                 <t t-call="portal.portal_record_sidebar" id="sale_order_portal_sidebar">
                     <t t-set="classes" t-value="'d-print-none col-lg-3 col-xl-4'"/>
@@ -146,12 +146,12 @@
                                 <a t-if="sale_order._has_to_be_signed()" role="button" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalaccept" href="#">
                                     <i class="fa fa-check"/><t t-if="sale_order._has_to_be_paid()"> Sign &amp; Pay</t><t t-else=""> Accept &amp; Sign</t>
                                 </a>
-                                <a t-elif="sale_order._has_to_be_paid()" role="button" id="o_sale_portal_paynow" data-bs-toggle="modal" data-bs-target="#modalaccept" href="#" t-att-class="'d-block %s' % ('btn btn-light' if sale_order.transaction_ids else 'btn btn-primary')" >
+                                <a t-elif="sale_order._has_to_be_paid()" role="button" id="x_sale_portal_paynow" data-bs-toggle="modal" data-bs-target="#modalaccept" href="#" t-att-class="'d-block %s' % ('btn btn-light' if sale_order.transaction_ids else 'btn btn-primary')" >
                                     <i class="fa fa-check"/> <t t-if="not sale_order.signature">Accept &amp; Pay</t><t t-else="">Pay Now</t>
                                 </a>
-                                <div class="o_download_pdf d-flex gap-1 flex-lg-column flex-xl-row">
+                                <div class="x_download_pdf d-flex gap-1 flex-lg-column flex-xl-row">
                                     <div class="flex-grow-1">
-                                        <a class="btn btn-secondary o_print_btn o_portal_invoice_print d-block" t-att-href="sale_order.get_portal_url(report_type='pdf')" id="print_invoice_report" title="View Details" target="_blank"><i class="fa fa-print"/> View Details</a>
+                                        <a class="btn btn-secondary x_print_btn x_portal_invoice_print d-block" t-att-href="sale_order.get_portal_url(report_type='pdf')" id="print_invoice_report" title="View Details" target="_blank"><i class="fa fa-print"/> View Details</a>
                                     </div>
                                 </div>
                             </div>
@@ -182,9 +182,9 @@
 
                             <div t-if="sale_order.user_id">
                                 <h6><small class="text-muted">Your contact</small></h6>
-                                <div class="o_portal_contact_details d-flex flex-column gap-2">
+                                <div class="x_portal_contact_details d-flex flex-column gap-2">
                                     <div class="d-flex justify-content-start align-items-center gap-2">
-                                        <img class="o_avatar o_portal_contact_img rounded" t-att-src="image_data_uri(sale_order.user_id.avatar_128)" alt="Contact"/>
+                                        <img class="x_avatar x_portal_contact_img rounded" t-att-src="image_data_uri(sale_order.user_id.avatar_128)" alt="Contact"/>
                                         <div>
                                             <h6 class="mb-0" t-out="sale_order.user_id.name"/>
                                             <a href="#discussion" class="d-flex align-items-center gap-2 small fw-bold">
@@ -244,26 +244,26 @@
                                     <t t-set="prepayment_available" t-value="sale_order.prepayment_percent and sale_order.prepayment_percent != 1.0"/>
                                     <!-- Display choices only if a pre payment can confirm the order. -->
                                     <div t-if="prepayment_available"
-                                         id="o_sale_portal_prepayment_buttons"
+                                         id="x_sale_portal_prepayment_buttons"
                                          class="d-flex justify-content-center d-grid gap-2 btn-group"
                                     >
-                                        <button name="o_sale_portal_amount_prepayment_button" class="btn btn-primary rounded">
+                                        <button name="x_sale_portal_amount_prepayment_button" class="btn btn-primary rounded">
                                             Down payment <br/>
                                             <span t-esc="prepayment_amount" class="fw-bold"
                                                   t-options="{'widget': 'monetary', 'display_currency': sale_order.currency_id}"/>
                                         </button>
-                                        <button name="o_sale_portal_amount_total_button" class="btn btn-primary rounded">
+                                        <button name="x_sale_portal_amount_total_button" class="btn btn-primary rounded">
                                             Full amount <br/>
                                             <span t-field="sale_order.amount_total"/>
                                         </button>
                                     </div>
                                     <p>
                                         <!-- The widget associated with this modal will hide and show divs in function of the amount selected. -->
-                                        <div id="o_sale_portal_use_amount_total">
+                                        <div id="x_sale_portal_use_amount_total">
                                             By paying this proposal, I agree to the following terms:
                                         </div>
                                         <div t-if="prepayment_available"
-                                             id="o_sale_portal_use_amount_prepayment"
+                                             id="x_sale_portal_use_amount_prepayment"
                                         >
                                             By paying this <u>down payment</u> of
                                             <span t-esc="prepayment_amount" class="fw-bold"
@@ -524,11 +524,11 @@
                                     <t t-set="attachment_sudo" t-value="document_sudo.ir_attachment_id"/>
                                     <t t-set="target" t-value="attachment_sudo.type == 'url' and '_blank' or '_self'"/>
                                     <a t-att-href="sale_order.get_portal_url('/document/' + str(document_sudo.id))" t-att-target="target" class="d-flex flex-row">
-                                        <div class="o_image"
+                                        <div class="x_image"
                                                 t-att-title="attachment_sudo.name"
                                                 t-att-data-mimetype="attachment_sudo.mimetype"
                                                 t-attf-data-src="/web/image/#{attachment_sudo.id}/100x80?access_token=#{attachment_sudo.access_token}"/>
-                                        <div class="o_portal_product_document align-self-center" t-out="attachment_sudo.name"/>
+                                        <div class="x_portal_product_document align-self-center" t-out="attachment_sudo.name"/>
                                     </a>
                                 </div>
                             </div>
@@ -567,7 +567,7 @@
 
                                 <t t-set="current_subtotal" t-value="current_subtotal + line.price_subtotal"/>
 
-                                <tr t-att-class="'bg-200 fw-bold o_line_section' if line.display_type == 'line_section' else 'fst-italic o_line_note' if line.display_type == 'line_note' else ''">
+                                <tr t-att-class="'bg-200 fw-bold x_line_section' if line.display_type == 'line_section' else 'fst-italic x_line_note' if line.display_type == 'line_note' else ''">
                                     <t t-if="not line.display_type">
                                         <td id="product_name">
                                             <span t-field="line.name"/>

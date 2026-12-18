@@ -62,7 +62,7 @@ threadActionsRegistry
                 (!component.props.chatWindow || component.props.chatWindow.isOpen)
             );
         },
-        panelOuterClass: "o-mail-SearchMessagesPanel",
+        panelOuterClass: "x-mail-SearchMessagesPanel",
         icon: "oi oi-fw oi-search",
         iconLarge: "oi oi-fw oi-search",
         name: _t("Search Messages"),

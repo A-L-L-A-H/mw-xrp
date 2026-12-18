@@ -5,7 +5,7 @@ import PortalSidebar from "@portal/js/portal_sidebar";
 import { uniqueId } from "@web/core/utils/functions";
 
 publicWidget.registry.SalePortalSidebar = PortalSidebar.extend({
-    selector: '.o_portal_sale_sidebar',
+    selector: '.x_portal_sale_sidebar',
 
     /**
      * @constructor
@@ -26,8 +26,8 @@ publicWidget.registry.SalePortalSidebar = PortalSidebar.extend({
         this._generateMenu();
         // After signature, automatically open the popup for payment
         const hash = new URLSearchParams(window.location.hash.substring(1));
-        if (hash.get("allow_payment") === "yes" && this.$("#o_sale_portal_paynow").length) {
-            this.el.querySelector('#o_sale_portal_paynow').click();
+        if (hash.get("allow_payment") === "yes" && this.$("#x_sale_portal_paynow").length) {
+            this.el.querySelector('#x_sale_portal_paynow').click();
             hash.delete("allow_payment");
             window.location.hash = hash.toString();
         }

@@ -1,13 +1,13 @@
-.modal.o_technical_modal {
+.modal.x_technical_modal {
     .modal-content {
-        .modal-header .o_subtitle {
+        .modal-header .x_subtitle {
             margin-left: 10px;
         }
     }
 
     @include media-breakpoint-down(sm) {
-        &.o_modal_full .modal-dialog .modal-content .modal-header .o_subtitle {
-            color: $o-navbar-entry-color;
+        &.x_modal_full .modal-dialog .modal-content .modal-header .x_subtitle {
+            color: $x-navbar-entry-color;
         }
     }
 }

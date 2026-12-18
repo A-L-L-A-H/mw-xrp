@@ -1,9 +1,9 @@
-.o_web_client {
+.x_web_client {
 
     .btn-secondary:focus{
         box-shadow: unset;
     }
-    .o_mobile_search {
+    .x_mobile_search {
         position: fixed;
         top: 0;
         left: 0;
@@ -13,51 +13,51 @@
         background-color: white;
         z-index: $zindex-modal;
         overflow: auto;
-        .o_mobile_search_header {
+        .x_mobile_search_header {
             height: 46px;
             margin-bottom: 10px;
             width: 100%;
             background-color: $brand-primary !important;
             color: white;
             span:active {
-                background-color: darken($o-brand-primary, 10%);
+                background-color: darken($x-brand-primary, 10%);
             }
             span {
                 cursor: pointer;
             }
         }
-        .o_searchview_input_container {
+        .x_searchview_input_container {
             display: flex;
             padding: 15px 20px 0 20px;
             position: relative;
-            .o_searchview_input {
+            .x_searchview_input {
                 width: 100%;
                 margin-bottom: 15px;
-                border-bottom: 1px solid $o-brand-secondary;
+                border-bottom: 1px solid $x-brand-secondary;
             }
-            .o_searchview_facet {
+            .x_searchview_facet {
 //                 border-radius: 10px;
                 display: inline-flex;
                 order: 1;
-                .o_searchview_facet_label {
+                .x_searchview_facet_label {
 //                     border-radius: 2em 0em 0em 2em;
                 }
             }
-            .o_searchview_autocomplete {
+            .x_searchview_autocomplete {
                 top: 100%;
                 > li {
                     margin: 5px 0px;
                 }
             }
         }
-        .o_mobile_search_filter {
+        .x_mobile_search_filter {
             padding-bottom: 15%;
-            .o_dropdown {
+            .x_dropdown {
                 width: 100%;
                 margin: 15px 5px 0px 5px;
                 border: solid 1px darken(map-get($grays, '200'), 20%);
             }
-            .o_dropdown_toggler_btn {
+            .x_dropdown_toggler_btn {
                 width: 100%;
                 text-align: left;
 
@@ -88,7 +88,7 @@
                 }
             }
         }
-        .o_mobile_search_show_result {
+        .x_mobile_search_show_result {
             padding: 10px;
             font-size: 15px;
         }
@@ -96,9 +96,9 @@
 }
 // Search panel
 @include media-breakpoint-down(sm) {
-    .o_controller_with_searchpanel {
+    .x_controller_with_searchpanel {
         display: block;
-        .o_search_panel {
+        .x_search_panel {
             height: auto;
             // padding: 8px;
             border-left: 1px solid $gray-300;
@@ -106,12 +106,12 @@
                 padding: 0px 16px;
             }
         }
-        .o_search_panel_summary {
+        .x_search_panel_summary {
             cursor: pointer;
         }
     }
-    .o_web_client {
-        .o_dropdown .o_dropdown_title, .o_dropdown_menu .o_menu_item, .o_searchview_facet .o_facet_values, .o_generator_menu .dropdown-item {
+    .x_web_client {
+        .x_dropdown .x_dropdown_title, .x_dropdown_menu .x_menu_item, .x_searchview_facet .x_facet_values, .x_generator_menu .dropdown-item {
             font-size: 13px;
         }
      }

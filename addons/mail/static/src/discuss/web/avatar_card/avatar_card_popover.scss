@@ -1,10 +1,10 @@
-.o_card_avatar {
+.x_card_avatar {
     img {
         height: 60px;
         aspect-ratio: 1;
     }
 
-    .o_card_avatar_im_status {
+    .x_card_avatar_im_status {
         bottom: -4px;
         right: -4px;
         border-radius: 2rem;
@@ -14,7 +14,7 @@
     }
 }
 
-.o_avatar_card {
+.x_avatar_card {
     max-width: 380px;
     @media screen  and (max-width: 480px) {
         max-width: 90vw;

@@ -38,16 +38,16 @@ export async function startWebClient(Webclient) {
 
     const classList = document.body.classList;
     if (localization.direction === "rtl") {
-        classList.add("o_rtl");
+        classList.add("x_rtl");
     }
     if (env.services.user.userId === 1) {
-        classList.add("o_is_superuser");
+        classList.add("x_is_superuser");
     }
     if (env.debug) {
-        classList.add("o_debug");
+        classList.add("x_debug");
     }
     if (hasTouch()) {
-        classList.add("o_touch_device");
+        classList.add("x_touch_device");
     }
     // delete xrp.debug; // FIXME: some legacy code rely on this
     xrp.isReady = true;

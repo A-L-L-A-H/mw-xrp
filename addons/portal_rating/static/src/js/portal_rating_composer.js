@@ -15,7 +15,7 @@ const PortalComposer = portalComposer.PortalComposer;
  * a popup with the portal composer when clicking on it.
  **/
 const RatingPopupComposer = publicWidget.Widget.extend({
-    selector: '.o_rating_popup_composer',
+    selector: '.x_rating_popup_composer',
     custom_events: {
         reload_rating_popup_composer: '_onReloadRatingPopupComposer',
     },
@@ -58,7 +58,7 @@ const RatingPopupComposer = publicWidget.Widget.extend({
      */
     _reloadRatingPopupComposer: function () {
         if (this.options.hide_rating_avg) {
-            this.$('.o_rating_popup_composer_stars').empty();
+            this.$('.x_rating_popup_composer_stars').empty();
         } else {
             const ratingAverage = renderToElement(
                 'portal_rating.rating_stars_static', {
@@ -66,7 +66,7 @@ const RatingPopupComposer = publicWidget.Widget.extend({
                 widget: this,
                 val: this.rating_avg,
             });
-            this.$('.o_rating_popup_composer_stars').empty().html(ratingAverage);
+            this.$('.x_rating_popup_composer_stars').empty().html(ratingAverage);
         }
 
         // Append the modal
@@ -76,7 +76,7 @@ const RatingPopupComposer = publicWidget.Widget.extend({
             widget: this,
             val: this.rating_avg,
         }) || '';
-        this.$('.o_rating_popup_composer_modal').html(modal);
+        this.$('.x_rating_popup_composer_modal').html(modal);
 
         if (this._composer) {
             this._composer.destroy();
@@ -84,9 +84,9 @@ const RatingPopupComposer = publicWidget.Widget.extend({
 
         // Instantiate the "Portal Composer" widget and insert it into the modal
         this._composer = new PortalComposer(this, this.options);
-        return this._composer.appendTo(this.$('.o_rating_popup_composer_modal .o_portal_chatter_composer')).then(() => {
+        return this._composer.appendTo(this.$('.x_rating_popup_composer_modal .x_portal_chatter_composer')).then(() => {
             // Change the text of the button
-            this.$('.o_rating_popup_composer_text').text(
+            this.$('.x_rating_popup_composer_text').text(
                 this.options.is_fullscreen ?
                 _t('Review') : this.options.default_message_id ?
                 _t('Edit Review') : _t('Add Review')

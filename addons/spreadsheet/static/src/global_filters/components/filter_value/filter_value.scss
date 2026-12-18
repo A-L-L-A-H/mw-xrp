@@ -1,6 +1,6 @@
-.o-filter-value {
-    .o_datepicker_input {
-        color: $o-main-text-color;
+.x-filter-value {
+    .x_datepicker_input {
+        color: $x-main-text-color;
     }
     .date_filter_values {
         display: flex;
@@ -14,6 +14,6 @@
     }
 
     select option {
-        color: $o-gray-700;
+        color: $x-gray-700;
     }
 }

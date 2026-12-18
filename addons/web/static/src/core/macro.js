@@ -176,7 +176,7 @@ export class MacroEngine {
         };
         this.observer = new MutationObserver(this.delayedCheck.bind(this));
         this.iframeObserver = new MutationObserver(() => {
-            const iframeEl = document.querySelector("iframe.o_iframe");
+            const iframeEl = document.querySelector("iframe.x_iframe");
             if (iframeEl) {
                 iframeEl.addEventListener("load", () => {
                     if (iframeEl.contentDocument) {

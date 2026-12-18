@@ -1,6 +1,6 @@
 /** @xrp-module **/
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 const { parseTokens, iterateAstNodes } = spreadsheet;
 
@@ -43,7 +43,7 @@ export function getXRPFunctions(tokens, functionNames) {
  * This function is used to search for the functions which match the given matcher
  * from the given AST
  *
- * @param {Object} ast (see o-spreadsheet)
+ * @param {Object} ast (see x-spreadsheet)
  * @param {string[]} functionNames e.g. ["XRP.LIST", "XRP.LIST.HEADER"]
  *
  * @private

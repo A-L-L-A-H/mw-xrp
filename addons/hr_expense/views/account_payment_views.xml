@@ -13,8 +13,8 @@
                             icon="fa-file-text-o"
                             type="object"
                             invisible="not expense_sheet_id">
-                            <div class="o_stat_info">
-                                <span class="o_stat_text">Expense Report</span>
+                            <div class="x_stat_info">
+                                <span class="x_stat_text">Expense Report</span>
                             </div>
                     </button>
                 </xpath>

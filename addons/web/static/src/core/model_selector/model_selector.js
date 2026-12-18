@@ -24,7 +24,7 @@ export class ModelSelector extends Component {
                 label: record.display_name,
                 technical: record.model,
                 classList: {
-                    [`o_model_selector_${record.model}`]: 1,
+                    [`x_model_selector_${record.model}`]: 1,
                 },
             }));
         });
@@ -58,7 +58,7 @@ export class ModelSelector extends Component {
                 visibleModels.push({
                     label: _t("Start typing..."),
                     unselectable: true,
-                    classList: "o_m2o_start_typing",
+                    classList: "x_m2o_start_typing",
                 });
             }
             return visibleModels;
@@ -72,7 +72,7 @@ export class ModelSelector extends Component {
         if (!options.length) {
             options.push({
                 label: _t("No records"),
-                classList: "o_m2o_no_result",
+                classList: "x_m2o_no_result",
                 unselectable: true,
             });
         }

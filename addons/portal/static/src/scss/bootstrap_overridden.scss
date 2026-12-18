@@ -2,7 +2,7 @@
 // See https://www.w3.org/TR/WCAG20/#visual-audio-contrast-contrast
 
 // Overridden here as it is a dependency for some variables/functions afterwards
-$min-contrast-ratio: $o-frontend-min-contrast-ratio !default;
+$min-contrast-ratio: $x-frontend-min-contrast-ratio !default;
 
 //Restore BS4 Colors
 $blue: #007bff !default;
@@ -20,7 +20,7 @@ $light: #eeeeee !default;
 //
 // Settings for the `<body>` element.
 
-$body-bg: $o-portal-default-body-bg !default;
+$body-bg: $x-portal-default-body-bg !default;
 
 // Fonts
 //
@@ -46,5 +46,5 @@ $navbar-light-toggler-border-color: transparent;
 
 // Modals
 
-$modal-lg: $o-modal-lg;
-$modal-md: $o-modal-md;
+$modal-lg: $x-modal-lg;
+$modal-md: $x-modal-md;

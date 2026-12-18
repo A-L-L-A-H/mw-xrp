@@ -2,12 +2,12 @@
 <templates xml:space="preserve">
 
     <t t-name="discuss.NotificationSettings">
-        <div class="o-discuss-NotificationSettings">
+        <div class="x-discuss-NotificationSettings">
             <t t-if="props.thread.muteUntilDateTime">
                 <button class="btn w-100 d-flex p-1 opacity-75 opacity-100-hover" t-on-click="selectUnmute">
                     <div class="d-flex flex-column flex-grow-1 px-2 py-1 w-100 rounded">
                         <span class="fs-6 fw-bold text-wrap text-start text-break">Unmute Channel</span>
-                        <span class="fw-normal o-smaller" t-if="muteUntilText" t-out="muteUntilText"/>
+                        <span class="fw-normal x-smaller" t-if="muteUntilText" t-out="muteUntilText"/>
                     </div>
                 </button>
             </t>
@@ -24,7 +24,7 @@
                     </t>
                     <t t-set-slot="default">
                         <t t-foreach="props.thread.MUTES" t-as="item" t-key="item.id">
-                            <DropdownItem class="'o-mail-NotificationSettings-muteDuration btn rounded-0 d-flex align-items-center px-2 py-2 m-0 opacity-75 opacity-100-hover'" title="item.name" onSelected="()=>this.setMute(item.value)"><button class="btn p-0 mx-2 text-wrap text-start text-break" t-out="item.name"/></DropdownItem>
+                            <DropdownItem class="'x-mail-NotificationSettings-muteDuration btn rounded-0 d-flex align-items-center px-2 py-2 m-0 opacity-75 opacity-100-hover'" title="item.name" onSelected="()=>this.setMute(item.value)"><button class="btn p-0 mx-2 text-wrap text-start text-break" t-out="item.name"/></DropdownItem>
                         </t>
                     </t>
                 </Dropdown>

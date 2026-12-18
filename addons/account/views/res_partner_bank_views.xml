@@ -98,7 +98,7 @@ action = model.setting_init_bank_account_action()
             <field name="view_id" ref="base.view_partner_bank_tree"/>
             <field name="search_view_id" ref="view_partner_bank_search_inherit"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Create a new bank account
                 </p>
             </field>

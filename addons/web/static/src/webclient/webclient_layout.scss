@@ -4,19 +4,19 @@
 html {
   height: 100%;
 
-  .o_web_client {
+  .x_web_client {
     height: 100%;
     display: flex;
     flex-flow: column nowrap;
     overflow: hidden;
 
-    > .o_action_manager {
+    > .x_action_manager {
       direction: ltr; //Define direction attribute here so when rtlcss preprocessor run, it converts it to rtl
       flex: 1 1 auto;
       height: 100%;
       overflow: hidden;
 
-      > .o_action {
+      > .x_action {
         height: 100%;
         display: flex;
         flex-flow: column nowrap;
@@ -31,10 +31,10 @@ html {
           }
         }
 
-        > .o_control_panel {
+        > .x_control_panel {
           flex: 0 0 auto;
         }
-        .o_content {
+        .x_content {
           flex: 1 1 auto;
           position: relative; // Allow to redistribute the 100% height to its child
           overflow: auto;
@@ -42,12 +42,12 @@ html {
         }
 
         @include media-breakpoint-down(md) {
-          // Made the o_action scroll instead of its o_content.
+          // Made the x_action scroll instead of its x_content.
           // Except when the view wants to handle the scroll itself.
-          &:not(.o_action_delegate_scroll), .o_form_view_container {
+          &:not(.x_action_delegate_scroll), .x_form_view_container {
             overflow: auto;
 
-            .o_content {
+            .x_content {
               overflow: initial;
             }
           }
@@ -55,20 +55,20 @@ html {
       }
     }
 
-    .o_main_navbar {
+    .x_main_navbar {
       flex: 0 0 auto;
     }
 
-    .o_control_panel {
+    .x_control_panel {
       flex: 0 0 auto;
     }
 
-    .o_content {
+    .x_content {
       direction: ltr; //Define direction attribute here so when rtlcss preprocessor run, it converts it to rtl
       flex: 1 1 auto;
       position: relative; // Allow to redistribute the 100% height to its child
 
-      > .o_view_controller {
+      > .x_view_controller {
         position: absolute; // Get the 100% height of its flex parent
         top: 0;
         right: 0;
@@ -87,11 +87,11 @@ html {
 }
 
 @media print {
-  html .o_web_client {
-    .o_main_navbar {
+  html .x_web_client {
+    .x_main_navbar {
       display: none;
     }
-    .o_content {
+    .x_content {
       position: static;
       overflow: visible;
       height: auto;

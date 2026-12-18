@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import { astToFormula } from "@xrp/o-spreadsheet";
+import { astToFormula } from "@xrp/x-spreadsheet";
 import { getFirstListFunction, getNumberOfListFormulas } from "./list_helpers";
 
 export const SEE_RECORD_LIST = async (position, env) => {

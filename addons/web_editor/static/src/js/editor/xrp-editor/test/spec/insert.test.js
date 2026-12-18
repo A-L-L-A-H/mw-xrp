@@ -97,9 +97,9 @@ describe('insert HTML', () => {
             await testEditor(BasicEditor, {
                 contentBefore: '<p>content[]</p>',
                 stepFunction: async editor => {
-                    await editor.execCommand('insert', parseHTML(editor.document, '<p>unwrapped</p><div><i class="fa fa-circle-o-notch"></i></div><p>culprit</p><p>after</p>'));
+                    await editor.execCommand('insert', parseHTML(editor.document, '<p>unwrapped</p><div><i class="fa fa-circle-x-notch"></i></div><p>culprit</p><p>after</p>'));
                 },
-                contentAfter: '<p>contentunwrapped</p><div><i class="fa fa-circle-o-notch"></i></div><p>culprit</p><p>after[]</p>',
+                contentAfter: '<p>contentunwrapped</p><div><i class="fa fa-circle-x-notch"></i></div><p>culprit</p><p>after[]</p>',
             });
         });
         it('should not unwrap single node if the selection anchorNode is the editable', async () => {
@@ -204,8 +204,8 @@ describe('insert HTML', () => {
             await testEditor(BasicEditor, {
                 contentBefore: unformat(
                     `<table><tbody>
-                        <tr><td>cd</td><td class="o_selected_td">e[f</td><td>gh</td></tr>
-                        <tr><td>ij</td><td class="o_selected_td">k]l</td><td>mn</td></tr>
+                        <tr><td>cd</td><td class="x_selected_td">e[f</td><td>gh</td></tr>
+                        <tr><td>ij</td><td class="x_selected_td">k]l</td><td>mn</td></tr>
                         <tr><td>op</td><td>qr</td><td>st</td></tr>
                     </tbody></table>`,
                 ),

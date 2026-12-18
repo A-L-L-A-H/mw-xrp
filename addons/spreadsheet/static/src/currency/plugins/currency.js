@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import { helpers, registries, UIPlugin } from "@xrp/o-spreadsheet";
+import { helpers, registries, UIPlugin } from "@xrp/x-spreadsheet";
 import { CurrencyDataSource } from "../currency_data_source";
 const { featurePluginRegistry } = registries;
 const { createCurrencyFormat } = helpers;

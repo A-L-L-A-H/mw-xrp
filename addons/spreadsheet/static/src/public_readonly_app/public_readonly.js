@@ -3,8 +3,8 @@
 import { Component, onWillStart, useState } from "@xrp/owl";
 import { useService } from "@web/core/utils/hooks";
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
-import { Spreadsheet, Model } from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
+import { Spreadsheet, Model } from "@xrp/x-spreadsheet";
 import { migrate } from "../o_spreadsheet/migration";
 import { useSpreadsheetPrint } from "../hooks";
 

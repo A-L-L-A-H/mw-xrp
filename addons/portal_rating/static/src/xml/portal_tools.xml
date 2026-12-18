@@ -4,7 +4,7 @@
         <t t-set="val_integer" t-value="Math.floor(val)"/>
         <t t-set="val_decimal" t-value="val - val_integer"/>
         <t t-set="empty_star" t-value="5 - (val_integer+Math.ceil(val_decimal))"/>
-        <div class="o_website_rating_static"
+        <div class="x_website_rating_static"
              t-att-style="inline_mode ? 'display:inline' : ''"
              t-attf-aria-label="#{Math.round(val * 100) / 100} stars on 5"
              t-attf-title="#{Math.round(val * 100) / 100} stars on 5">
@@ -22,10 +22,10 @@
 
     <t t-name="portal_rating.rating_card">
         <t t-set="two_columns" t-value="widget.options['two_columns']"/>
-        <div class="row o_website_rating_card_container justify-content-center">
+        <div class="row x_website_rating_card_container justify-content-center">
             <div t-attf-class="#{two_columns and 'col-lg-12' or 'col-lg-5'}" t-if="Object.keys(widget.get('rating_card_values') || {}).length > 0">
                 <p t-if="!two_columns" class="text-center"><strong>Average</strong></p>
-                <div t-attf-class="o_website_rating_avg #{two_columns and 'mb-2' or 'text-center'}">
+                <div t-attf-class="x_website_rating_avg #{two_columns and 'mb-2' or 'text-center'}">
                     <h1><t t-esc="widget.get('rating_card_values')['avg']"/></h1>
                     <t t-call="portal_rating.rating_stars_static">
                         <t t-set="val" t-value="widget.get('rating_card_values')['avg'] || 0"/>
@@ -37,25 +37,25 @@
                 <hr t-if="two_columns"/>
                 <p t-if="!two_columns"><strong>Details</strong></p>
                 <t t-set="selected_rating" t-value="widget.get('rating_value')"/>
-                <table t-attf-class="o_website_rating_table #{selected_rating and 'o_website_rating_table_has_selection' or ''}">
+                <table t-attf-class="x_website_rating_table #{selected_rating and 'x_website_rating_table_has_selection' or ''}">
                     <t t-foreach="widget.get('rating_card_values')['percent']" t-as="percent" t-key="percent_index">
                         <t t-set="row_selected" t-value="percent['num'] == selected_rating"/>
-                        <tr t-attf-class="o_website_rating_table_row #{row_selected ? 'o_website_rating_table_row_selected' : (selected_rating ? 'opacity-50' : '')}"
+                        <tr t-attf-class="x_website_rating_table_row #{row_selected ? 'x_website_rating_table_row_selected' : (selected_rating ? 'opacity-50' : '')}"
                             t-att-data-star="percent['num']">
-                            <td class="o_website_rating_table_star_num text-nowrap" t-att-data-star="percent['num']">
+                            <td class="x_website_rating_table_star_num text-nowrap" t-att-data-star="percent['num']">
                                 <t t-esc="percent['num']"/> stars
                             </td>
-                            <td class="o_website_rating_table_progress">
+                            <td class="x_website_rating_table_progress">
                                 <div class="progress">
-                                    <div class="progress-bar o_rating_progressbar" role="progressbar" t-att-aria-valuenow="percent['percent']" aria-valuemin="0" aria-valuemax="100" t-att-style="'width:' + percent['percent'] + '%;'" aria-label="Progress bar">
+                                    <div class="progress-bar x_rating_progressbar" role="progressbar" t-att-aria-valuenow="percent['percent']" aria-valuemin="0" aria-valuemax="100" t-att-style="'width:' + percent['percent'] + '%;'" aria-label="Progress bar">
                                     </div>
                                 </div>
                             </td>
-                            <td class="o_website_rating_table_percent">
+                            <td class="x_website_rating_table_percent">
                                 <strong><t t-esc="Math.round(percent['percent'] * 100) / 100"/>%</strong>
                             </td>
-                            <td class="o_website_rating_table_reset">
-                                <button t-attf-class="btn btn-link o_website_rating_selection_reset #{row_selected and 'visible' or 'invisible'}"
+                            <td class="x_website_rating_table_reset">
+                                <button t-attf-class="btn btn-link x_website_rating_selection_reset #{row_selected and 'visible' or 'invisible'}"
                                         t-att-data-star="percent['num']">
                                     <i class="fa fa-times d-block" role="img" aria-label="Remove Selection"/>
                                 </button>
@@ -68,7 +68,7 @@
     </t>
 
     <t t-name="portal_rating.rating_star_input">
-        <div class="o_rating_star_card" t-if="widget.options['display_rating']">
+        <div class="x_rating_star_card" t-if="widget.options['display_rating']">
             <t t-set="val_integer" t-value="Math.floor(default_rating)"/>
             <t t-set="val_decimal" t-value="default_rating - val_integer"/>
             <t t-set="empty_star" t-value="5 - (val_integer+Math.ceil(val_decimal))"/>

@@ -30,8 +30,8 @@
                         groups="account.group_account_invoice"
                         class="oe_stat_button" icon="fa-money"
                         invisible="not transaction_ids">
-                        <div class="o_stat_info">
-                            <span class="o_stat_text">Payment Transaction</span>
+                        <div class="x_stat_info">
+                            <span class="x_stat_text">Payment Transaction</span>
                         </div>
                 </button>
             </xpath>

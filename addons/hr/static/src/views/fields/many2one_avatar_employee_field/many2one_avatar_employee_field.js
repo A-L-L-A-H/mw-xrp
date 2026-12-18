@@ -25,7 +25,7 @@ export const many2OneAvatarEmployeeField = {
     component: Many2OneAvatarEmployeeField,
     additionalClasses: [
         ...many2OneAvatarUserField.additionalClasses,
-        "o_field_many2one_avatar_user",
+        "x_field_many2one_avatar_user",
     ],
     extractProps: (fieldInfo, dynamicInfo) => ({
         ...many2OneAvatarUserField.extractProps(fieldInfo, dynamicInfo),

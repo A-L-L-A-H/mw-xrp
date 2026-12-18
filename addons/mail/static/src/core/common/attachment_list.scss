@@ -1,30 +1,30 @@
-.o-mail-AttachmentCard-unlink.o-inComposer {
+.x-mail-AttachmentCard-unlink.x-inComposer {
     transform: translateX(100%);
 }
 
-.o-mail-AttachmentCard-aside {
-    &:not(.o-hasMultipleActions) {
+.x-mail-AttachmentCard-aside {
+    &:not(.x-hasMultipleActions) {
         min-width: 50px;
     }
 
-    &.o-hasMultipleActions {
+    &.x-hasMultipleActions {
         min-width: 30px;
     }
 }
 
-.o-mail-AttachmentCard-aside:hover .o-mail-AttachmentCard-unlink.o-inComposer {
+.x-mail-AttachmentCard-aside:hover .x-mail-AttachmentCard-unlink.x-inComposer {
     transform: translateX(0);
 }
 
-.o-mail-AttachmentList-in-composer {
+.x-mail-AttachmentList-in-composer {
     max-height: 300px;
 
-    &.o-inChatWindow {
+    &.x-inChatWindow {
         max-height: 100px;
     }
 }
 
-.o-mail-AttachmentImage {
+.x-mail-AttachmentImage {
     min-width: 75px;
     min-height: 75px;
     background-color: $gray-200;
@@ -34,6 +34,6 @@
     }
 }
 
-.o-viewable {
+.x-viewable {
     cursor: zoom-in;
 }

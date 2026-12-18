@@ -44,9 +44,9 @@ paymentForm.include({
         this._setPaymentFlow('direct');
 
         // Extract and deserialize the inline form values.
-        const radio = document.querySelector('input[name="o_payment_radio"]:checked');
+        const radio = document.querySelector('input[name="x_payment_radio"]:checked');
         const inlineForm = this._getInlineForm(radio);
-        const authorizeForm = inlineForm.querySelector('[name="o_authorize_form"]');
+        const authorizeForm = inlineForm.querySelector('[name="x_authorize_form"]');
         this.authorizeData[paymentOptionId] = JSON.parse(
             authorizeForm.dataset['authorizeInlineFormValues']
         );
@@ -172,17 +172,17 @@ paymentForm.include({
         const form = this.authorizeData[paymentOptionId]['form'];
         if (paymentMethodCode === 'card') {
             return {
-                card: form.querySelector('#o_authorize_card'),
-                month: form.querySelector('#o_authorize_month'),
-                year: form.querySelector('#o_authorize_year'),
-                code: form.querySelector('#o_authorize_code'),
+                card: form.querySelector('#x_authorize_card'),
+                month: form.querySelector('#x_authorize_month'),
+                year: form.querySelector('#x_authorize_year'),
+                code: form.querySelector('#x_authorize_code'),
             };
         } else {
             return {
-                accountName: form.querySelector('#o_authorize_account_name'),
-                accountNumber: form.querySelector('#o_authorize_account_number'),
-                abaNumber: form.querySelector('#o_authorize_aba_number'),
-                accountType: form.querySelector('#o_authorize_account_type'),
+                accountName: form.querySelector('#x_authorize_account_name'),
+                accountNumber: form.querySelector('#x_authorize_account_number'),
+                abaNumber: form.querySelector('#x_authorize_aba_number'),
+                accountType: form.querySelector('#x_authorize_account_type'),
             };
         }
     },

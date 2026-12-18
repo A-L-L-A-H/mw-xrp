@@ -3,7 +3,7 @@
 import { loadBundle } from "@web/core/assets";
 
 /**
- * Load external libraries required for o-spreadsheet
+ * Load external libraries required for x-spreadsheet
  * @returns {Promise<void>}
  */
 export async function loadSpreadsheetDependencies() {

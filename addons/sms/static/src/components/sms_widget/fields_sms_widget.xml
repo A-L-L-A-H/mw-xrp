@@ -6,8 +6,8 @@
             <attribute name="t-on-blur">onBlur</attribute>
         </xpath>
         <xpath expr="/*[last()]/*[last()]" position="after">
-            <div class="o_sms_container">
-                <span class="text-muted o_sms_count">
+            <div class="x_sms_container">
+                <span class="text-muted x_sms_count">
                     <t t-out="nbrChar"/> characters<t t-out="nbrCharExplanation"/>, fits in <t t-out="nbrSMS"/> SMS (<t t-out="encoding"/>)
                     <a href="https://iap-services.flectrahq.com/iap/sms/pricing" target="_blank"
                         title="SMS Pricing" aria-label="SMS Pricing" class="fa fa-lg fa-info-circle"/>

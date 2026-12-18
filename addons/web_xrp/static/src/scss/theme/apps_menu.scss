@@ -1,5 +1,5 @@
-$brand-primary: $o-brand-primary;
-$brand-secondary: $o-brand-secondary;
+$brand-primary: $x-brand-primary;
+$brand-secondary: $x-brand-secondary;
 
 $brand-primary-dark: darken($brand-primary, 10%);
 $brand-secondary-dark: darken($brand-secondary, 10%);
@@ -10,7 +10,7 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
 }
 #apps_menu {
     position: fixed;
-    top: $o-navbar-height;
+    top: $x-navbar-height;
     bottom: 0;
     left: 0;
     right: 0;
@@ -28,11 +28,11 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
         opacity: 0;
     }
 
-    .o_app_search_results{
+    .x_app_search_results{
         overflow: auto;
         margin-top:10px;
     }
-    .o_app_search_results_sub{
+    .x_app_search_results_sub{
         //max-width: 750px;
         max-width: 1024px;
         height: calc(100vh - 55px - 13em);
@@ -40,10 +40,10 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
         margin: auto;
         flex: 0 0 auto;
     }
-    .o-menu-search-result{
+    .x-menu-search-result{
         font-size: 18px;
     }
-    .o_app_search {
+    .x_app_search {
         display: flex;
         flex: 0 0 auto;
         width: 100%;
@@ -52,7 +52,7 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
         margin: auto;
         padding: 0px 0;
         height: 32px;
-        .o_search_box {
+        .x_search_box {
             flex: 1 1 0;
             border: none;
             border-bottom: 1px solid lighten($brand-primary, 50%);
@@ -65,20 +65,20 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
                 outline: none;
             }
         }
-        .o_search_icon {
+        .x_search_icon {
             padding: 0 10px;
             color: $brand-primary;
             font-size: 24px;
             background-color: transparent;
         }
     }
-    .o_apps_container {
+    .x_apps_container {
         //max-width: 750px;
         max-width: 880px;
         width: 100%;
         margin: auto;
         flex: 0 0 auto;
-        .o_app {
+        .x_app {
             float: left;
             width: calc(100%/6);
             cursor: pointer;
@@ -89,7 +89,7 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
             //width: 115px;
             //border:1px solid #ddd;
             //background-color: rgba(255, 255, 255, 0.5);
-            .o_app_name {
+            .x_app_name {
                margin: 10px 5px;
                 //font-weight: bold;
                 //color: $brand-primary;
@@ -99,7 +99,7 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
                 white-space: nowrap;
                 overflow: hidden;
             }
-            .o_app_icon {
+            .x_app_icon {
                 margin: 18px 0 auto;
                 //max-height: 50px;
                 max-height: 85px;
@@ -137,7 +137,7 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
 //             }
         }
     }
-    .o_brand_logo {
+    .x_brand_logo {
         flex: 1 0 auto;
         align-items: flex-end;
         margin: auto;
@@ -146,14 +146,14 @@ $brand-secondary-dark: darken($brand-secondary, 10%);
         width: 600px;
     }
 }
-ul.o_menu_systray {
+ul.x_menu_systray {
     .dropdown-menu {
         z-index: 1052;
     }
 }
 
 .apps-page{
-    .o_main_navbar{
+    .x_main_navbar{
         background:transparent !important;
     }
 }

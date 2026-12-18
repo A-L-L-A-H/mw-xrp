@@ -1,5 +1,5 @@
-.o_kanban_dashboard.o_account_kanban .o_kanban_renderer {
-    .o_kanban_record {
+.x_kanban_dashboard.x_account_kanban .x_kanban_renderer {
+    .x_kanban_record {
 
         @include media-breakpoint-up(sm) {
             .oe_kanban_action_button {
@@ -7,18 +7,18 @@
             }
         }
 
-        .o_kanban_card_settings {
-            padding-top: $o-horizontal-padding/2;
-            padding-bottom: $o-horizontal-padding/2;
+        .x_kanban_card_settings {
+            padding-top: $x-horizontal-padding/2;
+            padding-bottom: $x-horizontal-padding/2;
 
             border-top: 1px solid;
-            border-color: $o-brand-lightsecondary;
+            border-color: $x-brand-lightsecondary;
         }
-        .o_dashboard_star {
+        .x_dashboard_star {
             font-size: 12px;
 
             &.fa-star-o {
-                color: $o-main-color-muted;
+                color: $x-main-color-muted;
                 &:hover {
                     color: gold;
                 }
@@ -28,30 +28,30 @@
             }
         }
 
-        .o_dashboard_graph {
-            margin-bottom: -$o-horizontal-padding/2;
+        .x_dashboard_graph {
+            margin-bottom: -$x-horizontal-padding/2;
         }
 
-        .o_field_widget.o_field_kanban_vat_activity {
+        .x_field_widget.x_field_kanban_vat_activity {
             display: block;
         }
     }
 
-    &.o_kanban_ungrouped {
-        .o_kanban_record {
+    &.x_kanban_ungrouped {
+        .x_kanban_record {
             width: 450px;
         }
     }
 
-    .o_kanban_group {
-        &:not(.o_column_folded) {
+    .x_kanban_group {
+        &:not(.x_column_folded) {
             --KanbanGroup-width: 500px;
         }
     }
 }
 
 // Style for the widget "dashboard_graph"
-.o_dashboard_graph {
+.x_dashboard_graph {
     position: relative;
     margin: 16px -16px;
 
@@ -61,7 +61,7 @@
 
 }
 
-.o_sample_data .o_dashboard_graph.o_graph_linechart > svg g.nv-linesWrap g.nv-group.nv-series-0 {
+.o_sample_data .x_dashboard_graph.x_graph_linechart > svg g.nv-linesWrap g.nv-group.nv-series-0 {
     fill: gray !important;
     opacity: 0.1;
 }

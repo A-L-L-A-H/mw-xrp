@@ -1,4 +1,4 @@
-.modal.o_technical_modal {
+.modal.x_technical_modal {
     .modal-content {
         .modal-header .modal-title {
             overflow: hidden;
@@ -12,7 +12,7 @@
 
         // FIXME: These selectors should not be necessary if we used buttons
         // as direct children of the modal-footer as normally required
-        footer, .o_form_buttons_edit, .o_form_buttons_view {
+        footer, .x_form_buttons_edit, .x_form_buttons_view {
             display: flex;
             flex-wrap: wrap;
             flex: 1 1 auto;
@@ -39,7 +39,7 @@
     }
 
     @include media-breakpoint-down(sm) {
-        &.o_modal_full {
+        &.x_modal_full {
             .modal-dialog {
                 margin: 0px;
                 height: 100%;
@@ -58,11 +58,11 @@
     }
 }
 
-.modal.o_inactive_modal {
+.modal.x_inactive_modal {
     z-index: $zindex-modal-backdrop - 1;
 }
 
-.o_dialog > .modal {
+.x_dialog > .modal {
     display: block;
 }
 
@@ -75,15 +75,15 @@
 
 @include media-breakpoint-down(md) {
     .modal {
-        &.o_modal_full .modal-content {
+        &.x_modal_full .modal-content {
             .modal-header {
                 align-items: center;
-                height: $o-navbar-height;
+                height: $x-navbar-height;
                 padding: 0 1rem;
             }
 
             .modal-footer {
-                @include o-webclient-padding($top: 1rem, $bottom: 0.5rem);
+                @include x-webclient-padding($top: 1rem, $bottom: 0.5rem);
                 box-shadow: 0 1rem 2rem black;
                 z-index: 0;
             }

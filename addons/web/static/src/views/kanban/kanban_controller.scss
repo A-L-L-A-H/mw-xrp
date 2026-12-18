@@ -1,41 +1,41 @@
 // ------- Kanban View -------
-.o_kanban_view {
+.x_kanban_view {
     @include media-breakpoint-down(md) {
         --ControlPanel-border-bottom: none;
     }
 }
 
 // ------- Kanban renderer -------
-.o_kanban_renderer {
+.x_kanban_renderer {
     // ----------------------------------------------------------------------------
     // Default KanbanView values
 
-    --Kanban-background: #{$o-kanban-background};
+    --Kanban-background: #{$x-kanban-background};
     --Kanban-gap: unset;
     --Kanban-padding: 0;
 
     --KanbanGroup-background: var(--Kanban-background);
-    --KanbanGroup-padding-h: #{$o-kanban-group-padding};
-    --KanbanGroup-padding-bottom: #{$o-kanban-group-padding};
+    --KanbanGroup-padding-h: #{$x-kanban-group-padding};
+    --KanbanGroup-padding-bottom: #{$x-kanban-group-padding};
 
-    --KanbanRecord-width: #{$o-kanban-default-record-width};
-    --KanbanRecord-margin-v: #{$o-kanban-record-margin};
-    --KanbanRecord-margin-h: #{$o-kanban-record-margin};
-    --KanbanRecord-padding-v: #{$o-kanban-inside-vgutter};
-    --KanbanRecord-padding-h: #{$o-kanban-inside-hgutter};
-    --KanbanRecord-gap-v: #{$o-kanban-inner-hmargin};
+    --KanbanRecord-width: #{$x-kanban-default-record-width};
+    --KanbanRecord-margin-v: #{$x-kanban-record-margin};
+    --KanbanRecord-margin-h: #{$x-kanban-record-margin};
+    --KanbanRecord-padding-v: #{$x-kanban-inside-vgutter};
+    --KanbanRecord-padding-h: #{$x-kanban-inside-hgutter};
+    --KanbanRecord-gap-v: #{$x-kanban-inner-hmargin};
 
-    --KanbanRecord--small-width: #{$o-kanban-small-record-width};
+    --KanbanRecord--small-width: #{$x-kanban-small-record-width};
 
-    --KanbanRecord__image-width: #{$o-kanban-image-width};
-    --KanbanRecord__image--fill-width: #{$o-kanban-image-fill-width};
+    --KanbanRecord__image-width: #{$x-kanban-image-width};
+    --KanbanRecord__image--fill-width: #{$x-kanban-image-fill-width};
 
     --KanbanRecord__dropdown-gap: #{$border-width};
 
-    --KanbanColumn__highlight-background: #{tint-color($o-action, 90%)};
-    --KanbanColumn__highlight-border: #{$o-action};
+    --KanbanColumn__highlight-background: #{tint-color($x-action, 90%)};
+    --KanbanColumn__highlight-border: #{$x-action};
 
-    --o-view-nocontent-zindex: 1;
+    --x-view-nocontent-zindex: 1;
 
     // ----------------------------------------------------------------------------
     // Inner components contextual adaptations
@@ -54,31 +54,31 @@
     gap: var(--Kanban-gap);
 
     @include media-breakpoint-down(md) {
-        --KanbanRecord-padding-h: #{$o-kanban-inside-hgutter * 2};
+        --KanbanRecord-padding-h: #{$x-kanban-inside-hgutter * 2};
     }
 
-    .o_kanban_record > div:not(.o_dropdown_kanban),
-    .o_kanban_quick_create {
+    .x_kanban_record > div:not(.x_dropdown_kanban),
+    .x_kanban_quick_create {
         border: $border-width solid $border-color;
-        background-color: $o-view-background-color;
+        background-color: $x-view-background-color;
     }
 
-    .o_kanban_quick_create {
+    .x_kanban_quick_create {
         margin-bottom: calc(var(--KanbanRecord-margin-h) * 2);
         margin-top: calc(var(--KanbanRecord-margin-h) * 2);
         padding: 8px;
 
-        .o_form_view .o_inner_group {
+        .x_form_view .x_inner_group {
             margin: 0;
         }
     }
 
-    .o_kanban_record {
+    .x_kanban_record {
         position: relative;
         min-width: 150px;
         margin: 0 0 (-$border-width);
 
-        > div:not(.o_dropdown_kanban) {
+        > div:not(.x_dropdown_kanban) {
             padding: var(--KanbanRecord-padding-v) var(--KanbanRecord-padding-h);
             width: 100%;
             height: 100%;
@@ -88,25 +88,25 @@
         // Records colours
         > div::after {
             content: "";
-            @include o-position-absolute(0, auto, 0, 0);
-            width: $o-kanban-color-border-width;
+            @include x-position-absolute(0, auto, 0, 0);
+            width: $x-kanban-color-border-width;
         }
 
         // Inner Sections
-        .o_kanban_record_top,
-        .o_kanban_record_body {
+        .x_kanban_record_top,
+        .x_kanban_record_body {
             margin-bottom: var(--KanbanRecord-gap-v);
         }
 
-        .o_kanban_record_top,
-        .o_kanban_record_bottom {
+        .x_kanban_record_top,
+        .x_kanban_record_bottom {
             display: flex;
         }
 
-        .o_kanban_record_top {
+        .x_kanban_record_top {
             align-items: flex-start;
 
-            .o_dropdown_kanban {
+            .x_dropdown_kanban {
                 // For v11 layout, reset positioning to default to properly use
                 // flex-box
                 position: relative;
@@ -114,7 +114,7 @@
                 right: auto;
             }
 
-            .o_kanban_record_headings {
+            .x_kanban_record_headings {
                 line-height: 1.2;
                 flex: 1 1 auto;
                 // Ensure long word doesn't break out of container
@@ -122,18 +122,18 @@
                 overflow: hidden;
             }
             
-            .o_field_priority {
+            .x_field_priority {
                 margin: auto;
             }
         }
 
-        .o_kanban_record_title {
-            @include o-kanban-record-title();
+        .x_kanban_record_title {
+            @include x-kanban-record-title();
             overflow-wrap: break-word;
             word-wrap: break-word;
         }
 
-        .o_kanban_record_subtitle {
+        .x_kanban_record_subtitle {
             display: block;
             margin-top: calc(var(--KanbanRecord-gap-v) * 0.5);
 
@@ -142,7 +142,7 @@
             }
         }
 
-        .o_kanban_record_bottom {
+        .x_kanban_record_bottom {
 
             .oe_kanban_bottom_left,
             .oe_kanban_bottom_right {
@@ -159,7 +159,7 @@
                     line-height: 1;
                 }
 
-                .o_priority_star {
+                .x_priority_star {
                     margin-top: 1px;
                     font-size: 18px;
                 }
@@ -171,7 +171,7 @@
             .oe_kanban_bottom_right {
                 flex: 0 1 auto;
             }
-            .o_link_muted {
+            .x_link_muted {
                 color: $body-color;
                 &:hover {
                     color: map-get($theme-colors, "primary");
@@ -183,10 +183,10 @@
         // ---------- Kanban Record, fill image design ----------
         // Records with images that compensate record's padding
         // filling all the available space (eg. hr, partners.. )
-        .o_kanban_record_has_image_fill {
+        .x_kanban_record_has_image_fill {
             display: flex;
 
-            .o_kanban_image_fill_left {
+            .x_kanban_image_fill_left {
                 position: relative;
                 margin-right: var(--KanbanRecord-padding-h);
                 @include media-breakpoint-up(sm) {
@@ -203,7 +203,7 @@
                     position: center;
                     repeat: no-repeat;
                 }
-                > img:not(.o_kanban_image_inner_pic) {
+                > img:not(.x_kanban_image_inner_pic) {
                     object-fit: cover;
                     object-position: center;
                     width: 100%;
@@ -213,12 +213,12 @@
                     left: 0;
                 }
 
-                &:not(.o_kanban_image_full) {
+                &:not(.x_kanban_image_full) {
                     max-height: 140px;
                     height: calc(100% + var(--KanbanRecord-padding-v) * 2);
                     align-self: center;
                 }
-                &.o_kanban_image_full {
+                &.x_kanban_image_full {
                     background-size: contain;
                     > img {
                         object-fit: contain;
@@ -226,11 +226,11 @@
                 }
             }
 
-            // Adapt default 'o_kanban_image' element if present.
+            // Adapt default 'x_kanban_image' element if present.
             // This adaptation allow to use both images type.
             // Eg. In partners list we use to fill user picture only, keeping the
             // default design for company logos.
-            .o_kanban_image {
+            .x_kanban_image {
                 position: relative;
                 margin-right: var(--KanbanRecord-padding-h);
                 flex: 0 0 var(--KanbanRecord__image-width);
@@ -241,7 +241,7 @@
                     repeat: no-repeat;
                     position: center;
                 }
-                > img:not(.o_kanban_image_inner_pic) {
+                > img:not(.x_kanban_image_inner_pic) {
                     object-fit: cover;
                     object-position: center;
                     width: 100%;
@@ -264,12 +264,12 @@
 
             // Images (backgrounds) could accomodate another image inside.
             // (eg. Company logo badge inside a contact picture)
-            .o_kanban_image_fill_left,
-            .o_kanban_image {
+            .x_kanban_image_fill_left,
+            .x_kanban_image {
                 background-color: var(--KanbanRecord__image-bg-color, none);
 
-                .o_kanban_image_inner_pic {
-                    @include o-position-absolute($right: 0, $bottom: 0);
+                .x_kanban_image_inner_pic {
+                    @include x-position-absolute($right: 0, $bottom: 0);
                     max: {
                         height: 25px;
                         width: 80%;
@@ -281,7 +281,7 @@
         }
     }
 
-    .o_dragged {
+    .x_dragged {
         transform: rotate(-3deg);
         transition: transform 0.6s, box-shadow 0.3s;
 
@@ -296,10 +296,10 @@
     // Provide a basic style for different kanban record layouts
     // ---------------------------------------------------------
     .oe_kanban_card,
-    .o_kanban_record {
+    .x_kanban_record {
         // -------  v11 Layout + generic layouts (~v10) -------
         // Kanban Record - Dropdown
-        .o_dropdown_kanban {
+        .x_dropdown_kanban {
             visibility: hidden;
             @include media-breakpoint-down(md) {
                 visibility: visible;
@@ -310,7 +310,7 @@
                 margin: 1px 1px 0 0;
                 padding: if(type-of($padding-base) == 'string', calc(#{$padding-base}/2) $padding-base, $padding-base/2 $padding-base);
                 vertical-align: top;
-                @include o-hover-text-color($body-color, $headings-color);
+                @include x-hover-text-color($body-color, $headings-color);
             }
             &.show .dropdown-toggle {
                 position: relative;
@@ -323,45 +323,45 @@
             }
         }
 
-        &:hover .o_dropdown_kanban,
-        .o_dropdown_kanban.show {
+        &:hover .x_dropdown_kanban,
+        .x_dropdown_kanban.show {
             visibility: visible;
         }
 
         // Kanban Record - Dropdown colorpicker
         .oe_kanban_colorpicker {
-            @include o-kanban-colorpicker;
+            @include x-kanban-colorpicker;
         }
 
         // Kanban Record - Inner elements
-        .o_field_many2many_tags {
+        .x_field_many2many_tags {
             display: block;
             margin-bottom: var(--KanbanRecord-gap-v);
             word-break: break-all;
 
             &.avatar {
                 margin: 0 0 0 6px;
-                .o_m2m_avatar_empty > span {
+                .x_m2m_avatar_empty > span {
                     display: block;
                     margin-top: 3px;
                 }
             }
 
-            .o_tag {
+            .x_tag {
                 --Tag-max-width: MAX(200px, 100%);
-                --Tag-font-size: #{$o-font-size-base-smaller};
+                --Tag-font-size: #{$x-font-size-base-smaller};
             }
         }
 
-        .o_field_many2one_avatar {
-            img.o_m2o_avatar {
+        .x_field_many2one_avatar {
+            img.x_m2o_avatar {
                 margin-right: 0;
             }
         }
 
         // Commonly used to place an image beside the text
         // (e.g. Fleet, Employees, ...)
-        .o_kanban_image {
+        .x_kanban_image {
             position: relative;
             text-align: center;
 
@@ -370,12 +370,12 @@
             }
         }
 
-        .o_kanban_button {
+        .x_kanban_button {
             margin-top: 15px;
 
             > button,
             > a {
-                @include o-position-absolute(
+                @include x-position-absolute(
                     $right: var(--KanbanRecord-padding-h),
                     $bottom: var(--KanbanRecord-padding-v)
                 );
@@ -400,7 +400,7 @@
             z-index: 2;
 
             @include global-click-selector {
-                outline: thin solid mix($o-main-link-color, map-get($grays, "300"));
+                outline: thin solid mix($x-main-link-color, map-get($grays, "300"));
                 outline-offset: -1px;
 
                 &:after {
@@ -409,20 +409,20 @@
             }
         }
 
-        .o_attachment_image > img {
+        .x_attachment_image > img {
             width: 100%;
             height: auto;
         }
 
-        .o_progressbar {
-            height: $o-kanban-progressbar-height;
+        .x_progressbar {
+            height: $x-kanban-progressbar-height;
 
-            .o_progressbar_title {
+            .x_progressbar_title {
                 flex: 0 0 auto;
             }
         }
 
-        .o_kanban_image {
+        .x_kanban_image {
             float: left;
             width: var(--KanbanRecord__image-width);
 
@@ -437,7 +437,7 @@
             width: 100%;
             overflow-wrap: break-word;
             word-wrap: break-word;
-            // Useful for the class 'o_text_overflow'
+            // Useful for the class 'x_text_overflow'
             min-width: 0;
 
             ul {
@@ -452,7 +452,7 @@
             }
         }
 
-        .o_kanban_footer {
+        .x_kanban_footer {
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -462,21 +462,21 @@
         }
 
         .oe_kanban_text_red {
-            color: o-text-color("danger");
+            color: x-text-color("danger");
             font-weight: $font-weight-bold;
         }
 
-        .o_text_bold {
+        .x_text_bold {
             font-weight: $font-weight-bold;
         }
 
-        .o_text_block {
+        .x_text_block {
             display: block;
         }
     }
 
     // Kanban Grouped Layout
-    &.o_kanban_grouped {
+    &.x_kanban_grouped {
         --KanbanGroup-width: calc(var(--KanbanRecord--small-width) + (2 * var(--KanbanGroup-padding-h)));
 
         min-height: 100%;
@@ -494,16 +494,16 @@
             --KanbanGroup-width: calc(var(--KanbanRecord-width) + (2 * var(--KanbanGroup-padding-h)));
         }
 
-        .o_kanban_record {
+        .x_kanban_record {
             width: 100%;
         }
 
-        .o_kanban_group {
+        .x_kanban_group {
             background: var(--KanbanGroup-background);
         }
 
-        .o_kanban_group,
-        .o_column_quick_create {
+        .x_kanban_group,
+        .x_column_quick_create {
             flex-basis: var(--KanbanGroup-width);
 
             @include media-breakpoint-up(md) {
@@ -513,14 +513,14 @@
     }
 
     // Kanban Grouped Layout - Column default
-    .o_kanban_group {
-        .o_kanban_header > .o_kanban_header_title {
-            &:hover .o_kanban_config,
-            .o_kanban_config.show {
+    .x_kanban_group {
+        .x_kanban_header > .x_kanban_header_title {
+            &:hover .x_kanban_config,
+            .x_kanban_config.show {
                 visibility: visible;
             }
 
-            .o_kanban_config {
+            .x_kanban_config {
                 visibility: hidden;
                 @include media-breakpoint-down(md) {
                     visibility: visible;
@@ -531,12 +531,12 @@
                 }
             }
         }
-        &.o_kanban_hover {
+        &.x_kanban_hover {
             background-color: var(--KanbanColumn__highlight-background) !important;
             box-shadow: -1px 0px 0px 0px var(--KanbanColumn__highlight-border) inset,
                 1px 0px 0px 0px var(--KanbanColumn__highlight-border) inset;
 
-            .o_kanban_header {
+            .x_kanban_header {
                 // hack to display correct background color
                 margin: 0 calc(-1 * var(--KanbanGroup-padding-h) + 1px);
                 padding: 0 calc(var(--KanbanGroup-padding-h) - 1px);
@@ -544,15 +544,15 @@
         }
     }
 
-    .o_kanban_group, .o_column_quick_create {
+    .x_kanban_group, .x_column_quick_create {
         padding: 0 var(--KanbanGroup-padding-h) var(--KanbanGroup-padding-bottom);
     }
 
-    .o_kanban_group:not(.o_column_folded) .o_kanban_header, .o_quick_create_folded {
+    .x_kanban_group:not(.x_column_folded) .x_kanban_header, .x_quick_create_folded {
         background: inherit;
     }
 
-    .o_kanban_group:not(.o_column_folded) .o_kanban_header {
+    .x_kanban_group:not(.x_column_folded) .x_kanban_header {
         .dropdown-item {
             max-width: calc(var(--KanbanRecord-width) * 0.75);
             text-overflow: ellipsis;
@@ -560,19 +560,19 @@
         }
     }
 
-    .o_quick_create_folded {
+    .x_quick_create_folded {
         top: map-get($spacers, 3);
     }
 
-    &:has(> .o_view_nocontent) {
-        .o_column_quick_create,
-        .o_kanban_group:not(.o_column_folded) .o_kanban_header_title {
+    &:has(> .x_view_nocontent) {
+        .x_column_quick_create,
+        .x_kanban_group:not(.x_column_folded) .x_kanban_header_title {
             // Makes them come on top of the "no-content" background gradient.
-            z-index: calc(var(--o-view-nocontent-zindex) + 1);
+            z-index: calc(var(--x-view-nocontent-zindex) + 1);
         }
     }
 
-    .o_group_draggable .o_column_title {
+    .x_group_draggable .x_column_title {
         cursor: grab;
 
         &:active {
@@ -581,29 +581,29 @@
     }
 
     // Kanban Grouped Layout - Column Folded
-    .o_kanban_group.o_column_folded {
+    .x_kanban_group.x_column_folded {
 
         // don't fill the width of record for a folded column
-        .o_kanban_record.o_draggable {
+        .x_kanban_record.x_draggable {
             display: none !important;
         }
         // don't visually fold on smaller screens (aka. mobile)
         @include media-breakpoint-up(md) {
             --KanbanGroup-padding-h: 0;
 
-            &, .o_column_unfold {
+            &, .x_column_unfold {
                 cursor: col-resize;
             }
 
-            & + .o_kanban_group.o_column_folded {
+            & + .x_kanban_group.x_column_folded {
                 margin-left: 1px;
             }
 
-            .o_kanban_header {
-                padding: 0 floor($o-kanban-group-padding * 0.7);
+            .x_kanban_header {
+                padding: 0 floor($x-kanban-group-padding * 0.7);
             }
 
-            button.o_column_unfold {
+            button.x_column_unfold {
                 padding: 0 .15rem;
 
                 .fa-caret-left {
@@ -611,7 +611,7 @@
                 }
             }
 
-            &:hover button.o_column_unfold {
+            &:hover button.x_column_unfold {
                 padding: 0;
 
                 .fa-caret-left {
@@ -619,8 +619,8 @@
                 }
             }
 
-            .o_column_title {
-                @include o-position-absolute(map-get($spacers, 4));
+            .x_column_title {
+                @include x-position-absolute(map-get($spacers, 4));
                 transform-origin: left bottom 0;
                 transform: rotate(90deg);
                 overflow: visible;
@@ -629,22 +629,22 @@
     }
 
     @include media-breakpoint-down(md) {
-        .o_kanban_group,
-        .o_column_quick_create {
+        .x_kanban_group,
+        .x_column_quick_create {
             scroll-snap-align: center;
             overflow-y: scroll;
         }
     }
 
     // Kanban UN-grouped Layout
-    &.o_kanban_ungrouped {
+    &.x_kanban_ungrouped {
         min-height: 100%;
 
         @include media-breakpoint-up(md) {
             --Kanban-padding:  var(--KanbanRecord-margin-v) var(--KanbanRecord-margin-h);
         }
 
-        .o_kanban_record {
+        .x_kanban_record {
             width: var(--KanbanRecord-width);
             margin: calc(var(--KanbanRecord-margin-v) * 0.5) var(--KanbanRecord-margin-h);
 
@@ -653,38 +653,38 @@
                 flex-basis: 100%;
             }
 
-            &.o_kanban_ghost {
+            &.x_kanban_ghost {
                 max-height: 0 !important; // to prevent view writers to override this height
             }
         }
     }
 
     // Records colours
-    @include o-kanban-record-color;
+    @include x-kanban-record-color;
 
     .oe_kanban_color_help {
-        @include o-position-absolute(0, auto, 0, -1px);
-        width: $o-kanban-color-border-width;
+        @include x-position-absolute(0, auto, 0, -1px);
+        width: $x-kanban-color-border-width;
         z-index: 1; // show the title over kanban color
     }
 
-    .o_field_monetary, .o_kanban_monetary {
+    .x_field_monetary, .x_kanban_monetary {
         /*rtl:ignore*/
         direction: ltr;
     }
 
-    span.o_kanban_monetary {
+    span.x_kanban_monetary {
         display: inline-block;
     }
 }
 
-.o_kanban_mobile .o_kanban_renderer .o_kanban_record {
+.x_kanban_mobile .x_kanban_renderer .x_kanban_record {
     div.label {
-        @include o-text-overflow;
+        @include x-text-overflow;
     }
 }
 
-.o_kanban_small_column .o_kanban_renderer.o_kanban_grouped {
+.x_kanban_small_column .x_kanban_renderer.x_kanban_grouped {
     @include media-breakpoint-up(md) {
         --KanbanGroup-width: calc(var(--KanbanRecord--small-width) + (2 * var(--KanbanGroup-padding-h)));
     }
@@ -692,21 +692,21 @@
 
 
 // ------- Sample mode -------
-.o_kanban_view .o_view_sample_data {
+.x_kanban_view .x_view_sample_data {
     // all records
-    .o_kanban_record,
+    .x_kanban_record,
     // progress bars and counters
-    .o_kanban_counter,
+    .x_kanban_counter,
     // column actions
-    .o_kanban_toggle_fold,
-    .o_column_archive_records,
-    .o_column_unarchive_records {
-        @include o-sample-data-disabled;
+    .x_kanban_toggle_fold,
+    .x_column_archive_records,
+    .x_column_unarchive_records {
+        @include x-sample-data-disabled;
     }
 }
 
 // ------- Set cover dialog -------
-.modal .o_kanban_cover_container .o_kanban_cover_image {
+.modal .x_kanban_cover_container .x_kanban_cover_image {
     height: 120px;
     width: 120px;
 }

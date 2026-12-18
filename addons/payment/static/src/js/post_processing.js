@@ -8,7 +8,7 @@ import { _t } from '@web/core/l10n/translation';
 import { ConnectionLostError, RPCError } from '@web/core/network/rpc_service';
 
 publicWidget.registry.PaymentPostProcessing = publicWidget.Widget.extend({
-    selector: 'div[name="o_payment_status"]',
+    selector: 'div[name="x_payment_status"]',
 
     timeout: 0,
     pollCount: 0,
@@ -94,7 +94,7 @@ publicWidget.registry.PaymentPostProcessing = publicWidget.Widget.extend({
 
     _renderTemplate(xmlid, display_values={}) {
         this.call('ui', 'unblock');
-        const statusContainer = document.querySelector('div[name="o_payment_status_content"]');
+        const statusContainer = document.querySelector('div[name="x_payment_status_content"]');
         statusContainer.innerHTML = renderToElement(xmlid, display_values).innerHTML;
     },
 

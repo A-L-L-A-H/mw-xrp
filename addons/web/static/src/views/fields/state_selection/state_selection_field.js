@@ -26,7 +26,7 @@ export class StateSelectionField extends Component {
     };
 
     setup() {
-        this.colorPrefix = "o_status_";
+        this.colorPrefix = "x_status_";
         this.colors = {
             blocked: "red",
             done: "green",

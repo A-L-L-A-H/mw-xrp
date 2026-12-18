@@ -1,7 +1,7 @@
-.o_report_reception {
+.x_report_reception {
 
-    .o_priority {
-        &.o_priority_star {
+    .x_priority {
+        &.x_priority_star {
             font-size: 1.35em;
             &.fa-star {
                 color: gold;
@@ -11,10 +11,10 @@
     & .btn {
         &.btn-primary {
             height: 31px;
-            background-color: $o-brand-primary;
-            border-color: $o-brand-primary;
+            background-color: $x-brand-primary;
+            border-color: $x-brand-primary;
             &:hover:not([disabled]) {
-                background-color: darken($o-brand-primary, 10%);
+                background-color: darken($x-brand-primary, 10%);
             }
         }
     }
@@ -23,7 +23,7 @@
     }
 
     @each $-name, $-bg-color in $theme-colors {
-        $-safe-text-color: color-contrast(mix($-bg-color, $o-view-background-color));
+        $-safe-text-color: color-contrast(mix($-bg-color, $x-view-background-color));
         @include bg-variant(".bg-#{$-name}-light", rgba(map-get($theme-colors, $-name), 0.5), $-safe-text-color);
     }
     & thead{
@@ -31,18 +31,18 @@
     }
 }
 
-.o_report_reception_no_print {
+.x_report_reception_no_print {
     overflow-y: auto;
 }
 
-.o_label_page {
+.x_label_page {
     margin-left: -3mm;
     margin-right: -3mm;
     overflow: hidden;
     page-break-before: always;
     padding: 1mm 0mm 0mm;
 
-    &.o_label_dymo {
+    &.x_label_dymo {
         font-size:80%;
         width: 57mm;
         height: 32mm;

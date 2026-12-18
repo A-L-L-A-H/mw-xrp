@@ -38,7 +38,7 @@ export const TABS = {
 export class MediaDialog extends Component {
     setup() {
         this.size = 'xl';
-        this.contentClass = 'o_select_media_dialog h-100';
+        this.contentClass = 'x_select_media_dialog h-100';
         this.title = _t("Select a media");
         this.modalRef = useChildRef();
 
@@ -245,7 +245,7 @@ export class MediaDialog extends Component {
                 }));
             }
             element.classList.remove(...this.initialIconClasses);
-            element.classList.remove('o_modified_image_to_save');
+            element.classList.remove('x_modified_image_to_save');
             element.classList.remove('oe_edited_link');
             element.classList.add(...TABS[this.state.activeTab].Component.mediaSpecificClasses);
         });

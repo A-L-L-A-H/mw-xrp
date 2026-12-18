@@ -9,7 +9,7 @@ export class DiscussApp extends Record {
         const res = super.new(data);
         Object.assign(res, {
             channels: {
-                extraClass: "o-mail-DiscussSidebarCategory-channel",
+                extraClass: "x-mail-DiscussSidebarCategory-channel",
                 id: "channels",
                 name: _t("Channels"),
                 isOpen: false,
@@ -20,7 +20,7 @@ export class DiscussApp extends Record {
                 addHotkey: "c",
             },
             chats: {
-                extraClass: "o-mail-DiscussSidebarCategory-chat",
+                extraClass: "x-mail-DiscussSidebarCategory-chat",
                 id: "chats",
                 name: _t("Direct messages"),
                 isOpen: false,

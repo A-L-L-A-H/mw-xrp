@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 import { getFirstPivotFunction, getNumberOfPivotFormulas } from "../pivot_helpers";
 import { FILTER_DATE_OPTION, monthsOptions } from "@spreadsheet/assets_backend/constants";
 import { Domain } from "@web/core/domain";
@@ -237,7 +237,7 @@ export class PivotUIPlugin extends spreadsheet.UIPlugin {
 
     /**
      * @param {string} sheetId sheet id on which the formula tokens are
-     * @param {import("@xrp/o-spreadsheet").Token[]} tokens
+     * @param {import("@xrp/x-spreadsheet").Token[]} tokens
      */
     getFirstPivotFunction(sheetId, tokens) {
         const pivotFunction = getFirstPivotFunction(tokens);
@@ -402,7 +402,7 @@ export class PivotUIPlugin extends spreadsheet.UIPlugin {
     /**
      * Get the filter impacted by a pivot formula's argument
      * @param {string} sheetId sheet id on which the formula tokens are
-     * @param {import("@xrp/o-spreadsheet").Token[]} tokens Formula of the pivot cell
+     * @param {import("@xrp/x-spreadsheet").Token[]} tokens Formula of the pivot cell
      *
      * @returns {Array<Object>}
      */

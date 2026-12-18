@@ -116,7 +116,7 @@ export const fieldMany2ManyTagsEmail = {
     relatedFields: (fieldInfo) => {
         return [...many2ManyTagsField.relatedFields(fieldInfo), { name: "email", type: "char" }];
     },
-    additionalClasses: ["o_field_many2many_tags"],
+    additionalClasses: ["x_field_many2many_tags"],
 };
 
 registry.category("fields").add("many2many_tags_email", fieldMany2ManyTagsEmail);

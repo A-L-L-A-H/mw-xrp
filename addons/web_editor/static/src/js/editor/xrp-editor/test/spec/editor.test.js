@@ -1220,32 +1220,32 @@ X[]
                 });
                 it('should delete the inline code style when removing its last character', async () => {
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">ab</code>[]xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">ab</code>[]xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">a[]</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">a[]</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">a[]b</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">a[]b</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">[]b</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">[]b</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">ab[]</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">ab[]</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">a[]</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">a[]</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">a</code>[]xyz</div>`),
-                        stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div>[]xyz</div>`),
-                    });
-                    await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">a[]</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">a</code>[]xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
                         contentAfter: unformat(`<div>[]xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><em>123</em><code class="o_inline_code">a[]</code><em>xyz</em></div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">a[]</code>xyz</div>`),
+                        stepFunction: editor => editor._applyCommand('oDeleteBackward'),
+                        contentAfter: unformat(`<div>[]xyz</div>`),
+                    });
+                    await testEditor(BasicEditor, {
+                        contentBefore: unformat(`<div><em>123</em><code class="x_inline_code">a[]</code><em>xyz</em></div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
                         contentAfter: unformat(`<div><em>123[]xyz</em></div>`),
                     });
@@ -1253,32 +1253,32 @@ X[]
                 it('should delete the inline code style when removing its last multi-char character', async () => {
                     const multi = "\uD800\uDC83";
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">${multi}${multi}</code>[]xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">${multi}${multi}</code>[]xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">${multi}[]</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">${multi}[]</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">${multi}[]${multi}</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">${multi}[]${multi}</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">[]${multi}</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">[]${multi}</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">${multi}${multi}[]</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">${multi}${multi}[]</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">${multi}[]</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">${multi}[]</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">${multi}</code>[]xyz</div>`),
-                        stepFunction: editor => editor._applyCommand('oDeleteBackward'),
-                        contentAfter: unformat(`<div>[]xyz</div>`),
-                    });
-                    await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">${multi}[]</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">${multi}</code>[]xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
                         contentAfter: unformat(`<div>[]xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><em>123</em><code class="o_inline_code">${multi}[]</code><em>xyz</em></div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">${multi}[]</code>xyz</div>`),
+                        stepFunction: editor => editor._applyCommand('oDeleteBackward'),
+                        contentAfter: unformat(`<div>[]xyz</div>`),
+                    });
+                    await testEditor(BasicEditor, {
+                        contentBefore: unformat(`<div><em>123</em><code class="x_inline_code">${multi}[]</code><em>xyz</em></div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteBackward'),
                         contentAfter: unformat(`<div><em>123[]xyz</em></div>`),
                     });
@@ -1642,8 +1642,8 @@ X[]
                 await testEditor(BasicEditor, {
                     contentBefore: unformat(
                         `<table><tbody>
-                            <tr><td>cd</td><td class="o_selected_td">e[f</td><td>gh</td></tr>
-                            <tr><td>ij</td><td class="o_selected_td">k]l</td><td>mn</td></tr>
+                            <tr><td>cd</td><td class="x_selected_td">e[f</td><td>gh</td></tr>
+                            <tr><td>ij</td><td class="x_selected_td">k]l</td><td>mn</td></tr>
                             <tr><td>op</td><td>qr</td><td>st</td></tr>
                         </tbody></table>`,
                     ),
@@ -2229,7 +2229,7 @@ X[]
                 });
                 it('should remove a media element', async () => {
                     await testEditor(BasicEditor, {
-                        contentBefore: `<p>abc</p><div class="o_image"></div><p>[]def</p>`,
+                        contentBefore: `<p>abc</p><div class="x_image"></div><p>[]def</p>`,
                         stepFunction: async editor => {
                             await deleteBackward(editor);
                         },
@@ -3090,32 +3090,32 @@ X[]
                 });
                 it('should delete the inline code style when removing its last character', async () => {
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div>[]<code class="o_inline_code">ab</code>xyz</div>`),
+                        contentBefore: unformat(`<div>[]<code class="x_inline_code">ab</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">[]b</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">[]b</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">a[]b</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">a[]b</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">a[]</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">a[]</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">[]ab</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">[]ab</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">[]b</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">[]b</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div>[]<code class="o_inline_code">b</code>xyz</div>`),
-                        stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div>[]xyz</div>`),
-                    });
-                    await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">[]b</code>xyz</div>`),
+                        contentBefore: unformat(`<div>[]<code class="x_inline_code">b</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
                         contentAfter: unformat(`<div>[]xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><em>123</em><code class="o_inline_code">[]a</code><em>xyz</em></div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">[]b</code>xyz</div>`),
+                        stepFunction: editor => editor._applyCommand('oDeleteForward'),
+                        contentAfter: unformat(`<div>[]xyz</div>`),
+                    });
+                    await testEditor(BasicEditor, {
+                        contentBefore: unformat(`<div><em>123</em><code class="x_inline_code">[]a</code><em>xyz</em></div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
                         contentAfter: unformat(`<div><em>123[]xyz</em></div>`),
                     });
@@ -3123,32 +3123,32 @@ X[]
                 it('should delete the inline code style when removing its last multi-char character', async () => {
                     const multi = "\uD800\uDC83";
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div>[]<code class="o_inline_code">${multi}${multi}</code>xyz</div>`),
+                        contentBefore: unformat(`<div>[]<code class="x_inline_code">${multi}${multi}</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">[]${multi}</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">[]${multi}</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">${multi}[]${multi}</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">${multi}[]${multi}</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">${multi}[]</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">${multi}[]</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">[]${multi}${multi}</code>xyz</div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">[]${multi}${multi}</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div><code class="o_inline_code">[]${multi}</code>xyz</div>`),
+                        contentAfter: unformat(`<div><code class="x_inline_code">[]${multi}</code>xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div>[]<code class="o_inline_code">${multi}</code>xyz</div>`),
-                        stepFunction: editor => editor._applyCommand('oDeleteForward'),
-                        contentAfter: unformat(`<div>[]xyz</div>`),
-                    });
-                    await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><code class="o_inline_code">[]${multi}</code>xyz</div>`),
+                        contentBefore: unformat(`<div>[]<code class="x_inline_code">${multi}</code>xyz</div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
                         contentAfter: unformat(`<div>[]xyz</div>`),
                     });
                     await testEditor(BasicEditor, {
-                        contentBefore: unformat(`<div><em>123</em><code class="o_inline_code">[]${multi}</code><em>xyz</em></div>`),
+                        contentBefore: unformat(`<div><code class="x_inline_code">[]${multi}</code>xyz</div>`),
+                        stepFunction: editor => editor._applyCommand('oDeleteForward'),
+                        contentAfter: unformat(`<div>[]xyz</div>`),
+                    });
+                    await testEditor(BasicEditor, {
+                        contentBefore: unformat(`<div><em>123</em><code class="x_inline_code">[]${multi}</code><em>xyz</em></div>`),
                         stepFunction: editor => editor._applyCommand('oDeleteForward'),
                         contentAfter: unformat(`<div><em>123[]xyz</em></div>`),
                     });
@@ -3448,8 +3448,8 @@ X[]
                 await testEditor(BasicEditor, {
                     contentBefore: unformat(
                         `<table><tbody>
-                            <tr><td>cd</td><td class="o_selected_td">e[f</td><td>gh</td></tr>
-                            <tr><td>ij</td><td class="o_selected_td">k]l</td><td>mn</td></tr>
+                            <tr><td>cd</td><td class="x_selected_td">e[f</td><td>gh</td></tr>
+                            <tr><td>ij</td><td class="x_selected_td">k]l</td><td>mn</td></tr>
                             <tr><td>op</td><td>qr</td><td>st</td></tr>
                         </tbody></table>`,
                     ),
@@ -3698,28 +3698,28 @@ X[]
             });
             it('should delete columns when all selected', async () => {
                 await testEditor(BasicEditor, {
-                    contentBefore: `<div class="container o_text_columns">[<div class="row"><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div></div>]</div>`,
+                    contentBefore: `<div class="container x_text_columns">[<div class="row"><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div></div>]</div>`,
                     stepFunction: deleteBackward,
                     contentAfter: `[]<br>`,
                 });
             });
             it('should delete columns when all selected along with text from an outer node', async () => {
                 await testEditor(BasicEditor, {
-                    contentBefore: `<p>a[b</p><div class="container o_text_columns"><div class="row"><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div></div>]</div>`,
+                    contentBefore: `<p>a[b</p><div class="container x_text_columns"><div class="row"><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div></div>]</div>`,
                     stepFunction: deleteBackward,
                     contentAfter: `<p>a[]</p>`,
                 });
             });
             it('should delete all columns when all selected within a text', async () => {
                 await testEditor(BasicEditor, {
-                    contentBefore: `<p>a[b</p><div class="container o_text_columns"><div class="row"><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div></div></div><p>a]b</p>`,
+                    contentBefore: `<p>a[b</p><div class="container x_text_columns"><div class="row"><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p></div></div></div><p>a]b</p>`,
                     stepFunction: deleteBackward,
                     contentAfter: `<p>a[]b</p>`,
                 });
             });
             it('should adjust selection and delete columns', async () => {
                 await testEditor(BasicEditor, {
-                    contentBefore: `<div class="container o_text_columns"><div class="row"><div class="col-4">[<p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p>]</div></div></div>`,
+                    contentBefore: `<div class="container x_text_columns"><div class="row"><div class="col-4">[<p><br></p></div><div class="col-4"><p><br></p></div><div class="col-4"><p><br></p>]</div></div></div>`,
                     stepFunction: deleteBackward,
                     contentAfter: `[]<br>`,
                 });
@@ -4226,13 +4226,13 @@ X[]
                     await testEditor(BasicEditor, {
                         contentBefore: '<p><a>[]ab</a></p>',
                         stepFunction: editor => editor.document.execCommand('insertParagraph'),
-                        contentAfterEdit: '<p><br></p><p>\ufeff<a class="o_link_in_selection">[]\ufeffab\ufeff</a>\ufeff</p>',
+                        contentAfterEdit: '<p><br></p><p>\ufeff<a class="x_link_in_selection">[]\ufeffab\ufeff</a>\ufeff</p>',
                         contentAfter: '<p><br></p><p><a>[]ab</a></p>',
                     });
                     await testEditor(BasicEditor, {
                         contentBefore: '<p>ab<a>[]cd</a></p>',
                         stepFunction: editor => editor.document.execCommand('insertParagraph'),
-                        contentAfterEdit: '<p>ab</p><p>\ufeff<a class="o_link_in_selection">[]\ufeffcd\ufeff</a>\ufeff</p>',
+                        contentAfterEdit: '<p>ab</p><p>\ufeff<a class="x_link_in_selection">[]\ufeffcd\ufeff</a>\ufeff</p>',
                         contentAfter: '<p>ab</p><p><a>[]cd</a></p>',
                     });
                 });
@@ -4240,7 +4240,7 @@ X[]
                     await testEditor(BasicEditor, {
                         contentBefore: '<p><a>a[]b</a></p>',
                         stepFunction: editor => editor.document.execCommand('insertParagraph'),
-                        contentAfterEdit: '<p>\ufeff<a class="">\ufeffa\ufeff</a>\ufeff</p><p>\ufeff<a class="o_link_in_selection">\ufeff[]b\ufeff</a>\ufeff</p>',
+                        contentAfterEdit: '<p>\ufeff<a class="">\ufeffa\ufeff</a>\ufeff</p><p>\ufeff<a class="x_link_in_selection">\ufeff[]b\ufeff</a>\ufeff</p>',
                         contentAfter: '<p><a>a</a></p><p><a>[]b</a></p>',
                     });
                 });
@@ -5346,7 +5346,7 @@ X[]
     });
 
     describe('columnize', () => {
-        const columnsContainer = contents => `<div class="container o_text_columns"><div class="row">${contents}</div></div>`;
+        const columnsContainer = contents => `<div class="container x_text_columns"><div class="row">${contents}</div></div>`;
         const column = (size, contents) => `<div class="col-${size}">${contents}</div>`;
         describe('2 columns', () => {
             it('should do nothing', async () => {
@@ -5588,7 +5588,7 @@ X[]
                                    '</div></div></div>',
                     stepFunction: editor => editor.execCommand('columnize', 2),
                     contentAfter: '<div class="container"><div class="row"><div class="col">' +
-                                      '<div class="o_text_columns"><div class="row">' + // no "container" class
+                                      '<div class="x_text_columns"><div class="row">' + // no "container" class
                                           '<div class="col-6">' +
                                               '<p>ab[]cd</p>' +
                                           '</div>' +
@@ -5907,55 +5907,55 @@ X[]
                         await testEditor(BasicEditor, {
                             contentBefore: '<p>a[bc</p><table><tbody><tr><td>a]b</td><td>cd</td><td>ef</td></tr></tbody></table>',
                             contentAfterEdit: '<p>a[bc</p>' +
-                                            '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td">a]b</td>' +
-                                                '<td class="o_selected_td">cd</td>' +
-                                                '<td class="o_selected_td">ef</td>' +
+                                            '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td">a]b</td>' +
+                                                '<td class="x_selected_td">cd</td>' +
+                                                '<td class="x_selected_td">ef</td>' +
                                             '</tr></tbody></table>',
                         });
                     });
                     it('should select a table and some characters', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore: '<table><tbody><tr><td>ab</td><td>cd</td><td>e[f</td></tr></tbody></table><p>a]bc</p>',
-                            contentAfterEdit: '<table class="o_selected_table"><tbody><tr>' +
-                                            '<td class="o_selected_td">ab</td>' +
-                                            '<td class="o_selected_td">cd</td>' +
-                                            '<td class="o_selected_td">e[f</td></tr></tbody></table><p>a]bc</p>',
+                            contentAfterEdit: '<table class="x_selected_table"><tbody><tr>' +
+                                            '<td class="x_selected_td">ab</td>' +
+                                            '<td class="x_selected_td">cd</td>' +
+                                            '<td class="x_selected_td">e[f</td></tr></tbody></table><p>a]bc</p>',
                         });
                     });
                     it('should select some characters, a table and some more characters', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore: '<p>a[bc</p><table><tbody><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table><p>a]bc</p>',
-                            contentAfterEdit: '<p>a[bc</p><table class="o_selected_table"><tbody><tr>' +
-                                            '<td class="o_selected_td">ab</td>' +
-                                            '<td class="o_selected_td">cd</td>' +
-                                            '<td class="o_selected_td">ef</td></tr></tbody></table><p>a]bc</p>',
+                            contentAfterEdit: '<p>a[bc</p><table class="x_selected_table"><tbody><tr>' +
+                                            '<td class="x_selected_td">ab</td>' +
+                                            '<td class="x_selected_td">cd</td>' +
+                                            '<td class="x_selected_td">ef</td></tr></tbody></table><p>a]bc</p>',
                         });
                     });
                     it('should select some characters, a table, some more characters and another table', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore: '<p>a[bc</p><table><tbody><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table><p>abc</p><table><tbody><tr><td>a]b</td><td>cd</td><td>ef</td></tr></tbody></table>',
-                            contentAfterEdit: '<p>a[bc</p><table class="o_selected_table"><tbody><tr>' +
-                                            '<td class="o_selected_td">ab</td>' +
-                                            '<td class="o_selected_td">cd</td>' +
-                                            '<td class="o_selected_td">ef</td></tr></tbody></table>' +
-                                            '<p>abc</p><table class="o_selected_table"><tbody><tr>' +
-                                            '<td class="o_selected_td">a]b</td>' +
-                                            '<td class="o_selected_td">cd</td>' +
-                                            '<td class="o_selected_td">ef</td></tr></tbody></table>',
+                            contentAfterEdit: '<p>a[bc</p><table class="x_selected_table"><tbody><tr>' +
+                                            '<td class="x_selected_td">ab</td>' +
+                                            '<td class="x_selected_td">cd</td>' +
+                                            '<td class="x_selected_td">ef</td></tr></tbody></table>' +
+                                            '<p>abc</p><table class="x_selected_table"><tbody><tr>' +
+                                            '<td class="x_selected_td">a]b</td>' +
+                                            '<td class="x_selected_td">cd</td>' +
+                                            '<td class="x_selected_td">ef</td></tr></tbody></table>',
                         });
                     });
                     it('should select some characters, a table, some more characters, another table and some more characters', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore: '<p>a[bc</p><table><tbody><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table><p>abc</p><table><tbody><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table><p>a]bc</p>',
-                            contentAfterEdit: '<p>a[bc</p><table class="o_selected_table"><tbody><tr>' +
-                                            '<td class="o_selected_td">ab</td>' +
-                                            '<td class="o_selected_td">cd</td>' +
-                                            '<td class="o_selected_td">ef</td></tr></tbody></table>' +
-                                            '<p>abc</p><table class="o_selected_table"><tbody><tr>' +
-                                            '<td class="o_selected_td">ab</td>' +
-                                            '<td class="o_selected_td">cd</td>' +
-                                            '<td class="o_selected_td">ef</td></tr></tbody></table><p>a]bc</p>',
+                            contentAfterEdit: '<p>a[bc</p><table class="x_selected_table"><tbody><tr>' +
+                                            '<td class="x_selected_td">ab</td>' +
+                                            '<td class="x_selected_td">cd</td>' +
+                                            '<td class="x_selected_td">ef</td></tr></tbody></table>' +
+                                            '<p>abc</p><table class="x_selected_table"><tbody><tr>' +
+                                            '<td class="x_selected_td">ab</td>' +
+                                            '<td class="x_selected_td">cd</td>' +
+                                            '<td class="x_selected_td">ef</td></tr></tbody></table><p>a]bc</p>',
                         });
                     });
                 });
@@ -5969,10 +5969,10 @@ X[]
                                             '</tr></tbody></table>',
                             stepFunction: async editor => editor.execCommand('bold'),
                             contentAfterEdit: '<p>a<strong>[bc</strong></p>' +
-                                            '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef]</strong></td>' +
+                                            '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef]</strong></td>' +
                                             '</tr></tbody></table>',
                         });
                     });
@@ -5984,10 +5984,10 @@ X[]
                                                 '<td>e[f</td>' +
                                             '</tr></tbody></table><p>a]bc</p>',
                             stepFunction: async editor => editor.execCommand('bold'),
-                            contentAfterEdit: '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>[ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef</strong></td>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>[ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef</strong></td>' +
                                             '</tr></tbody></table>' +
                                             '<p><strong>a]</strong>bc</p>',
                         });
@@ -6003,10 +6003,10 @@ X[]
                                         '<p>a]bc</p>',
                             stepFunction: async editor => editor.execCommand('bold'),
                             contentAfterEdit: '<p>a<strong>[bc</strong></p>' +
-                                            '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef</strong></td>' +
+                                            '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef</strong></td>' +
                                             '</tr></tbody></table>' +
                                             '<p><strong>a]</strong>bc</p>',
                         });
@@ -6027,16 +6027,16 @@ X[]
                                         '</tr></tbody></table>',
                             stepFunction: async editor => editor.execCommand('bold'),
                             contentAfterEdit: '<p>a<strong>[bc</strong></p>' +
-                                            '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef</strong></td>' +
+                                            '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef</strong></td>' +
                                             '</tr></tbody></table>' +
                                             '<p><strong>abc</strong></p>' +
-                                            '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef]</strong></td>' +
+                                            '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef]</strong></td>' +
                                             '</tr></tbody></table>',
                         });
                     });
@@ -6057,16 +6057,16 @@ X[]
                                         '<p>a]bc</p>',
                             stepFunction: async editor => editor.execCommand('bold'),
                             contentAfterEdit: '<p>a<strong>[bc</strong></p>' +
-                                            '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef</strong></td>' +
+                                            '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef</strong></td>' +
                                             '</tr></tbody></table>' +
                                             '<p><strong>abc</strong></p>' +
-                                            '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef</strong></td>' +
+                                            '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef</strong></td>' +
                                             '</tr></tbody></table>' +
                                             '<p><strong>a]</strong>bc</p>',
                         });
@@ -6091,16 +6091,16 @@ X[]
                                 <p>
                                     a<font style="color: aquamarine;">[bc</font>
                                 </p>
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody>
                                         <tr>
-                                            <td class="o_selected_td">
+                                            <td class="x_selected_td">
                                                 <font style="color: aquamarine;">a]b</font>
                                             </td>
-                                            <td class="o_selected_td">
+                                            <td class="x_selected_td">
                                                 <font style="color: aquamarine;">cd</font>
                                             </td>
-                                            <td class="o_selected_td">
+                                            <td class="x_selected_td">
                                                 <font style="color: aquamarine;">ef</font>
                                             </td>
                                         </tr>
@@ -6117,15 +6117,15 @@ X[]
                                             '</tr></tbody></table><p>a]bc</p>',
                             stepFunction: async editor => editor.execCommand('applyColor', 'aquamarine', 'color'),
                             contentAfterEdit: unformat(`
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">e[f</font>
                                         </td>
                                     </tr></tbody>
@@ -6149,15 +6149,15 @@ X[]
                                 <p>
                                     a<font style="color: aquamarine;">[bc</font>
                                 </p>
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ef</font>
                                         </td>
                                     </tr></tbody>
@@ -6186,15 +6186,15 @@ X[]
                                 <p>
                                     a<font style="color: aquamarine;">[bc</font>
                                 </p>
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ef</font>
                                         </td>
                                     </tr></tbody>
@@ -6202,15 +6202,15 @@ X[]
                                 <p>
                                     <font style="color: aquamarine;">abc</font>
                                 </p>
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">a]b</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ef</font>
                                         </td>
                                     </tr></tbody>
@@ -6242,29 +6242,29 @@ X[]
                                 <p>
                                     a<font style="color: aquamarine;">[bc</font>
                                 </p>
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ef</font>
                                         </td>
                                     </tr></tbody>
                                 </table>
                                 <p><font style="color: aquamarine;">abc</font></p>
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ef</font>
                                         </td>
                                     </tr></tbody>
@@ -6279,9 +6279,9 @@ X[]
                     it('should select two columns', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore: '<table><tbody><tr><td>a[b</td><td>c]d</td><td>ef</td></tr></tbody></table>',
-                            contentAfterEdit: '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td">a[b</td>' +
-                                                '<td class="o_selected_td">c]d</td>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td">a[b</td>' +
+                                                '<td class="x_selected_td">c]d</td>' +
                                                 '<td>ef</td>' +
                                             '</tr></tbody></table>',
                         });
@@ -6289,10 +6289,10 @@ X[]
                     it('should select a whole row', async () => {
                         await testEditor(BasicEditor, {
                             contentBefore: '<table><tbody><tr><td>a[b</td><td>cd</td><td>e]f</td></tr><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table>',
-                            contentAfterEdit: '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td">a[b</td>' +
-                                                '<td class="o_selected_td">cd</td>' +
-                                                '<td class="o_selected_td">e]f</td>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td">a[b</td>' +
+                                                '<td class="x_selected_td">cd</td>' +
+                                                '<td class="x_selected_td">e]f</td>' +
                                             '</tr><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table>',
                         });
                     });
@@ -6303,19 +6303,19 @@ X[]
                                         '<tr><td>ab</td><td>cd</td><td>ef</td></tr>' +
                                         '<tr><td>a]b</td><td>cd</td><td>ef</td></tr>' +
                                     '</tbody></table>',
-                            contentAfterEdit: '<table class="o_selected_table"><tbody>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">a[b</td>' +
+                                                    '<td class="x_selected_td">a[b</td>' +
                                                     '<td>cd</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">ab</td>' +
+                                                    '<td class="x_selected_td">ab</td>' +
                                                     '<td>cd</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">a]b</td>' +
+                                                    '<td class="x_selected_td">a]b</td>' +
                                                     '<td>cd</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
@@ -6329,15 +6329,15 @@ X[]
                                         '<tr><td>ab</td><td>c]d</td><td>ef</td></tr>' +
                                         '<tr><td>ab</td><td>cd</td><td>ef</td></tr>' +
                                     '</tbody></table>',
-                            contentAfterEdit: '<table class="o_selected_table"><tbody>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">a[b</td>' +
-                                                    '<td class="o_selected_td">cd</td>' +
+                                                    '<td class="x_selected_td">a[b</td>' +
+                                                    '<td class="x_selected_td">cd</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">ab</td>' +
-                                                    '<td class="o_selected_td">c]d</td>' +
+                                                    '<td class="x_selected_td">ab</td>' +
+                                                    '<td class="x_selected_td">c]d</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
@@ -6355,21 +6355,21 @@ X[]
                                         '<tr><td>ab</td><td>cd</td><td>ef</td></tr>' +
                                         '<tr><td>ab</td><td>cd</td><td>e]f</td></tr>' +
                                     '</tbody></table>',
-                            contentAfterEdit: '<table class="o_selected_table"><tbody>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">a[b</td>' +
-                                                    '<td class="o_selected_td">cd</td>' +
-                                                    '<td class="o_selected_td">ef</td>' +
+                                                    '<td class="x_selected_td">a[b</td>' +
+                                                    '<td class="x_selected_td">cd</td>' +
+                                                    '<td class="x_selected_td">ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">ab</td>' +
-                                                    '<td class="o_selected_td">cd</td>' +
-                                                    '<td class="o_selected_td">ef</td>' +
+                                                    '<td class="x_selected_td">ab</td>' +
+                                                    '<td class="x_selected_td">cd</td>' +
+                                                    '<td class="x_selected_td">ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td">ab</td>' +
-                                                    '<td class="o_selected_td">cd</td>' +
-                                                    '<td class="o_selected_td">e]f</td>' +
+                                                    '<td class="x_selected_td">ab</td>' +
+                                                    '<td class="x_selected_td">cd</td>' +
+                                                    '<td class="x_selected_td">e]f</td>' +
                                                 '</tr>' +
                                             '</tbody></table>',
                         });
@@ -6384,9 +6384,9 @@ X[]
                                             '<td>ef</td>' +
                                         '</tr></tbody></table>',
                             stepFunction: async editor => editor.execCommand('bold'),
-                            contentAfterEdit: '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>[ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd]</strong></td>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>[ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd]</strong></td>' +
                                                 '<td>ef</td>' +
                                             '</tr></tbody></table>',
                         });
@@ -6399,10 +6399,10 @@ X[]
                                             '<td>e]f</td>' +
                                         '</tr><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table>',
                             stepFunction: async editor => editor.execCommand('bold'),
-                            contentAfterEdit: '<table class="o_selected_table"><tbody><tr>' +
-                                                '<td class="o_selected_td"><strong>[ab</strong></td>' +
-                                                '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                '<td class="o_selected_td"><strong>ef]</strong></td>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody><tr>' +
+                                                '<td class="x_selected_td"><strong>[ab</strong></td>' +
+                                                '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                '<td class="x_selected_td"><strong>ef]</strong></td>' +
                                             '</tr><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table>',
                         });
                     });
@@ -6426,19 +6426,19 @@ X[]
                                             '</tr>' +
                                         '</tbody></table>',
                             stepFunction: async editor => editor.execCommand('bold'),
-                            contentAfterEdit: '<table class="o_selected_table"><tbody>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>[ab</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>[ab</strong></td>' +
                                                     '<td>cd</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>ab</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ab</strong></td>' +
                                                     '<td>cd</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>ab]</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ab]</strong></td>' +
                                                     '<td>cd</td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
@@ -6465,15 +6465,15 @@ X[]
                                             '</tr>' +
                                         '</tbody></table>',
                             stepFunction: async editor => editor.execCommand('bold'),
-                            contentAfterEdit: '<table class="o_selected_table"><tbody>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>[ab</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>cd</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>[ab</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>cd</strong></td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>cd]</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>cd]</strong></td>' +
                                                     '<td>ef</td>' +
                                                 '</tr>' +
                                                 '<tr>' +
@@ -6504,21 +6504,21 @@ X[]
                                             '</tr>' +
                                         '</tbody></table>',
                             stepFunction: async editor => editor.execCommand('bold'),
-                            contentAfterEdit: '<table class="o_selected_table"><tbody>' +
+                            contentAfterEdit: '<table class="x_selected_table"><tbody>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>[ab</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>ef</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>[ab</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ef</strong></td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>ef</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ef</strong></td>' +
                                                 '</tr>' +
                                                 '<tr>' +
-                                                    '<td class="o_selected_td"><strong>ab</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>cd</strong></td>' +
-                                                    '<td class="o_selected_td"><strong>ef]</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ab</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>cd</strong></td>' +
+                                                    '<td class="x_selected_td"><strong>ef]</strong></td>' +
                                                 '</tr>' +
                                             '</tbody></table>',
                         });
@@ -6527,7 +6527,7 @@ X[]
                 describe('reset size', () => {
                     it('should remove any height or width of the table and bring it back to it original form', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: `<table class="table table-bordered o_table" style="height: 980.5px; width: 736px;"><tbody>
+                            contentBefore: `<table class="table table-bordered x_table" style="height: 980.5px; width: 736px;"><tbody>
                                                 <tr style="height: 306.5px;">
                                                     <td style="width: 356px;"><p>[]<br></p></td>
                                                     <td style="width: 108.5px;"><p><br></p></td>
@@ -6548,7 +6548,7 @@ X[]
                                                 </tr>
                                             </tbody></table>`,
                             stepFunction: async editor => editor.execCommand('resetSize'),
-                            contentAfter: `<table class="table table-bordered o_table"><tbody>
+                            contentAfter: `<table class="table table-bordered x_table"><tbody>
                                                 <tr>
                                                     <td><p>[]<br></p></td>
                                                     <td><p><br></p></td>
@@ -6572,7 +6572,7 @@ X[]
                     });
                     it('should remove any height or width of the table without loosing the style of the element inside it.', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: `<table class="table table-bordered o_table" style="width: 472.182px; height: 465.403px;"><tbody>
+                            contentBefore: `<table class="table table-bordered x_table" style="width: 472.182px; height: 465.403px;"><tbody>
                                                 <tr style="height: 104.872px;">
                                                     <td style="width: 191.273px;"><h1>[]TESTTEXT</h1></td>
                                                     <td style="width: 154.009px;"><p><br></p></td>
@@ -6603,7 +6603,7 @@ X[]
                                                         </td>
                                                 </tr></tbody></table>`,
                             stepFunction: async editor => editor.execCommand('resetSize'),
-                            contentAfter: `<table class="table table-bordered o_table"><tbody>
+                            contentAfter: `<table class="table table-bordered x_table"><tbody>
                                                 <tr>
                                                     <td><h1>[]TESTTEXT</h1></td>
                                                     <td><p><br></p></td>
@@ -6637,7 +6637,7 @@ X[]
                     });
                     it('should remove any height or width of the table without removig the style of the table.', async () => {
                         await testEditor(BasicEditor, {
-                            contentBefore: `<table class="table table-bordered o_table" style="height: 594.5px; width: 807px;"><tbody>
+                            contentBefore: `<table class="table table-bordered x_table" style="height: 594.5px; width: 807px;"><tbody>
                                                 <tr style="height: 229.5px;">
                                                     <td style="background-color: rgb(206, 231, 247); color: rgb(0, 0, 255); width: 500px;"><p>[]<br></p></td>
                                                     <td style="background-color: rgb(206, 231, 247); color: rgb(0, 0, 255); width: 119.328px;"><p><br></p></td>
@@ -6655,7 +6655,7 @@ X[]
                                                 </tr>
                                             </tbody></table>`,
                             stepFunction: async editor => editor.execCommand('resetSize'),
-                            contentAfter: `<table class="table table-bordered o_table"><tbody>
+                            contentAfter: `<table class="table table-bordered x_table"><tbody>
                                                 <tr>
                                                     <td style="background-color: rgb(206, 231, 247); color: rgb(0, 0, 255);"><p>[]<br></p></td>
                                                     <td style="background-color: rgb(206, 231, 247); color: rgb(0, 0, 255);"><p><br></p></td>
@@ -6685,12 +6685,12 @@ X[]
                                         '</tr></tbody></table>',
                             stepFunction: async editor => editor.execCommand('applyColor', 'aquamarine', 'color'),
                             contentAfterEdit: unformat(`
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">a[b</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">c]d</font>
                                         </td>
                                         <td>ef</td>
@@ -6707,15 +6707,15 @@ X[]
                                         '</tr><tr><td>ab</td><td>cd</td><td>ef</td></tr></tbody></table>',
                             stepFunction: async editor => editor.execCommand('applyColor', 'aquamarine', 'color'),
                             contentAfterEdit: unformat(`
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">a[b</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">e]f</font>
                                         </td>
                                     </tr>
@@ -6748,23 +6748,23 @@ X[]
                                         '</tbody></table>',
                             stepFunction: async editor => editor.execCommand('applyColor', 'aquamarine', 'color'),
                             contentAfterEdit: unformat(`
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">a[b</font>
                                         </td>
                                         <td>cd</td>
                                         <td>ef</td>
                                     </tr>
                                     <tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
                                         <td>cd</td>
                                         <td>ef</td>
                                     </tr>
                                     <tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">a]b</font>
                                         </td>
                                         <td>cd</td>
@@ -6794,21 +6794,21 @@ X[]
                                         '</tbody></table>',
                             stepFunction: async editor => editor.execCommand('applyColor', 'aquamarine', 'color'),
                             contentAfterEdit: unformat(`
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">a[b</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
                                         <td>ef</td>
                                     </tr>
                                     <tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">c]d</font>
                                         </td>
                                         <td>ef</td>
@@ -6842,37 +6842,37 @@ X[]
                                         '</tbody></table>',
                             stepFunction: async editor => editor.execCommand('applyColor', 'aquamarine', 'color'),
                             contentAfterEdit: unformat(`
-                                <table class="o_selected_table">
+                                <table class="x_selected_table">
                                     <tbody><tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">a[b</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ef</font>
                                         </td>
                                     </tr>
                                     <tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ef</font>
                                         </td>
                                     </tr>
                                     <tr>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">ab</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">cd</font>
                                         </td>
-                                        <td class="o_selected_td">
+                                        <td class="x_selected_td">
                                             <font style="color: aquamarine;">e]f</font>
                                         </td>
                                     </tr></tbody>
@@ -6930,7 +6930,7 @@ X[]
                 const resizeTest = async (editor) => {
                     const column = editor.editable.querySelector('td');
                     await triggerEvent(column, 'mousemove', {});
-                    if (['o_row_resize', 'o_col_resize'].filter(resize => editor.editable.classList.contains(resize)).length) {
+                    if (['x_row_resize', 'x_col_resize'].filter(resize => editor.editable.classList.contains(resize)).length) {
                         const paragraph = editor.editable.querySelector('p');
                         const text = document.createTextNode('resizeCursor');
                         paragraph.replaceChildren(text);
@@ -6997,7 +6997,7 @@ X[]
                     stepFunction: async (editor) => {
                         const cell = editor.editable.querySelector('td');
                         await triggerEvent(cell, 'mousemove');
-                        const btn = editor.document.querySelector('.o_move_down');
+                        const btn = editor.document.querySelector('.x_move_down');
                         await btn.dispatchEvent(new Event("click"));
                     },
                     contentAfter: unformat(
@@ -7045,7 +7045,7 @@ X[]
                     stepFunction: async (editor) => {
                         const cell=editor.editable.querySelector("tr:nth-child(2) td");
                         await triggerEvent(cell, 'mousemove');
-                        const btn= editor.document.querySelector('.o_move_up');
+                        const btn= editor.document.querySelector('.x_move_up');
                         await btn.dispatchEvent(new Event("click"));
                     },
                     contentAfter: unformat(
@@ -7270,7 +7270,7 @@ X[]
                     },
                     contentAfterEdit: '<p>ab' +
                         '\ufeff' + // before zwnbsp
-                        '<a href="#" class="o_link_in_selection">' +
+                        '<a href="#" class="x_link_in_selection">' +
                             '\ufeff' + // start zwnbsp
                             '[]cd' + // content
                             '\ufeff' + // end zwnbsp
@@ -7285,7 +7285,7 @@ X[]
                     contentBefore: '<p>ab<a href="#">cd[]</a>ef</p>',
                     contentBeforeEdit: '<p>ab' +
                         '\ufeff' + // before zwnbsp
-                        '<a href="#" class="o_link_in_selection">' +
+                        '<a href="#" class="x_link_in_selection">' +
                             '\ufeff' + // start zwnbsp
                             'cd[]' + // content
                             '\ufeff' + // end zwnbsp
@@ -7312,7 +7312,7 @@ X[]
                     contentBefore: unformat(`
                         <p>abc</p>
                         <p>de[f]</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7327,7 +7327,7 @@ X[]
                     contentAfter: unformat(`
                         <p>abc</p>
                         <p>de[f</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7485,7 +7485,7 @@ X[]
                     contentBefore: '<p>ab<a href="#">[]cd</a>ef</p>',
                     contentBeforeEdit: '<p>ab' +
                         '\ufeff' + // before zwnbsp
-                        '<a href="#" class="o_link_in_selection">' +
+                        '<a href="#" class="x_link_in_selection">' +
                             '\ufeff' + // start zwnbsp
                             '[]cd' + // content
                             '\ufeff' + // end zwnbsp
@@ -7540,7 +7540,7 @@ X[]
                     },
                     contentAfterEdit: '<p>ab' +
                         '\ufeff' + // before zwnbsp
-                        '<a href="#" class="o_link_in_selection">' +
+                        '<a href="#" class="x_link_in_selection">' +
                             '\ufeff' + // start zwnbsp
                             'cd[]' + // content
                             '\ufeff' + // end zwnbsp
@@ -7555,7 +7555,7 @@ X[]
                     contentBefore: unformat(`
                         <p>abc</p>
                         <p>def</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7570,7 +7570,7 @@ X[]
                     contentAfter: unformat(`
                         <p>abc</p>
                         <p>def]</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7588,7 +7588,7 @@ X[]
                     contentBefore: unformat(`
                         <p>abc</p>
                         <p>def</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7603,7 +7603,7 @@ X[]
                     contentAfter: unformat(`
                         <p>abc</p>
                         <p>def]</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7621,7 +7621,7 @@ X[]
                     contentBefore: unformat(`
                         <p>abc</p>
                         <p>[def]</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7636,7 +7636,7 @@ X[]
                     contentAfter: unformat(`
                         <p>abc</p>
                         <p>[def</p>
-                        <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
+                        <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-info pb-0 pt-3" role="status" data-oe-protected="true" contenteditable="false">
                             <i class="fs-4 fa fa-info-circle mb-3" aria-label="Banner Info"></i>
                             <div class="w-100 px-3" data-oe-protected="false" contenteditable="true">
                                 <p>ghi</p>
@@ -7771,39 +7771,39 @@ X[]
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>`ab[]cd</p>',
                     stepFunction: async editor => insertText(editor, '`'),
-                    contentAfter: '<p>\u200B<code class="o_inline_code">ab</code>\u200B[]cd</p>',
+                    contentAfter: '<p>\u200B<code class="x_inline_code">ab</code>\u200B[]cd</p>',
                 });
                 // BACKWARDS
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>[]ab`cd</p>',
                     stepFunction: async editor => insertText(editor, '`'),
-                    contentAfter: '<p>\u200B<code class="o_inline_code">[]ab</code>cd</p>',
+                    contentAfter: '<p>\u200B<code class="x_inline_code">[]ab</code>cd</p>',
                 });
             });
             it('should convert text into inline code (middle)', async () => {
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>ab`cd[]ef</p>',
                     stepFunction: async editor => insertText(editor, '`'),
-                    contentAfter: '<p>ab<code class="o_inline_code">cd</code>\u200B[]ef</p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">cd</code>\u200B[]ef</p>',
                 });
                 // BACKWARDS
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>ab[]cd`ef</p>',
                     stepFunction: async editor => insertText(editor, '`'),
-                    contentAfter: '<p>ab<code class="o_inline_code">[]cd</code>ef</p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">[]cd</code>ef</p>',
                 });
             });
             it('should convert text into inline code (end)', async () => {
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>ab`cd[]</p>',
                     stepFunction: async editor => insertText(editor, '`'),
-                    contentAfter: '<p>ab<code class="o_inline_code">cd</code>\u200B[]</p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">cd</code>\u200B[]</p>',
                 });
                 // BACKWARDS
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>ab[]cd`</p>',
                     stepFunction: async editor => insertText(editor, '`'),
-                    contentAfter: '<p>ab<code class="o_inline_code">[]cd</code></p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">[]cd</code></p>',
                 });
             });
             it('should convert text into inline code, with parasite backticks', async () => {
@@ -7811,13 +7811,13 @@ X[]
                     contentBefore: '<p>a`b`cd[]e`f</p>',
                     stepFunction: async editor => insertText(editor, '`'),
                     // The closest PREVIOUS backtick is prioritary
-                    contentAfter: '<p>a`b<code class="o_inline_code">cd</code>\u200B[]e`f</p>',
+                    contentAfter: '<p>a`b<code class="x_inline_code">cd</code>\u200B[]e`f</p>',
                 });
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>ab[]cd`e`f</p>',
                     stepFunction: async editor => insertText(editor, '`'),
                     // If there is no previous backtick, use the closest NEXT backtick.
-                    contentAfter: '<p>ab<code class="o_inline_code">[]cd</code>e`f</p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">[]cd</code>e`f</p>',
                 });
             });
             it('should not convert text into inline code when traversing HTMLElements', async () => {
@@ -7836,9 +7836,9 @@ X[]
             });
             it('should not convert text into inline code when inside inline code', async () => {
                 await testEditor(BasicEditor, {
-                    contentBefore: '<p>a<code class="o_inline_code">b`cd[]e</code>f</p>',
+                    contentBefore: '<p>a<code class="x_inline_code">b`cd[]e</code>f</p>',
                     stepFunction: async editor => insertText(editor, '`'),
-                    contentAfter: '<p>a<code class="o_inline_code">b`cd`[]e</code>f</p>',
+                    contentAfter: '<p>a<code class="x_inline_code">b`cd`[]e</code>f</p>',
                 });
             });
             it('should convert text into inline code even when text nodes are split', async () => {
@@ -7849,7 +7849,7 @@ X[]
                         editor.document.getSelection().anchorNode.before(document.createTextNode('a'));
                         insertText(editor, '`');
                     },
-                    contentAfter: '<p>ab<code class="o_inline_code">c</code>\u200B[]d</p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">c</code>\u200B[]d</p>',
                 });
                 // AFTER
                 await testEditor(BasicEditor, {
@@ -7858,7 +7858,7 @@ X[]
                         editor.document.getSelection().anchorNode.after(document.createTextNode('d'));
                         insertText(editor, '`');
                     },
-                    contentAfter: '<p>a<code class="o_inline_code">b</code>\u200B[]cd</p>',
+                    contentAfter: '<p>a<code class="x_inline_code">b</code>\u200B[]cd</p>',
                 });
                 // BOTH
                 await testEditor(BasicEditor, {
@@ -7868,7 +7868,7 @@ X[]
                         editor.document.getSelection().anchorNode.after(document.createTextNode('e'));
                         insertText(editor, '`');
                     },
-                    contentAfter: '<p>ab<code class="o_inline_code">c</code>\u200B[]de</p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">c</code>\u200B[]de</p>',
                 });
             });
             it('should convert text into inline code even when the other backtick is in a separate text node', async () => {
@@ -7879,7 +7879,7 @@ X[]
                         editor.document.getSelection().anchorNode.before(document.createTextNode('`'));
                         insertText(editor, '`');
                     },
-                    contentAfter: '<p>\u200B<code class="o_inline_code">ab</code>\u200B[]c</p>',
+                    contentAfter: '<p>\u200B<code class="x_inline_code">ab</code>\u200B[]c</p>',
                 });
                 // BACKTICK IS NEXT SIBLING
                 await testEditor(BasicEditor, {
@@ -7888,7 +7888,7 @@ X[]
                         editor.document.getSelection().anchorNode.after(document.createTextNode('`'));
                         insertText(editor, '`');
                     },
-                    contentAfter: '<p>ab<code class="o_inline_code">[]c</code></p>',
+                    contentAfter: '<p>ab<code class="x_inline_code">[]c</code></p>',
                 });
             });
             it('should not convert text into inline code when content is empty', async () => {
@@ -7992,8 +7992,8 @@ X[]
                         <table data-oe-protected="true"><tbody><tr>
                             <td>[ab</td>
                         </tr></tbody></table>
-                        <table class="o_selected_table"><tbody><tr>
-                            <td class="o_selected_td">cd]</td>
+                        <table class="x_selected_table"><tbody><tr>
+                            <td class="x_selected_td">cd]</td>
                         </tr></tbody></table>
                     `),
                 });
@@ -8057,10 +8057,10 @@ X[]
                     <div data-oe-protected="true">
                         <div data-oe-protected="false">
                             <p>a[bc</p>
-                            <table class="o_selected_table"><tbody><tr>
-                                <td class="o_selected_td">a]b</td>
-                                <td class="o_selected_td">cd</td>
-                                <td class="o_selected_td">ef</td>
+                            <table class="x_selected_table"><tbody><tr>
+                                <td class="x_selected_td">a]b</td>
+                                <td class="x_selected_td">cd</td>
+                                <td class="x_selected_td">ef</td>
                             </tr></tbody></table>
                         </div>
                     </div>
@@ -8321,7 +8321,7 @@ X[]
                         await triggerEvent(editor.editable, 'keydown', {key: 'Enter'})
                         await nextTick()
                     },
-                    contentAfterEdit: `<p>\u200B<span contenteditable="false" class="o_stars o_three_stars" id="checkId-1"><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i></span>\u200B[]</p>`,
+                    contentAfterEdit: `<p>\u200B<span contenteditable="false" class="x_stars x_three_stars" id="checkId-1"><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i></span>\u200B[]</p>`,
                 });
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>[]</p>',
@@ -8332,12 +8332,12 @@ X[]
                         await triggerEvent(editor.editable, 'keydown', {key: 'Enter'})
                         await nextTick()
                     },
-                    contentAfterEdit: `<p>\u200B<span contenteditable="false" class="o_stars o_five_stars" id="checkId-1"><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i></span>\u200B[]</p>`,
+                    contentAfterEdit: `<p>\u200B<span contenteditable="false" class="x_stars x_five_stars" id="checkId-1"><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i><i class="fa fa-star-o" contenteditable="false">\u200B</i></span>\u200B[]</p>`,
                 });
             });
             it('should delete star rating elements when delete is pressed twice', async () => {
                 await testEditor(BasicEditor, {
-                    contentBefore: `<p>\u200B<span contenteditable="false" class="o_stars o_three_stars"><i class="fa fa-star-o" id="checkId-1" contenteditable="false">\u200B</i><i class="o_stars fa fa-star-o" id="checkId-2" contenteditable="false">\u200B</i><i class="o_stars fa fa-star-o" id="checkId-3" contenteditable="false">\u200B</i></span>\u200B[]</p>`,
+                    contentBefore: `<p>\u200B<span contenteditable="false" class="x_stars x_three_stars"><i class="fa fa-star-o" id="checkId-1" contenteditable="false">\u200B</i><i class="x_stars fa fa-star-o" id="checkId-2" contenteditable="false">\u200B</i><i class="x_stars fa fa-star-o" id="checkId-3" contenteditable="false">\u200B</i></span>\u200B[]</p>`,
                     stepFunction: async editor => {
                         await deleteBackward(editor)
                         await deleteBackward(editor)

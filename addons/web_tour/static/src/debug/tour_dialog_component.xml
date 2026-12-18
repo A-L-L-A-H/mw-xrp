@@ -12,7 +12,7 @@
             <t t-set="tours" t-value="testingTours"/>
         </t>
         <t t-set-slot="footer">
-            <button class="btn btn-primary o-default-button" t-on-click="() => props.close()">Close</button>
+            <button class="btn btn-primary x-default-button" t-on-click="() => props.close()">Close</button>
         </t>
     </Dialog>
 </t>
@@ -39,7 +39,7 @@
                     <td><t t-esc="tour.url"/></td>
                     <td>
                         <button type="button"
-                            class="btn btn-primary fa fa-play o_start_tour"
+                            class="btn btn-primary fa fa-play x_start_tour"
                             t-on-click.prevent="_onStartTour"
                             t-att-data-name="tour.name"
                             aria-label="Start tour"
@@ -47,7 +47,7 @@
                     </td>
                     <td>
                         <button type="button"
-                            class="btn btn-primary fa fa-cogs o_test_tour"
+                            class="btn btn-primary fa fa-cogs x_test_tour"
                             t-on-click.prevent="_onTestTour"
                             t-att-data-name="tour.name"
                             aria-label="Test tour"

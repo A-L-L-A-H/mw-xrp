@@ -5,7 +5,7 @@
 
 <t t-name="web.DialogWidget">
     <div role="dialog"
-        t-attf-class="modal o_legacy_dialog #{ technical ? ' o_technical_modal' : '' } #{ fullscreen ? ' o_modal_full': '' }"
+        t-attf-class="modal x_legacy_dialog #{ technical ? ' x_technical_modal' : '' } #{ fullscreen ? ' x_modal_full': '' }"
         tabindex="-1"
         data-bs-backdrop="static"
         t-att-id="uniqueId"
@@ -14,7 +14,7 @@
         <div class="modal-dialog">
             <div class="modal-content">
                 <header t-if="renderHeader" class="modal-header">
-                    <h4 class="modal-title"><t t-out="title"/><span class="o_subtitle text-muted small" t-out="subtitle"/></h4>
+                    <h4 class="modal-title"><t t-out="title"/><span class="x_subtitle text-muted small" t-out="subtitle"/></h4>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" tabindex="-1"></button>
                 </header>
                 <main class="modal-body"/>

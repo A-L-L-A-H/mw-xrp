@@ -647,7 +647,7 @@ class ProductTemplate(models.Model):
             ],
             'target': 'current',
             'help': """
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     %s
                 </p>
                 <p>

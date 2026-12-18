@@ -15,31 +15,31 @@ registry.category("web_tour.tours").add('show_expense_receipt_tour', {
         },
         {
             content: "Go to a report",
-            trigger: '.o_data_row .o_data_cell[name="payment_state"]',
+            trigger: '.x_data_row .x_data_cell[name="payment_state"]',
         },
         {
             content: "Click on an expense line 2",
-            trigger: '.o_data_row .o_data_cell[data-tooltip="expense_2"]',
+            trigger: '.x_data_row .x_data_cell[data-tooltip="expense_2"]',
         },
         {
             content: "Check attachment",
-            trigger: ".o_attachment_preview .o-mail-Attachment-imgContainer .img[src*='test_file_2.png']",
+            trigger: ".x_attachment_preview .x-mail-Attachment-imgContainer .img[src*='test_file_2.png']",
         },
         {
             content: "Click on an expense line 3",
-            trigger: '.o_data_row .o_data_cell[data-tooltip="expense_3"]',
+            trigger: '.x_data_row .x_data_cell[data-tooltip="expense_3"]',
         },
         {
             content: "Check attachment",
-            trigger: ".o_attachment_preview .o-mail-Attachment-imgContainer .img[src*='test_file_3.png']",
+            trigger: ".x_attachment_preview .x-mail-Attachment-imgContainer .img[src*='test_file_3.png']",
         },
         {
             content: "Click on an expense line 1",
-            trigger: '.o_data_row .o_data_cell[data-tooltip="expense_1"]',
+            trigger: '.x_data_row .x_data_cell[data-tooltip="expense_1"]',
         },
         {
             content: "Check attachment",
-            trigger: ".o_attachment_preview .o-mail-Attachment-imgContainer .img[src*='test_file_1.png']",
+            trigger: ".x_attachment_preview .x-mail-Attachment-imgContainer .img[src*='test_file_1.png']",
         },
     ],
 });

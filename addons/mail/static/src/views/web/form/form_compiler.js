@@ -52,14 +52,14 @@ function compileChatter(node, params) {
         saveRecord: "() => __comp__.save and __comp__.save()",
     });
     const chatterContainerHookXml = createElement("div");
-    chatterContainerHookXml.classList.add("o-mail-ChatterContainer", "o-mail-Form-chatter");
+    chatterContainerHookXml.classList.add("x-mail-ChatterContainer", "x-mail-Form-chatter");
     append(chatterContainerHookXml, chatterContainerXml);
     return chatterContainerHookXml;
 }
 
 function compileAttachmentPreview(node, params) {
     const webClientViewAttachmentViewContainerHookXml = createElement("div");
-    webClientViewAttachmentViewContainerHookXml.classList.add("o_attachment_preview");
+    webClientViewAttachmentViewContainerHookXml.classList.add("x_attachment_preview");
     const webClientViewAttachmentViewContainerXml = createElement("t");
     setAttributes(webClientViewAttachmentViewContainerXml, {
         "t-component": "__comp__.mailComponents.AttachmentView",
@@ -76,7 +76,7 @@ registry.category("form_compilers").add("chatter_compiler", {
 });
 
 registry.category("form_compilers").add("attachment_preview_compiler", {
-    selector: "div.o_attachment_preview",
+    selector: "div.x_attachment_preview",
     fn: compileAttachmentPreview,
 });
 
@@ -84,7 +84,7 @@ patch(FormCompiler.prototype, {
     compile(node, params) {
         // TODO no chatter if in dialog?
         const res = super.compile(node, params);
-        const chatterContainerHookXml = res.querySelector(".o-mail-Form-chatter");
+        const chatterContainerHookXml = res.querySelector(".x-mail-Form-chatter");
         if (!chatterContainerHookXml) {
             return res; // no chatter, keep the result as it is
         }
@@ -96,23 +96,23 @@ patch(FormCompiler.prototype, {
             isInFormSheetBg: "false",
             saveRecord: "__comp__.props.saveRecord",
         });
-        if (chatterContainerHookXml.parentNode.classList.contains("o_form_sheet")) {
+        if (chatterContainerHookXml.parentNode.classList.contains("x_form_sheet")) {
             return res; // if chatter is inside sheet, keep it there
         }
-        const formSheetBgXml = res.querySelector(".o_form_sheet_bg");
+        const formSheetBgXml = res.querySelector(".x_form_sheet_bg");
         const parentXml = formSheetBgXml && formSheetBgXml.parentNode;
         if (!parentXml) {
             return res; // miss-config: a sheet-bg is required for the rest
         }
 
-        const webClientViewAttachmentViewHookXml = res.querySelector(".o_attachment_preview");
+        const webClientViewAttachmentViewHookXml = res.querySelector(".x_attachment_preview");
         if (webClientViewAttachmentViewHookXml) {
             // in sheet bg (attachment viewer present)
             setAttributes(webClientViewAttachmentViewHookXml, {
                 "t-if": `__comp__.hasFileViewer() and __comp__.uiService.size >= ${SIZES.XXL}`,
             });
             const sheetBgChatterContainerHookXml = chatterContainerHookXml.cloneNode(true);
-            sheetBgChatterContainerHookXml.classList.add("o-isInFormSheetBg", "w-auto");
+            sheetBgChatterContainerHookXml.classList.add("x-isInFormSheetBg", "w-auto");
             setAttributes(sheetBgChatterContainerHookXml, {
                 "t-if": `__comp__.hasFileViewer() and __comp__.uiService.size >= ${SIZES.XXL}`,
             });
@@ -129,7 +129,7 @@ patch(FormCompiler.prototype, {
         if (webClientViewAttachmentViewHookXml) {
             setAttributes(chatterContainerHookXml, {
                 "t-if": `!(__comp__.hasFileViewer() and __comp__.uiService.size >= ${SIZES.XXL})`,
-                "t-attf-class": `{{ __comp__.uiService.size >= ${SIZES.XXL} and !(__comp__.hasFileViewer() and __comp__.uiService.size >= ${SIZES.XXL}) ? "o-aside" : "" }}`,
+                "t-attf-class": `{{ __comp__.uiService.size >= ${SIZES.XXL} and !(__comp__.hasFileViewer() and __comp__.uiService.size >= ${SIZES.XXL}) ? "x-aside" : "" }}`,
             });
             setAttributes(chatterContainerXml, {
                 isInFormSheetBg: "__comp__.hasFileViewer()",
@@ -141,7 +141,7 @@ patch(FormCompiler.prototype, {
                 isChatterAside: `__comp__.uiService.size >= ${SIZES.XXL}`,
             });
             setAttributes(chatterContainerHookXml, {
-                "t-attf-class": `{{ __comp__.uiService.size >= ${SIZES.XXL} ? "o-aside" : "mt-4 mt-md-0" }}`,
+                "t-attf-class": `{{ __comp__.uiService.size >= ${SIZES.XXL} ? "x-aside" : "mt-4 mt-md-0" }}`,
             });
         }
         append(parentXml, chatterContainerHookXml);

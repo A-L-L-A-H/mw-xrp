@@ -24,7 +24,7 @@
             <t t-elif="props.type === 'integer'">
                 <input
                     t-att-id="props.id"
-                    class="o_input o_field_property_input"
+                    class="x_input x_field_property_input"
                     type="text"
                     autocomplete="off"
                     t-att-value="displayValue"
@@ -34,7 +34,7 @@
             <t t-elif="props.type === 'float'">
                 <input
                     t-att-id="props.id"
-                    class="o_input o_field_property_input"
+                    class="x_input x_field_property_input"
                     type="text"
                     autocomplete="off"
                     t-att-value="displayValue"
@@ -42,7 +42,7 @@
                 />
             </t>
             <t t-elif="props.type === 'selection'">
-                <select class="o_input" t-on-change="event => this.onValueChange(event.target.value)"
+                <select class="x_input" t-on-change="event => this.onValueChange(event.target.value)"
                     t-att-id="props.id">
                     <option t-att-value="false" />
                     <t t-foreach="props.selection || []" t-as="option" t-key="option[0]">
@@ -68,17 +68,17 @@
             </t>
             <div
                 t-elif="props.type === 'many2one'"
-                class="o_field_property_many2one_value d-flex flex-row align-items-center"
+                class="x_field_property_many2one_value d-flex flex-row align-items-center"
                 t-att-class="{'avatar': showAvatar}">
                 <t t-if="props.comodel">
                     <t t-set="hasAccess" t-value="!propertyValue || propertyValue[1]"/>
                     <img t-if="showAvatar and propertyValue[0] and hasAccess"
                         t-attf-src="/web/image/{{props.comodel}}/{{propertyValue[0]}}/avatar_128"
-                        class="o_avatar rounded me-1"/>
+                        class="x_avatar rounded me-1"/>
                     <t t-if="props.readonly || !hasAccess">
                         <a
                             t-if="clickableRelational || !hasAccess"
-                            t-attf-class="o_form_uri {{propertyValue and propertyValue[1] ? '' : 'disabled'}}"
+                            t-attf-class="x_form_uri {{propertyValue and propertyValue[1] ? '' : 'disabled'}}"
                             t-att-href="propertyValue[0] ? `#id=${propertyValue[0]}&amp;model=${props.comodel}` : '#'"
                             t-on-click.prevent="onMany2oneClick">
                             <t t-if="hasAccess" t-out="propertyValue[1]"/>
@@ -105,7 +105,7 @@
                     <button
                         t-if="!props.readonly and propertyValue and propertyValue[0] and hasAccess"
                         type="button"
-                        class="btn btn-secondary oi oi-arrow-right o_external_button o_properties_external_button py-0"
+                        class="btn btn-secondary oi oi-arrow-right x_external_button x_properties_external_button py-0"
                         tabindex="-1"
                         draggable="false"
                         aria-label="Internal link"
@@ -115,8 +115,8 @@
                 </t>
             </div>
             <t t-elif="props.type === 'many2many'">
-                <div t-if="props.comodel" class="o_field_property_many2many_value d-flex flex-wrap flex-row gap-1 ms-0 pe-1 w-100 "
-                    t-attf-class="o_field_widget o_field_many2many_tags {{showAvatar ? 'avatar' : ''}} {{props.readonly ? 'readonly' : ''}}">
+                <div t-if="props.comodel" class="x_field_property_many2many_value d-flex flex-wrap flex-row gap-1 ms-0 pe-1 w-100 "
+                    t-attf-class="x_field_widget x_field_many2many_tags {{showAvatar ? 'avatar' : ''}} {{props.readonly ? 'readonly' : ''}}">
                     <!-- Copy many2many tags style without duplicating all CSS -->
                     <TagsList tags="propertyValue"/>
                     <Many2XAutocomplete
@@ -137,7 +137,7 @@
             </t>
             <t t-else="">
                 <input
-                    class="o_input"
+                    class="x_input"
                     t-att-id="props.id"
                     type="text"
                     autocomplete="off"

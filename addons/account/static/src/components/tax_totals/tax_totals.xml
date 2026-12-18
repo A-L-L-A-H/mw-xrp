@@ -3,34 +3,34 @@
 
     <t t-name="account.TaxGroupComponent">
         <tr>
-            <td class="o_td_label">
-                <label class="o_form_label o_tax_total_label text-wrap" t-out="props.taxGroup.tax_group_name"/>
+            <td class="x_td_label">
+                <label class="x_form_label x_tax_total_label text-wrap" t-out="props.taxGroup.tax_group_name"/>
             </td>
 
-            <td  class="o_tax_group">
+            <td  class="x_tax_group">
                 <t t-if="!props.isReadonly">
                     <t t-if="['edit', 'disable'].includes(state.value)">
-                        <span class="o_tax_group_edit_input" t-ref="numpadDecimal">
+                        <span class="x_tax_group_edit_input" t-ref="numpadDecimal">
                             <input
                                 type="text"
                                 t-ref="taxValueInput"
-                                class="o_field_float
-                                o_field_number o_input"
+                                class="x_field_float
+                                x_field_number x_input"
                                 t-att-disabled="state.value === 'disable'"
                                 t-on-change.prevent="_onChangeTaxValue"
                                 t-on-blur="_onChangeTaxValue"/>
                         </span>
                     </t>
                     <t t-else="">
-                        <span class="o_tax_group_edit" t-on-click.prevent="() => this.setState('edit')">
-                            <span class="o_tax_group_amount_value o_list_monetary">
+                        <span class="x_tax_group_edit" t-on-click.prevent="() => this.setState('edit')">
+                            <span class="x_tax_group_amount_value x_list_monetary">
                                 <i class="fa fa-pencil me-2"/> <t t-out="props.taxGroup.formatted_tax_group_amount"/>
                             </span>
                         </span>
                     </t>
                 </t>
                 <t t-else="">
-                    <span class="o_tax_group_amount_value o_list_monetary">
+                    <span class="x_tax_group_amount_value x_list_monetary">
                         <t t-out="props.taxGroup.formatted_tax_group_amount" style="white-space: nowrap;"/>
                     </span>
                 </t>
@@ -43,11 +43,11 @@
             <tbody>
                 <t t-foreach="totals.subtotals" t-as="subtotal" t-key="subtotal['name']">
                     <tr>
-                        <td class="o_td_label">
-                            <label class="o_form_label o_tax_total_label" t-out="subtotal['name']"/>
+                        <td class="x_td_label">
+                            <label class="x_form_label x_tax_total_label" t-out="subtotal['name']"/>
                         </td>
 
-                        <td class="o_list_monetary">
+                        <td class="x_list_monetary">
                             <span t-att-name="subtotal['name']" style="white-space: nowrap; font-weight: bold;" t-out="subtotal['formatted_amount']"/>
                         </td>
                     </tr>
@@ -64,10 +64,10 @@
                 </t>
 
                 <tr t-if="'formatted_rounding_amount' in totals and totals.rounding_amount !== 0 and totals.display_rounding">
-                    <td class="o_td_label">
-                        <label class="o_form_label o_tax_total_label">Rounding</label>
+                    <td class="x_td_label">
+                        <label class="x_form_label x_tax_total_label">Rounding</label>
                     </td>
-                    <td class="o_list_monetary">
+                    <td class="x_list_monetary">
                         <span
                             t-out="totals.formatted_rounding_amount"
                         />
@@ -76,11 +76,11 @@
 
                 <!-- Total amount with all taxes-->
                 <tr>
-                    <td class="o_td_label">
-                        <label class="o_form_label o_tax_total_label">Total</label>
+                    <td class="x_td_label">
+                        <label class="x_form_label x_tax_total_label">Total</label>
                     </td>
 
-                    <td class="o_list_monetary">
+                    <td class="x_list_monetary">
                         <span
                             name="amount_total"
                             t-att-class="Object.keys(totals.groups_by_subtotal).length > 0 ? 'oe_subtotal_footer_separator' : ''"

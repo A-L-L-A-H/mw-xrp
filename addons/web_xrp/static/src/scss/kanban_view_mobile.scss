@@ -1,13 +1,13 @@
 @include media-breakpoint-down(sm) {
-    .o_kanban_view.o_kanban_grouped {
+    .x_kanban_view.x_kanban_grouped {
         display: block;
         position: relative;
         overflow-x: hidden;
-        &.o_renderer_with_searchpanel {
+        &.x_renderer_with_searchpanel {
             width: 100%;
         }
 
-        .o_kanban_mobile_tabs_container {
+        .x_kanban_mobile_tabs_container {
             position: sticky;
             display: flex;
             justify-content: space-between;
@@ -16,46 +16,46 @@
             z-index: 1;
             background-color: #5e5e5e;
 
-            .o_kanban_mobile_add_column {
-                height: $o-kanban-mobile-tabs-height;
+            .x_kanban_mobile_add_column {
+                height: $x-kanban-mobile-tabs-height;
                 padding: 10px;
                 border-left: grey 1px solid;
                 color: white;
                 font-size: 14px;
             }
 
-            .o_kanban_mobile_tabs {
+            .x_kanban_mobile_tabs {
                 position: relative;
                 display: flex;
                 width: 100%;
-                height: $o-kanban-mobile-tabs-height;
+                height: $x-kanban-mobile-tabs-height;
                 overflow-x: auto;
 
-                .o_kanban_mobile_tab {
-                    height: $o-kanban-mobile-tabs-height;
+                .x_kanban_mobile_tab {
+                    height: $x-kanban-mobile-tabs-height;
                     padding: 10px 20px;
                     font-size: 14px;
                     color: white;
 
-                    &.o_current {
+                    &.x_current {
                         font-weight: bold;
-                        border-bottom: 3px solid $o-brand-primary;
+                        border-bottom: 3px solid $x-brand-primary;
                     }
 
-                    .o_column_title {
+                    .x_column_title {
                         white-space: nowrap;
                         text-transform: uppercase;
                     }
                 }
             }
         }
-        .o_kanban_columns_content {
+        .x_kanban_columns_content {
             position: relative;
         }
         // [class] to get same specificity as elsewhere (kanban_view.less)
-        &[class] .o_kanban_group:not(.o_column_folded) {
-            @include o-position-absolute(
-                $top: $o-kanban-mobile-tabs-height,
+        &[class] .x_kanban_group:not(.x_column_folded) {
+            @include x-position-absolute(
+                $top: $x-kanban-mobile-tabs-height,
                 $left: 0,
                 $bottom: 0
             );
@@ -64,21 +64,21 @@
             margin-left: 0; // override the margin-left: -1px of the desktop mode
             border: none;
 
-            &.o_current {
+            &.x_current {
                 position: inherit;
                 top: 0;
 
-                &.o_kanban_no_records {
+                &.x_kanban_no_records {
                     // set a default height for clarity when embedded in another view
-                    min-height: $o-kanban-mobile-empty-height;
+                    min-height: $x-kanban-mobile-empty-height;
                 }
             }
 
-            .o_kanban_header {
+            .x_kanban_header {
                 display: none;
             }
-            .o_kanban_record,
-            .o_kanban_quick_create {
+            .x_kanban_record,
+            .x_kanban_quick_create {
                 border: none;
                 border-bottom: 1px solid lightgray;
                 padding: 10px 16px;
@@ -86,11 +86,11 @@
             }
         }
     }
-    .o_kanban_view .o_column_quick_create {
-        .o_quick_create_folded {
+    .x_kanban_view .x_column_quick_create {
+        .x_quick_create_folded {
             display: none !important;
         }
-        .o_quick_create_unfolded {
+        .x_quick_create_unfolded {
             width: 100%;
         }
     }

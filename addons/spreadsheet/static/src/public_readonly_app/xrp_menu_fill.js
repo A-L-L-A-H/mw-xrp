@@ -1,6 +1,6 @@
 /** @xrp-module **/
 
-import { registries } from "@xrp/o-spreadsheet";
+import { registries } from "@xrp/x-spreadsheet";
 
 const { clickableCellRegistry } = registries;
 

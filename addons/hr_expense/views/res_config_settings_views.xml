@@ -16,7 +16,7 @@
                                 <field name="hr_expense_use_mailgateway"/>
                                 <div class="content-group" invisible="not hr_expense_use_mailgateway or not alias_domain_id">
                                     <div class="mt16 d-flex align-items-start" dir="ltr">
-                                        <label for="hr_expense_alias_prefix" string="Alias" class="o_light_label"/>
+                                        <label for="hr_expense_alias_prefix" string="Alias" class="x_light_label"/>
                                         <field name="hr_expense_alias_prefix" class="oe_inline ps-2"/>
                                         <span>@</span>
                                         <field name="hr_expense_alias_domain_id" class="oe_inline" placeholder="e.g. domain.com"

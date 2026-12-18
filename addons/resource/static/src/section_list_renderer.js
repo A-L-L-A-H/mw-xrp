@@ -13,7 +13,7 @@ export class SectionListRenderer extends ListRenderer {
         useEffect(
             (table) => {
                 if (table) {
-                    table.classList.add("o_section_list_view");
+                    table.classList.add("x_section_list_view");
                 }
             },
             () => [this.tableRef.el]
@@ -31,7 +31,7 @@ export class SectionListRenderer extends ListRenderer {
     getRowClass(record) {
         const classNames = super.getRowClass(record).split(" ");
         if (this.isSection(record)) {
-            classNames.push(`o_is_${this.displayType}`, `fw-bold`);
+            classNames.push(`x_is_${this.displayType}`, `fw-bold`);
         }
         return classNames.join(" ");
     }

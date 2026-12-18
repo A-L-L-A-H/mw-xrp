@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import { AbstractChart, CommandResult } from "@xrp/o-spreadsheet";
+import { AbstractChart, CommandResult } from "@xrp/x-spreadsheet";
 import { ChartDataSource } from "../data_source/chart_data_source";
 
 /**

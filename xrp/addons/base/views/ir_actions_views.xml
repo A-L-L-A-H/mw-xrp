@@ -63,22 +63,22 @@
                             <button name="create_action" type="object"
                                     invisible="binding_model_id" icon="fa-plus-square"
                                     help="Display an option on related documents to print this report" class="oe_stat_button">
-                                    <div class="o_field_widget o_stat_info">
-                                        <span class="o_stat_text">Add to the 'Print' menu</span>
+                                    <div class="x_field_widget x_stat_info">
+                                        <span class="x_stat_text">Add to the 'Print' menu</span>
                                     </div>
                             </button>
                             <button name="unlink_action" type="object"
                                     invisible="not binding_model_id" icon="fa-minus-square"
                                     help="Remove the contextual action related to this report" class="oe_stat_button">
-                                    <div class="o_field_widget o_stat_info">
-                                        <span class="o_stat_text">Remove from the 'Print' menu</span>
+                                    <div class="x_field_widget x_stat_info">
+                                        <span class="x_stat_text">Remove from the 'Print' menu</span>
                                     </div>
                             </button>
                             <button name="associated_view" type="object"
                                     invisible="report_type not in ['qweb-pdf', 'qweb-html', 'qweb-text']" icon='fa-code'
                                     class="oe_stat_button">
-                                    <div class="o_field_widget o_stat_info">
-                                        <span class="o_stat_text">Qweb Views</span>
+                                    <div class="x_field_widget x_stat_info">
+                                        <span class="x_stat_text">Qweb Views</span>
                                     </div>
                             </button>
                         </div>

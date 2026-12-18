@@ -56,12 +56,12 @@
         <field name="name">project.project.stage.view.kanban</field>
         <field name="model">project.project.stage</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_mobile" sample="1" quick_create_view="project.project_project_stage_view_form_quick_create">
+            <kanban class="x_kanban_mobile" sample="1" quick_create_view="project.project_project_stage_view_form_quick_create">
                 <field name="name"/>
                 <field name="mail_template_id"/>
                 <templates>
                     <t t-name="kanban-box">
-                        <div class="o_kanban_record oe_kanban_global_click">
+                        <div class="x_kanban_record oe_kanban_global_click">
                             <strong><field name="name"/></strong>
                             <br/>
                             <span class="text-muted" invisible="not mail_template_id">
@@ -100,7 +100,7 @@
         <field name="res_model">project.project.stage</field>
         <field name="view_mode">tree,kanban,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
               No stages found. Let's create one!
             </p><p>
               Define the steps your projects move through from creation to completion.

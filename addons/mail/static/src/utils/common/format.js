@@ -171,7 +171,7 @@ function generateMentionsLinks(body, { partners = [], threads = [] }) {
         const placeholder = `@-mention-partner-${partner.id}`;
         const text = `@${escape(partner.name)}`;
         mentions.push({
-            class: "o_mail_redirect",
+            class: "x_mail_redirect",
             id: partner.id,
             model: "res.partner",
             placeholder,
@@ -183,7 +183,7 @@ function generateMentionsLinks(body, { partners = [], threads = [] }) {
         const placeholder = `#-mention-channel-${thread.id}`;
         const text = `#${escape(thread.displayName)}`;
         mentions.push({
-            class: "o_channel_redirect",
+            class: "x_channel_redirect",
             id: thread.id,
             model: "discuss.channel",
             placeholder,

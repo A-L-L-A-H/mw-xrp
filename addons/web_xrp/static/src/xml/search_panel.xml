@@ -7,22 +7,22 @@
 
             <t t-if="state.isMobile">
                 <div class="" t-att-class="props.className">
-                    <button class="btn btn-link btn-sm o_mobile_searchPanel_category" style="font-size:15px;" aria-expanded="false">
+                    <button class="btn btn-link btn-sm x_mobile_searchPanel_category" style="font-size:15px;" aria-expanded="false">
                         <i class="fa fa-filter"></i><span class="ml-1">All</span>
                     </button>
-                    <div class="o_mobile_searchPanel_toggle d-none">
-                        <div class="o_mobile_search dropdown-menu-right list-inline">
+                    <div class="x_mobile_searchPanel_toggle d-none">
+                        <div class="x_mobile_search dropdown-menu-right list-inline">
                             <ul style="padding-left:0px;">
-                                <div class="o_mobile_search_header">
-                                    <span class="o_mobile_searchPanel_toggle_close float-left mt16 mb16 mr8 ml16">
+                                <div class="x_mobile_search_header">
+                                    <span class="x_mobile_searchPanel_toggle_close float-left mt16 mb16 mr8 ml16">
                                         <i class="fa fa-arrow-left" />
                                         <strong class="float-right ml8">FILTER</strong>
                                     </span>
                                 </div>
                                 <section t-foreach="model.get('sections', s => !s.empty)" t-as="section" t-key="section.id"
-                                    t-attf-class="o_search_panel_section o_search_panel_{{ section.type }}" style="padding:20px;">
-                                    <header class="o_search_panel_section_header text-uppercase">
-                                        <i t-attf-class="fa {{ section.icon }} o_search_panel_section_icon mr-2"
+                                    t-attf-class="x_search_panel_section x_search_panel_{{ section.type }}" style="padding:20px;">
+                                    <header class="x_search_panel_section_header text-uppercase">
+                                        <i t-attf-class="fa {{ section.icon }} x_search_panel_section_icon mr-2"
                                             t-att-style="section.color and ('color: ' + section.color)"
                                         />
                                         <b t-esc="section.description"/>
@@ -30,18 +30,18 @@
                                     <div t-if="section.errorMsg" class="alert alert-warning">
                                         <span><t t-esc="section.errorMsg"/></span>
                                     </div>
-                                    <ul t-else="" class="list-group d-block o_search_panel_field">
+                                    <ul t-else="" class="list-group d-block x_search_panel_field">
                                         <t t-if="section.type === 'category'" t-call="web.Legacy.SearchPanel.Category">
                                             <t t-set="values" t-value="section.rootIds"/>
                                         </t>
                                         <t t-elif="section.groups">
                                             <li t-foreach="section.sortedGroupIds" t-as="groupId" t-key="groupId"
-                                                class="o_search_panel_filter_group list-group-item border-0"
+                                                class="x_search_panel_filter_group list-group-item border-0"
                                                 >
                                                 <!-- TODO: this is a workaround for issue https://github.com/flectra/owl/issues/695 (remove when solved) -->
                                                 <t t-set="_section" t-value="section"/>
                                                 <t t-set="group" t-value="section.groups.get(groupId)"/>
-                                                <header class="o_search_panel_group_header">
+                                                <header class="x_search_panel_group_header">
                                                     <div class="custom-control custom-checkbox">
                                                         <!-- TODO: "indeterminate" could not be set in the template and had to be set in
                                                              JS manually. See https://github.com/flectra/owl/issues/713 (adapt when solved)
@@ -52,11 +52,11 @@
                                                             t-on-click="_toggleFilterGroup(section.id, group)"
                                                         />
                                                         <label t-attf-for="{{ section.id }}_input_{{ groupId }})"
-                                                            class="o_search_panel_label custom-control-label"
-                                                            t-att-class="{ o_with_counters: group.enableCounters }"
+                                                            class="x_search_panel_label custom-control-label"
+                                                            t-att-class="{ x_with_counters: group.enableCounters }"
                                                             t-att-title="group.tooltip or false"
                                                             >
-                                                            <span class="o_search_panel_label_title">
+                                                            <span class="x_search_panel_label_title">
                                                                 <span t-if="group.hex_color" class="mr-1" t-attf-style="color: {{ group.hex_color }};">●</span>
                                                                 <t t-esc="group.name"/>
                                                             </span>
@@ -85,7 +85,7 @@
                                         </t>
                                     </ul>
                                 </section>
-                                <div class="btn btn-primary o_mobile_search_show_result o_mobile_searchPanel_toggle_show_result fixed-bottom">
+                                <div class="btn btn-primary x_mobile_search_show_result x_mobile_searchPanel_toggle_show_result fixed-bottom">
                                     <t>SEE RESULT</t>
                             </div>
                             </ul>
@@ -94,12 +94,12 @@
                      </div>
             </t>
             <t t-else="">
-                <div class="o_search_panel" t-att-class="props.className">
+                <div class="x_search_panel" t-att-class="props.className">
                     <section t-foreach="model.get('sections', s => !s.empty)" t-as="section" t-key="section.id"
-                        t-attf-class="o_search_panel_section o_search_panel_{{ section.type }}"
+                        t-attf-class="x_search_panel_section x_search_panel_{{ section.type }}"
                         >
-                        <header class="o_search_panel_section_header text-uppercase">
-                            <i t-attf-class="fa {{ section.icon }} o_search_panel_section_icon mr-2"
+                        <header class="x_search_panel_section_header text-uppercase">
+                            <i t-attf-class="fa {{ section.icon }} x_search_panel_section_icon mr-2"
                                 t-att-style="section.color and ('color: ' + section.color)"
                             />
                             <b t-esc="section.description"/>
@@ -107,18 +107,18 @@
                         <div t-if="section.errorMsg" class="alert alert-warning">
                             <span><t t-esc="section.errorMsg"/></span>
                         </div>
-                        <ul t-else="" class="list-group d-block o_search_panel_field">
+                        <ul t-else="" class="list-group d-block x_search_panel_field">
                             <t t-if="section.type === 'category'" t-call="web.Legacy.SearchPanel.Category">
                                 <t t-set="values" t-value="section.rootIds"/>
                             </t>
                             <t t-elif="section.groups">
                                 <li t-foreach="section.sortedGroupIds" t-as="groupId" t-key="groupId"
-                                    class="o_search_panel_filter_group list-group-item border-0"
+                                    class="x_search_panel_filter_group list-group-item border-0"
                                     >
                                     <!-- TODO: this is a workaround for issue https://github.com/flectra/owl/issues/695 (remove when solved) -->
                                     <t t-set="_section" t-value="section"/>
                                     <t t-set="group" t-value="section.groups.get(groupId)"/>
-                                    <header class="o_search_panel_group_header">
+                                    <header class="x_search_panel_group_header">
                                         <div class="custom-control custom-checkbox">
                                             <!-- TODO: "indeterminate" could not be set in the template and had to be set in
                                                  JS manually. See https://github.com/flectra/owl/issues/713 (adapt when solved)
@@ -129,11 +129,11 @@
                                                 t-on-click="_toggleFilterGroup(section.id, group)"
                                             />
                                             <label t-attf-for="{{ section.id }}_input_{{ groupId }})"
-                                                class="o_search_panel_label custom-control-label"
-                                                t-att-class="{ o_with_counters: group.enableCounters }"
+                                                class="x_search_panel_label custom-control-label"
+                                                t-att-class="{ x_with_counters: group.enableCounters }"
                                                 t-att-title="group.tooltip or false"
                                                 >
-                                                <span class="o_search_panel_label_title">
+                                                <span class="x_search_panel_label_title">
                                                     <span t-if="group.hex_color" class="mr-1" t-attf-style="color: {{ group.hex_color }};">●</span>
                                                     <t t-esc="group.name"/>
                                                 </span>

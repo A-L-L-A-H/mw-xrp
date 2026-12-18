@@ -5,10 +5,10 @@ import publicWidget from '@web/legacy/js/public/public_widget';
 export const SurveyImageZoomer = publicWidget.Widget.extend({
     template: 'survey.survey_image_zoomer',
     events: {
-        'wheel .o_survey_img_zoom_image': '_onImgScroll',
+        'wheel .x_survey_img_zoom_image': '_onImgScroll',
         'click': '_onZoomerClick',
-        'click .o_survey_img_zoom_in_btn': '_onZoomInClick',
-        'click .o_survey_img_zoom_out_btn': '_onZoomOutClick',
+        'click .x_survey_img_zoom_in_btn': '_onZoomInClick',
+        'click .x_survey_img_zoom_out_btn': '_onZoomOutClick',
     },
     /**
      * @override
@@ -88,8 +88,8 @@ export const SurveyImageZoomer = publicWidget.Widget.extend({
      * the image. It can be negative, in order to zoom out. Step is set to 0.1.
      */
      _addZoomSteps(zoomStepNumber) {
-        const image = this.el.querySelector('.o_survey_img_zoom_image');
-        const body = this.el.querySelector('.o_survey_img_zoom_body');
+        const image = this.el.querySelector('.x_survey_img_zoom_image');
+        const body = this.el.querySelector('.x_survey_img_zoom_body');
         const imageWidth = image.clientWidth;
         const imageHeight = image.clientHeight;
         const bodyWidth = body.clientWidth;

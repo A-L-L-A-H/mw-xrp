@@ -1,31 +1,31 @@
-.o_field_radio {
+.x_field_radio {
     > span, > button {
         flex: 0 0 auto;
     }
     @include media-breakpoint-down(md) {
         display: inline-block;
     }
-    .o_radio_input {
+    .x_radio_input {
         outline: none;
     }
 
-    .o_radio_item {
+    .x_radio_item {
         flex: 0 0 auto;
     }
 
-    .o_horizontal {
+    .x_horizontal {
         display: inline-flex;
         flex-wrap: wrap;
 
-        .o_radio_item {
-            margin-right: $o-form-spacing-unit * 2;
+        .x_radio_item {
+            margin-right: $x-form-spacing-unit * 2;
         }
     }
 
-    .o_vertical {
+    .x_vertical {
         flex-flow: column nowrap;
-        .o_radio_item {
-            margin-bottom: $o-form-spacing-unit;
+        .x_radio_item {
+            margin-bottom: $x-form-spacing-unit;
         }
     }
 }

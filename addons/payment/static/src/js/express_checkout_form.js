@@ -4,7 +4,7 @@ import publicWidget from '@web/legacy/js/public/public_widget';
 import { Component } from '@xrp/owl';
 
 publicWidget.registry.PaymentExpressCheckoutForm = publicWidget.Widget.extend({
-    selector: 'form[name="o_payment_express_checkout_form"]',
+    selector: 'form[name="x_payment_express_checkout_form"]',
 
     /**
      * @override
@@ -34,7 +34,7 @@ publicWidget.registry.PaymentExpressCheckoutForm = publicWidget.Widget.extend({
      */
     _getExpressCheckoutForms() {
         return document.querySelectorAll(
-            'form[name="o_payment_express_checkout_form"] div[name="o_express_checkout_container"]'
+            'form[name="x_payment_express_checkout_form"] div[name="x_express_checkout_container"]'
         );
     },
 

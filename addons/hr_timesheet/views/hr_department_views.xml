@@ -6,7 +6,7 @@
         <field name="inherit_id" ref="hr.hr_department_view_kanban"/>
         <field name="arch" type="xml">
             <data>
-                <xpath expr="//div[hasclass('o_kanban_manage_reports')]" position="inside">
+                <xpath expr="//div[hasclass('x_kanban_manage_reports')]" position="inside">
                     <a name="%(act_hr_timesheet_report)d" type="action"
                         groups="hr_timesheet.group_timesheet_manager" class="dropdown-item"
                         context="{ 'search_default_department_id': [id], 'default_department_id': id}">

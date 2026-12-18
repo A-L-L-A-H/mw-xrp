@@ -1,8 +1,8 @@
-.o_error_dialog {
+.x_error_dialog {
     @include media-breakpoint-up(md) {
         padding: 1rem;
 
-        .o_error_detail {
+        .x_error_detail {
             overflow: auto;
 
             pre {

@@ -47,8 +47,8 @@ export class X2ManyField extends Component {
 
         this.archInfo = this.props.views?.[this.props.viewMode] || {};
         const classes = this.props.viewMode
-            ? ["o_field_x2many", `o_field_x2many_${this.props.viewMode}`]
-            : ["o_field_x2many"];
+            ? ["x_field_x2many", `x_field_x2many_${this.props.viewMode}`]
+            : ["x_field_x2many"];
         this.className = computeViewClassName(this.props.viewMode, this.archInfo.xmlDoc, classes);
 
         const { activeActions, creates } = this.archInfo;
@@ -59,7 +59,7 @@ export class X2ManyField extends Component {
                       {
                           type: "create",
                           string: this.props.addLabel || _t("Add"),
-                          class: "o-kanban-button-new",
+                          class: "x-kanban-button-new",
                       },
                   ];
         }

@@ -2,8 +2,8 @@
 <templates id="template" xml:space="preserve">
 
 <t t-name="web.MobileSwitchCompanyMenu">
-    <div class="o_burger_menu_companies p-3">
-        <div class="o_burger_menu_user_title h6 mb-3">Companies</div>
+    <div class="x_burger_menu_companies p-3">
+        <div class="x_burger_menu_user_title h6 mb-3">Companies</div>
         <t t-foreach="Object.values(companyService.allowedCompaniesWithAncestors)
                       .filter((c) => !c.parent_id)
                       .sort((c1, c2) => c1.sequence - c2.sequence)

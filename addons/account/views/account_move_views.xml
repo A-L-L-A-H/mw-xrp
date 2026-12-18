@@ -93,7 +93,7 @@
             <field name="name">account.move.line.kanban</field>
             <field name="model">account.move.line</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile" create="false" group_create="false">
+                <kanban class="x_kanban_mobile" create="false" group_create="false">
                     <field name="company_currency_id"/>
                     <field name="partner_id"/>
                     <templates>
@@ -112,7 +112,7 @@
                                         <field name="name"/>
                                     </em>
                                     <div class="col-2 text-end">
-                                        <img t-att-src="kanban_image('res.partner', 'avatar_128', record.partner_id.raw_value)" t-att-title="record.partner_id.value" t-att-alt="record.partner_id.value" class="oe_kanban_avatar o_avatar rounded"/>
+                                        <img t-att-src="kanban_image('res.partner', 'avatar_128', record.partner_id.raw_value)" t-att-title="record.partner_id.value" t-att-alt="record.partner_id.value" class="oe_kanban_avatar x_avatar rounded"/>
                                     </div>
                                 </div>
                                 <div class="row">
@@ -141,7 +141,7 @@
             <field name="model">account.move.line</field>
             <field name="name">account.move.line.kanban.mobile</field>
             <field name="arch" type="xml">
-                <xpath expr="//kanban[hasclass('o_kanban_mobile')]" position="attributes">
+                <xpath expr="//kanban[hasclass('x_kanban_mobile')]" position="attributes">
                     <attribute name="create">true</attribute>
                 </xpath>
             </field>
@@ -615,7 +615,7 @@
             <field name="name">account.move.kanban</field>
             <field name="model">account.move</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile" sample="1" js_class="account_documents_kanban">
+                <kanban class="x_kanban_mobile" sample="1" js_class="account_documents_kanban">
                     <field name="move_type" invisible="1"/>
                     <field name="journal_id"/>
                     <field name="partner_id"/>
@@ -626,7 +626,7 @@
                         <t t-name="kanban-box">
                             <div t-attf-class="oe_kanban_global_click">
                                 <div class="row mb4">
-                                    <div class="col-6 o_kanban_record_headings">
+                                    <div class="col-6 x_kanban_record_headings">
                                         <strong>
                                             <span>
                                                 <field name="partner_id" invisible="not partner_id" readonly="state != 'draft'" />
@@ -792,8 +792,8 @@
                                     icon="fa-bars"
                                     type="object"
                                     invisible="move_type != 'entry' or not id or not payment_id">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">1 Payment</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">1 Payment</span>
                                     </div>
                             </button>
                             <button name="open_reconcile_view"
@@ -801,8 +801,8 @@
                                     icon="fa-bars"
                                     type="object"
                                     invisible="move_type != 'entry' or not id or not has_reconciled_entries">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Reconciled Items</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Reconciled Items</span>
                                     </div>
                             </button>
                             <button name="open_created_caba_entries"
@@ -810,8 +810,8 @@
                                     icon="fa-usd"
                                     type="object"
                                     invisible="not tax_cash_basis_created_move_ids">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Cash Basis Entries</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Cash Basis Entries</span>
                                     </div>
                             </button>
                         </div>
@@ -874,7 +874,7 @@
                         <field name="show_update_fpos" invisible="1"/>
 
                         <div class="oe_title">
-                            <span class="o_form_label"><field name="move_type" readonly="1" invisible="move_type == 'entry'" nolabel="1"/></span>
+                            <span class="x_form_label"><field name="move_type" readonly="1" invisible="move_type == 'entry'" nolabel="1"/></span>
 
                             <div class="text-warning" invisible="not show_name_warning">The current highest number is <field class="oe_inline" name="highest_name"/>. You might want to put a higher number here.</div>
 
@@ -891,7 +891,7 @@
                                        invisible="move_type not in ('out_invoice', 'out_refund', 'out_receipt')"/>
                                 <label for="partner_id" string="Vendor" style="font-weight:bold;"
                                        invisible="move_type not in ('in_invoice', 'in_refund', 'in_receipt')"/>
-                                <div class="o_col" invisible="move_type not in ('out_invoice', 'out_refund', 'out_receipt', 'in_invoice', 'in_refund', 'in_receipt')">
+                                <div class="x_col" invisible="move_type not in ('out_invoice', 'out_refund', 'out_receipt', 'in_invoice', 'in_refund', 'in_receipt')">
                                     <field name="partner_id" widget="res_partner_many2one" nolabel="1"
                                            context="{
                                             'res_partner_search_mode': (context.get('default_move_type', 'entry') in ('out_invoice', 'out_refund', 'out_receipt') and 'customer') or (context.get('default_move_type', 'entry') in ('in_invoice', 'in_refund', 'in_receipt') and 'supplier') or False,
@@ -951,7 +951,7 @@
                                        readonly="state != 'draft'"/>
 
                                 <!-- Invoice payment terms (only invoices) + due date (only invoices / receipts) -->
-                                <div class="o_td_label" invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')">
+                                <div class="x_td_label" invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')">
                                     <label for="invoice_date_due" string="Due Date"
                                            invisible="invoice_payment_term_id"/>
                                     <label for="invoice_payment_term_id" string="Payment terms"
@@ -961,7 +961,7 @@
                                     <field name="invoice_date_due" force_save="1"
                                            placeholder="Date"
                                            invisible="invoice_payment_term_id"/>
-                                    <span class="o_form_label mx-3 oe_edit_only"
+                                    <span class="x_form_label mx-3 oe_edit_only"
                                           invisible="state != 'draft' or invoice_payment_term_id"> or </span>
                                     <field name="invoice_payment_term_id"
                                            context="{'example_date': invoice_date, 'example_amount': tax_totals['amount_total']}"
@@ -979,7 +979,7 @@
                                     <field name="journal_id"
                                         options="{'no_create': True, 'no_open': True}"
                                         readonly="posted_before and name not in (False, '', '/')"/>
-                                    <span class="oe_inline o_form_label mx-3"
+                                    <span class="oe_inline x_form_label mx-3"
                                           groups="base.group_multi_currency"
                                           invisible="move_type == 'entry'"> in </span>
                                     <field name="currency_id"
@@ -1069,7 +1069,7 @@
                                         <field name="company_currency_id" column_invisible="True"/>
                                         <field name="display_type" force_save="1" column_invisible="True"/>
                                     </tree>
-                                    <kanban class="o_kanban_mobile">
+                                    <kanban class="x_kanban_mobile">
                                         <!-- Displayed fields -->
                                         <field name="name"/>
                                         <field name="product_id"/>
@@ -1084,7 +1084,7 @@
                                         <field name="price_unit"/>
                                         <templates>
                                             <t t-name="kanban-box">
-                                                <div t-attf-class="oe_kanban_card oe_kanban_global_click ps-0 pe-0 {{ record.display_type.raw_value ? 'o_is_' + record.display_type.raw_value : '' }}">
+                                                <div t-attf-class="oe_kanban_card oe_kanban_global_click ps-0 pe-0 {{ record.display_type.raw_value ? 'x_is_' + record.display_type.raw_value : '' }}">
                                                     <t t-if="!['line_note', 'line_section'].includes(record.display_type.raw_value)">
                                                         <div class="row g-0">
                                                             <div class="col-2 pe-3">
@@ -1381,7 +1381,7 @@
                         </notebook>
                     </sheet>
                     <!-- Attachment preview -->
-                    <div class="o_attachment_preview"
+                    <div class="x_attachment_preview"
                          invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or state != 'draft'" />
                     <!-- Chatter -->
                     <div class="oe_chatter">
@@ -1402,12 +1402,12 @@
                     <templates>
                         <div t-name="activity-box" class="d-block">
                             <div class="d-flex justify-content-between">
-                                <field name="name" string="Entry Name" class="o_text_block o_text_bold"/>
+                                <field name="name" string="Entry Name" class="x_text_block x_text_bold"/>
                                 <div class="m-1"/>
                                 <field name="amount_total" widget="monetary"/>
                             </div>
                             <div class="d-flex justify-content-between">
-                                <field name="commercial_partner_id" string="Commercial Entity" class="o_text_block"/>
+                                <field name="commercial_partner_id" string="Commercial Entity" class="x_text_block"/>
                                 <div class="m-1"/>
                                 <field name="state" widget="badge" decoration-info="state == 'draft'" decoration-success="state == 'posted'"/>
                             </div>
@@ -1645,7 +1645,7 @@
             <field name="search_view_id" ref="view_account_move_filter"/>
             <field name="context">{'default_move_type': 'entry', 'search_default_posted':1, 'view_no_maturity': True}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a journal entry
               </p><p>
                 A journal entry consists of several journal items, each of
@@ -1663,7 +1663,7 @@
             <field name="domain">[('move_type', '=', 'out_invoice')]</field>
             <field name="context">{'default_move_type': 'out_invoice'}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a customer invoice
               </p><p>
                 Create invoices, register payments and keep track of the discussions with your customers.
@@ -1680,7 +1680,7 @@
             <field name="domain">[('move_type', '=', 'out_refund')]</field>
             <field name="context">{'default_move_type': 'out_refund', 'display_account_trust': True}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a credit note
               </p><p>
                 Note that the easiest way to create a credit note is to do it directly
@@ -1698,7 +1698,7 @@
             <field name="domain">[('move_type', '=', 'in_invoice')]</field>
             <field name="context">{'default_move_type': 'in_invoice', 'display_account_trust': True}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a vendor bill
               </p><p>
                 Create invoices, register payments and keep track of the discussions with your vendors.
@@ -1715,7 +1715,7 @@
             <field name="domain">[('move_type', '=', 'in_refund')]</field>
             <field name="context">{'default_move_type': 'in_refund'}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a vendor credit note
               </p><p>
                 Note that the easiest way to create a vendor credit note is to do it directly from the vendor bill.
@@ -1731,7 +1731,7 @@
             <field name="search_view_id" ref="view_account_move_line_payment_filter"/>
             <field name="domain">[('parent_state', '=', 'posted'), ('date_maturity', '!=', False), ('amount_residual', '&gt;', 0), ('account_id.reconcile', '=', True), ('journal_id.type', '=', 'sale')]</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Amounts to settle
                 </p><p>
                     Cool, it looks like you don't have any customer credit notes to pay.
@@ -1747,7 +1747,7 @@
             <field name="search_view_id" ref="view_account_move_line_payment_filter"/>
             <field name="domain">[('parent_state', '=', 'posted'), ('date_maturity', '!=', False), ('amount_residual', '&lt;', 0), ('account_id.reconcile', '=', True), ('journal_id.type', '=', 'purchase')]</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Amounts to settle
                 </p><p>
                     Cool, it looks like you don't have any vendor bills to pay.
@@ -1764,7 +1764,7 @@
             <field name="domain">[('move_type', '=', 'out_receipt')]</field>
             <field name="context">{'default_move_type': 'out_receipt'}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new sales receipt
               </p><p>
                 When the sale receipt is confirmed, you can record the customer
@@ -1782,7 +1782,7 @@
             <field name="domain">[('move_type', '=', 'in_receipt')]</field>
             <field name="context">{'default_move_type': 'in_receipt', 'display_account_trust': True}</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Register a new purchase receipt
               </p><p>
                 When the purchase receipt is confirmed, you can record the

@@ -2,7 +2,7 @@
 <templates>
     <t t-name="account.GroupedListTemplate">
         <t t-set="value" t-value="this.getValue()"/>
-        <table t-if="value.groups_vals.length" class="table table-sm o_list_table table table-sm table-hover table-striped o_list_table_grouped">
+        <table t-if="value.groups_vals.length" class="table table-sm x_list_table table table-sm table-hover table-striped x_list_table_grouped">
             <thead><tr>
                 <t t-foreach="value.options.columns" t-as="col" t-key="col_index">
                     <th t-out="col['label']" t-attf-class="{{col['class']}}"/>

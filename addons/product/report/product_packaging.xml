@@ -21,7 +21,7 @@
                                 </tr>
                                 <tr>
                                     <td>
-                                        <div class="o_row">
+                                        <div class="x_row">
                                             <strong>Qty: </strong>
                                             <strong><span t-field="packaging.qty">10</span></strong>
                                             <strong><span t-field="packaging.product_uom_id" groups="uom.group_uom">Units</span></strong>

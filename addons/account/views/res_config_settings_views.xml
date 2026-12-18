@@ -29,7 +29,7 @@
                                 <div class="content-group">
                                     <div class="mt16">
                                         <div>
-                                            <label for="chart_template" string="Package" class="col-2 o_light_label"/>
+                                            <label for="chart_template" string="Package" class="col-2 x_light_label"/>
                                             <field name="chart_template" readonly="has_accounting_entries" required="chart_template"/>
                                         </div>
                                         <div class="mt16">
@@ -46,17 +46,17 @@
                                 documentation="/applications/finance/accounting/taxation/taxes/default_taxes.html">
                                 <div class="content-group">
                                     <div class="row mt16">
-                                        <label string="Sales Tax" for="sale_tax_id" class="col-lg-3 o_light_label"/>
+                                        <label string="Sales Tax" for="sale_tax_id" class="col-lg-3 x_light_label"/>
                                         <field name="sale_tax_id" domain="[('type_tax_use', 'in', ('sale', 'all'))]"/>
                                     </div>
                                     <div class="row">
-                                        <label string="Purchase Tax" for="purchase_tax_id" class="col-lg-3 o_light_label"/>
+                                        <label string="Purchase Tax" for="purchase_tax_id" class="col-lg-3 x_light_label"/>
                                         <field name="purchase_tax_id" domain="[('type_tax_use', 'in', ('purchase', 'all'))]"/>
                                     </div>
                                 </div>
                             </setting>
                             <setting id="rounding_method" company_dependent="1" string="Rounding Method" help="How total tax amount is computed in orders and invoices" title="A rounding per line is advised if your prices are tax-included. That way, the sum of line subtotals equals the total with taxes.">
-                                <field name="tax_calculation_rounding_method" class="o_light_label mt16" widget="radio"/>
+                                <field name="tax_calculation_rounding_method" class="x_light_label mt16" widget="radio"/>
                             </setting>
                             <setting id="taxcloud_settings" string="TaxCloud" help="Compute tax rates based on U.S. ZIP codes"
                                 documentation="/applications/finance/accounting/taxation/taxes/taxcloud.html">
@@ -74,11 +74,11 @@
                                 <field name="tax_exigibility"/>
                                 <div class="content-group" invisible="not tax_exigibility" groups="account.group_account_user">
                                     <div class="row mt16">
-                                        <label for="tax_cash_basis_journal_id" class="col-lg-3 o_light_label"/>
+                                        <label for="tax_cash_basis_journal_id" class="col-lg-3 x_light_label"/>
                                         <field name="tax_cash_basis_journal_id"/>
                                     </div>
                                     <div class="row mt16">
-                                        <label for="account_cash_basis_base_account_id" class="col-lg-3 o_light_label"/>
+                                        <label for="account_cash_basis_base_account_id" class="col-lg-3 x_light_label"/>
                                         <field name="account_cash_basis_base_account_id"/>
                                     </div>
                                 </div>
@@ -92,7 +92,7 @@
                                 documentation="/applications/finance/accounting/others/multi_currency.html">
                                 <div class="content-group">
                                     <div class="row mt16">
-                                        <label for="currency_id" class="col-lg-3 o_light_label"/>
+                                        <label for="currency_id" class="col-lg-3 x_light_label"/>
                                         <field name="currency_id" options="{'no_create_edit': True, 'no_open': True}" context="{'active_test': False}"/>
                                         <field name="group_multi_currency" invisible="1"/>
                                     </div>
@@ -156,7 +156,7 @@
                                 <field name="use_invoice_terms"/>
                                 <div class="content-group" invisible="not use_invoice_terms">
                                     <div class="mt16">
-                                        <field name="terms_type" class="o_light_label" widget="radio"/>
+                                        <field name="terms_type" class="x_light_label" widget="radio"/>
                                         <div>
                                             <field name="invoice_terms"
                                                     invisible="terms_type == 'html'"
@@ -182,7 +182,7 @@
                                 <field name="account_use_credit_limit"/>
                                 <div class="content-group mt-2" invisible="not account_use_credit_limit">
                                     <div class="row">
-                                        <label for="account_default_credit_limit" class="col-lg-4 o_light_label"/>
+                                        <label for="account_default_credit_limit" class="col-lg-4 x_light_label"/>
                                         <field name="account_default_credit_limit"/>
                                     </div>
                                 </div>
@@ -247,15 +247,15 @@
                                 <setting invisible="not group_multi_currency" string="Post Exchange difference entries in:">
                                     <div class="content-group">
                                         <div class="row mt8">
-                                            <label for="currency_exchange_journal_id" class="col-lg-4 o_light_label" string="Journal" />
+                                            <label for="currency_exchange_journal_id" class="col-lg-4 x_light_label" string="Journal" />
                                             <field name="currency_exchange_journal_id"/>
                                         </div>
                                         <div class="row mt8">
-                                            <label for="income_currency_exchange_account_id" string="Gain" class="col-lg-4 o_light_label"/>
+                                            <label for="income_currency_exchange_account_id" string="Gain" class="col-lg-4 x_light_label"/>
                                             <field name="income_currency_exchange_account_id"/>
                                         </div>
                                         <div class="row mt8">
-                                            <label for="expense_currency_exchange_account_id" string="Loss" class="col-lg-4 o_light_label"/>
+                                            <label for="expense_currency_exchange_account_id" string="Loss" class="col-lg-4 x_light_label"/>
                                             <field name="expense_currency_exchange_account_id"/>
                                         </div>
                                     </div>
@@ -263,19 +263,19 @@
                                 <setting id="post_bank_transactions_and_payments_setting" string="Post bank transactions and payments in:">
                                     <div class="content-group">
                                         <div class="row mt8">
-                                            <label for="account_journal_suspense_account_id" class="col-lg-5 o_light_label"/>
+                                            <label for="account_journal_suspense_account_id" class="col-lg-5 x_light_label"/>
                                             <field name="account_journal_suspense_account_id"/>
                                         </div>
                                         <div class="row mt8">
-                                            <label for="account_journal_payment_debit_account_id" class="col-lg-5 o_light_label"/>
+                                            <label for="account_journal_payment_debit_account_id" class="col-lg-5 x_light_label"/>
                                             <field name="account_journal_payment_debit_account_id"/>
                                         </div>
                                         <div class="row mt8">
-                                            <label for="account_journal_payment_credit_account_id" class="col-lg-5 o_light_label"/>
+                                            <label for="account_journal_payment_credit_account_id" class="col-lg-5 x_light_label"/>
                                             <field name="account_journal_payment_credit_account_id"/>
                                         </div>
                                         <div class="row mt8">
-                                            <label for="transfer_account_id" class="col-lg-5 o_light_label"/>
+                                            <label for="transfer_account_id" class="col-lg-5 x_light_label"/>
                                             <field name="transfer_account_id"/>
                                         </div>
                                     </div>
@@ -284,11 +284,11 @@
                                          title="If empty, the discount will be discounted directly on the income/expense account. If set, discount on invoices will be realized in separate accounts.">
                                     <div class="content-group">
                                         <div class="row mt8">
-                                            <label for="account_discount_expense_allocation_id" class="col-lg-5 o_light_label" string="Customer Invoices"/>
+                                            <label for="account_discount_expense_allocation_id" class="col-lg-5 x_light_label" string="Customer Invoices"/>
                                             <field name="account_discount_expense_allocation_id" placeholder="Same Account"/>
                                         </div>
                                         <div class="row mt8">
-                                            <label for="account_discount_income_allocation_id" class="col-lg-5 o_light_label" string="Vendor Bills"/>
+                                            <label for="account_discount_income_allocation_id" class="col-lg-5 x_light_label" string="Vendor Bills"/>
                                             <field name="account_discount_income_allocation_id" placeholder="Same Account"/>
                                         </div>
                                     </div>
@@ -296,11 +296,11 @@
                                 <setting string="Post discounts in:">
                                     <div class="content-group">
                                         <div class="row mt8">
-                                            <label for="account_journal_early_pay_discount_gain_account_id" class="col-lg-5 o_light_label"/>
+                                            <label for="account_journal_early_pay_discount_gain_account_id" class="col-lg-5 x_light_label"/>
                                             <field name="account_journal_early_pay_discount_gain_account_id"/>
                                         </div>
                                         <div class="row mt8">
-                                            <label for="account_journal_early_pay_discount_loss_account_id" class="col-lg-5 o_light_label"/>
+                                            <label for="account_journal_early_pay_discount_loss_account_id" class="col-lg-5 x_light_label"/>
                                             <field name="account_journal_early_pay_discount_loss_account_id"/>
                                         </div>
                                     </div>
@@ -351,11 +351,11 @@
                         </block>
                         <field name="is_account_peppol_eligible" invisible="1"/>
                         <block title="PEPPOL Electronic Document Invoicing" id="peppol" invisible="not is_account_peppol_eligible">
-                            <div id="account_peppol_install" class="col-12 col-lg-12 o_setting_box">
-                                <div class="o_setting_left_pane">
+                            <div id="account_peppol_install" class="col-12 col-lg-12 x_setting_box">
+                                <div class="x_setting_left_pane">
                                     <field name="module_account_peppol" readonly="False"/>
                                 </div>
-                                <div class="o_setting_right_pane">
+                                <div class="x_setting_right_pane">
                                     <label for="module_account_peppol" string="Enable PEPPOL"/>
                                     <div class="text-muted">
                                         Allow sending and receiving invoices through the PEPPOL network

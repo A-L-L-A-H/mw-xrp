@@ -12,7 +12,7 @@
                     <field name="pls_fields" widget="many2many_tags" placeholder="Extra fields..."/>
                 </p>
                 <p>
-                    Consider leads created as of the: <field name="pls_start_date" class="o_field_highlight"/>
+                    Consider leads created as of the: <field name="pls_start_date" class="x_field_highlight"/>
                 </p>
                 <footer>
                     <button name="action_update_crm_lead_probabilities" type="object"

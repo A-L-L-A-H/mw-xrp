@@ -20,7 +20,7 @@
                 <script type="text/javascript">
                     document.addEventListener('DOMContentLoaded', () => {
                         if (window.self !== window.top) {
-                            document.body.classList.add("o_in_iframe", "container-fluid");
+                            document.body.classList.add("x_in_iframe", "container-fluid");
                             document.body.classList.remove("container");
                         }
                     });
@@ -60,7 +60,7 @@
                     **/
 
                     /** The footers are not at the bottom of the page, so we push them down. **/
-                    .o_background_footer, .o_standard_footer, .o_boxed_footer, .o_clean_footer {
+                    .x_background_footer, .x_standard_footer, .x_boxed_footer, .x_clean_footer {
                         position: absolute;
                         bottom: 0;
                         left:50px;
@@ -68,7 +68,7 @@
                         font-size: 0.8rem
                     }
                     /** Avoid image overflowing and creating a scrollbar **/
-                    .o_background_header {
+                    .x_background_header {
                         min-width: initial !important;
                     }
 
@@ -119,7 +119,7 @@
                            <div itemprop="address" itemscope="itemscope"
                                 itemtype="http://schema.org/PostalAddress">
                                <div class="d-flex align-items-baseline">
-                                   <span class="w-100 o_force_ltr" itemprop="streetAddress">77 Santa Barbara
+                                   <span class="w-100 x_force_ltr" itemprop="streetAddress">77 Santa Barbara
                                        Rd<br/>Pleasant Hill CA 94523<br/>United States</span>
                                </div>
                            </div>
@@ -140,7 +140,7 @@
                                <p class="m-0">08/07/2020</p>
                            </div>
                        </div>
-                       <table class="table table-sm o_main_table table-borderless" name="invoice_line_table">
+                       <table class="table table-sm x_main_table table-borderless" name="invoice_line_table">
                            <thead>
                                <tr>
                                    <th name="th_description" class="text-start"><span>Description</span></th>
@@ -165,7 +165,7 @@
                                    <td class="text-end d-md-table-cell">
                                        <span id="line_tax_ids">Tax 15%</span>
                                    </td>
-                                   <td class="text-end o_price_total">
+                                   <td class="text-end x_price_total">
                                        <span class="text-nowrap">$ <span class="oe_currency_value">7,500.00</span></span>
                                    </td>
                                </tr>
@@ -181,7 +181,7 @@
                                    <td class="text-end d-md-table-cell">
                                        <span id="line_tax_ids">Tax 15%</span>
                                    </td>
-                                   <td class="text-end o_price_total">
+                                   <td class="text-end x_price_total">
                                        <span class="text-nowrap">$ <span class="oe_currency_value">11,750.00</span></span>
                                    </td>
                                </tr>
@@ -191,7 +191,7 @@
                            <div id="total" class="clearfix row">
                                <div class="ms-auto">
                                    <table class="table table-sm table-borderless" style="page-break-inside: avoid; position:relative;">
-                                       <tbody><tr class="border-black o_subtotal" style="">
+                                       <tbody><tr class="border-black x_subtotal" style="">
                                            <td><strong>Untaxed Amount</strong></td>
                                            <td class="text-end">
                                                <span>$ <span class="oe_currency_value">19,250.00</span></span>
@@ -199,11 +199,11 @@
                                        </tr>
                                            <tr style="">
                                                <td><span class="text-nowrap">Tax 15%</span></td>
-                                               <td class="text-end o_price_total">
+                                               <td class="text-end x_price_total">
                                                    <span class="text-nowrap">$ 2,887.50</span>
                                                </td>
                                            </tr>
-                                           <tr class="border-black o_total">
+                                           <tr class="border-black x_total">
                                                <td><strong>Total</strong></td>
                                                <td class="text-end">
                                                    <span class="text-nowrap">$ <span class="oe_currency_value">
@@ -306,8 +306,8 @@
     </template>
 
     <template id="external_layout_striped">
-        <div t-attf-class="o_company_#{company.id}_layout header" t-att-style="report_header_style">
-            <div class="o_background_header">
+        <div t-attf-class="x_company_#{company.id}_layout header" t-att-style="report_header_style">
+            <div class="x_background_header">
             <div class="float-end">
                 <div class="mt0 text-end h3" t-if="company.report_header" t-field="company.report_header">Company tagline</div>
             </div>
@@ -341,12 +341,12 @@
 
         <t t-set="layout_background_url"
             t-value="'data:image/png;base64,%s' % company.layout_background_image.decode('utf-8') if company.layout_background_image and company.layout_background == 'Custom' else '/base/static/img/bg_background_template.jpg' if company.layout_background == 'Geometric' else ''" />
-        <div t-attf-class="o_company_#{company.id}_layout article o_report_layout_striped {{  'o_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
+        <div t-attf-class="x_company_#{company.id}_layout article x_report_layout_striped {{  'x_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
             <t t-call="web.address_layout"/>
             <t t-out="0"/>
         </div>
 
-        <div t-attf-class="o_company_#{company.id}_layout footer o_background_footer">
+        <div t-attf-class="x_company_#{company.id}_layout footer x_background_footer">
             <div class="text-center">
                 <ul class="list-inline">
                     <div t-field="company.report_footer"/>
@@ -365,8 +365,8 @@
     </template>
 
     <template id="external_layout_boxed">
-        <div t-attf-class="header o_company_#{company.id}_layout" t-att-style="report_header_style">
-            <div class="o_boxed_header">
+        <div t-attf-class="header x_company_#{company.id}_layout" t-att-style="report_header_style">
+            <div class="x_boxed_header">
             <div class="row mb8">
                 <div class="col-6">
                     <img t-if="company.logo" t-att-src="image_data_uri(company.logo)" alt="Logo"/>
@@ -405,7 +405,7 @@
 
         <t t-set="layout_background_url"
             t-value="'data:image/png;base64,%s' % company.layout_background_image.decode('utf-8') if company.layout_background_image and company.layout_background == 'Custom' else '/base/static/img/bg_background_template.jpg' if company.layout_background == 'Geometric' else ''" />
-        <div t-attf-class="article o_report_layout_boxed o_company_#{company.id}_layout {{  'o_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
+        <div t-attf-class="article x_report_layout_boxed x_company_#{company.id}_layout {{  'x_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
             <div class="pt-5">
                 <!-- This div ensures that the address is not cropped by the header. -->
                 <t t-call="web.address_layout"/>
@@ -413,7 +413,7 @@
             <t t-out="0"/>
         </div>
 
-        <div t-attf-class="footer o_boxed_footer o_company_#{company.id}_layout">
+        <div t-attf-class="footer x_boxed_footer x_company_#{company.id}_layout">
             <div class="text-center">
                 <div t-field="company.report_footer">Company Report Footer</div>
                 <div t-if="report_type == 'pdf'">
@@ -427,8 +427,8 @@
     </template>
 
     <template id="external_layout_bold">
-        <div t-attf-class="header o_company_#{company.id}_layout" t-att-style="report_header_style">
-            <div class="o_clean_header">
+        <div t-attf-class="header x_company_#{company.id}_layout" t-att-style="report_header_style">
+            <div class="x_clean_header">
                 <div class="row">
                     <div class="col-6">
                         <img t-if="company.logo" t-att-src="image_data_uri(company.logo)" alt="Logo"/>
@@ -462,12 +462,12 @@
 
         <t t-set="layout_background_url"
             t-value="'data:image/png;base64,%s' % company.layout_background_image.decode('utf-8') if company.layout_background_image and company.layout_background == 'Custom' else '/base/static/img/bg_background_template.jpg' if company.layout_background == 'Geometric' else ''" />
-        <div t-attf-class="article o_report_layout_bold o_company_#{company.id}_layout {{  'o_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
+        <div t-attf-class="article x_report_layout_bold x_company_#{company.id}_layout {{  'x_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
             <t t-call="web.address_layout"/>
             <t t-out="0"/>
         </div>
 
-        <div t-attf-class="footer o_clean_footer o_company_#{company.id}_layout">
+        <div t-attf-class="footer x_clean_footer x_company_#{company.id}_layout">
             <div class="row">
                 <div class="col-4">
                     <span t-field="company.report_footer"/>
@@ -489,7 +489,7 @@
     </template>
 
     <template id="external_layout_standard">
-        <div t-attf-class="header o_company_#{company.id}_layout" t-att-style="report_header_style">
+        <div t-attf-class="header x_company_#{company.id}_layout" t-att-style="report_header_style">
             <div class="row">
                 <div class="col-3 mb4">
                     <img t-if="company.logo" t-att-src="image_data_uri(company.logo)" style="max-height: 45px;" alt="Logo"/>
@@ -530,7 +530,7 @@
 
         <t t-set="layout_background_url"
             t-value="'data:image/png;base64,%s' % company.layout_background_image.decode('utf-8') if company.layout_background_image and company.layout_background == 'Custom' else '/base/static/img/bg_background_template.jpg' if company.layout_background == 'Geometric' else ''" />
-        <div t-attf-class="article o_report_layout_standard o_company_#{company.id}_layout {{  'o_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
+        <div t-attf-class="article x_report_layout_standard x_company_#{company.id}_layout {{  'x_report_layout_background' if company.layout_background in ['Geometric', 'Custom']  else  '' }}" t-attf-style="{{ 'background-image: url(%s);' % layout_background_url if layout_background_url else '' }}" t-att-data-oe-model="o and o._name" t-att-data-oe-id="o and o.id" t-att-data-oe-lang="o and o.env.context.get('lang')">
             <div class="pt-5">
                 <!-- This div ensures that the address is not cropped by the header. -->
                 <t t-call="web.address_layout"/>
@@ -538,7 +538,7 @@
             <t t-out="0"/>
         </div>
 
-        <div t-attf-class="footer o_standard_footer o_company_#{company.id}_layout">
+        <div t-attf-class="footer x_standard_footer x_company_#{company.id}_layout">
             <div class="text-center" style="border-top: 1px solid black;">
                 <ul class="list-inline mb4">
                     <div t-field="company.report_footer"/>
@@ -664,10 +664,10 @@
             <t t-set="primary" t-value="company.primary_color or 'black'" />
             <t t-set="secondary" t-value="company.secondary_color or 'black'" />
             <t t-set="layout" t-value="company.external_report_layout_id.key or 'web.external_layout_standard'" />
-                .o_company_<t t-esc='company.id'/>_layout {
+                .x_company_<t t-esc='company.id'/>_layout {
                 font-family: <t t-esc="font" />;
             <t t-if="layout == 'web.external_layout_striped'">
-                &amp;.o_report_layout_striped {
+                &amp;.x_report_layout_striped {
                    strong {
                         color: <t t-esc='secondary'/>;
                     }
@@ -682,8 +682,8 @@
                 div#total table, .totals_taxes_company_currency table {
                     &amp;:first-child,
                     &amp;:last-child,
-                    &amp;.o_subtotal,
-                    &amp;.o_total {
+                    &amp;.x_subtotal,
+                    &amp;.x_total {
                         strong {
                             color: <t t-esc='primary'/>;
                         }
@@ -691,7 +691,7 @@
                 }
             </t>
             <t t-elif="layout == 'web.external_layout_boxed'">
-                &amp;.o_report_layout_boxed {
+                &amp;.x_report_layout_boxed {
                     #total strong {
                         color: <t t-esc='primary'/>;
                     }
@@ -711,11 +711,11 @@
                             }
                         }
                         tbody tr td {
-                            &amp;.o_line_section td {
+                            &amp;.x_line_section td {
                                     background-color: rgba(<t t-esc='primary'/>, 0.7);
                                 }
                             &amp;.is-subtotal,
-                                td.o_price_total {
+                                td.x_price_total {
                                     background-color: rgba(<t t-esc='secondary'/>, 0.1);
                                 }
                         }
@@ -724,14 +724,14 @@
                 .row > div > table,
                 div#total table, .totals_taxes_company_currency table {
                     tr {
-                        &amp;.o_total td {
+                        &amp;.x_total td {
                             background-color: rgba(<t t-esc='primary'/>, 0.9);
                         }
                     }
                 }
             </t>
             <t t-elif="layout == 'web.external_layout_bold'" >
-                &amp;.o_clean_footer {
+                &amp;.x_clean_footer {
                     border-top: 3px solid <t t-esc='secondary'/>;
                     h4 {
                         color: <t t-esc='secondary'/>;
@@ -741,7 +741,7 @@
                         background-color: <t t-esc='secondary'/>;
                     }
                 }
-                &amp;.o_report_layout_bold {
+                &amp;.x_report_layout_bold {
                     h1, h2, h3 {
                         color: <t t-esc='primary'/>;
                     }
@@ -769,7 +769,7 @@
                 }
             </t>
             <t t-elif="layout == 'web.external_layout_standard'">
-                &amp;.o_report_layout_standard {
+                &amp;.x_report_layout_standard {
                     h2 {
                         color: <t t-esc='primary'/>;
                     }

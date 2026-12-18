@@ -1,24 +1,24 @@
-.o_base_automation_actions_field,
-.o_base_automation_kanban_view {
-    .o_kanban_ungrouped {
+.x_base_automation_actions_field,
+.x_base_automation_kanban_view {
+    .x_kanban_ungrouped {
         padding: 0;
 
-        .o_kanban_record {
+        .x_kanban_record {
             width: 100%;
             margin: 0;
 
-            &.o_kanban_ghost {
+            &.x_kanban_ghost {
                 display: none;
             }
 
         }
         @include media-breakpoint-up(md) {
-            .o_automation_base_info {
+            .x_automation_base_info {
                 width: 25%;
                 min-width: 200px;
                 min-height: 90px
             };
-            .o_automation_actions {
+            .x_automation_actions {
                 display: flex !important;
             }
         }
@@ -26,12 +26,12 @@
     }
 }
 
-.o_base_automation_actions_field .o_kanban_ghost {
+.x_base_automation_actions_field .x_kanban_ghost {
     display: none;
 }
 
-.o_base_automation_kanban_view {
-    .o_kanban_grouped .row {
+.x_base_automation_kanban_view {
+    .x_kanban_grouped .row {
         flex-direction: column !important;
         gap: 0.5rem !important;
 
@@ -44,18 +44,18 @@
         }
     }
 
-    .o_kanban_ungrouped .o_kanban_record .oe_kanban_global_click {
+    .x_kanban_ungrouped .x_kanban_record .oe_kanban_global_click {
         border-top: 0;
         display: flex;
         align-items: center;
 
-        .o_widget_web_ribbon {
+        .x_widget_web_ribbon {
             align-self: flex-start;
         }
     }
 }
 
-.o_field_base_automation_trigger_selection select {
+.x_field_base_automation_trigger_selection select {
     option, optgroup {
         background-color: $dropdown-bg;
     }

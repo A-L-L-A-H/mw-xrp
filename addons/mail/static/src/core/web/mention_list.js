@@ -80,7 +80,7 @@ export class MentionList extends Component {
                     return {
                         label: suggestion.name,
                         partner: suggestion,
-                        classList: "o-mail-Composer-suggestion",
+                        classList: "x-mail-Composer-suggestion",
                     };
                 });
                 break;
@@ -90,7 +90,7 @@ export class MentionList extends Component {
                     return {
                         label: suggestion.displayName,
                         thread: suggestion,
-                        classList: "o-mail-Composer-suggestion",
+                        classList: "x-mail-Composer-suggestion",
                     };
                 });
                 break;

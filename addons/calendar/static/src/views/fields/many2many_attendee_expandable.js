@@ -20,8 +20,8 @@ export class Many2ManyAttendeeExpandable extends Many2ManyAttendee {
 
         if (!this.env.isSmall) {
             useEffect(() => {
-                const popover = document.querySelector(".o_field_many2manyattendeeexpandable")
-                    .closest(".o_popover");
+                const popover = document.querySelector(".x_field_many2manyattendeeexpandable")
+                    .closest(".x_popover");
                 const target = document.querySelector(`.fc-event[data-event-id="${this.props.record.resId}"]`);
                 reposition(popover, target, { position: "right", margin: 0 });
             }, () => [ this.state.expanded ]);

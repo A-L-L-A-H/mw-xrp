@@ -12,7 +12,7 @@ import { sprintf } from "@web/core/utils/strings";
 import { Domain } from "@web/core/domain";
 import { constructDateRange, QUARTER_OPTIONS } from "@web/search/utils/dates";
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 import { CommandResult } from "@spreadsheet/o_spreadsheet/cancelled_reason";
 
 import { isEmpty } from "@spreadsheet/helpers/helpers";

@@ -4,11 +4,11 @@
         <t t-call="web.html_container">
             <t t-foreach="docs" t-as="o">
                 <t t-call="web.external_layout">
-                    <div class="page o_content_pdf">
+                    <div class="page x_content_pdf">
                         <div class="oe_structure"></div>
                         <h2>Expenses Report</h2>
                         <h3><span t-out="o.name">Business Trip</span></h3>
-                        <div class="row o_header">
+                        <div class="row x_header">
                             <div class="col-6">
                                 <div class="row">
                                     <div class="col-3 fw-bold"><span>Employee:</span> </div>
@@ -32,7 +32,7 @@
                         </div>
                         <div class="oe_structure"></div>
 
-                        <table class="o_table">
+                        <table class="x_table">
                             <thead>
                                 <tr>
                                     <th class="text-start">Date</th>
@@ -48,7 +48,7 @@
                             <tbody>
                                 <tr t-foreach="o.expense_line_ids" t-as="line">
                                     <td class="text-start"><span t-field="line.date"></span></td>
-                                    <td t-att-class="'text-start' + (' o_overflow' if len(line.name) > 30 else '')">
+                                    <td t-att-class="'text-start' + (' x_overflow' if len(line.name) > 30 else '')">
                                         <span t-field="line.name">Flight Ticket</span>
                                     </td>
                                     <td class="text-end"><span t-field="line.price_unit">$100.00</span></td>
@@ -67,10 +67,10 @@
                             </tbody>
                         </table>
                         <div class="oe_structure"></div>
-                        <div class="row justify-content-end o_total">
+                        <div class="row justify-content-end x_total">
                             <div class="col-4">
                                 <div class="oe_structure"></div>
-                                <table class="o_subtable">
+                                <table class="x_subtable">
                                     <tbody>
                                         <tr>
                                             <td>Untaxed Amount</td>
@@ -104,7 +104,7 @@
                     <div class="oe_structure"></div>
                     <div t-if="attachment and attachment.mimetype != 'application/pdf'">
                         <h3> <span t-out="attachment.res_name">Attachment Name</span> </h3>
-                        <img t-att-src="attachment.image_src" class="o_attachment_pdf"/>
+                        <img t-att-src="attachment.image_src" class="x_attachment_pdf"/>
                     </div>
                 </t>
             </t>

@@ -12,7 +12,7 @@
                             <field name="digest_emails"/>
                             <div class="content-group" invisible="not digest_emails">
                                 <div class="mt16">
-                                    <label for="digest_id" class="o_light_label mr8"/>
+                                    <label for="digest_id" class="x_light_label mr8"/>
                                     <field name="digest_id" class="oe_inline"/>
                                 </div>
                                 <div class="mt8">

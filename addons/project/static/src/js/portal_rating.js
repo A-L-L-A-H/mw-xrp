@@ -4,7 +4,7 @@ import publicWidget from '@web/legacy/js/public/public_widget';
 import { parseDate } from '@web/core/l10n/dates';
 
 publicWidget.registry.ProjectRatingImage = publicWidget.Widget.extend({
-    selector: '.o_portal_project_rating .o_rating_image',
+    selector: '.x_portal_project_rating .x_rating_image',
 
     /**
      * @override

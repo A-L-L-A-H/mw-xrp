@@ -27,7 +27,7 @@
                             <field name="attendance_kiosk_use_pin"/>
                         </setting>
                         <setting title="Kiosk Mode Adress" help="Use this url to access your kiosk mode from any device. Warning, anybody with the link can access your kiosk.">
-                            <field name="attendance_kiosk_url" class="o_hr_kiosk_url_media w-100" style="width:100% !important;" widget="CopyClipboardURL"/>
+                            <field name="attendance_kiosk_url" class="x_hr_kiosk_url_media w-100" style="width:100% !important;" widget="CopyClipboardURL"/>
                             <br/>
                             <span>
                                 If your address is compromised, you can refresh it to generate a new one.
@@ -41,11 +41,11 @@
                             <field name="hr_attendance_overtime"/>
                             <div class="mt16" invisible="not hr_attendance_overtime" required="hr_attendance_overtime">
                                 <div class="mt16 row" title="Count of extra hours is considered from this date. Potential extra hours prior to this date are not considered.">
-                                    <label for="overtime_start_date" string="Start from" class="o_light_label col-lg-3"/>
+                                    <label for="overtime_start_date" string="Start from" class="x_light_label col-lg-3"/>
                                     <field name="overtime_start_date" class="col-lg-3 w-75" required="hr_attendance_overtime" />
                                 </div>
                                 <br/>
-                                <label for="overtime_company_threshold" class="o_form_label">
+                                <label for="overtime_company_threshold" class="x_form_label">
                                     Tolerance Time In Favor Of Company
                                 </label>
                                 <div class="text-muted">
@@ -55,7 +55,7 @@
                                     required="hr_attendance_overtime" style="width: 10%; min-width: 4rem;"/><span> Minutes</span>
                                 <br/>
                                 <br/>
-                                <label for="overtime_employee_threshold" class="o_form_label">
+                                <label for="overtime_employee_threshold" class="x_form_label">
                                     Tolerance Time In Favor Of Employee
                                 </label>
                                 <div class="text-muted">

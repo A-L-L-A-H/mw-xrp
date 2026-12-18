@@ -13,7 +13,7 @@
                     Are you sure you want to perform the following update on those <t t-esc="props.nbValidRecords"/> records?
                 </p>
                 <div class="table-responsive">
-                    <table class="o_modal_changes">
+                    <table class="x_modal_changes">
                         <tbody>
                             <t t-foreach="props.fields" t-as="field" t-key="field_index">
                                 <tr>

@@ -61,7 +61,7 @@ class FormatAddressMixin(models.AbstractModel):
         address_format = self.env.company.country_id.address_format
         if address_view_id and not self._context.get('no_address_format') and (not address_view_id.model or address_view_id.model == self._name):
             #render the partner address accordingly to address_view_id
-            for address_node in arch.xpath("//div[hasclass('o_address_format')]"):
+            for address_node in arch.xpath("//div[hasclass('x_address_format')]"):
                 Partner = self.env['res.partner'].with_context(no_address_format=True)
                 sub_arch, _sub_view = Partner._get_view(address_view_id.id, 'form')
                 #if the model is different than res.partner, there are chances that the view won't work
@@ -71,7 +71,7 @@ class FormatAddressMixin(models.AbstractModel):
                         self.env['ir.ui.view'].postprocess_and_fields(sub_arch, model=self._name)
                     except ValueError:
                         return arch
-                new_address_node = sub_arch.find('.//div[@class="o_address_format"]')
+                new_address_node = sub_arch.find('.//div[@class="x_address_format"]')
                 if new_address_node is not None:
                     sub_arch = new_address_node
                 address_node.getparent().replace(address_node, sub_arch)
@@ -81,7 +81,7 @@ class FormatAddressMixin(models.AbstractModel):
             city_line = [self._extract_fields_from_address(line) for line in address_format.split('\n') if 'city' in line]
             if city_line:
                 field_order = city_line[0]
-                for address_node in arch.xpath("//div[hasclass('o_address_format')]"):
+                for address_node in arch.xpath("//div[hasclass('x_address_format')]"):
                     first_field = field_order[0] if field_order[0] not in ('state_code', 'state_name') else 'state_id'
                     concerned_fields = {'zip', 'city', 'state_id'} - {first_field}
                     current_field = address_node.find(f".//field[@name='{first_field}']")

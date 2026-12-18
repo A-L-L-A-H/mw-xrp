@@ -24,7 +24,7 @@ function compileChatter(node, params) {
         projectSharingId: params.projectSharingId,
     });
     const chatterContainerHookXml = createElement('div');
-    chatterContainerHookXml.classList.add("o-mail-ChatterContainer", 'o-mail-Form-chatter');
+    chatterContainerHookXml.classList.add("x-mail-ChatterContainer", 'x-mail-Form-chatter');
     append(chatterContainerHookXml, chatterContainerXml);
     return chatterContainerHookXml;
 }
@@ -37,12 +37,12 @@ export class ProjectSharingChatterCompiler extends ViewCompiler {
 
     compile(node, params) {
         const res = super.compile(node, params).children[0];
-        const chatterContainerHookXml = res.querySelector(".o-mail-Form-chatter");
+        const chatterContainerHookXml = res.querySelector(".x-mail-Form-chatter");
         if (chatterContainerHookXml) {
             setAttributes(chatterContainerHookXml, {
                 "t-if": `__comp__.uiService.size >= ${SIZES.XXL}`,
             });
-            chatterContainerHookXml.classList.add('overflow-x-hidden', 'overflow-y-auto', 'o-aside', 'h-100', 'd-none');
+            chatterContainerHookXml.classList.add('overflow-x-hidden', 'overflow-y-auto', 'x-aside', 'h-100', 'd-none');
         }
         return res;
     }
@@ -83,14 +83,14 @@ registry.category("form_compilers").add("portal_chatter_compiler", {
 patch(FormCompiler.prototype, {
     compile(node, params) {
         const res = super.compile(node, params);
-        const chatterContainerHookXml = res.querySelector('.o-mail-Form-chatter');
+        const chatterContainerHookXml = res.querySelector('.x-mail-Form-chatter');
         if (!chatterContainerHookXml) {
             return res; // no chatter, keep the result as it is
         }
-        if (chatterContainerHookXml.parentNode.classList.contains('o_form_sheet')) {
+        if (chatterContainerHookXml.parentNode.classList.contains('x_form_sheet')) {
             return res; // if chatter is inside sheet, keep it there
         }
-        const formSheetBgXml = res.querySelector('.o_form_sheet_bg');
+        const formSheetBgXml = res.querySelector('.x_form_sheet_bg');
         const parentXml = formSheetBgXml && formSheetBgXml.parentNode;
         if (!parentXml) {
             return res; // miss-config: a sheet-bg is required for the rest
@@ -98,7 +98,7 @@ patch(FormCompiler.prototype, {
         // after sheet bg (standard position, below form)
         setAttributes(chatterContainerHookXml, {
             't-att-class': `{
-                'overflow-x-hidden overflow-y-auto o-aside h-100': __comp__.uiService.size >= ${SIZES.XXL},
+                'overflow-x-hidden overflow-y-auto x-aside h-100': __comp__.uiService.size >= ${SIZES.XXL},
                 'px-3 py-0': __comp__.uiService.size < ${SIZES.XXL},
             }`,
         });

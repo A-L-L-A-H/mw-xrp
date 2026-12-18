@@ -26,7 +26,7 @@ class RemoveButton extends Component {
         this.props.remove();
     }
 }
-RemoveButton.template = xml`<i class="fa fa-trash o_existing_attachment_remove position-absolute top-0 end-0 p-2 bg-white-25 cursor-pointer opacity-0 opacity-100-hover z-index-1 transition-base" t-att-title="removeTitle" role="img" t-att-aria-label="removeTitle" t-on-click="this.remove"/>`;
+RemoveButton.template = xml`<i class="fa fa-trash x_existing_attachment_remove position-absolute top-0 end-0 p-2 bg-white-25 cursor-pointer opacity-0 opacity-100-hover z-index-1 transition-base" t-att-title="removeTitle" role="img" t-att-aria-label="removeTitle" t-on-click="this.remove"/>`;
 
 export class AttachmentError extends Component {
     setup() {
@@ -181,7 +181,7 @@ export class FileSelector extends Component {
             () => {
                 // Updating the scroll button each time the attachments change.
                 // Hiding the "Load more" button to prevent it from flickering.
-                this.loadMoreButtonRef.el.classList.add("o_hide_loading");
+                this.loadMoreButtonRef.el.classList.add("x_hide_loading");
                 this.state.canScrollAttachments = false;
                 this.debouncedScrollUpdate();
             },
@@ -328,7 +328,7 @@ export class FileSelector extends Component {
         const modalEl = this.props.modalRef.el.querySelector("main.modal-body");
         const modalBottom = modalEl.getBoundingClientRect().bottom;
         this.state.canScrollAttachments = loadMoreTop >= modalBottom;
-        this.loadMoreButtonRef.el.classList.remove("o_hide_loading");
+        this.loadMoreButtonRef.el.classList.remove("x_hide_loading");
     }
 
     /**
@@ -350,7 +350,7 @@ export class FileSelector extends Component {
      */
     handleScrollAttachments() {
         let scrollToEl = this.loadMoreButtonRef.el;
-        const attachmentEls = [...this.existingAttachmentsRef.el.querySelectorAll(".o_existing_attachment_cell")];
+        const attachmentEls = [...this.existingAttachmentsRef.el.querySelectorAll(".x_existing_attachment_cell")];
         const firstHiddenAttachmentEl = attachmentEls.find(el => this.isAttachmentHidden(el));
         if (firstHiddenAttachmentEl) {
             const attachmentBottom = firstHiddenAttachmentEl.getBoundingClientRect().bottom;

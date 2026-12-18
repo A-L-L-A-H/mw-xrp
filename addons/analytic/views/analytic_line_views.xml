@@ -46,7 +46,7 @@
         <field name="view_id" ref="view_account_analytic_line_tree"/>
         <field name="search_view_id" ref="view_account_analytic_line_filter"/>
         <field name="help" type="html">
-            <p class="o_view_nocontent_empty_folder">
+            <p class="x_view_nocontent_empty_folder">
                 No activity yet on this account
             </p><p>
                 In XRP, sales orders and projects are implemented using
@@ -120,7 +120,7 @@
         <field name="name">account.analytic.line.kanban</field>
         <field name="model">account.analytic.line</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_mobile">
+            <kanban class="x_kanban_mobile">
                 <field name="date"/>
                 <field name="name"/>
                 <field name="account_id"/>
@@ -161,7 +161,7 @@
         <field name="view_id" ref="view_account_analytic_line_tree"/>
         <field name="search_view_id" ref="analytic.view_account_analytic_line_filter"/>
         <field name="help" type="html">
-            <p class="o_view_nocontent_empty_folder">
+            <p class="x_view_nocontent_empty_folder">
                No activity yet
             </p><p>
                 In XRP, sales orders and projects are implemented using

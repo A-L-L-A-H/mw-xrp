@@ -47,7 +47,7 @@ paymentForm.include({
         this._setPaymentFlow('direct');
 
         // Extract and deserialize the inline form values.
-        const radio = document.querySelector('input[name="o_payment_radio"]:checked');
+        const radio = document.querySelector('input[name="x_payment_radio"]:checked');
         const inlineFormValues = JSON.parse(radio.dataset['adyenInlineFormValues']);
         const formattedAmount = inlineFormValues['formatted_amount'];
 
@@ -132,7 +132,7 @@ paymentForm.include({
             });
         }
         const inlineForm = this._getInlineForm(radio);
-        const adyenContainer = inlineForm.querySelector('[name="o_adyen_component_container"]');
+        const adyenContainer = inlineForm.querySelector('[name="x_adyen_component_container"]');
         this.adyenComponents[paymentOptionId] = createComponent(
             inlineFormValues['adyen_pm_code'],
             this.adyenCheckout,

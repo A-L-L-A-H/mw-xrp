@@ -36,7 +36,7 @@ export class ModelFieldSelector extends Component {
         this.loadPathDescription = useLoadPathDescription();
         const loadFieldInfo = useLoadFieldInfo();
         this.popover = usePopover(this.constructor.components.Popover, {
-            popoverClass: "o_popover_field_selector",
+            popoverClass: "x_popover_field_selector",
             onClose: async () => {
                 if (this.newPath !== null) {
                     const fieldInfo = await loadFieldInfo(this.props.resModel, this.newPath);

@@ -12,7 +12,7 @@
             t-att-type="props.inputType" 
             t-att-placeholder="props.placeholder" 
             inputmode="numeric" 
-            class="o_input" 
+            class="x_input" 
             autocomplete="off"
             t-att-step="props.step" />
     </t>

@@ -8,8 +8,8 @@
     <template id="mail_groups" name="Mailing Lists">
         <t t-call="portal.portal_layout">
             <div class="oe_structure oe_empty">
-                <section class="o_mg_page_description mt0 mb0">
-                    <div class="o_we_bg_filter" style="background-color: rgba(1, 126, 132, 0.8) !important">
+                <section class="x_mg_page_description mt0 mb0">
+                    <div class="x_we_bg_filter" style="background-color: rgba(1, 126, 132, 0.8) !important">
                         <!-- Color filter effect that can be edited by the website editor -->
                     </div>
                     <div class="container w-100 h-100 text-light p-5">
@@ -26,8 +26,8 @@
                     <t t-set="group" t-value="group_data['group']"/>
                     <t t-set="is_member" t-value="group_data['is_member']"/>
                     <div class="col-lg-5">
-                        <img t-if="group.image_128" t-attf-src="/web/image/mail.group/#{group.id}/image_128" class="o_image_64_cover float-start me-3" alt="Group"/>
-                        <div t-else="" class="o_image_64_cover float-start me-3 d-lg-block d-md-none"/>
+                        <img t-if="group.image_128" t-attf-src="/web/image/mail.group/#{group.id}/image_128" class="x_image_64_cover float-start me-3" alt="Group"/>
+                        <div t-else="" class="x_image_64_cover float-start me-3 d-lg-block d-md-none"/>
                         <div class="d-flex flex-row">
                             <strong><a t-attf-href="/groups/#{ slug(group) }" t-esc="group.name"/></strong>
                             <div t-if="group.alias_email"
@@ -44,11 +44,11 @@
                     </div>
                     <div class="col-lg-4">
                         <t t-set="force_unsubscribe" t-value="'unsubscribe' in request.params"/>
-                        <div class="o_mail_group" t-att-data-id="group.id" t-att-data-is-member="force_unsubscribe or is_member">
-                            <div class="input-group o_mg_subscribe_form">
-                                <input type="email" name="email" class="o_mg_subscribe_email form-control" t-att-value="email" placeholder="your email..." t-att-readonly="int(bool(email))"/>
-                               <button t-if="force_unsubscribe or is_member" href="#" class="btn btn-outline-primary o_mg_subscribe_btn">Unsubscribe</button>
-                               <button t-else="" href="#" class="btn btn-primary o_mg_subscribe_btn">Subscribe</button>
+                        <div class="x_mail_group" t-att-data-id="group.id" t-att-data-is-member="force_unsubscribe or is_member">
+                            <div class="input-group x_mg_subscribe_form">
+                                <input type="email" name="email" class="x_mg_subscribe_email form-control" t-att-value="email" placeholder="your email..." t-att-readonly="int(bool(email))"/>
+                               <button t-if="force_unsubscribe or is_member" href="#" class="btn btn-outline-primary x_mg_subscribe_btn">Unsubscribe</button>
+                               <button t-else="" href="#" class="btn btn-primary x_mg_subscribe_btn">Subscribe</button>
                             </div>
                         </div>
                     </div>
@@ -103,7 +103,7 @@
                     <div class="col-lg-3">
                         <t t-call="mail_group.group_archive_menu"/>
                     </div>
-                    <div class="col-lg-9 o_mg_message">
+                    <div class="col-lg-9 x_mg_message">
                         <div>
                             <t t-call="mail_group.group_name"/>
                         </div>
@@ -124,7 +124,7 @@
                                 <div class="card">
                                     <div class="card-body">
                                         <h4 class="card-title d-flex flex-row justify-content-start align-items-center">
-                                            <img t-if="message.author_id.active and message.author_id.image_128" t-att-src="image_data_uri(message.author_id.image_128)" class="rounded o_image_40_cover me-2"/>
+                                            <img t-if="message.author_id.active and message.author_id.image_128" t-att-src="image_data_uri(message.author_id.image_128)" class="rounded x_image_40_cover me-2"/>
                                             <span t-esc="message.subject"/>
                                         </h4>
                                         <div class="card-text overflow-hidden" t-field="message.body"/>
@@ -135,8 +135,8 @@
                             </div>
                         </div>
                         <t t-set="group_message_child_ids" t-value="message.group_message_child_ids.filtered(lambda m: m.moderation_status == 'accepted')"/>
-                        <div t-if="group_message_child_ids" class="o_mg_replies mt-3">
-                            <h4 class="o_page_header">Follow-Ups</h4>
+                        <div t-if="group_message_child_ids" class="x_mg_replies mt-3">
+                            <h4 class="x_page_header">Follow-Ups</h4>
                             <t t-call="mail_group.messages_short">
                                 <t t-set="messages" t-value="group_message_child_ids[:replies_per_page]"/>
                                 <t t-set="msg_more_count" t-value="len(group_message_child_ids) - replies_per_page"/>
@@ -144,7 +144,7 @@
                             </t>
                         </div>
                         <div t-if="message.group_message_parent_id and message.group_message_parent_id.moderation_status == 'accepted'">
-                            <h4 class="o_page_header">Reference</h4>
+                            <h4 class="x_page_header">Reference</h4>
                             <t t-call="mail_group.messages_short">
                                 <t t-set="messages" t-value="[message.group_message_parent_id]"/>
                             </t>
@@ -159,12 +159,12 @@
         <div>
             <ul class="list-unstyled">
                 <li t-foreach="messages" t-as="message" class="d-flex mt-3">
-                    <div class="flex-grow-1 o_mg_message mw-100">
+                    <div class="flex-grow-1 x_mg_message mw-100">
                         <div class="card">
-                            <div class="o_mg_ribbon" t-if="message.moderation_status == 'pending_moderation'"><span class="bg-warning">Pending</span></div>
+                            <div class="x_mg_ribbon" t-if="message.moderation_status == 'pending_moderation'"><span class="bg-warning">Pending</span></div>
                             <div class="card-body">
                                 <h5 class="card-title d-flex flex-row justify-content-start align-items-center">
-                                    <img t-if="message.author_id.active and message.author_id.image_128" t-att-src="image_data_uri(message.author_id.image_128)" class="rounded o_image_40_cover me-2"/>
+                                    <img t-if="message.author_id.active and message.author_id.image_128" t-att-src="image_data_uri(message.author_id.image_128)" class="rounded x_image_40_cover me-2"/>
                                     <a t-attf-href="/groups/#{slug(group)}/#{slug(message)}?mode=#{mode}&amp;date_begin=#{date_begin}&amp;date_end=#{date_end}" t-esc="message.subject"/>
                                 </h5>
                                 <div class="card-text overflow-hidden" t-field="message.body"/>
@@ -173,16 +173,16 @@
                             </div>
                         </div>
                         <t t-set="group_message_child_ids" t-value="message.group_message_child_ids.filtered(lambda m: m.moderation_status == 'accepted')"/>
-                        <div class="o_mg_link_parent" t-if="group_message_child_ids and (not mode or mode == 'thread')">
+                        <div class="x_mg_link_parent" t-if="group_message_child_ids and (not mode or mode == 'thread')">
                             <p class="mt8">
-                                <a href="#" class="o_mg_link_hide">
+                                <a href="#" class="x_mg_link_hide">
                                     <i class="oi oi-chevron-right" role="img" aria-label="Hide replies" title="Hide replies"/> <t t-esc="len(group_message_child_ids)"/> replies
                                 </a>
-                                <a href="#" class="o_mg_link_show d-none">
+                                <a href="#" class="x_mg_link_show d-none">
                                     <i class="oi oi-chevron-down" role="img" aria-label="Show replies" title="Show replies"/> <t t-esc="len(group_message_child_ids)"/> replies
                                 </a>
                             </p>
-                            <div class="o_mg_link_content o_mg_replies ms-5 d-none">
+                            <div class="x_mg_link_content x_mg_replies ms-5 d-none">
                                 <t t-call="mail_group.messages_short">
                                     <t t-set="messages" t-value="group_message_child_ids[:replies_per_page]"/>
                                     <t t-set="msg_more_count" t-value="len(group_message_child_ids) - replies_per_page"/>
@@ -194,7 +194,7 @@
                 </li>
             </ul>
             <p t-if="messages and (msg_more_count or 0) > 0 and parent_message">
-                <button class="btn btn-link o_mg_read_more"
+                <button class="btn btn-link x_mg_read_more"
                     t-attf-data-href="/groups/#{slug(group)}/#{slug(parent_message)}/get_replies"
                     t-attf-data-last-displayed-id="#{messages[-1].id}">
                     <t t-esc="msg_more_count"/> more replies
@@ -204,27 +204,27 @@
     </template>
 
     <template id="message_attachments">
-        <div class="o_mg_link_parent">
+        <div class="x_mg_link_parent">
             <t t-set="attachments" t-value="message.attachment_ids"/>
             <p t-if="attachments" class="mt8">
-                <a href="#" class="o_mg_link_hide">
+                <a href="#" class="x_mg_link_hide">
                     <i class="oi oi-chevron-right" role="img" aria-label="Hide attachments" title="Hide attachments"/> <t t-esc="len(attachments)"/> attachments
                 </a>
-                <a href="#" class="o_mg_link_show d-none">
+                <a href="#" class="x_mg_link_show d-none">
                     <i class="oi oi-chevron-down" role="img" aria-label="Show attachments" title="Show attachments"/> <t t-esc="len(attachments)"/> attachments
                 </a>
             </p>
-            <div class="o_mg_link_content d-none row justify-content-center">
-                <div class="mx-4 my-3 text-center o_mg_attachment" t-foreach="attachments" t-as="attachment">
+            <div class="x_mg_link_content d-none row justify-content-center">
+                <div class="mx-4 my-3 text-center x_mg_attachment" t-foreach="attachments" t-as="attachment">
                     <t t-if="attachment.access_token">
                         <a t-attf-href="/web/content/#{attachment.id}?download=true&amp;access_token=#{attachment.access_token}" target="_blank">
-                            <div class="oe_attachment_embedded o_image" t-att-title="attachment.name" t-att-data-mimetype="attachment.mimetype" t-attf-data-src="/web/image/#{attachment.id}/100x80?access_token=#{attachment.access_token}"/>
+                            <div class="oe_attachment_embedded x_image" t-att-title="attachment.name" t-att-data-mimetype="attachment.mimetype" t-attf-data-src="/web/image/#{attachment.id}/100x80?access_token=#{attachment.access_token}"/>
                             <div class="oe_attachment_name"><t t-esc="attachment.name" /></div>
                         </a>
                     </t>
                     <t t-else="">
                         <a t-attf-href="/web/content/#{attachment.id}?download=true" target="_blank">
-                            <div class="oe_attachment_embedded o_image" t-att-title="attachment.name" t-att-data-mimetype="attachment.mimetype" t-attf-data-src="/web/image/#{attachment.id}/100x80"/>
+                            <div class="oe_attachment_embedded x_image" t-att-title="attachment.name" t-att-data-mimetype="attachment.mimetype" t-attf-data-src="/web/image/#{attachment.id}/100x80"/>
                             <div class="oe_attachment_name"><t t-esc="attachment.name" /></div>
                         </a>
                     </t>
@@ -284,7 +284,7 @@
     </template>
 
     <template id="portal_breadcrumbs_group" name="Portal layout : mail group menu entry" inherit_id="portal.portal_breadcrumbs" priority="15">
-        <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+        <xpath expr="//ol[hasclass('x_portal_submenu')]" position="inside">
             <t t-if="page_name == 'groups'">
                 <li class="breadcrumb-item"><a href="/groups">Mailing Lists</a></li>
                 <li class="breadcrumb-item">

@@ -17,7 +17,7 @@
                                 domain="[('id', 'in', allowed_company_ids)]" />
                             <field name="show_token" invisible="1" />
                             <label for="account_token" />
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="account_token" password="False"
                                     invisible="not show_token"/>
                                 <field name="account_token" password="True"

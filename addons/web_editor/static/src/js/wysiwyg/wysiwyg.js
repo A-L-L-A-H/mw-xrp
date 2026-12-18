@@ -82,7 +82,7 @@ function getJqueryFromDocument(doc) {
 }
 
 var id = 0;
-const basicMediaSelector = 'img, .fa, .o_image, .media_iframe_video';
+const basicMediaSelector = 'img, .fa, .x_image, .media_iframe_video';
 // (see isImageSupportedForStyle).
 const mediaSelector = basicMediaSelector.split(',').map(s => `${s}:not([data-oe-xpath])`).join(',');
 
@@ -430,11 +430,11 @@ export class Wysiwyg extends Component {
             initialHistoryId: this._serverLastStepId,
             // TODO other places in this file call this.options.getContentEditableAreas
             // without the extension here. It does not seem to be a problem (it
-            // was like that before o_editor_banner elements were considered
+            // was like that before x_editor_banner elements were considered
             // here), but we might want to review that.
             getContentEditableAreas: (...args) => {
                 const areaEls = _getContentEditableAreas?.(...args) || [];
-                const bannerEls = this.$editable[0].querySelectorAll('.o_editor_banner > div');
+                const bannerEls = this.$editable[0].querySelectorAll('.x_editor_banner > div');
                 return [...areaEls, ...bannerEls];
             },
             getReadOnlyAreas: this.options.getReadOnlyAreas,
@@ -447,14 +447,14 @@ export class Wysiwyg extends Component {
             getContextFromParentRect: options.getContextFromParentRect,
             getScrollContainerRect: () => {
                 if (!this.scrollContainer || !this.scrollContainer.getBoundingClientRect) {
-                    this.scrollContainer = document.querySelector('.o_action_manager') || document.body;
+                    this.scrollContainer = document.querySelector('.x_action_manager') || document.body;
                 }
                 return this.scrollContainer.getBoundingClientRect();
             },
             getPowerboxElement: () => {
                 const selection = (this.options.document || document).getSelection();
                 if (selection.isCollapsed && selection.rangeCount) {
-                    const baseNode = closestElement(selection.anchorNode, "P:not([t-field]), DIV:not([t-field]):not(.o_not_editable):not([contenteditable='false'])");
+                    const baseNode = closestElement(selection.anchorNode, "P:not([t-field]), DIV:not([t-field]):not(.x_not_editable):not([contenteditable='false'])");
                     const fieldContainer = closestElement(selection.anchorNode, '[data-oe-field]');
                     if (!baseNode ||
                         (
@@ -489,13 +489,13 @@ export class Wysiwyg extends Component {
                             const popoverData = Popover.getInstance(record.target);
                             return !popoverData
                                 || popoverData.tip.id !== value
-                                || !popoverData.tip.classList.contains('o_edit_menu_popover');
+                                || !popoverData.tip.classList.contains('x_edit_menu_popover');
                         }
                     }
                     return !(
-                        // TODO should probably not check o_header_standard
+                        // TODO should probably not check x_header_standard
                         // here, since it is a website class ?
-                        (record.target.classList && record.target.classList.contains('o_header_standard')) ||
+                        (record.target.classList && record.target.classList.contains('x_header_standard')) ||
                         (record.type === 'attributes' && record.attributeName === 'data-last-history-steps')
                     );
                 });
@@ -509,7 +509,7 @@ export class Wysiwyg extends Component {
             plugins: options.editorPlugins,
             direction: options.direction || localization.direction || 'ltr',
             collaborationClientAvatarUrl: this._getCollaborationClientAvatarUrl(),
-            renderingClasses: ["o_dirty", "o_transform_removal", "oe_edited_link", "o_menu_loading", "o_draggable", "o_link_in_selection"],
+            renderingClasses: ["x_dirty", "x_transform_removal", "oe_edited_link", "x_menu_loading", "x_draggable", "x_link_in_selection"],
             dropImageAsAttachment: options.dropImageAsAttachment,
             foldSnippets: !!options.foldSnippets,
             useResponsiveFontSizes: options.useResponsiveFontSizes,
@@ -563,10 +563,10 @@ export class Wysiwyg extends Component {
                     selector += '[data-oe-field="' + $field.data('oe-field') + '"]';
                     selector += '[data-oe-model="' + $field.data('oe-model') + '"]';
                     const $linkedFieldNodes = self.$editable.find(selector).addBack(selector);
-                    $linkedFieldNodes.addClass('o_editable_date_field_linked');
-                    if (!$field.hasClass('o_editable_date_field_format_changed')) {
+                    $linkedFieldNodes.addClass('x_editable_date_field_linked');
+                    if (!$field.hasClass('x_editable_date_field_format_changed')) {
                         $linkedFieldNodes.text($field.data('oe-original-with-format'));
-                        $linkedFieldNodes.addClass('o_editable_date_field_format_changed');
+                        $linkedFieldNodes.addClass('x_editable_date_field_format_changed');
                         $linkedFieldNodes.filter('.oe_hide_on_date_edit').addClass('d-none');
                         setTimeout(() => {
                             // we might hide the clicked date, focus the one
@@ -596,7 +596,7 @@ export class Wysiwyg extends Component {
             }
         );
 
-        this.$editable.on('click', '.o_image, .media_iframe_video', e => e.preventDefault());
+        this.$editable.on('click', '.x_image, .media_iframe_video', e => e.preventDefault());
         this.showTooltip = true;
         this.$editable.on('dblclick', mediaSelector, ev => {
             const targetEl = ev.currentTarget;
@@ -610,7 +610,7 @@ export class Wysiwyg extends Component {
                 // container whose content is editable.
                 (targetEl.parentElement && targetEl.parentElement.isContentEditable);
 
-            if (!isEditable && targetEl.classList.contains('o_editable_media')) {
+            if (!isEditable && targetEl.classList.contains('x_editable_media')) {
                 isEditable = weUtils.shouldEditableMediaBeEditable(targetEl);
             }
 
@@ -661,7 +661,7 @@ export class Wysiwyg extends Component {
             const $target = $(ev.target).closest('a');
 
             // Keep popover open if clicked inside it, but not on a button
-            if ($(ev.target).parents('.o_edit_menu_popover').length && !$target.length) {
+            if ($(ev.target).parents('.x_edit_menu_popover').length && !$target.length) {
                 ev.preventDefault();
             }
 
@@ -670,7 +670,7 @@ export class Wysiwyg extends Component {
                     && ($target[0].isContentEditable || $target.attr("data-mimetype"))
                     && !$target.attr('data-oe-model')
                     && !$target.find('> [data-oe-model]').length
-                    && !$target[0].closest('.o_extra_menu_items')) {
+                    && !$target[0].closest('.x_extra_menu_items')) {
                 if (ev.ctrlKey || ev.metaKey) {
                     window.open($target[0].href, '_blank');
                 }
@@ -720,7 +720,7 @@ export class Wysiwyg extends Component {
         this.xrpEditor.addEventListener('preObserverActive', () => {
             // The onPostSanitize will be called right after the
             // editor sanitization (to be right before the historyStep).
-            // If any `.o_not_editable` is created while the observer is
+            // If any `.x_not_editable` is created while the observer is
             // unactive, now is the time to call `onPostSanitize` before the
             // editor could register a mutation.
             this._onPostSanitize(this.xrpEditor.editable);
@@ -949,13 +949,13 @@ export class Wysiwyg extends Component {
             this.$editable.css('max-height', this.options.maxHeight);
         }
         if (this.options.resizable && !isMobileOS()) {
-            const $wrapper = $('<div class="o_wysiwyg_wrapper xrp-editor">');
+            const $wrapper = $('<div class="x_wysiwyg_wrapper xrp-editor">');
             this.$root = $wrapper;
             $wrapper.append(this.$editable);
-            this.$resizer = $(`<div class="o_wysiwyg_resizer">
-                <div class="o_wysiwyg_resizer_hook"></div>
-                <div class="o_wysiwyg_resizer_hook"></div>
-                <div class="o_wysiwyg_resizer_hook"></div>
+            this.$resizer = $(`<div class="x_wysiwyg_resizer">
+                <div class="x_wysiwyg_resizer_hook"></div>
+                <div class="x_wysiwyg_resizer_hook"></div>
+                <div class="x_wysiwyg_resizer_hook"></div>
             </div>`);
             $wrapper.append(this.$resizer);
             this._replaceElement($wrapper);
@@ -1019,11 +1019,11 @@ export class Wysiwyg extends Component {
      * @returns {Boolean}
      */
     isDirty() {
-        // TODO review... o_dirty is not even a set up system in web_editor,
+        // TODO review... x_dirty is not even a set up system in web_editor,
         // only in website... although some other code checks that class in
         // web_editor for no apparent reason either. Also, why comparing HTML
         // values if already confirmed dirty with the first check?
-        const isDocumentDirty = this.$editable[0].ownerDocument.defaultView.$(".o_dirty").length;
+        const isDocumentDirty = this.$editable[0].ownerDocument.defaultView.$(".x_dirty").length;
         return this._initialValue !== (this.getValue() || this.$editable.val()) && isDocumentDirty;
     }
     /**
@@ -1042,7 +1042,7 @@ export class Wysiwyg extends Component {
         $editable.find('[alt=""]').removeAttr('alt');
         $editable.find('[data-bs-original-title=""]').removeAttr('data-bs-original-title');
         $editable.find('[data-editor-message]').removeAttr('data-editor-message');
-        $editable.find('a.o_image, span.fa, i.fa').html('');
+        $editable.find('a.x_image, span.fa, i.fa').html('');
         $editable.find('[aria-describedby]').removeAttr('aria-describedby').removeAttr('data-bs-original-title');
         if (this.xrpEditor) {
             this.xrpEditor.cleanForSave($editable[0]);
@@ -1144,11 +1144,11 @@ export class Wysiwyg extends Component {
     savePendingImages($editable = this.$editable) {
         const defs = Array.from($editable).map(async (editableEl) => {
             const { resModel, resId } = this._getRecordInfo(editableEl);
-            // When saving a webp, o_b64_image_to_save is turned into
-            // o_modified_image_to_save by _saveB64Image to request the saving
+            // When saving a webp, x_b64_image_to_save is turned into
+            // x_modified_image_to_save by _saveB64Image to request the saving
             // of the pre-converted webp resizes and all the equivalent jpgs.
-            const b64Proms = [...editableEl.querySelectorAll('.o_b64_image_to_save')].map(async el => {
-                const dirtyEditable = el.closest(".o_dirty");
+            const b64Proms = [...editableEl.querySelectorAll('.x_b64_image_to_save')].map(async el => {
+                const dirtyEditable = el.closest(".x_dirty");
                 if (dirtyEditable && dirtyEditable !== editableEl) {
                     // Do nothing as there is an editable element closer to the
                     // image that will perform the `_saveB64Image()` call with
@@ -1157,8 +1157,8 @@ export class Wysiwyg extends Component {
                 }
                 await this._saveB64Image(el, resModel, resId);
             });
-            const modifiedProms = [...editableEl.querySelectorAll('.o_modified_image_to_save')].map(async el => {
-                const dirtyEditable = el.closest(".o_dirty");
+            const modifiedProms = [...editableEl.querySelectorAll('.x_modified_image_to_save')].map(async el => {
+                const dirtyEditable = el.closest(".x_dirty");
                 if (dirtyEditable && dirtyEditable !== editableEl) {
                     // Do nothing as there is an editable element closer to the
                     // image that will perform the `_saveModifiedImage()` call
@@ -1264,7 +1264,7 @@ export class Wysiwyg extends Component {
 
                     let $node = $(field);
                     // Do not forward "unstyled" copies to other nodes.
-                    if ($node.hasClass('o_translation_without_style')) {
+                    if ($node.hasClass('x_translation_without_style')) {
                         return;
                     }
                     let $nodes = $xrpFields.filter(function () {
@@ -1323,8 +1323,8 @@ export class Wysiwyg extends Component {
                     this._pauseXRPFieldObservers();
                     // Tag the date fields to only replace the value
                     // with the original date value once (see mouseDown event)
-                    if ($node.hasClass('o_editable_date_field_format_changed')) {
-                        $nodes.addClass('o_editable_date_field_format_changed');
+                    if ($node.hasClass('x_editable_date_field_format_changed')) {
+                        $nodes.addClass('x_editable_date_field_format_changed');
                     }
                     // Ignore the editor's rendering classes when copying field
                     // content.
@@ -1339,7 +1339,7 @@ export class Wysiwyg extends Component {
                     this.xrpEditor.observerUnactive("undo_redo_header");
                     this.xrpEditor.withoutRollback(() => {
                         for (const node of $nodes) {
-                            if (node.classList.contains('o_translation_without_style')) {
+                            if (node.classList.contains('x_translation_without_style')) {
                                 // For generated elements such as the navigation
                                 // labels of website's table of content, only the
                                 // text of the referenced translation must be used.
@@ -1491,7 +1491,7 @@ export class Wysiwyg extends Component {
                 this.state.linkToolProps.shouldFocusUrl = shouldFocusUrl;
                 const _onClick = ev => {
                     const selection = this.xrpEditor.document.getSelection();
-                    const isFocusOnInput = selection.anchorNode?.closest?.('.o_url_input');
+                    const isFocusOnInput = selection.anchorNode?.closest?.('.x_url_input');
                     if (
                         !ev.target.closest('#create-link') &&
                         (!ev.target.closest('.oe-toolbar') || (!ev.target.closest('we-customizeblock-option') && isFocusOnInput)) &&
@@ -1585,7 +1585,7 @@ export class Wysiwyg extends Component {
                         endParent = endParent.offsetParent;
                     }
                     const div = document.createElement('div');
-                    div.classList.add('o-chatgpt-content');
+                    div.classList.add('x-chatgpt-content');
                     const FRAME_PADDING = 3;
                     div.style.left = `${left - FRAME_PADDING}px`;
                     div.style.top = `${top - FRAME_PADDING}px`;
@@ -1711,7 +1711,7 @@ export class Wysiwyg extends Component {
         // selection when the modal is closed.
         const restoreSelection = preserveCursor(this.xrpEditor.document);
 
-        const editable = XRPEditorLib.closestElement(params.node || range.startContainer, '.o_editable') || this.xrpEditor.editable;
+        const editable = XRPEditorLib.closestElement(params.node || range.startContainer, '.x_editable') || this.xrpEditor.editable;
         const { resModel, resId, field, type } = this._getRecordInfo(editable);
 
         this.env.services.dialog.add(params.MediaDialog || MediaDialog, {
@@ -1770,9 +1770,9 @@ export class Wysiwyg extends Component {
             element.style.setProperty(`--we-cp-${style}`, weUtils.getCSSVariableValue(style));
         }
 
-        element.classList.toggle('o_we_has_btn_outline_primary',
+        element.classList.toggle('x_we_has_btn_outline_primary',
             weUtils.getCSSVariableValue('btn-primary-outline') === 'true');
-        element.classList.toggle('o_we_has_btn_outline_secondary',
+        element.classList.toggle('x_we_has_btn_outline_secondary',
             weUtils.getCSSVariableValue('btn-secondary-outline') === 'true');
     }
     /**
@@ -1897,7 +1897,7 @@ export class Wysiwyg extends Component {
         const { SnippetsMenu } = snippetsEditor;
         return new SnippetsMenu(this, Object.assign({
             wysiwyg: this,
-            selectorEditableArea: '.o_editable',
+            selectorEditableArea: '.x_editable',
         }, options));
     }
     _setToolbarProps() {
@@ -2153,7 +2153,7 @@ export class Wysiwyg extends Component {
         if (color && !isCSSColor(color) && !weUtils.isColorGradient(color)) {
             color = (colorType === "text" ? 'text-' : 'bg-') + color;
         }
-        const selectedTds = this.xrpEditor.document.querySelectorAll('td.o_selected_td');
+        const selectedTds = this.xrpEditor.document.querySelectorAll('td.x_selected_td');
         const applyTransparency =
             color.startsWith('#') && // Check for hex color.
             !selectedTds.length && // Do not apply to table cells.
@@ -2170,7 +2170,7 @@ export class Wysiwyg extends Component {
         // Some nodes returned by applyColor can be removed of the document by the sanitization in historyStep
         coloredElements = coloredElements.filter(element => this.xrpEditor.document.contains(element));
 
-        const coloredTds = coloredElements && coloredElements.length && Array.isArray(coloredElements) && coloredElements.filter(coloredElement => coloredElement.classList.contains('o_selected_td'));
+        const coloredTds = coloredElements && coloredElements.length && Array.isArray(coloredElements) && coloredElements.filter(coloredElement => coloredElement.classList.contains('x_selected_td'));
         if (selectedTds.length === 1 && !previewMode) {
             const sel = this.xrpEditor.document.getSelection();
             sel.collapseToEnd();
@@ -2270,7 +2270,7 @@ export class Wysiwyg extends Component {
         this.toolbarEl.querySelector('#mediaParagraphDropdownButton')?.setAttribute('id', 'paragraphDropdownButton');
         // Only show the media tools in the toolbar if the current selected
         // snippet is a media.
-        const isInMedia = $target.is(mediaSelector) && !$target.parent().hasClass('o_stars') && e.target &&
+        const isInMedia = $target.is(mediaSelector) && !$target.parent().hasClass('x_stars') && e.target &&
             (e.target.isContentEditable || (e.target.parentElement && e.target.parentElement.isContentEditable));
         this.toolbarEl.classList.toggle('oe-media', isInMedia);
 
@@ -2333,7 +2333,7 @@ export class Wysiwyg extends Component {
         // Toggle the toolbar arrow.
         this.toolbarEl.classList.toggle('noarrow', isInMedia);
         // Unselect all media.
-        this.$editable.find('.o_we_selected_image').removeClass('o_we_selected_image');
+        this.$editable.find('.x_we_selected_image').removeClass('x_we_selected_image');
         if (isInMedia) {
             // Hide the toolbar if the media has a data-mimetype (e.g. attachment).
             if ($target.attr("data-mimetype")) {
@@ -2457,10 +2457,10 @@ export class Wysiwyg extends Component {
             priority: priority,
             description: description,
             fontawesome: iconClass,
-            isDisabled: () => isSelectionInSelectors('.o_editor_banner') || !this.xrpEditor.isSelectionInBlockRoot(),
+            isDisabled: () => isSelectionInSelectors('.x_editor_banner') || !this.xrpEditor.isSelectionInBlockRoot(),
             callback: () => {
                 const bannerElement = parseHTML(this.xrpEditor.document, `
-                    <div class="o_editor_banner o_not_editable lh-1 d-flex align-items-center alert alert-${alertClass} pb-0 pt-3" role="status" data-oe-protected="true">
+                    <div class="x_editor_banner x_not_editable lh-1 d-flex align-items-center alert alert-${alertClass} pb-0 pt-3" role="status" data-oe-protected="true">
                         <i class="fs-4 fa ${iconClass} mb-3" aria-label="${htmlEscape(title)}"></i>
                         <div class="w-100 px-3" data-oe-protected="false">
                             <p><br></p>
@@ -2469,7 +2469,7 @@ export class Wysiwyg extends Component {
                 `).childNodes[0];
                 this.xrpEditor.execCommand('insert', bannerElement);
                 this.xrpEditor.activateContenteditable();
-                setSelection(bannerElement.querySelector('.o_editor_banner > div > p'), 0);
+                setSelection(bannerElement.querySelector('.x_editor_banner > div > p'), 0);
             },
         }
     }
@@ -2612,7 +2612,7 @@ export class Wysiwyg extends Component {
                             return true;
                         }
                         const anchor = this.xrpEditor.document.getSelection().anchorNode;
-                        const row = closestElement(anchor, '.o_text_columns .row');
+                        const row = closestElement(anchor, '.x_text_columns .row');
                         return row && row.childElementCount === 2;
                     },
                 },
@@ -2628,7 +2628,7 @@ export class Wysiwyg extends Component {
                             return true;
                         }
                         const anchor = this.xrpEditor.document.getSelection().anchorNode;
-                        const row = closestElement(anchor, '.o_text_columns .row');
+                        const row = closestElement(anchor, '.x_text_columns .row');
                         return row && row.childElementCount === 3;
                     },
                 },
@@ -2644,7 +2644,7 @@ export class Wysiwyg extends Component {
                             return true;
                         }
                         const anchor = this.xrpEditor.document.getSelection().anchorNode;
-                        const row = closestElement(anchor, '.o_text_columns .row');
+                        const row = closestElement(anchor, '.x_text_columns .row');
                         return row && row.childElementCount === 4;
                     },
                 },
@@ -2660,7 +2660,7 @@ export class Wysiwyg extends Component {
                             return true;
                         }
                         const anchor = this.xrpEditor.document.getSelection().anchorNode;
-                        const row = closestElement(anchor, '.o_text_columns .row');
+                        const row = closestElement(anchor, '.x_text_columns .row');
                         return !row;
                     },
                 },
@@ -2699,7 +2699,7 @@ export class Wysiwyg extends Component {
                         this.toggleLinkTools({forceDialog: true});
                         // Force the button style after the link modal is open.
                         setTimeout(() => {
-                            $(".o_link_dialog .link-style[value=primary]").click();
+                            $(".x_link_dialog .link-style[value=primary]").click();
                         }, 150);
                     },
                 },
@@ -2748,15 +2748,15 @@ export class Wysiwyg extends Component {
      */
     editable() {
         return $('#wrapwrap [data-oe-model]')
-            .not('.o_not_editable')
+            .not('.x_not_editable')
             .filter(function () {
-                return !$(this).closest('.o_not_editable').length;
+                return !$(this).closest('.x_not_editable').length;
             })
             .not('link, script')
             .not('[data-oe-readonly]')
             .not('img[data-oe-field="arch"], br[data-oe-field="arch"], input[data-oe-field="arch"]')
             .not('.oe_snippet_editor')
-            .add('.o_editable');
+            .add('.x_editable');
     }
 
     /**
@@ -2776,26 +2776,26 @@ export class Wysiwyg extends Component {
         const $ = element ? getJqueryFromDocument(element) : getJqueryFromDocument(this.$editable[0].ownerDocument);
         const $allBlocks = $((this.options || {}).savableSelector).filter(
             this.options.enableTranslation
-            ? '.o_dirty, .o_delay_translation'
-            : '.o_dirty');
+            ? '.x_dirty, .x_delay_translation'
+            : '.x_dirty');
 
-        const $dirty = $('.o_dirty');
+        const $dirty = $('.x_dirty');
         $dirty
             .removeAttr('contentEditable')
-            .removeClass('o_dirty oe_carlos_danger o_is_inline_editable');
+            .removeClass('x_dirty oe_carlos_danger x_is_inline_editable');
 
-        const $delay_translation = $('.o_delay_translation');
-        $delay_translation.removeClass('o_delay_translation');
+        const $delay_translation = $('.x_delay_translation');
+        $delay_translation.removeClass('x_delay_translation');
 
         const editorClassesToStrip = [
-            'o_editable',
-            'o_is_inline_editable',
-            'o_editable_date_field_linked',
-            'o_editable_date_field_format_changed',
+            'x_editable',
+            'x_is_inline_editable',
+            'x_editable_date_field_linked',
+            'x_editable_date_field_format_changed',
         ];
 
         const strippedEditorClasses = [];
-        for (const nodeEl of $('.o_editable').toArray()) {
+        for (const nodeEl of $('.x_editable').toArray()) {
             const removedClasses = editorClassesToStrip.filter(className => nodeEl.classList.contains(className));
             nodeEl.classList.remove(...removedClasses);
             strippedEditorClasses.push([nodeEl, removedClasses]);
@@ -2850,7 +2850,7 @@ export class Wysiwyg extends Component {
                 return this.saving_mutex.exec(() => {
                     return this[saveElementFuncName]($els, context || this.options.context)
                     .then(function () {
-                        $els.removeClass('o_dirty');
+                        $els.removeClass('x_dirty');
                         resolve();
                     })
                     .catch(error => {
@@ -2859,8 +2859,8 @@ export class Wysiwyg extends Component {
                         // the DOM regeneration. Add markings instead, and returns a
                         // new rejection with all relevant info
                         var id = uniqueId("carlos_danger_");
-                        $els.addClass('o_dirty o_editable oe_carlos_danger ' + id);
-                        $('.o_editable.' + id)
+                        $els.addClass('x_dirty x_editable oe_carlos_danger ' + id);
+                        $('.x_editable.' + id)
                             .removeClass(id)
                             .popover({
                                 trigger: 'hover',
@@ -2973,7 +2973,7 @@ export class Wysiwyg extends Component {
     _onDblClickEditableMedia(ev) {
         const $el = $(ev.currentTarget);
         $el.selectElement();
-        if (!$el.parent().hasClass('o_stars')) {
+        if (!$el.parent().hasClass('x_stars')) {
             // Waiting for all the options to be initialized before
             // opening the media dialog and only if the media has not
             // been deleted in the meantime.
@@ -3001,21 +3001,21 @@ export class Wysiwyg extends Component {
     }
 
     _getDelayBlurSelectors() {
-        return [".oe-toolbar", ".oe-powerbox-wrapper", ".o_we_crop_widget"];
+        return [".oe-toolbar", ".oe-powerbox-wrapper", ".x_we_crop_widget"];
     }
 
     _onDocumentMousedown(e) {
-        if (!e.target.classList.contains('o_editable_date_field_linked')) {
-            this.$editable.find('.o_editable_date_field_linked').removeClass('o_editable_date_field_linked');
+        if (!e.target.classList.contains('x_editable_date_field_linked')) {
+            this.$editable.find('.x_editable_date_field_linked').removeClass('x_editable_date_field_linked');
         }
-        const closestDialog = e.target.closest('.o_dialog, .o_web_editor_dialog');
+        const closestDialog = e.target.closest('.x_dialog, .x_web_editor_dialog');
         if (
             e.target.closest(this._getDelayBlurSelectors().join(",")) ||
-            (closestDialog && closestDialog.querySelector('.o_select_media_dialog, .o_link_dialog'))
+            (closestDialog && closestDialog.querySelector('.x_select_media_dialog, .x_link_dialog'))
         ) {
             this._shouldDelayBlur = true;
         } else {
-            if (this._pendingBlur && !e.target.closest('.o_wysiwyg_wrapper')) {
+            if (this._pendingBlur && !e.target.closest('.x_wysiwyg_wrapper')) {
                 this.options.onWysiwygBlur && this.options.onWysiwygBlur();
                 this._pendingBlur = false;
             }
@@ -3566,7 +3566,7 @@ export class Wysiwyg extends Component {
         return true;
     }
     /**
-     * Set `contenteditable` according to `.o_not_editable` and `.o_editable`.
+     * Set `contenteditable` according to `.x_not_editable` and `.x_editable`.
      *
      * @param {Node} node
      */
@@ -3574,9 +3574,9 @@ export class Wysiwyg extends Component {
         // _fixLinkMutatedElements check to be removed after the new link edge
         // solution is merged.
         if (node?.querySelectorAll && this.xrpEditor && !this.xrpEditor._fixLinkMutatedElements) {
-            // TODO rethink o_editable as a content-editable marker without
-            // breaking the o_editable behaviors (website, mass_mailing, ...)
-            for (const element of node.querySelectorAll('.o_not_editable')) {
+            // TODO rethink x_editable as a content-editable marker without
+            // breaking the x_editable behaviors (website, mass_mailing, ...)
+            for (const element of node.querySelectorAll('.x_not_editable')) {
                 if (element.isContentEditable !== false) {
                     element.contentEditable = false;
                 }
@@ -3619,11 +3619,11 @@ export class Wysiwyg extends Component {
      * @param {number} resId
      */
     async _saveB64Image(el, resModel, resId) {
-        el.classList.remove('o_b64_image_to_save');
+        el.classList.remove('x_b64_image_to_save');
         const imageData = el.getAttribute('src').split('base64,')[1];
         if (!imageData) {
             // Checks if the image is in base64 format for RPC call. Relying
-            // only on the presence of the class "o_b64_image_to_save" is not
+            // only on the presence of the class "x_b64_image_to_save" is not
             // robust enough.
             return;
         }
@@ -3638,7 +3638,7 @@ export class Wysiwyg extends Component {
             },
         );
         if (attachment.mimetype === 'image/webp') {
-            el.classList.add('o_modified_image_to_save');
+            el.classList.add('x_modified_image_to_save');
             el.dataset.originalId = attachment.id;
             el.dataset.mimetype = attachment.mimetype;
             el.dataset.fileName = attachment.name;
@@ -3702,11 +3702,11 @@ export class Wysiwyg extends Component {
         let newAttachmentSrc = isBackground ? el.dataset.bgSrc : el.getAttribute('src');
         const isImageAlreadySaved = !newAttachmentSrc || !newAttachmentSrc.startsWith("data:");
         // Frequent media changes or page reloads may trigger a save request  
-        // without removing the `o_modified_image_to_save` class, causing a traceback  
+        // without removing the `x_modified_image_to_save` class, causing a traceback  
         // on the next save since the element loses its base64 `src`.  
         // If the image isn't already saved, a new copy is created.
         if (isImageAlreadySaved) {
-            el.classList.remove('o_modified_image_to_save');
+            el.classList.remove('x_modified_image_to_save');
             return;
         }
         // Modifying an image always creates a copy of the original, even if
@@ -3723,7 +3723,7 @@ export class Wysiwyg extends Component {
                 name: (el.dataset.fileName ? el.dataset.fileName : null),
             },
         );
-        el.classList.remove('o_modified_image_to_save');
+        el.classList.remove('x_modified_image_to_save');
         if (isBackground) {
             const parts = weUtils.backgroundImageCssToParts($(el).css('background-image'));
             parts.url = `url('${newAttachmentSrc}')`;
@@ -3747,9 +3747,9 @@ export class Wysiwyg extends Component {
         // rely on some elements not to have the class to fully work.
         for (const node of XRPEditorLib.getTraversedNodes(this.$editable[0])) {
             const el = node.nodeType === Node.TEXT_NODE ? node.parentElement : node;
-            const defaultTextEl = el.closest('.o_default_snippet_text');
+            const defaultTextEl = el.closest('.x_default_snippet_text');
             if (defaultTextEl) {
-                defaultTextEl.classList.remove('o_default_snippet_text');
+                defaultTextEl.classList.remove('x_default_snippet_text');
             }
         }
     }

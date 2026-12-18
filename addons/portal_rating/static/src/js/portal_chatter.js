@@ -13,14 +13,14 @@ import { renderToElement } from "@web/core/utils/render";
 PortalChatter.include({
     events: Object.assign({}, PortalChatter.prototype.events, {
         // star based control
-        'click .o_website_rating_table_row': '_onClickStarDomain',
-        'click .o_website_rating_selection_reset': '_onClickStarDomainReset',
+        'click .x_website_rating_table_row': '_onClickStarDomain',
+        'click .x_website_rating_selection_reset': '_onClickStarDomainReset',
         // publisher comments
-        'click .o_wrating_js_publisher_comment_btn': '_onClickPublisherComment',
-        'click .o_wrating_js_publisher_comment_edit': '_onClickPublisherComment',
-        'click .o_wrating_js_publisher_comment_delete': '_onClickPublisherCommentDelete',
-        'click .o_wrating_js_publisher_comment_submit': '_onClickPublisherCommentSubmit',
-        'click .o_wrating_js_publisher_comment_cancel': '_onClickPublisherCommentCancel',
+        'click .x_wrating_js_publisher_comment_btn': '_onClickPublisherComment',
+        'click .x_wrating_js_publisher_comment_edit': '_onClickPublisherComment',
+        'click .x_wrating_js_publisher_comment_delete': '_onClickPublisherCommentDelete',
+        'click .x_wrating_js_publisher_comment_submit': '_onClickPublisherCommentSubmit',
+        'click .x_wrating_js_publisher_comment_cancel': '_onClickPublisherCommentCancel',
     }),
     /**
      * @constructor
@@ -166,7 +166,7 @@ PortalChatter.include({
      * @private
      */
     _renderRatingCard: function () {
-        this.$('.o_website_rating_card_container').replaceWith(renderToElement("portal_rating.rating_card", {widget: this}));
+        this.$('.x_website_rating_card_container').replaceWith(renderToElement("portal_rating.rating_card", {widget: this}));
     },
     /**
      * Default rating data for publisher comment qweb template
@@ -210,15 +210,15 @@ PortalChatter.include({
      */
 
     _getCommentContainer: function ($source) {
-        return $source.parents(".o_wrating_publisher_container").first().find(".o_wrating_publisher_comment").first();
+        return $source.parents(".x_wrating_publisher_container").first().find(".x_wrating_publisher_comment").first();
     },
 
     _getCommentButton: function ($source) {
-        return $source.parents(".o_wrating_publisher_container").first().find(".o_wrating_js_publisher_comment_btn").first();
+        return $source.parents(".x_wrating_publisher_container").first().find(".x_wrating_js_publisher_comment_btn").first();
     },
 
     _getCommentTextarea: function ($source) {
-        return $source.parents(".o_wrating_publisher_container").first().find(".o_portal_rating_comment_input").first();
+        return $source.parents(".x_wrating_publisher_container").first().find(".x_portal_rating_comment_input").first();
     },
 
     _focusTextComment: function ($source) {
@@ -237,14 +237,14 @@ PortalChatter.include({
      */
     _onChangeDomain: function () {
         const spinnerDelayed = setTimeout(()=> {
-            this.$('.o_portal_chatter_messages_loading').removeClass('d-none');
-            this.$('.o_portal_chatter_messages').addClass('d-none');
+            this.$('.x_portal_chatter_messages_loading').removeClass('d-none');
+            this.$('.x_portal_chatter_messages').addClass('d-none');
         }, 500);
         return this._super.apply(this, arguments).finally(()=>{
             clearTimeout(spinnerDelayed);
             // Hide spinner and show messages
-            this.$('.o_portal_chatter_messages_loading').addClass('d-none');
-            this.$('.o_portal_chatter_messages').removeClass('d-none');
+            this.$('.x_portal_chatter_messages_loading').addClass('d-none');
+            this.$('.x_portal_chatter_messages').removeClass('d-none');
         });
     },
 

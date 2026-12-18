@@ -65,7 +65,7 @@ export class ThemeToggle extends Component {
 ThemeToggle.template = xml`
     <button
         type="button"
-        class="btn btn-link o_xrp_dark_toggle"
+        class="btn btn-link x_xrp_dark_toggle"
         t-att-title="label"
         t-att-aria-label="label"
         t-on-click="onClick"

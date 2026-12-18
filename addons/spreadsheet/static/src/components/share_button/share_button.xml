@@ -23,10 +23,10 @@
             <div>Frozen version - Anyone can view</div>
           </div>
         </div>
-        <div class=" px-3 o_field_widget o_readonly_modifier o_field_CopyClipboardChar">
+        <div class=" px-3 x_field_widget x_readonly_modifier x_field_CopyClipboardChar">
           <div class="d-grid rounded-2 overflow-hidden">
             <span t-out="state.url"/>
-            <CopyButton className="'o_btn_char_copy btn-sm'" content="state.url" successText="copiedText"/>
+            <CopyButton className="'x_btn_char_copy btn-sm'" content="state.url" successText="copiedText"/>
           </div>
         </div>
       </t>

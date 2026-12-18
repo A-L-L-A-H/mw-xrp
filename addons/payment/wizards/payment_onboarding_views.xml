@@ -5,7 +5,7 @@
         <field name="name">payment.provider.onboarding.wizard.form</field>
         <field name="model">payment.provider.onboarding.wizard</field>
         <field name="arch" type="xml">
-            <form string="Choose a payment method" class="o_onboarding_payment_provider_wizard">
+            <form string="Choose a payment method" class="x_onboarding_payment_provider_wizard">
                 <div class="container">
                     <div class="row align-items-start">
                         <div class="col col-4" name="left-column">

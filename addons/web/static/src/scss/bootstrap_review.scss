@@ -15,11 +15,11 @@
     // will use the color of a default card background with a light opacity.
     // Limitation: bg-* utilities cannot be used on card-body elements anymore.
     // Note: these rules need grays utilities to be defined before so that the
-    // related o-bg-color text-muted rules work. Since backend and fronted
+    // related x-bg-color text-muted rules work. Since backend and fronted
     // generate these classes differently, this pseudo-class is called in the
     // respective 'bootstrap_review_x' file immediately after gray classes
     // generation.
-    @include o-bg-color(rgba($card-bg, $o-card-body-bg-opacity));
+    @include x-bg-color(rgba($card-bg, $x-card-body-bg-opacity));
 
     &:first-child {
         @include border-top-radius($card-inner-border-radius);
@@ -52,7 +52,7 @@
 }
 .toast-body {
     // Same as card-body, see explanation above
-    @include o-bg-color(opacify($toast-background-color, 0.08));
+    @include x-bg-color(opacify($toast-background-color, 0.08));
 }
 
 // Modify modals so that their scrollable element is the modal-body (except in
@@ -94,7 +94,7 @@
 
 // Force field label pointer to cursor
 .form-check {
-    @include o-field-pointer();
+    @include x-field-pointer();
 }
 
 // Update the border color when hovering form-select elements

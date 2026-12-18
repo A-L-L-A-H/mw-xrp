@@ -3,7 +3,7 @@
 
     <t t-name="web.AceField">
         <!-- TODO check if some classes are useless -->
-        <div class="o_field_widget oe_form_field o_ace_view_editor oe_ace_open">
+        <div class="x_field_widget oe_form_field x_ace_view_editor oe_ace_open">
             <CodeEditor
                 value="state.initialValue"
                 mode="mode"

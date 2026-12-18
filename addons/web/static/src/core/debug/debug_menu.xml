@@ -2,10 +2,10 @@
 <templates xml:space="preserve">
 
     <t t-name="web.DebugMenu">
-        <Dropdown class="'o_debug_manager'"
+        <Dropdown class="'x_debug_manager'"
           beforeOpen="getElements"
           position="'bottom-end'"
-          togglerClass="`o-dropdown--narrow ${env.inDialog?'btn btn-link':''}`"
+          togglerClass="`x-dropdown--narrow ${env.inDialog?'btn btn-link':''}`"
           autoOpen="false"
         >
             <t t-set-slot="toggler">

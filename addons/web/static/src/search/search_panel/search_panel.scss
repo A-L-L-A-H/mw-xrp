@@ -1,12 +1,12 @@
 // ------- View with SearchPanel -------
 
-.o_component_with_search_panel,
-.o_controller_with_searchpanel {
+.x_component_with_search_panel,
+.x_controller_with_searchpanel {
     display: flex;
     align-items: flex-start;
 
-    .o_renderer,
-    .o_renderer_with_searchpanel {
+    .x_renderer,
+    .x_renderer_with_searchpanel {
         flex: 1 1 100%;
         overflow: auto; // make the renderer and search panel scroll individually
         max-height: 100%;
@@ -21,26 +21,26 @@
 
 // ------- SearchPanel -------
 
-.o_search_panel {
+.x_search_panel {
     --treeEntry-padding-h: #{map-get($spacers, 3)};
 
-    width: var(--SearchPanel-width, #{$o-search-panel-width});
-    font-size: var(--SearchPanel-fontSize, #{$o-search-panel-font-size});
+    width: var(--SearchPanel-width, #{$x-search-panel-width});
+    font-size: var(--SearchPanel-fontSize, #{$x-search-panel-font-size});
 
     @include media-breakpoint-up(md) {
         border-right: $border-width solid $border-color;
     }
 
-    .o_toggle_fold {
+    .x_toggle_fold {
         width: map-get($spacers, 3);
     }
 
-    .o_search_panel_counter {
+    .x_search_panel_counter {
         font-variant-numeric: tabular-nums;
     }
 }
 
-.o_mobile_search_content {
+.x_mobile_search_content {
     --SearchPanel-width: 100%;
     --SearchPanel-fontSize: 1.1em;
 
@@ -48,12 +48,12 @@
 }
 
 @include media-breakpoint-down(md) {
-    .o_component_with_search_panel,
-    .o_controller_with_searchpanel {
+    .x_component_with_search_panel,
+    .x_controller_with_searchpanel {
         flex-direction: column;
         align-items: initial;
 
-        .o_renderer_with_searchpanel.o_list_view {
+        .x_renderer_with_searchpanel.x_list_view {
             width: 100%;
         }
     }

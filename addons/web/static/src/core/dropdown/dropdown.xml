@@ -3,12 +3,12 @@
 
   <t t-name="web.Dropdown">
     <div
-      class="o-dropdown dropdown"
+      class="x-dropdown dropdown"
       t-att-class="props.class"
       t-attf-class="
         {{ state.directionCaretClass || ''}}
         {{ state.open ? 'show' : ''}}
-        {{ !showCaret ? 'o-dropdown--no-caret' : '' }}
+        {{ !showCaret ? 'x-dropdown--no-caret' : '' }}
       "
       t-ref="root"
     >
@@ -35,8 +35,8 @@
       <div
         t-if="state.open"
         t-attf-class="
-          o-dropdown--menu dropdown-menu
-          {{ parentDropdown ? 'o-dropdown--menu-submenu' : '' }}
+          x-dropdown--menu dropdown-menu
+          {{ parentDropdown ? 'x-dropdown--menu-submenu' : '' }}
           {{ props.menuDisplay }}
         "
         t-att-class="props.menuClass"

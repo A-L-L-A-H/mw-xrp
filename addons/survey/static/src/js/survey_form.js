@@ -21,13 +21,13 @@ const { DateTime } = luxon;
 var isMac = navigator.platform.toUpperCase().includes('MAC');
 
 publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloadImageMixin, {
-    selector: '.o_survey_form',
+    selector: '.x_survey_form',
     events: {
-        'change .o_survey_form_choice_item': '_onChangeChoiceItem',
-        'click .o_survey_matrix_btn': '_onMatrixBtnClick',
+        'change .x_survey_form_choice_item': '_onChangeChoiceItem',
+        'click .x_survey_matrix_btn': '_onMatrixBtnClick',
         'click input[type="radio"]': '_onRadioChoiceClick',
         'click button[type="submit"]': '_onSubmit',
-        'click .o_survey_choice_img img': '_onChoiceImgClick',
+        'click .x_survey_choice_img img': '_onChoiceImgClick',
         'focusin .form-control': '_updateEnterButtonText',
         'focusout .form-control': '_updateEnterButtonText'
     },
@@ -82,9 +82,9 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
 
             // Needs global selector as progress/navigation are not within the survey form, but need
             //to be updated at the same time
-            self.$surveyProgress = $('.o_survey_progress_wrapper');
-            self.$surveyNavigation = $('.o_survey_navigation_wrapper');
-            self.$surveyNavigation.find('.o_survey_navigation_submit').on('click', self._onSubmit.bind(self));
+            self.$surveyProgress = $('.x_survey_progress_wrapper');
+            self.$surveyNavigation = $('.x_survey_navigation_wrapper');
+            self.$surveyNavigation.find('.x_survey_navigation_submit').on('click', self._onSubmit.bind(self));
 
             self.$('button[type="submit"]').removeClass('disabled');
         });
@@ -148,7 +148,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
             // It's easier to actually click on the button (if in the DOM) as it contains necessary
             // data that are used in the event handler.
             // Again, global selector necessary since the navigation is outside of the form.
-            $('.o_survey_navigation_submit[value="previous"]').click();
+            $('.x_survey_navigation_submit[value="previous"]').click();
         } else if (self.options.questionsLayout === 'page_per_question'
                    && letter.match(/[a-z]/i)) {
             var $choiceInput = this.$(`input[data-selection-key=${letter}]`);
@@ -172,16 +172,16 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
      */
     _onChangeChoiceItem: function (event) {
         const $target = $(event.currentTarget);
-        const $choiceItemGroup = $target.closest('.o_survey_form_choice');
+        const $choiceItemGroup = $target.closest('.x_survey_form_choice');
 
         this._applyCommentAreaVisibility($choiceItemGroup);
         const isQuestionComplete = this._checkConditionalQuestionsConfiguration($target, $choiceItemGroup);
         if (isQuestionComplete && this.options.usersCanGoBack) {
             const isLastQuestion = this.$('button[value="finish"]').length !== 0;
             if (!isLastQuestion) {
-                const questionHasComment = $target.hasClass('o_survey_js_form_other_comment') || $target
-                    .closest('.o_survey_form_choice')
-                    .find('.o_survey_comment').length !== 0;
+                const questionHasComment = $target.hasClass('x_survey_js_form_other_comment') || $target
+                    .closest('.x_survey_form_choice')
+                    .find('.x_survey_comment').length !== 0;
                 if (!questionHasComment) {
                     this._submitForm({'nextSkipped': $choiceItemGroup.data('isSkippedQuestion')});
                 }
@@ -230,7 +230,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
      * e.g: You select an option but on second thoughts you're unsure it's the right answer, you
      * want to be able to remove your answer.
      *
-     * To do so, we use an alternate class "o_survey_form_choice_item_selected" that is added when
+     * To do so, we use an alternate class "x_survey_form_choice_item_selected" that is added when
      * the option is ticked and removed when the option is unticked.
      *
      * - When it's ticked, we simply add the class (the browser will set the "checked" property
@@ -242,13 +242,13 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
      */
     _onRadioChoiceClick: function (event) {
         var $target = $(event.currentTarget);
-        if ($target.hasClass("o_survey_form_choice_item_selected")) {
-            $target.prop("checked", false).removeClass("o_survey_form_choice_item_selected");
+        if ($target.hasClass("x_survey_form_choice_item_selected")) {
+            $target.prop("checked", false).removeClass("x_survey_form_choice_item_selected");
             $target.trigger('change');
         } else {
-            this.$(`input:radio[name="${$target.prop("name")}"].o_survey_form_choice_item_selected`)
-                .removeClass("o_survey_form_choice_item_selected");
-            $target.addClass("o_survey_form_choice_item_selected");
+            this.$(`input:radio[name="${$target.prop("name")}"].x_survey_form_choice_item_selected`)
+                .removeClass("x_survey_form_choice_item_selected");
+            $target.addClass("x_survey_form_choice_item_selected");
         }
     },
 
@@ -342,7 +342,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
                 this.fadeInOutDelay = 400;
             }
 
-            this.$('.o_survey_main_title:visible').fadeOut(400);
+            this.$('.x_survey_main_title:visible').fadeOut(400);
 
             this.preventEnterSubmit = false;
             this.readonly = false;
@@ -389,7 +389,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
             route = "/survey/begin";
             // Hide survey title in 'page_per_question' layout: it takes too much space
             if (this.options.questionsLayout === 'page_per_question') {
-                this.$('.o_survey_main_title').fadeOut(400);
+                this.$('.x_survey_main_title').fadeOut(400);
             }
         } else {
             var $form = this.$('form');
@@ -440,9 +440,9 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
         var resolveFadeOut;
         var fadeOutPromise = new Promise(function (resolve, reject) {resolveFadeOut = resolve;});
 
-        var selectorsToFadeout = ['.o_survey_form_content'];
+        var selectorsToFadeout = ['.x_survey_form_content'];
         if (options.isFinish && !this.nextScreenResult?.has_skipped_questions) {
-            selectorsToFadeout.push('.breadcrumb', '.o_survey_timer');
+            selectorsToFadeout.push('.breadcrumb', '.x_survey_timer');
             cookie.delete('survey_' + this.options.surveyToken);
         }
         this.$(selectorsToFadeout.join(',')).fadeOut(this.fadeInOutDelay, function () {
@@ -450,7 +450,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
         });
         // Background management - Fade in / out on each transition
         if (this.options.refreshBackground) {
-            $('div.o_survey_background').addClass('o_survey_background_transition');
+            $('div.x_survey_background').addClass('x_survey_background_transition');
         }
 
         const nextScreenWithBackgroundPromise = (async () => {
@@ -484,8 +484,8 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
         }
 
         if (result && !result.error) {
-            this.$(".o_survey_form_content").empty();
-            this.$(".o_survey_form_content").html(result.survey_content);
+            this.$(".x_survey_form_content").empty();
+            this.$(".x_survey_form_content").html(result.survey_content);
 
             if (result.survey_progress && this.$surveyProgress.length !== 0) {
                 this.$surveyProgress.html(result.survey_progress);
@@ -495,16 +495,16 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
 
             if (result.survey_navigation && this.$surveyNavigation.length !== 0) {
                 this.$surveyNavigation.html(result.survey_navigation);
-                this.$surveyNavigation.find('.o_survey_navigation_submit').on('click', self._onSubmit.bind(self));
+                this.$surveyNavigation.find('.x_survey_navigation_submit').on('click', self._onSubmit.bind(self));
             }
 
             // Hide timer if end screen (if page_per_question in case of conditional questions)
-            if (self.options.questionsLayout === 'page_per_question' && this.$('.o_survey_finished').length > 0) {
+            if (self.options.questionsLayout === 'page_per_question' && this.$('.x_survey_finished').length > 0) {
                 options.isFinish = true;
             }
 
             // Start datetime pickers
-            self.trigger_up("widgets_start_request", { $target: this.$el.find('.o_survey_form_date') });
+            self.trigger_up("widgets_start_request", { $target: this.$el.find('.x_survey_form_date') });
             if (this.options.isStartScreen || (options && options.initTimer)) {
                 this._initTimer();
                 this.options.isStartScreen = false;
@@ -516,7 +516,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
             if (options && options.isFinish && !result.has_skipped_questions) {
                 this._initResultWidget();
                 if (this.surveyBreadcrumbWidget) {
-                    this.$('.o_survey_breadcrumb_container').addClass('d-none');
+                    this.$('.x_survey_breadcrumb_container').addClass('d-none');
                     this.surveyBreadcrumbWidget.destroy();
                 }
                 if (this.surveyTimerWidget) {
@@ -528,16 +528,16 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
             self._initChoiceItems();
             self._initTextArea();
 
-            if (this.options.sessionInProgress && this.$('.o_survey_form_content_data').data('isPageDescription')) {
+            if (this.options.sessionInProgress && this.$('.x_survey_form_content_data').data('isPageDescription')) {
                 // prevent enter submit if we're on a page description (there is nothing to submit)
                 this.preventEnterSubmit = true;
             }
             // Background management - reset background overlay opacity to 0.7 to discover next background.
             if (this.options.refreshBackground) {
-                $('div.o_survey_background').css("background-image", "url(" + result.background_image_url + ")");
-                $('div.o_survey_background').removeClass('o_survey_background_transition');
+                $('div.x_survey_background').css("background-image", "url(" + result.background_image_url + ")");
+                $('div.x_survey_background').removeClass('x_survey_background_transition');
             }
-            this.$('.o_survey_form_content').fadeIn(this.fadeInOutDelay);
+            this.$('.x_survey_form_content').fadeIn(this.fadeInOutDelay);
             $("html, body").animate({ scrollTop: 0 }, this.fadeInOutDelay);
 
             this.$('button[type="submit"]').removeClass('disabled');
@@ -545,10 +545,10 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
             this._scrollToFirstError();
             self._focusOnFirstInput();
         } else if (result && result.fields && result.error === 'validation') {
-            this.$('.o_survey_form_content').fadeIn(0);
+            this.$('.x_survey_form_content').fadeIn(0);
             this._showErrors(result.fields);
         } else {
-            var $errorTarget = this.$('.o_survey_error');
+            var $errorTarget = this.$('.x_survey_error');
             $errorTarget.removeClass("d-none");
             this._scrollToError($errorTarget);
         }
@@ -668,7 +668,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
                     if (questionRequired) {
                         const subQuestionsIds = $input.data('subQuestions');
                         // Highlight unanswered rows' header
-                        const questionBodySelector = `div[id="${questionId}"] > .o_survey_question_matrix > tbody`;
+                        const questionBodySelector = `div[id="${questionId}"] > .x_survey_question_matrix > tbody`;
                         subQuestionsIds.forEach((subQuestionId) => {
                             if (!(`${questionId}_${subQuestionId}` in data)) {
                                 errors[questionId] = constrErrorMsg;
@@ -850,10 +850,10 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
 
     _initChoiceItems: function () {
         this.$("input[type='radio'],input[type='checkbox']").each(function () {
-            var matrixBtn = $(this).parents('.o_survey_matrix_btn');
+            var matrixBtn = $(this).parents('.x_survey_matrix_btn');
             if ($(this).prop("checked")) {
                 var $target = matrixBtn.length > 0 ? matrixBtn : $(this).closest('label');
-                $target.addClass('o_survey_selected');
+                $target.addClass('x_survey_selected');
             }
         });
     },
@@ -864,7 +864,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
      * @private
      */
     _initBreadcrumb: function () {
-        var $breadcrumb = this.$('.o_survey_breadcrumb_container');
+        var $breadcrumb = this.$('.x_survey_breadcrumb_container');
         var pageId = this.$('input[name=page_id]').val();
         if ($breadcrumb.length) {
             this.surveyBreadcrumbWidget = new publicWidget.registry.SurveyBreadcrumbWidget(this, {
@@ -918,7 +918,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
         }
 
         var self = this;
-        var $timerData = this.$('.o_survey_form_content_data');
+        var $timerData = this.$('.x_survey_form_content_data');
         var questionTimeLimitReached = $timerData.data('questionTimeLimitReached');
         var timeLimitMinutes = $timerData.data('timeLimitMinutes');
         var hasAnswered = $timerData.data('hasAnswered');
@@ -927,9 +927,9 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
         if (!questionTimeLimitReached && !hasAnswered && timeLimitMinutes) {
             var timer = $timerData.data('timer');
             var $timer = $('<span>', {
-                class: 'o_survey_timer'
+                class: 'x_survey_timer'
             });
-            this.$('.o_survey_timer_container').append($timer);
+            this.$('.x_survey_timer_container').append($timer);
             this.surveyTimerWidget = new publicWidget.registry.SurveyTimerWidget(this, {
                 'serverTime': serverTime,
                 'timer': timer,
@@ -946,7 +946,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
     },
 
     _initResultWidget: function () {
-        var $result = this.$('.o_survey_result');
+        var $result = this.$('.x_survey_result');
         if ($result.length) {
             this.surveyResultWidget = new publicWidget.registry.SurveyResultWidget(this);
             this.surveyResultWidget.attachTo($result);
@@ -965,18 +965,18 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
     * @param {JQuery<HTMLElement>} $choiceItemGroup
     */
     _applyCommentAreaVisibility: function ($choiceItemGroup) {
-        const $otherItem = $choiceItemGroup.find('.o_survey_js_form_other_comment');
+        const $otherItem = $choiceItemGroup.find('.x_survey_js_form_other_comment');
         const $commentInput = $choiceItemGroup.find('textarea[type="text"]');
 
-        if ($otherItem.prop('checked') || $commentInput.hasClass('o_survey_comment')) {
+        if ($otherItem.prop('checked') || $commentInput.hasClass('x_survey_comment')) {
             $commentInput.each((idx, $input) => $input.disabled = false);
-            $commentInput.closest('.o_survey_comment_container').removeClass('d-none');
+            $commentInput.closest('.x_survey_comment_container').removeClass('d-none');
             if ($otherItem.prop('checked')) {
                 $commentInput.focus();
             }
         } else {
             $commentInput.val('');
-            $commentInput.closest('.o_survey_comment_container').addClass('d-none');
+            $commentInput.closest('.x_survey_comment_container').addClass('d-none');
             $commentInput.each((idx, $input) => $input.disabled = true);
         }
     },
@@ -991,7 +991,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
         var $firstTextInput = this.$('.js_question-wrapper').first()  // Take first question
                               .find("input[type='text'],input[type='number'],textarea")  // get 'text' inputs
                               .filter('.form-control')  // needed for the auto-resize
-                              .not('.o_survey_comment');  // remove inputs for comments that does not count as answers
+                              .not('.x_survey_comment');  // remove inputs for comments that does not count as answers
         if ($firstTextInput.length > 0 && !uiUtils.isSmall()) {
             $firstTextInput.focus();
         }
@@ -1033,12 +1033,12 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
      */
     _checkConditionalQuestionsConfiguration: function ($target, $choiceItemGroup) {
         let isQuestionComplete = false;
-        const $matrixBtn = $target.closest('.o_survey_matrix_btn');
+        const $matrixBtn = $target.closest('.x_survey_matrix_btn');
         if ($target.attr('type') === 'radio') {
             if ($matrixBtn.length > 0) {
-                $matrixBtn.closest('tr').find('td').removeClass('o_survey_selected');
+                $matrixBtn.closest('tr').find('td').removeClass('x_survey_selected');
                 if ($target.is(':checked')) {
-                    $matrixBtn.addClass('o_survey_selected');
+                    $matrixBtn.addClass('x_survey_selected');
                 }
                 if (this.options.questionsLayout === 'page_per_question') {
                     var subQuestionsIds = $matrixBtn.closest('table').data('subQuestions');
@@ -1051,8 +1051,8 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
                     isQuestionComplete = completedQuestions.length === subQuestionsIds.length;
                 }
             } else {
-                const previouslySelectedAnswer = $choiceItemGroup.find('label.o_survey_selected');
-                previouslySelectedAnswer.removeClass('o_survey_selected');
+                const previouslySelectedAnswer = $choiceItemGroup.find('label.x_survey_selected');
+                previouslySelectedAnswer.removeClass('x_survey_selected');
                 const previouslySelectedAnswerId = previouslySelectedAnswer.find('input').val();
                 if (previouslySelectedAnswerId && this.options.questionsLayout !== 'page_per_question') {
                     this.selectedAnswers.splice(this.selectedAnswers.indexOf(parseInt(previouslySelectedAnswerId)), 1);
@@ -1062,7 +1062,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
                 const newlySelectedAnswerId = $target.val();
                 const isNewSelection = newlySelectedAnswerId !== previouslySelectedAnswerId;
                 if (isNewSelection) {
-                    newlySelectedAnswer.addClass('o_survey_selected');
+                    newlySelectedAnswer.addClass('x_survey_selected');
                     isQuestionComplete = this.options.questionsLayout === 'page_per_question';
                     if (!isQuestionComplete) {
                         this.selectedAnswers.push(parseInt(newlySelectedAnswerId));
@@ -1079,14 +1079,14 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
             }
         } else {  // $target.attr('type') === 'checkbox'
             if ($matrixBtn.length > 0) {
-                $matrixBtn.toggleClass('o_survey_selected', !$matrixBtn.hasClass('o_survey_selected'));
+                $matrixBtn.toggleClass('x_survey_selected', !$matrixBtn.hasClass('x_survey_selected'));
             } else {
                 const $label = $target.closest('label');
-                $label.toggleClass('o_survey_selected', !$label.hasClass('o_survey_selected'));
+                $label.toggleClass('x_survey_selected', !$label.hasClass('x_survey_selected'));
                 const answerId = $target.val();
 
                 if (this.options.questionsLayout !== 'page_per_question') {
-                    $label.hasClass('o_survey_selected')
+                    $label.hasClass('x_survey_selected')
                         ? this.selectedAnswers.push(parseInt(answerId))
                         : this.selectedAnswers.splice(this.selectedAnswers.indexOf(parseInt(answerId)), 1);
                     this._applyConditionalQuestionsVisibility(this.options.triggeredQuestionsByAnswer[answerId]);
@@ -1180,7 +1180,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
     _showQuestionAnswer: function(correctAnswers, questionId) {
         const correctAnswer = correctAnswers[questionId];
         const questionWrapper = document.querySelector(`.js_question-wrapper[id="${questionId}"]`);
-        const answerWrapper = questionWrapper.querySelector('.o_survey_answer_wrapper');
+        const answerWrapper = questionWrapper.querySelector('.x_survey_answer_wrapper');
         const questionType = questionWrapper.querySelector('[data-question-type]').dataset.questionType;
 
         if (['numerical_box', 'date', 'datetime'].includes(questionType)) {
@@ -1198,12 +1198,12 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
             answerWrapper.classList.add(`bg-${isCorrect ? 'success' : 'danger'}`);
         }
         else if (['simple_choice_radio', 'multiple_choice'].includes(questionType)) {
-            answerWrapper.querySelectorAll('.o_survey_choice_btn').forEach((button) => {
+            answerWrapper.querySelectorAll('.x_survey_choice_btn').forEach((button) => {
                 const answerId = button.querySelector('input').value;
                 const isCorrect = correctAnswer.includes(parseInt(answerId));
                 button.classList.add(`bg-${isCorrect ? 'success' : 'danger'}`, 'text-white');
                 // For the user incorrect answers, replace the empty check icon by a crossed check icon
-                if (!isCorrect && button.classList.contains('o_survey_selected')) {
+                if (!isCorrect && button.classList.contains('x_survey_selected')) {
                     let fromIcon = 'fa-check-circle';
                     let toIcon = 'fa-times-circle';
                     if (questionType == 'multiple_choice') {
@@ -1223,7 +1223,7 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
         var self = this;
         var errorKeys = Object.keys(errors || {});
         errorKeys.forEach(key => {
-            self.$("#" + key + '>.o_survey_question_error').append($('<span>', {text: errors[key]})).addClass("slide_in");
+            self.$("#" + key + '>.x_survey_question_error').append($('<span>', {text: errors[key]})).addClass("slide_in");
             if (errorKeys[0] === key) {
                 self._scrollToError(self.$('.js_question-wrapper#' + key));
             }
@@ -1235,13 +1235,13 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
      * (Those errors are displayed when the user skip mandatory question(s))
      */
     _scrollToFirstError: function() {
-        const errorElem = this.el.querySelector('.o_survey_question_error :not(:empty)');
+        const errorElem = this.el.querySelector('.x_survey_question_error :not(:empty)');
         errorElem?.scrollIntoView();
     },
 
     _scrollToError: function ($target) {
         var scrollLocation = $target.offset().top;
-        var navbarHeight = $('.o_main_navbar').height();
+        var navbarHeight = $('.x_main_navbar').height();
         if (navbarHeight) {
             // In overflow auto, scrollLocation of target can be negative if target is out of screen (up side)
             scrollLocation = scrollLocation >= 0 ? scrollLocation - navbarHeight : scrollLocation + navbarHeight;
@@ -1256,9 +1256,9 @@ publicWidget.registry.SurveyFormWidget = publicWidget.Widget.extend(SurveyPreloa
     * Clean all form errors in order to clean DOM before a new validation
     */
     _resetErrors: function () {
-        this.$('.o_survey_question_error').empty().removeClass('slide_in');
-        this.$('.o_survey_error').addClass('d-none');
-        this.el.querySelectorAll('.o_survey_question_matrix th.bg-danger').forEach((row) => {
+        this.$('.x_survey_question_error').empty().removeClass('slide_in');
+        this.$('.x_survey_error').addClass('d-none');
+        this.el.querySelectorAll('.x_survey_question_matrix th.bg-danger').forEach((row) => {
             row.classList.remove('bg-danger');
         });
     },

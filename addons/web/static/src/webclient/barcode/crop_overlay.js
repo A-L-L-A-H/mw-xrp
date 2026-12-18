@@ -7,7 +7,7 @@ import { clamp } from "@web/core/utils/numbers";
 
 export class CropOverlay extends Component {
     setup() {
-        this.localStorageKey = "o-barcode-scanner-overlay";
+        this.localStorageKey = "x-barcode-scanner-overlay";
         this.cropContainerRef = useRef("crop-container");
         this.isMoving = false;
         this.boundaryOverlay = {};
@@ -47,7 +47,7 @@ export class CropOverlay extends Component {
     }
 
     computeOverlayPosition() {
-        const cropOverlayElement = this.cropContainerRef.el.querySelector(".o_crop_overlay");
+        const cropOverlayElement = this.cropContainerRef.el.querySelector(".x_crop_overlay");
         this.boundaryOverlay = cropOverlayElement.getBoundingClientRect();
     }
 
@@ -99,15 +99,15 @@ export class CropOverlay extends Component {
         if (!iconPoint) {
             iconPoint = point;
         }
-        this.cropContainerRef.el.style.setProperty("--o-crop-x", `${point.x}px`);
-        this.cropContainerRef.el.style.setProperty("--o-crop-y", `${point.y}px`);
-        this.cropContainerRef.el.style.setProperty("--o-crop-icon-x", `${iconPoint.x}px`);
-        this.cropContainerRef.el.style.setProperty("--o-crop-icon-y", `${iconPoint.y}px`);
+        this.cropContainerRef.el.style.setProperty("--x-crop-x", `${point.x}px`);
+        this.cropContainerRef.el.style.setProperty("--x-crop-y", `${point.y}px`);
+        this.cropContainerRef.el.style.setProperty("--x-crop-icon-x", `${iconPoint.x}px`);
+        this.cropContainerRef.el.style.setProperty("--x-crop-icon-y", `${iconPoint.y}px`);
     }
 
     pointerDown(event) {
         event.preventDefault();
-        if (event.target.matches(".o_crop_icon")) {
+        if (event.target.matches(".x_crop_icon")) {
             this.computeOverlayPosition();
             this.isMoving = true;
         }

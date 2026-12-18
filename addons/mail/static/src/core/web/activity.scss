@@ -1,16 +1,16 @@
-.o-mail-Activity-sidebar {
-    width: $o-mail-Avatar-size;
-    height: $o-mail-Avatar-size;
+.x-mail-Activity-sidebar {
+    width: $x-mail-Avatar-size;
+    height: $x-mail-Avatar-size;
 }
 
-.o-mail-Activity-note p {
+.x-mail-Activity-note p {
     margin-bottom: map-get($spacers, 0);
 }
 
-.o-mail-Activity-iconContainer {
-    box-shadow: 0 0 0 2px $o-view-background-color;
+.x-mail-Activity-iconContainer {
+    box-shadow: 0 0 0 2px $x-view-background-color;
 }
 
-.o-mail-Activity-avatar {
-    --Avatar-size: #{$o-mail-Avatar-size};
+.x-mail-Activity-avatar {
+    --Avatar-size: #{$x-mail-Avatar-size};
 }

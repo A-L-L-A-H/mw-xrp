@@ -49,7 +49,7 @@
                         </group>
                         <group name="qty">
                             <label for="qty" string="Contained quantity"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="qty"/>
                                 <field name="product_uom_id" options="{'no_open': True, 'no_create': True}" groups="uom.group_uom"/>
                             </div>

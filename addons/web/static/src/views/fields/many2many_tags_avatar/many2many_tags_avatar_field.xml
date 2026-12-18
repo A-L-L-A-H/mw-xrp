@@ -3,12 +3,12 @@
 
     <t t-name="web.Many2ManyTagsAvatarField">
         <div
-            class="many2many_tags_avatar_field_container o_field_tags d-inline-flex flex-wrap mw-100 gap-1"
-            t-att-class="{'o_tags_input o_input': !props.readonly}"
+            class="many2many_tags_avatar_field_container x_field_tags d-inline-flex flex-wrap mw-100 gap-1"
+            t-att-class="{'x_tags_input x_input': !props.readonly}"
             t-ref="many2ManyTagsField"
         >
             <TagsList tags="tags" itemsVisible="itemsVisible"/>
-            <div t-if="showM2OSelectionField" class="o_field_many2many_selection d-inline-flex w-100" t-ref="autoComplete">
+            <div t-if="showM2OSelectionField" class="x_field_many2many_selection d-inline-flex w-100" t-ref="autoComplete">
                 <Many2XAutocomplete
                     id="props.id"
                     placeholder="tags.length ? '' : props.placeholder"
@@ -30,10 +30,10 @@
         <xpath expr="//t[@t-foreach='visibleTags']" position="before">
             <t t-if="canDisplayQuickAssignAvatar">
                 <a t-on-click.stop.prevent="openPopover" tabIndex="-1" href="#" title="Assign"
-                   aria-label="Assign" class="o_quick_assign fa fa-user-plus o_m2m_avatar btn-link d-flex align-items-center text-dark" role="button"/>
+                   aria-label="Assign" class="x_quick_assign fa fa-user-plus x_m2m_avatar btn-link d-flex align-items-center text-dark" role="button"/>
             </t>
         </xpath>
-        <xpath expr="//span[hasclass('o_m2m_avatar_empty')]" position="attributes">
+        <xpath expr="//span[hasclass('x_m2m_avatar_empty')]" position="attributes">
             <attribute name="t-on-click.stop.prevent">openPopover</attribute>
         </xpath>
     </t>
@@ -46,10 +46,10 @@
         </xpath>
     </t>
     <t t-name="web.Many2ManyTagsAvatarFieldPopover" t-inherit="web.Many2ManyTagsAvatarField" t-inherit-mode="primary">
-        <xpath expr="//div[hasclass('o_field_tags')]" position="attributes">
-            <attribute name="class" add="p-2 o_m2m_tags_avatar_field_popover o_field_widget o_field_many2many_tags_avatar" remove="d-inline-flex mw-100" separator=" " />
+        <xpath expr="//div[hasclass('x_field_tags')]" position="attributes">
+            <attribute name="class" add="p-2 x_m2m_tags_avatar_field_popover x_field_widget x_field_many2many_tags_avatar" remove="d-inline-flex mw-100" separator=" " />
         </xpath>
-        <xpath expr="//div[hasclass('o_field_many2many_selection')]" position="attributes">
+        <xpath expr="//div[hasclass('x_field_many2many_selection')]" position="attributes">
             <attribute name="class" add="w-100" separator=" " />
         </xpath>
         <Many2XAutocomplete position="attributes">

@@ -8,7 +8,7 @@
         <field name="view_mode">tree,form</field>
         <field name="domain">['|', ('move_id.unbuild_id', '=', active_id), ('move_id.consume_unbuild_id', '=', active_id)]</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_empty_folder">
+            <p class="x_view_nocontent_empty_folder">
                 There's no product move yet
             </p><p>
                 This menu gives you the full traceability of inventory operations on a specific product.
@@ -47,7 +47,7 @@
             <field name="name">mrp.unbuild.kanban</field>
             <field name="model">mrp.unbuild</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile" sample="1">
+                <kanban class="x_kanban_mobile" sample="1">
                     <field name="name"/>
                     <field name="product_id"/>
                     <field name="product_qty"/>
@@ -59,9 +59,9 @@
                     <templates>
                         <t t-name="kanban-box">
                             <div t-attf-class="oe_kanban_global_click">
-                                <div class="o_kanban_record_top">
-                                    <div class="o_kanban_record_headings mt4">
-                                        <strong class="o_kanban_record_title"><span><field name="name"/></span></strong>
+                                <div class="x_kanban_record_top">
+                                    <div class="x_kanban_record_headings mt4">
+                                        <strong class="x_kanban_record_title"><span><field name="name"/></span></strong>
                                     </div>
                                     <strong><t t-esc="record.product_qty.value"/> <small><t t-esc="record.product_uom_id.value"/></small></strong>
                                 </div>
@@ -96,8 +96,8 @@
                         <div class="oe_button_box" name="button_box">
                             <button class="oe_stat_button" name="%(action_mrp_unbuild_moves)d"
                                     type="action" icon="fa-exchange" invisible="state != 'done'">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Product Moves</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Product Moves</span>
                                     </div>
                             </button>
                         </div>
@@ -110,7 +110,7 @@
                                 <field name="mo_bom_id" invisible="1"/>
                                 <field name="bom_id" invisible="mo_id and not mo_bom_id" readonly="mo_id or state == 'done'" required="not mo_id" force_save="1"/>
                                 <label for="product_qty"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="product_qty" readonly="has_tracking == 'serial' or state == 'done'"/>
                                     <field name="product_uom_id" options="{'no_open': True, 'no_create': True}" groups="uom.group_uom" readonly="mo_id or state == 'done'" force_save="1"/>
                                 </div>
@@ -149,7 +149,7 @@
                                 <field name="product_id" invisible="1" readonly="state == 'done'"/>
                                 <field name="bom_id" invisible="1" readonly="state == 'done'"/>
                                 <label for="product_qty"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="product_qty" readonly="has_tracking == 'serial'"/>
                                     <field name="product_uom_id" options="{'no_open': True, 'no_create': True}" groups="uom.group_uom" readonly="mo_id" force_save="1"/>
                                 </div>
@@ -198,7 +198,7 @@
         <field name="res_model">mrp.unbuild</field>
         <field name="view_mode">tree,kanban,form,activity</field>
         <field name="help" type="html">
-          <p class="o_view_nocontent_smiling_face">
+          <p class="x_view_nocontent_smiling_face">
             No unbuild order found
           </p><p>
             An unbuild order is used to break down a finished product into its components.

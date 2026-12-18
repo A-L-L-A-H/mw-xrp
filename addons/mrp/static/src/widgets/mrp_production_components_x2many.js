@@ -7,7 +7,7 @@ export class MrpProductionComponentsListRenderer extends MovesListRenderer  {
     getCellClass(column, record) {
         let classNames = super.getCellClass(...arguments);
         if (column.name == "quantity" && !record.data.manual_consumption) {
-            classNames += ' o_non_manual_consumption';
+            classNames += ' x_non_manual_consumption';
         }
         return classNames;
     }
@@ -22,7 +22,7 @@ MrpProductionComponentsX2ManyField.components = {
 export const mrpProductionComponentsX2ManyField = {
     ...stockMoveX2ManyField,
     component: MrpProductionComponentsX2ManyField,
-    additionalClasses: [...StockMoveX2ManyField.additionalClasses || [], "o_field_many2many"],
+    additionalClasses: [...StockMoveX2ManyField.additionalClasses || [], "x_field_many2many"],
 };
 
 registry.category("fields").add("mrp_production_components_x2many", mrpProductionComponentsX2ManyField);

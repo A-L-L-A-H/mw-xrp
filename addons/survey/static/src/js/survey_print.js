@@ -4,7 +4,7 @@ import publicWidget from "@web/legacy/js/public/public_widget";
 import { resizeTextArea } from "@web/core/utils/autoresize";
 
 publicWidget.registry.SurveyPrintWidget = publicWidget.Widget.extend({
-    selector: '.o_survey_print',
+    selector: '.x_survey_print',
 
     //--------------------------------------------------------------------------
     // Widget

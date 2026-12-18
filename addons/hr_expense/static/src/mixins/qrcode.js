@@ -15,7 +15,7 @@ export const ExpenseMobileQRCode = (T) => class ExpenseMobileQRCode extends T {
     }
 
     bindAppsIcons() {
-        const apps = this.root.el.querySelectorAll('.o_expense_mobile_app');
+        const apps = this.root.el.querySelectorAll('.x_expense_mobile_app');
         if (!apps) {
             return;
         }

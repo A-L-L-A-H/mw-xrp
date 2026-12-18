@@ -3,13 +3,13 @@
 
     <t t-name="web.CalendarQuickCreate">
         <Dialog size="'sm'" title="dialogTitle">
-            <div class="o-calendar-quick-create mb-3">
-                <label for="title" class="col-form-label o_form_label">
+            <div class="x-calendar-quick-create mb-3">
+                <label for="title" class="col-form-label x_form_label">
                     Name:
                 </label>
                 <input
                     type="text"
-                    class="o_input o_required_modifier o-calendar-quick-create--input"
+                    class="x_input x_required_modifier x-calendar-quick-create--input"
                     name="title"
                     t-ref="title"
                     t-on-keyup="onInputKeyup"
@@ -17,13 +17,13 @@
                 />
             </div>
             <t t-set-slot="footer">
-                <button class="btn btn-primary o-calendar-quick-create--create-btn" t-on-click="onCreateBtnClick">
+                <button class="btn btn-primary x-calendar-quick-create--create-btn" t-on-click="onCreateBtnClick">
                     Create
                 </button>
-                <button class="btn btn-secondary o-calendar-quick-create--edit-btn" t-on-click="onEditBtnClick">
+                <button class="btn btn-secondary x-calendar-quick-create--edit-btn" t-on-click="onEditBtnClick">
                     Edit
                 </button>
-                <button class="btn btn-secondary o-calendar-quick-create--cancel-btn" t-on-click="onCancelBtnClick">
+                <button class="btn btn-secondary x-calendar-quick-create--cancel-btn" t-on-click="onCancelBtnClick">
                     Cancel
                 </button>
             </t>

@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
 
     <t t-name="mail.MessageReactionMenu">
-        <Dialog size="'md'" header="false" footer="false" contentClass="'o-mail-MessageReactionMenu h-50 d-flex'">
+        <Dialog size="'md'" header="false" footer="false" contentClass="'x-mail-MessageReactionMenu h-50 d-flex'">
             <div class="d-flex h-100" t-on-keydown="onKeydown" t-ref="root">
                 <div class="d-flex overflow-auto flex-column bg-100 p-2 h-100 border-end">
                     <t t-foreach="props.message.reactions" t-as="reaction" t-key="reaction.content">
@@ -13,8 +13,8 @@
                     </t>
                 </div>
                 <div class="d-flex overflow-auto flex-column flex-grow-1 bg-view p-2 h-100">
-                    <div t-foreach="state.reaction.personas" t-as="persona" t-key="persona.id" class="o-mail-MessageReactionMenu-persona d-flex p-1 align-items-center" t-att-class="{ 'o-isDeviceSmall': ui.isSmall }">
-                        <img class="rounded o_object_fit_cover o-mail-MessageReactionMenu-avatar" t-att-src="threadService.avatarUrl(persona, props.message.originThread)"/>
+                    <div t-foreach="state.reaction.personas" t-as="persona" t-key="persona.id" class="x-mail-MessageReactionMenu-persona d-flex p-1 align-items-center" t-att-class="{ 'x-isDeviceSmall': ui.isSmall }">
+                        <img class="rounded x_object_fit_cover x-mail-MessageReactionMenu-avatar" t-att-src="threadService.avatarUrl(persona, props.message.originThread)"/>
                         <span class="d-flex flex-grow-1 align-items-center">
                             <span class="mx-2 text-truncate fs-6" t-esc="persona.name"/>
                             <div class="flex-grow-1"/>

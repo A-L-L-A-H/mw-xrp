@@ -2,12 +2,12 @@
 @media print {
     html,
     body,
-    html .o_web_client {
+    html .x_web_client {
         height: auto;
     }
-    .o-spreadsheet {
+    .x-spreadsheet {
         height: auto !important;
-        .o-scrollbar {
+        .x-scrollbar {
             display: none;
         }
     }

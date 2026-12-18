@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
     <t t-name="ImportAction">
         <div class="h-100 d-flex flex-column">
-            <Layout className="'o_import_action d-flex h-100 overflow-auto'" display="display">
+            <Layout className="'x_import_action d-flex h-100 overflow-auto'" display="display">
                 <t t-set-slot="control-panel-create-button">
                     <t t-if="isPreviewing">
                         <button t-if="!state.isPaused" type="button" class="btn btn-primary" t-on-click="() => this.handleImport(false)">Import</button>
@@ -17,7 +17,7 @@
                         route="'/base_import/set_file'"
                     >
                         <button t-if="isPreviewing" type="button" class="btn btn-secondary">Load File</button>
-                        <button t-else="" type="button" class="btn btn-primary o_import_file">Upload File</button>
+                        <button t-else="" type="button" class="btn btn-primary x_import_file">Upload File</button>
                     </FileInput>
                     <button t-on-click="() => this.exit()" type="button" class="btn btn-secondary">Cancel</button>
                 </t>
@@ -41,9 +41,9 @@
                         importMessages="model.importMessages"
                     />
                 </t>
-                <div t-else="" class="o_view_nocontent">
-                    <div class="o_nocontent_help">
-                        <p class="o_view_nocontent_smiling_face">
+                <div t-else="" class="x_view_nocontent">
+                    <div class="x_nocontent_help">
+                        <p class="x_view_nocontent_smiling_face">
                             Upload an Excel or CSV file to import
                         </p>
                         <p>

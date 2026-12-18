@@ -6,7 +6,7 @@
             <span t-esc="string" t-att-raw-value="props.record.data[props.name]" t-attf-style="font-family:{{ props.record.data[props.name] }};"/>
         </t>
         <t t-else="">
-            <select class="o_input" t-on-change="onChange" t-attf-style="font-family:{{ props.record.data[props.name] }};">
+            <select class="x_input" t-on-change="onChange" t-attf-style="font-family:{{ props.record.data[props.name] }};">
                 <option
                     t-att-selected="false === value"
                     t-att-value="stringify(false)"

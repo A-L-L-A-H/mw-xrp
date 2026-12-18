@@ -38,8 +38,8 @@
                                 class="oe_stat_button"
                                 icon="fa-gift"
                                 invisible="state == 'draft'">
-                            <div class="o_field_widget o_stat_info">
-                                <span class="o_stat_text">Related Goals</span>
+                            <div class="x_field_widget x_stat_info">
+                                <span class="x_stat_text">Related Goals</span>
                             </div>
                         </button>
                     </div>
@@ -133,11 +133,11 @@
                 <field name="line_ids"/>
                 <templates>
                     <t t-name="kanban-box">
-                        <div t-attf-class="oe_kanban_card o_kanban_gamification oe_kanban_global_click">
-                            <div class="o_kanban_content">
+                        <div t-attf-class="oe_kanban_card x_kanban_gamification oe_kanban_global_click">
+                            <div class="x_kanban_content">
                                <strong>
-                                   <h4 class="o_kanban_record_title"><field name="name"/></h4>
-                                   <div class="o_kanban_record_subtitle">
+                                   <h4 class="x_kanban_record_title"><field name="name"/></h4>
+                                   <div class="x_kanban_record_subtitle">
                                         <a type="action" name="%(goals_from_challenge_act)d"
                                            style="margin-right: 10px" tabindex="-1">
                                             <span><t t-esc="record.line_ids.raw_value.length"/> Goals</span>
@@ -162,7 +162,7 @@
         <field name="view_mode">kanban,tree</field>
         <field name="context">{'search_default_inprogress':True, 'default_inprogress':True}</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 Create a new challenge
             </p><p>
                 Assign a list of goals to chosen users to evaluate them.

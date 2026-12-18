@@ -1,13 +1,13 @@
-$o-we-overlay-zindex: ($zindex-fixed + $zindex-modal-backdrop) / 2 !default;
-$o-we-zindex: $o-we-overlay-zindex + 1 !default;
+$x-we-overlay-zindex: ($zindex-fixed + $zindex-modal-backdrop) / 2 !default;
+$x-we-zindex: $x-we-overlay-zindex + 1 !default;
 
 // Use css variables to control the default style of the editor so that an
 // external assets bundle can influence it without duplicating the css.
 :root {
-    @include print-variable('o-we-toolbar-height', $o-we-toolbar-height);
+    @include print-variable('x-we-toolbar-height', $x-we-toolbar-height);
 }
 
-.o_we_command_protector {
+.x_we_command_protector {
     font-weight: 400 !important;
 
     b, strong {
@@ -24,7 +24,7 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
 // Editor website toolbar
 .wysiwyg_iframe,
 .note-editor {
-    border: $o-we-border-width solid $o-we-fg-light;
+    border: $x-we-border-width solid $x-we-fg-light;
     margin: 0;
     padding: 0;
 }
@@ -34,14 +34,14 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
 
     // Controll the design using css variables. These values can be customized
     // in any bundle/layout avoiding the need to override.
-    --bg: #{$o-we-toolbar-bg};
-    --text-rgb: #{red($o-we-toolbar-color-text)}, #{green($o-we-toolbar-color-text)}, #{blue($o-we-toolbar-color-text)};
+    --bg: #{$x-we-toolbar-bg};
+    --text-rgb: #{red($x-we-toolbar-color-text)}, #{green($x-we-toolbar-color-text)}, #{blue($x-we-toolbar-color-text)};
     --border-rgb: var(--text-rgb);
 
     --tab-border-top: transparent;
-    --tab-border-bottom: #{$o-we-toolbar-border};
+    --tab-border-bottom: #{$x-we-toolbar-border};
 
-    --btn-color-active: inset 0 0 0 2px #{$o-we-accent},
+    --btn-color-active: inset 0 0 0 2px #{$x-we-accent},
                         inset 0 0 0 3px var(--bg),
                         inset 0 0 0 4px rgba(var(--border-rgb), .5);
 
@@ -57,38 +57,38 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
         outline: none;
     }
 
-    .o_we_colorpicker_switch_panel {
-        font-size: $o-we-font-size;
+    .x_we_colorpicker_switch_panel {
+        font-size: $x-we-font-size;
         border-bottom: 1px solid var(--tab-border-bottom);
         box-shadow: inset 0 1px 0 var(--tab-border-top);
     }
 
-    .o_we_colorpicker_switch_pane_btn, .o_colorpicker_reset {
+    .x_we_colorpicker_switch_pane_btn, .x_colorpicker_reset {
         flex: 0 0 auto;
     }
-    .o_colorpicker_reset {
+    .x_colorpicker_reset {
         // TODO in master, review XML definition
         margin-left: auto !important;
     }
 
-    .o_colorpicker_sections {
+    .x_colorpicker_sections {
         background: var(--bg);
 
         > * {
-            padding-top: $o-we-sidebar-content-field-spacing;
+            padding-top: $x-we-sidebar-content-field-spacing;
 
             &:first-child {
                 padding-top: 0;
             }
         }
 
-        .o_colorpicker_widget {
-            .o_hex_div, .o_rgba_div  {
+        .x_colorpicker_widget {
+            .x_hex_div, .x_rgba_div  {
                 &:focus-within {
-                    border-color: $o-we-sidebar-content-field-input-border-color;
+                    border-color: $x-we-sidebar-content-field-input-border-color;
                 }
             }
-            .o_color_picker_inputs {
+            .x_color_picker_inputs {
                 input, input:focus {
                     border: none;
                     outline: none;
@@ -96,28 +96,28 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
             }
         }
 
-        .o_we_color_btn, .o_color_pick_area, .o_color_slider, .o_opacity_slider:before, .o_hex_div, .o_rgba_div {
+        .x_we_color_btn, .x_color_pick_area, .x_color_slider, .x_opacity_slider:before, .x_hex_div, .x_rgba_div {
             box-shadow: inset 0 0 0 1px rgba(var(--border-rgb), .5);
         }
 
-        .o_custom_gradient_editor {
-            .o_custom_gradient_btn {
+        .x_custom_gradient_editor {
+            .x_custom_gradient_btn {
                 float: none;
                 box-sizing: border-box;
             }
 
-            .o_color_picker_inputs we-button {
+            .x_color_picker_inputs we-button {
                 border: 1px solid black;
                 padding: 0 6px;
                 color: white;
             }
 
-            .o_color_picker_inputs we-button.active {
+            .x_color_picker_inputs we-button.active {
                 background-color: #2b2b33;
             }
         }
 
-        .o_we_color_btn {
+        .x_we_color_btn {
             position: relative;
             float: left;
             width: percentage(1 / 8);
@@ -125,18 +125,18 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
             margin: 0;
             border: 1px solid var(--bg);
 
-            &.o_colorpicker_reset {
+            &.x_colorpicker_reset {
                 // TODO dead code, remove me in master
                 background-color: transparent;
 
                 &::before {
-                    @include o-position-absolute(0, 0, 0, 0);
+                    @include x-position-absolute(0, 0, 0, 0);
                     font-family: FontAwesome !important;
                     content: "\f00d" !important;// fa-times
                     display: flex;
                     justify-content: center;
                     align-items: center;
-                    color: $o-we-color-danger;
+                    color: $x-we-color-danger;
                 }
             }
 
@@ -144,15 +144,15 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
                 box-shadow: var(--btn-color-active);
             }
 
-            &.o_btn_transparent::before {
+            &.x_btn_transparent::before {
                 background-color: transparent;
             }
         }
 
-        .o_colorpicker_section {
-            &.o_custom_gradient_editor{
-                .o_custom_gradient_btn{
-                    border: 1px solid var(--o-we-toolbar-border);
+        .x_colorpicker_section {
+            &.x_custom_gradient_editor{
+                .x_custom_gradient_btn{
+                    border: 1px solid var(--x-we-toolbar-border);
                 }
             }
 
@@ -163,8 +163,8 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
             }
 
             &[data-name="transparent_grayscale"], &[data-name="theme"], &[data-name="reset"], &[data-name="custom"] {
-                .o_we_color_btn {
-                    @extend %o-preview-alpha-background;
+                .x_we_color_btn {
+                    @extend %x-preview-alpha-background;
 
                     &::before, &::after {
                         box-shadow: inherit;
@@ -206,20 +206,20 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
 
 // Floating Toolbar
 .oe-toolbar.oe-floating {
-    gap: $o-we-sidebar-content-field-control-item-spacing * .7;
+    gap: $x-we-sidebar-content-field-control-item-spacing * .7;
     align-items: stretch;
-    min-height: $o-we-toolbar-height;
-    padding: 0 $o-we-sidebar-content-field-control-item-spacing;
-    background-color: var(--o-we-toolbar-bg, #{$o-we-toolbar-bg});
-    color: var(--o-we-toolbar-color-text, #{$o-we-toolbar-color-text});
-    font-family: $o-we-font-family;
+    min-height: $x-we-toolbar-height;
+    padding: 0 $x-we-sidebar-content-field-control-item-spacing;
+    background-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
+    color: var(--x-we-toolbar-color-text, #{$x-we-toolbar-color-text});
+    font-family: $x-we-font-family;
 
     &.toolbar-bottom:before {
-        border-bottom-color: var(--o-we-toolbar-bg, #{$o-we-toolbar-bg});
+        border-bottom-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
     }
 
     &:not(.toolbar-bottom):before {
-        border-top-color: var(--o-we-toolbar-bg, #{$o-we-toolbar-bg});
+        border-top-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
     }
 
     &.noarrow::before {
@@ -229,26 +229,26 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
     > .btn-group:not(.d-none) ~ .btn-group:not(.d-none), .oe-toolbar-separator {
         &:before {
             content: "";
-            width: $o-we-toolbar-entries-border-width;
-            margin-right: calc(#{$o-we-toolbar-entries-gap} - #{$o-we-toolbar-entries-border-width});
-            background: var(--o-we-toolbar-border, #{$o-we-toolbar-border});
+            width: $x-we-toolbar-entries-border-width;
+            margin-right: calc(#{$x-we-toolbar-entries-gap} - #{$x-we-toolbar-entries-border-width});
+            background: var(--x-we-toolbar-border, #{$x-we-toolbar-border});
             transform: scaleY(.6)
         }
     }
 
     // Main layout of buttons
     .btn, .dropdown-item {
-        padding: ($o-we-toolbar-entries-padding * .5) $o-we-toolbar-entries-padding;
-        color: var(--o-we-toolbar-color-clickable, #{$o-we-toolbar-color-clickable});
+        padding: ($x-we-toolbar-entries-padding * .5) $x-we-toolbar-entries-padding;
+        color: var(--x-we-toolbar-color-clickable, #{$x-we-toolbar-color-clickable});
 
         &:hover:not(.active) {
-            color: var(--o-we-toolbar-color-clickable-active, #{$o-we-toolbar-color-clickable-active});
+            color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
             background-color: transparent;
         }
 
         &.active {
-            background: var(--o-we-toolbar-bg-active, #{$o-we-toolbar-bg-active});
-            box-shadow: inset 0 0 3px RGBA(var(--o-we-toolbar-bg-active, #{$o-we-toolbar-bg-active}), .5);
+            background: var(--x-we-toolbar-bg-active, #{$x-we-toolbar-bg-active});
+            box-shadow: inset 0 0 3px RGBA(var(--x-we-toolbar-bg-active, #{$x-we-toolbar-bg-active}), .5);
         }
     }
 
@@ -259,7 +259,7 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
         font-weight: 400;
 
         &.active {
-            color: var(--o-we-toolbar-color-accent, #{$o-we-toolbar-color-accent});
+            color: var(--x-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
         }
     }
 
@@ -273,12 +273,12 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
 
     .show > .btn {
         &, &:hover, &:focus {
-            color: var(--o-we-toolbar-color-clickable-active, #{$o-we-toolbar-color-clickable-active});
+            color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
         }
     }
 
     .dropdown-toggle::after {
-        @include o-caret-down();
+        @include x-caret-down();
         margin-left: .3em
     }
 
@@ -288,11 +288,11 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
         padding: 0;
         max-height: none;
         overflow: visible;
-        border-top: 1px solid var(--o-we-toolbar-border, #{$o-we-toolbar-border});
-        background-color: var(--o-we-toolbar-bg, #{$o-we-toolbar-bg});
+        border-top: 1px solid var(--x-we-toolbar-border, #{$x-we-toolbar-border});
+        background-color: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
         box-shadow: $box-shadow;
         @include border-top-radius(0);
-        @include border-bottom-radius($o-we-item-border-radius);
+        @include border-bottom-radius($x-we-item-border-radius);
 
         &.show { // To overcome .note-XXX .dropdown-menu rules
             min-width: 0;
@@ -312,8 +312,8 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
         display: flex;
         align-items: center;
         justify-content: flex-start;
-        padding: 0 $o-we-dropdown-item-height * .8;
-        min-height: $o-we-dropdown-item-height;
+        padding: 0 $x-we-dropdown-item-height * .8;
+        min-height: $x-we-dropdown-item-height;
 
         > * {
             color: inherit;
@@ -321,12 +321,12 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
 
         &.active {
             & > * , &:hover, &:focus {
-                color: var(--o-we-toolbar-color-clickable-active, #{$o-we-toolbar-color-clickable-active});
+                color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
 
                 &:before {
                     top: 0;
-                    transform: translate($o-we-dropdown-item-height * -.5, 0);
-                    line-height: $o-we-dropdown-item-height;
+                    transform: translate($x-we-dropdown-item-height * -.5, 0);
+                    line-height: $x-we-dropdown-item-height;
                 }
             }
         }
@@ -355,43 +355,43 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
             display: none;
         }
 
-        .o_we_colorpicker_switch_panel button {
+        .x_we_colorpicker_switch_panel button {
             margin-bottom: -1px;
             border: 0;
             padding: $btn-padding-y-sm $btn-padding-x-sm;
             background: transparent;
-            color: var(--o-we-toolbar-color-clickable, #{$o-we-toolbar-color-clickable});
+            color: var(--x-we-toolbar-color-clickable, #{$x-we-toolbar-color-clickable});
 
             &:hover {
-                color: var(--o-we-toolbar-color-clickable-active, #{$o-we-toolbar-color-clickable-active});
+                color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
             }
 
             &.active {
-                box-shadow: inset 0 ($border-width * -1) 0 var(--o-we-toolbar-color-accent, #{$o-we-toolbar-color-accent});
-                color: var(--o-we-toolbar-color-clickable-active, #{$o-we-toolbar-color-clickable-active});
+                box-shadow: inset 0 ($border-width * -1) 0 var(--x-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
+                color: var(--x-we-toolbar-color-clickable-active, #{$x-we-toolbar-color-clickable-active});
             }
 
-            &.o_colorpicker_reset {
-                background: $o-brand-primary;
+            &.x_colorpicker_reset {
+                background: $x-brand-primary;
 
                 &, &:hover {
-                    color: color-contrast($o-brand-primary);
+                    color: color-contrast($x-brand-primary);
                 }
 
                 &:hover {
-                    background: darken($o-brand-primary, 5%);
+                    background: darken($x-brand-primary, 5%);
                 }
             }
         }
     }
 
     .colorpicker {
-        background: var(--o-we-toolbar-bg, #{$o-we-toolbar-bg});
+        background: var(--x-we-toolbar-bg, #{$x-we-toolbar-bg});
         box-shadow: $box-shadow;
     }
 
-    .o_image_alt {
-        @include o-text-overflow();
+    .x_image_alt {
+        @include x-text-overflow();
         max-width: 150px;
     }
 
@@ -402,7 +402,7 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
 }
 
 // Toolbar in Sidebar (website editor, mass mailing)
-#oe_snippets > .o_we_customize_panel .oe-toolbar {
+#oe_snippets > .x_we_customize_panel .oe-toolbar {
     display: grid;
     align-items: stretch;
 }
@@ -413,7 +413,7 @@ $o-we-zindex: $o-we-overlay-zindex + 1 !default;
         border-radius: 0;
 
         &.active {
-            background: var(--o-we-toolbar-color-accent, #{$o-we-toolbar-color-accent});
+            background: var(--x-we-toolbar-color-accent, #{$x-we-toolbar-color-accent});
         }
     }
 }
@@ -474,7 +474,7 @@ body:not(.editor_has_snippets) {
 
 @keyframes inputHighlighter {
     from {
-        background: $o-brand-primary;
+        background: $x-brand-primary;
     }
     to {
         width: 0;
@@ -482,20 +482,20 @@ body:not(.editor_has_snippets) {
     }
 }
 
-.o_we_horizontal_collapse {
+.x_we_horizontal_collapse {
     width: 0 !important;
     padding: 0 !important;
     border: none !important;
 }
 
-.o_we_transition_ease {
+.x_we_transition_ease {
     transition: all ease 0.35s;
 }
 
 // MODALS
 body .modal {
     // LINK EDITOR DIALOG COLOR SELECTOR
-    .o_link_dialog {
+    .x_link_dialog {
         input.link-style:checked + span::after {
             content: "\f00c";
             display: inline-block;
@@ -503,34 +503,34 @@ body .modal {
             margin-left: 2px;
         }
 
-        .o_link_dialog_preview {
-            border-left: var(--o-link-dialog-preview-border, #{$border-width} solid #{$border-color});
+        .x_link_dialog_preview {
+            border-left: var(--x-link-dialog-preview-border, #{$border-width} solid #{$border-color});
         }
     }
 }
 
-.o_we_progressbar:last-child {
+.x_we_progressbar:last-child {
     hr {
         display: none;
     }
 }
 
 // Highlight selected image/icon
-%o-we-selected-image {
+%x-we-selected-image {
     outline: 3px solid rgba(150, 150, 220, 0.3);
 }
 
-img.o_we_selected_image {
-    @extend %o-we-selected-image;
+img.x_we_selected_image {
+    @extend %x-we-selected-image;
 }
 
-.fa.o_we_selected_image::before {
-    @extend %o-we-selected-image;
+.fa.x_we_selected_image::before {
+    @extend %x-we-selected-image;
 }
 
-.o_we_media_author {
+.x_we_media_author {
     font-size: 11px;
-    @include o-position-absolute($bottom: 0, $left: 0, $right: 0);
+    @include x-position-absolute($bottom: 0, $left: 0, $right: 0);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -565,11 +565,11 @@ img.o_we_selected_image {
 
 // User modal in edit mode
 .note-editable {
-    .modal:not(.o_technical_modal) {
+    .modal:not(.x_technical_modal) {
         top: 40px;
         right: 0;
         bottom: 0;
-        right: $o-we-sidebar-width;
+        right: $x-we-sidebar-width;
         width: auto;
         height: auto;
 
@@ -579,27 +579,27 @@ img.o_we_selected_image {
     }
 }
 
-.o_wysiwyg_wrapper {
+.x_wysiwyg_wrapper {
     position: relative;
     margin-bottom: 11px;
 }
-.o_wysiwyg_resizer {
+.x_wysiwyg_resizer {
     background: #f5f5f5;
     height: 10px;
     width: 100%;
-    border-left: $o-we-border-width solid $o-we-fg-light;
-    border-bottom: $o-we-border-width solid $o-we-fg-light;
-    border-right: $o-we-border-width solid $o-we-fg-light;
+    border-left: $x-we-border-width solid $x-we-fg-light;
+    border-bottom: $x-we-border-width solid $x-we-fg-light;
+    border-right: $x-we-border-width solid $x-we-fg-light;
     cursor: row-resize;
     padding-top: 1px;
 }
-.o_wysiwyg_resizer_hook {
+.x_wysiwyg_resizer_hook {
     width: 20px;
     margin: 1px auto;
     border-top: 1px solid #a9a9a9;
 }
 .note-editable {
-    border: $o-we-border-width solid $o-we-fg-light;
+    border: $x-we-border-width solid $x-we-fg-light;
     overflow: auto;
     height: 100%;
     padding: 4px 40px 4px 4px;
@@ -613,22 +613,22 @@ img.o_we_selected_image {
     min-height: 180px;
 }
 
-.o_we_no_pointer_events {
+.x_we_no_pointer_events {
     pointer-events: none;
 }
 
-.o_we_crop_widget {
+.x_we_crop_widget {
     background-color: rgba(128, 128, 128, 0.5);
-    @include o-position-absolute(0, 0, 0, 0);
+    @include x-position-absolute(0, 0, 0, 0);
     /* This value must be higher than dialog z-index in bootstrap */
     z-index: 1056;
     overflow: auto;
 
-    .o_we_cropper_wrapper {
+    .x_we_cropper_wrapper {
         position: absolute;
     }
 
-    .o_we_crop_buttons {
+    .x_we_crop_buttons {
         margin-top: 0.5rem;
         display: flex;
         flex-wrap: wrap;
@@ -653,16 +653,16 @@ img.o_we_selected_image {
             align-items: center;
 
             &.active {
-                background-color: $o-we-bg-darkest;
+                background-color: $x-we-bg-darkest;
             }
         }
 
         button:not(.btn), label {
             margin: 0;
             border: none;
-            border-right: 1px solid $o-we-bg;
-            background-color: $o-we-bg;
-            color: $o-we-color;
+            border-right: 1px solid $x-we-bg;
+            background-color: $x-we-bg;
+            color: $x-we-color;
 
             &:first-child {
                 border-top-left-radius: 0.25rem;
@@ -682,11 +682,11 @@ img.o_we_selected_image {
     outline: none;
 }
 
-.o_transform_removal {
+.x_transform_removal {
     transform: none !important;
 }
 
-.o_edit_menu_popover {
+.x_edit_menu_popover {
     max-width: $popover-max-width * 1.2;
     // Prevent UI glitch after fetching page preview (size might change)
     width: $popover-max-width * 1.2;
@@ -707,16 +707,16 @@ img.o_we_selected_image {
         font-weight: 500 !important;
     }
 
-    .o_we_preview_favicon > img {
+    .x_we_preview_favicon > img {
         max-height: 16px;
         max-width: 16px;
     }
 
-    .o_we_url_link {
+    .x_we_url_link {
         width: 100px;
     }
 
-    .o_we_full_url {
+    .x_we_full_url {
         word-break: break-all;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -724,7 +724,7 @@ img.o_we_selected_image {
         -webkit-box-orient: vertical;
         -webkit-line-clamp: 2;
 
-        &.o_we_webkit_box {
+        &.x_we_webkit_box {
             display: -webkit-box;
         }
 
@@ -733,7 +733,7 @@ img.o_we_selected_image {
         }
     }
 }
-textarea.o_codeview {
+textarea.x_codeview {
     min-height: 400px;
 }
 
@@ -741,7 +741,7 @@ textarea.o_codeview {
     0%,100% { opacity: 0 }
     30%,70% { opacity: 1 }
   }
-.o-chatgpt-content {
+.x-chatgpt-content {
     position: absolute;
     background: rgba(1, 186, 210, 0.5);
     opacity: 0;
@@ -751,9 +751,9 @@ textarea.o_codeview {
     outline-offset: -2px;
 }
 
-.o-prompt-input {
+.x-prompt-input {
     position: relative;
-    // see .o-mail-Composer-input
+    // see .x-mail-Composer-input
     > textarea {
         padding-top: 10px; // carefully crafted to have the text in the middle in chat window
         padding-bottom: 10px;
@@ -762,13 +762,13 @@ textarea.o_codeview {
         resize: none;
     }
 }
-button.o-message-insert {
+button.x-message-insert {
     line-height: 1;
 }
-.o-chatgpt-message > div > *:last-child, .o-chatgpt-alternative > *:last-child {
+.x-chatgpt-message > div > *:last-child, .x-chatgpt-alternative > *:last-child {
     margin-bottom: 0;
 }
-.o-message-error {
+.x-message-error {
     color: #d44c59;
     font-weight: bold;
     --bg-opacity: 0.25;

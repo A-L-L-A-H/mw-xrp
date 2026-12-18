@@ -2,7 +2,7 @@
 
 import { DataSources } from "@spreadsheet/data_sources/data_sources";
 import { migrate } from "@spreadsheet/o_spreadsheet/migration";
-import { Model } from "@xrp/o-spreadsheet";
+import { Model } from "@xrp/x-spreadsheet";
 import { createDefaultCurrencyFormat } from "@spreadsheet/currency/helpers";
 
 /**

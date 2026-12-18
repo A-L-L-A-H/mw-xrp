@@ -7,7 +7,7 @@ $white_color: #ffffff;
 $Gray99: #dadada;
 $font_name: "sans-serif";
 $font_size: 0.85em;
-$menu_height: $o-navbar-height;
+$menu_height: $x-navbar-height;
 $sidebar_collapsed_width: 68px;
 $sidebar_width: 252px;
 $theme_color: #ffffff;
@@ -17,13 +17,13 @@ $hover_color: #ddd;
 ///////////////
 /// Sidebar
 ///////////////
-body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
+body[data-menu="sidemenu"].x_web_client ,.x_menu_sided{
     flex-flow: row wrap;
     >header {
        // flex: 0 0 100%;
     }
 
-    .o_menu_sections{
+    .x_menu_sections{
         display:none !important;
     }
 
@@ -43,7 +43,7 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
         }
         &::-webkit-scrollbar-thumb{
             border-radius: 10px;
-            background-color: darken($o-brand-primary, 10%);
+            background-color: darken($x-brand-primary, 10%);
         }
         .f_launcher_content {
              transition: all 0.3s;
@@ -93,15 +93,15 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                 }
                 .panel {
                     &:hover {
-                        background-color: $o-brand-primary;
+                        background-color: $x-brand-primary;
                     }
                     &.active{
-                        background-color: $o-brand-primary;
+                        background-color: $x-brand-primary;
                     }
                     .oe_main_menu_container {
                         color: $white_color;
                         margin: 0px;
-                        font-family: $o-root-font-family;
+                        font-family: $x-root-font-family;
                         font-size: $font_size;
                         cursor: pointer;
                         font-weight: normal !important;
@@ -134,7 +134,7 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                                 opacity: 1;
                             }
                             &.active {
-                                background-color: $o-brand-primary;
+                                background-color: $x-brand-primary;
                             }
                             &.active:after {
                                 content: "\f107";
@@ -160,15 +160,15 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                                     color: $white_color;
                                     padding: 9px 15px 9px 21px;
                                     font-size: $font_size;
-                                    font-family: $o-root-font-family;
+                                    font-family: $x-root-font-family;
                                     position: relative;
                                     display: block;
                                     &:hover {
-                                        background-color: $o-brand-xrp;
+                                        background-color: $x-brand-xrp;
                                         border-radius: 0px;
                                     }
                                     &:focus {
-                                        background-color: $o-brand-xrp;
+                                        background-color: $x-brand-xrp;
                                         outline: none;
                                     }
                                 }
@@ -196,7 +196,7 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                                     }
                                 }
                                 &.active a {
-                                    background-color: $o-brand-xrp;
+                                    background-color: $x-brand-xrp;
                                 }
                             }
                             .oe_menu_text {
@@ -213,11 +213,11 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                                     a {
                                         padding-left: 29px;
                                         &:hover {
-                                            background-color: $o-brand-xrp;
+                                            background-color: $x-brand-xrp;
                                             border-radius: 0px;
                                         }
                                         &:focus {
-                                            background-color: $o-brand-xrp;
+                                            background-color: $x-brand-xrp;
                                             outline: none;
                                         }
                                     }
@@ -226,14 +226,14 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                             }
                         }
                         .side_menu_heading {
-                            background-color: $o-brand-xrp;
+                            background-color: $x-brand-xrp;
                             color: $white_color;
                             padding: 12px 13px 12px 13px;
                             margin: 0px;
                             font-weight: normal !important;
                             text-align: left;
                             display: none;
-                            font-family: $o-root-font-family;
+                            font-family: $x-root-font-family;
                         }
                         .oe_secondary_menu_section {
                             font-weight: bold;
@@ -242,7 +242,7 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                             font-size: $font_size;
                             text-transform: uppercase;
                             padding: 5px 10px 5px 15px;
-                            font-family: $o-root-font-family;
+                            font-family: $x-root-font-family;
                             text-align: left;
                             margin-left: 0px;
                             &:first-child {
@@ -253,16 +253,16 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
                                 padding: 9px 15px 9px 21px;
                                 margin: -5px -10px -5px -15px;
                                 &:hover {
-                                    background-color: $o-brand-xrp;
+                                    background-color: $x-brand-xrp;
                                     border-radius: 0px;
                                 }
                                 &:focus {
-                                    background-color: $o-brand-xrp;
+                                    background-color: $x-brand-xrp;
                                     outline: none;
                                 }
                             }
                             &.active a {
-                                background-color: $o-brand-primary;
+                                background-color: $x-brand-primary;
                             }
                             .oe_menu_leaf {
                                 color: $white_color;
@@ -298,7 +298,7 @@ body[data-menu="sidemenu"].o_web_client ,.o_menu_sided{
     /////////////////////////////
     /// ACTION MANAGER LAYOUT
     /////////////////////////////
-    >.o_action_manager {
+    >.x_action_manager {
         @media (max-width: 1024px) {
             flex: 1 1;
             padding-left: $sidebar_collapsed_width;

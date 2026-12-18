@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
 
-    <div t-name="mrp.MoOverview" class="o_action">
+    <div t-name="mrp.MoOverview" class="x_action">
         <Layout display="{ controlPanel: {} }">
             <t t-set-slot="layout-actions">
                 <MoOverviewDisplayFilter showOptions="state.showOptions" limited="isProductionDone" changeDisplay.bind="onChangeDisplay"/>
@@ -16,7 +16,7 @@
 
             <div class="overflow-auto border-bottom bg-view container-fluid">
                 <table name="overview" class="table">
-                    <thead class="o_mrp_mo_overview_thead">
+                    <thead class="x_mrp_mo_overview_thead">
                         <tr>
                             <th class="text-start"/>
                             <th class="text-center" t-if="showReplenishments">Status</th>

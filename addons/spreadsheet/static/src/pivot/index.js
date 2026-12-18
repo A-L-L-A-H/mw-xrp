@@ -1,7 +1,7 @@
 /** @xrp-module */
 import { _t } from "@web/core/l10n/translation";
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 import { PivotCorePlugin } from "./plugins/pivot_core_plugin";
 import { PivotUIPlugin } from "./plugins/pivot_ui_plugin";
@@ -55,7 +55,7 @@ cellMenuRegistry.add("pivot_see_records", {
         const position = env.model.getters.getActivePosition();
         return SEE_RECORDS_PIVOT_VISIBLE(position, env);
     },
-    icon: "o-spreadsheet-Icon.SEE_RECORDS",
+    icon: "x-spreadsheet-Icon.SEE_RECORDS",
 });
 
 inverseCommandRegistry

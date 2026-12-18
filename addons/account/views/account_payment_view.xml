@@ -59,7 +59,7 @@
             <field name="name">account.payment.kanban</field>
             <field name="model">account.payment</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile" create="0" group_create="0" sample="1">
+                <kanban class="x_kanban_mobile" create="0" group_create="0" sample="1">
                     <field name="name"/>
                     <field name="partner_id"/>
                     <field name="date"/>
@@ -203,8 +203,8 @@
                             <button name="button_open_invoices" type="object"
                                     class="oe_stat_button" icon="fa-bars"
                                     invisible="reconciled_invoices_count == 0">
-                                <div class="o_form_field o_stat_info">
-                                    <span class="o_stat_text">
+                                <div class="x_form_field x_stat_info">
+                                    <span class="x_stat_text">
                                         <field name="reconciled_invoices_count"/>
                                         <span invisible="reconciled_invoices_type != 'invoice'"> Invoice</span>
                                         <span invisible="reconciled_invoices_type == 'invoice'"> Credit Note</span>
@@ -216,8 +216,8 @@
                             <button name="button_open_bills" type="object"
                                     class="oe_stat_button" icon="fa-bars"
                                     invisible="reconciled_bills_count == 0">
-                                <div class="o_form_field o_stat_info">
-                                    <span class="o_stat_text">
+                                <div class="x_form_field x_stat_info">
+                                    <span class="x_stat_text">
                                         <field name="reconciled_bills_count"/>
                                         <span> Bill</span>
                                     </span>
@@ -228,9 +228,9 @@
                             <button name="button_open_statement_lines" type="object"
                                     class="oe_stat_button" icon="fa-bars"
                                     invisible="reconciled_statement_lines_count == 0">
-                                <div class="o_form_field o_stat_info">
+                                <div class="x_form_field x_stat_info">
                                     <field name="reconciled_statement_lines_count"/>
-                                    <span class="o_stat_text">Transaction</span>
+                                    <span class="x_stat_text">Transaction</span>
                                 </div>
                             </button>
 
@@ -240,8 +240,8 @@
                                     class="oe_stat_button"
                                     icon="fa-bars"
                                     groups="account.group_account_user,account.group_account_readonly">
-                                <div class="o_stat_info">
-                                    <span class="o_stat_text">Journal Entry</span>
+                                <div class="x_stat_info">
+                                    <span class="x_stat_text">Journal Entry</span>
                                 </div>
                             </button>
                         </div>
@@ -277,7 +277,7 @@
                                        invisible="partner_type != 'supplier' or is_internal_transfer"
                                        readonly="state != 'draft'"/>
                                 <label for="amount"/>
-                                <div name="amount_div" class="o_row">
+                                <div name="amount_div" class="x_row">
                                     <field name="amount"
                                            readonly="state != 'draft'"/>
                                     <field name="currency_id"
@@ -334,7 +334,7 @@
                             <notebook name="payment_notebook" colspan="2"/>
                         </group>
                     </sheet>
-                    <div class="o_attachment_preview"/>
+                    <div class="x_attachment_preview"/>
                     <div class="oe_chatter">
                         <field name="message_follower_ids" groups="base.group_user"/>
                         <field name="activity_ids"/>
@@ -378,7 +378,7 @@
             }</field>
             <field name="view_id" ref="view_account_payment_tree"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                   Register a payment
                 </p><p>
                   Payments are used to register liquidity movements. You can process those payments by your own means or by using installed facilities.
@@ -399,7 +399,7 @@
             }</field>
             <field name="view_id" ref="view_account_supplier_payment_tree"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                   Register a payment
                 </p><p>
                   Payments are used to register liquidity movements. You can process those payments by your own means or by using installed facilities.
@@ -415,7 +415,7 @@
             <field name="domain">[]</field>
             <field name="view_id" ref="view_account_supplier_payment_tree"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                   Register a payment
                 </p><p>
                   Payments are used to register liquidity movements. You can process those payments by your own means or by using installed facilities.

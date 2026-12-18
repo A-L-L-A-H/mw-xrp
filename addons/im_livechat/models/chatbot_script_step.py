@@ -354,7 +354,7 @@ class ChatbotScriptStep(models.Model):
             # then post a small custom 'Operator has joined' notification
             discuss_channel._chatbot_post_message(
                 self.chatbot_script_id,
-                Markup('<div class="o_mail_notification">%s</div>')
+                Markup('<div class="x_mail_notification">%s</div>')
                 % _('%s has joined', human_operator.livechat_username or human_operator.partner_id.name))
 
             discuss_channel._broadcast(human_operator.partner_id.ids)

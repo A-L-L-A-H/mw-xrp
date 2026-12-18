@@ -1,9 +1,9 @@
-.o_timeoff_calendar {
-    background-color: $o-view-background-color;
+.x_timeoff_calendar {
+    background-color: $x-view-background-color;
     flex-grow: 1;
     flex-basis: fit-content;
 
-    .o_calendar_renderer .o_calendar_widget {
+    .x_calendar_renderer .x_calendar_widget {
         .hr_mandatory_day {
             .fc-day-number {
                 font-weight: 600;
@@ -23,13 +23,13 @@
             border-radius: $border-radius-pill;
         }
 
-        @for $size from 1 through length($o-colors) {
+        @for $size from 1 through length($x-colors) {
             .hr_mandatory_day_top_#{$size - 1} {
-                --mandatory-day-color: #{nth($o-colors, $size)};
+                --mandatory-day-color: #{nth($x-colors, $size)};
             }
 
             .fc-day-top.fc-today.hr_mandatory_day_top_#{$size - 1} {
-                --o-cw-bg: var(--mandatory-day-color);
+                --x-cw-bg: var(--mandatory-day-color);
             }
         }
     }

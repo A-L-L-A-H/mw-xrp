@@ -12,8 +12,8 @@
                     <div t-name="activity-box">
                         <field name="user_id" widget="many2one_avatar_user" domain="[('share', '=', False)]"/>
                         <div>
-                            <field name="name" display="full" class="o_text_block o_text_bold"/>
-                            <field name="product_id" class="o_text_block"/>
+                            <field name="name" display="full" class="x_text_block x_text_bold"/>
+                            <field name="product_id" class="x_text_block"/>
                             <field name="schedule_date" widget="date" class="d-block"/>
                         </div>
                     </div>
@@ -76,17 +76,17 @@
                     <div class="oe_button_box" name="button_box">
                         <!-- No groups attribute on the next button as "stock.group_stock_user" is needed for Repair, and as this group is granted 'sale.order' read/write accesses in sale_stock module (forcefully loaded as transitive dependency) -->
                         <button name="action_view_sale_order" type="object" string="Sale Order" icon="fa-dollar" class="oe_stat_button" invisible="not sale_order_id">
-                            <div class="o_field_widget o_stat_info">
-                                <span class="o_stat_value">
+                            <div class="x_field_widget x_stat_info">
+                                <span class="x_stat_value">
                                     <field name="sale_order_id" widget="statinfo" nolabel="1" class="mr4"/>
                                 </span>
-                                <span class="o_stat_text">Sale Order</span>
+                                <span class="x_stat_text">Sale Order</span>
                             </div>
                         </button>
                         <button name="%(action_repair_move_lines)d" type="action" string="Product Moves" class="oe_stat_button" icon="fa-exchange" invisible="state not in ['done', 'cancel']"/>
                     </div>
                     <div class="oe_title">
-                        <label class="o_form_label" for="name"/>
+                        <label class="x_form_label" for="name"/>
                         <h1 class="d-flex">
                             <field name="priority" widget="priority" class="me-3"/>
                             <field name="name"/>
@@ -106,7 +106,7 @@
                             <field name="lot_id" context="{'default_product_id': product_id, 'default_company_id': company_id}" groups="stock.group_production_lot" options="{'no_create': True, 'no_create_edit': True}" invisible="tracking not in ['serial', 'lot']" readonly="state == 'done'" required="tracking in ['serial', 'lot']"/>
                             <field name="product_uom_category_id" invisible="1"/>
                             <label for="product_qty" invisible="not product_id"/>
-                            <div class="o_row" invisible="not product_id">
+                            <div class="x_row" invisible="not product_id">
                                 <field name="product_qty" readonly="tracking == 'serial' or state in ('done', 'cancel')"/>
                                 <field name="product_uom" groups="uom.group_uom" readonly="state != 'draft'"/>
                             </div>
@@ -206,7 +206,7 @@
         <field name="name">repair.kanban</field>
         <field name="model">repair.order</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_mobile" sample="1" quick_create="false">
+            <kanban class="x_kanban_mobile" sample="1" quick_create="false">
                 <field name="company_id" invisible="1"/>
                 <field name="name"/>
                 <field name="product_id"/>
@@ -315,7 +315,7 @@
             <field name="view_mode">tree,kanban,graph,pivot,form,activity</field>
             <field name="search_view_id" ref="view_repair_order_form_filter"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 No repair order found. Let's create one!
               </p><p>
                 In a repair order, you can detail the components you remove,
@@ -386,7 +386,7 @@
             <field name="name">Tags</field>
             <field name="res_model">repair.tags</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                 Create a new tag
               </p>
             </field>

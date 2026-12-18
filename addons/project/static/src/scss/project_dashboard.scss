@@ -1,20 +1,20 @@
-.o_kanban_dashboard.o_project_kanban .o_kanban_renderer {
+.x_kanban_dashboard.x_project_kanban .x_kanban_renderer {
 
-    .o_project_kanban_main {
+    .x_project_kanban_main {
         max-width: 300px;
 
         // Prevents the kanban settings menu from overflowing and creating a scrollbar.
-        .o_kanban_card_manage_pane .o_kanban_card_manage_section a {
+        .x_kanban_card_manage_pane .x_kanban_card_manage_section a {
             white-space: normal;
         }
     }
 
-    .o_project_kanban_boxes {
+    .x_project_kanban_boxes {
         display: flex;
         flex-flow: row wrap;
         justify-content: space-between;
 
-        .o_project_kanban_box {
+        .x_project_kanban_box {
             position: relative;
             text-align: center;
             padding: 0 0 0 0;
@@ -24,18 +24,18 @@
                  margin: 0 5px 0 0;
              }
 
-            .o_value {
+            .x_value {
                 font-weight: 800;
             }
 
             > div {
                 font-weight: 500;
 
-                button.o_needaction {
+                button.x_needaction {
                     font-size: small;
                     font-weight: 400;
                     margin-left: 4px;
-                    @include o-hover-opacity(0.5, 1);
+                    @include x-hover-opacity(0.5, 1);
 
                     &:before {
                         content: "/ ";
@@ -51,18 +51,18 @@
     }
 
     @include media-breakpoint-down(md) {
-        .o_view_nocontent {
+        .x_view_nocontent {
             top: 15%;
         }
     }
 }
 
-.o_dow_widget {
+.x_dow_widget {
     th {
         padding: 10px 10px 0 10px;
     }
 
-    .o_dow_days {
+    .x_dow_days {
         td {
             text-align: center;
             vertical-align: middle;

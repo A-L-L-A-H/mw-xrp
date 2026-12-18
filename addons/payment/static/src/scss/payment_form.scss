@@ -1,4 +1,4 @@
-.o_payment_form .o_outline {
+.x_payment_form .x_outline {
 
     &:hover {
         border-color: $primary;
@@ -10,7 +10,7 @@
         box-shadow: 0 (-$border-width) 0 $primary;
     }
 
-    .o_payment_option_label:before {
+    .x_payment_option_label:before {
         position: absolute;
         inset: 0;
         content: '';

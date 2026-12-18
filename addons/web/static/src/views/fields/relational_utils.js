@@ -297,7 +297,7 @@ export class Many2XAutocomplete extends Component {
         if (this.props.quickCreate && request.length) {
             options.push({
                 label: _t('Create "%s"', request),
-                classList: "o_m2o_dropdown_option o_m2o_dropdown_option_create",
+                classList: "x_m2o_dropdown_option x_m2o_dropdown_option_create",
                 action: async (params) => {
                     try {
                         await this.props.quickCreate(request, params);
@@ -319,7 +319,7 @@ export class Many2XAutocomplete extends Component {
             options.push({
                 label: _t("Search More..."),
                 action: this.onSearchMore.bind(this, request),
-                classList: "o_m2o_dropdown_option o_m2o_dropdown_option_search_more",
+                classList: "x_m2o_dropdown_option x_m2o_dropdown_option_search_more",
             });
         }
 
@@ -330,7 +330,7 @@ export class Many2XAutocomplete extends Component {
         if (!request.length && !this.props.value && (this.props.quickCreate || canCreateEdit)) {
             options.push({
                 label: _t("Start typing..."),
-                classList: "o_m2o_start_typing",
+                classList: "x_m2o_start_typing",
                 unselectable: true,
             });
         }
@@ -339,7 +339,7 @@ export class Many2XAutocomplete extends Component {
             const context = this.getCreationContext(request);
             options.push({
                 label: _t("Create and edit..."),
-                classList: "o_m2o_dropdown_option o_m2o_dropdown_option_create_edit",
+                classList: "x_m2o_dropdown_option x_m2o_dropdown_option_create_edit",
                 action: () => this.openMany2X({ context }),
             });
         }
@@ -347,7 +347,7 @@ export class Many2XAutocomplete extends Component {
         if (!records.length && !this.activeActions.createEdit && !this.props.quickCreate) {
             options.push({
                 label: _t("No records"),
-                classList: "o_m2o_no_result",
+                classList: "x_m2o_no_result",
                 unselectable: true,
             });
         }
@@ -558,7 +558,7 @@ export class X2ManyFieldDialog extends Component {
                         elementToFocus =
                             (autofocusFieldId &&
                                 this.modalRef.el.querySelector(`#${autofocusFieldId}`)) ||
-                            this.modalRef.el.querySelector(".o_field_widget input");
+                            this.modalRef.el.querySelector(".x_field_widget input");
                     } else {
                         elementToFocus = this.modalRef.el.querySelector("button.btn-primary");
                     }

@@ -22,7 +22,7 @@
                         </tree>
                     </field>
                     <footer>
-                        <button string="Send &amp; close" name="resend_mail_action" type="object" class="btn-primary o_mail_send"
+                        <button string="Send &amp; close" name="resend_mail_action" type="object" class="btn-primary x_mail_send"
                                 invisible="not can_resend" data-hotkey="q"/>
                         <button string="Ignore all" name="cancel_mail_action" type="object" class="btn-primary"
                                 invisible="can_resend" data-hotkey="w"/>

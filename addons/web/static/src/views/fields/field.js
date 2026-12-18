@@ -141,12 +141,12 @@ export class Field extends Component {
             fieldInfo || {}
         );
         const classNames = {
-            o_field_widget: true,
-            o_readonly_modifier: readonly,
-            o_required_modifier: required,
-            o_field_invalid: invalid,
-            o_field_empty: empty,
-            [`o_field_${this.type}`]: true,
+            x_field_widget: true,
+            x_readonly_modifier: readonly,
+            x_required_modifier: required,
+            x_field_invalid: invalid,
+            x_field_empty: empty,
+            [`x_field_${this.type}`]: true,
             [_class]: Boolean(_class),
         };
         if (this.field.additionalClasses) {

@@ -27,7 +27,7 @@ export function useTagNavigation(refName, deleteTag) {
                 autocomplete.removeEventListener("keydown", onAutoCompleteKeydown);
             };
         },
-        () => [ref.el?.querySelector(".o-autocomplete")]
+        () => [ref.el?.querySelector(".x-autocomplete")]
     );
 
     /**
@@ -35,7 +35,7 @@ export function useTagNavigation(refName, deleteTag) {
      * @param {number|undefined} index Index of the tag to focus. If undefined, focus the rightmost tag.
      */
     function focusTag(index) {
-        const tags = ref.el.getElementsByClassName("o_tag");
+        const tags = ref.el.getElementsByClassName("x_tag");
         if (tags.length) {
             if (index === undefined) {
                 tags[tags.length - 1].focus();
@@ -56,8 +56,8 @@ export function useTagNavigation(refName, deleteTag) {
             return;
         }
         const hotkey = getActiveHotkey(ev);
-        const input = ev.target.closest(".o-autocomplete--input");
-        const autoCompleteMenuOpened = !!ref.el.querySelector(".o-autocomplete--dropdown-menu");
+        const input = ev.target.closest(".x-autocomplete--input");
+        const autoCompleteMenuOpened = !!ref.el.querySelector(".x-autocomplete--dropdown-menu");
         switch (hotkey) {
             case "arrowleft": {
                 if (input.selectionStart || autoCompleteMenuOpened) {
@@ -79,7 +79,7 @@ export function useTagNavigation(refName, deleteTag) {
                 if (input.value) {
                     return;
                 }
-                const tags = ref.el.getElementsByClassName("o_tag");
+                const tags = ref.el.getElementsByClassName("x_tag");
                 if (tags.length) {
                     deleteTag(tags.length - 1);
                 }
@@ -100,10 +100,10 @@ export function useTagNavigation(refName, deleteTag) {
      */
     function onTagKeydown(ev) {
         const hotkey = getActiveHotkey(ev);
-        const tags = [...ref.el.getElementsByClassName("o_tag")];
-        const closestTag = ev.target.closest(".o_tag");
+        const tags = [...ref.el.getElementsByClassName("x_tag")];
+        const closestTag = ev.target.closest(".x_tag");
         const tagIndex = tags.indexOf(closestTag);
-        const input = ref.el.querySelector(".o-autocomplete--input");
+        const input = ref.el.querySelector(".x-autocomplete--input");
         switch (hotkey) {
             case "arrowleft": {
                 if (tagIndex === 0) {

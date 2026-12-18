@@ -37,7 +37,7 @@ export class HierarchyCard extends Component {
     get classNames() {
         const classNames = [this.props.classNames];
         if (this.props.node.nodes.length) {
-            classNames.push("o_hierarchy_node_unfolded");
+            classNames.push("x_hierarchy_node_unfolded");
         }
         return classNames.join(" ");
     }

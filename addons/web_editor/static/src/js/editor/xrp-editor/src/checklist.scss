@@ -1,4 +1,4 @@
-ul.o_checklist {
+ul.x_checklist {
     > li {
         list-style: none;
         position: relative;
@@ -15,7 +15,7 @@ ul.o_checklist {
             border: 1px solid;
             cursor: pointer;
         }
-        &.o_checked:after {
+        &.x_checked:after {
             content: "✓";
             transition: opacity .5s;
             position: absolute;

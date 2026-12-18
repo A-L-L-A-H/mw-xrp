@@ -21,7 +21,7 @@ export class CalendarFilterPanel extends Component {
     }
 
     getFilterColor(filter) {
-        return filter.colorIndex !== null ? "o_cw_filter_color_" + getColor(filter.colorIndex) : "";
+        return filter.colorIndex !== null ? "x_cw_filter_color_" + getColor(filter.colorIndex) : "";
     }
 
     getAutoCompleteProps(section) {
@@ -74,7 +74,7 @@ export class CalendarFilterPanel extends Component {
         if (records.length === 0) {
             options.push({
                 label: _t("No records"),
-                classList: "o_m2o_no_result",
+                classList: "x_m2o_no_result",
                 unselectable: true,
             });
         }

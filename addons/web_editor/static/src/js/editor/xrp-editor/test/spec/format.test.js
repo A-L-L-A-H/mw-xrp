@@ -61,12 +61,12 @@ describe('Format', () => {
         it('should make a few characters bold inside table', async () => {
             await testEditor(BasicEditor, {
                 contentBefore: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>[abc</p></td>
-                                <td class="o_selected_td"><p>def</p></td>
-                                <td class="o_selected_td"><p>]<br></p></td>
+                                <td class="x_selected_td"><p>[abc</p></td>
+                                <td class="x_selected_td"><p>def</p></td>
+                                <td class="x_selected_td"><p>]<br></p></td>
                             </tr>
                             <tr>
                                 <td><p><br></p></td>
@@ -85,12 +85,12 @@ describe('Format', () => {
                     await triggerEvent(editor.editable, 'keydown', { key: 'b', ctrlKey: true });
                 },
                 contentAfterEdit: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>${strong(`[abc`)}</p></td>
-                                <td class="o_selected_td"><p>${strong(`def`)}</p></td>
-                                <td class="o_selected_td"><p>${strong(`]<br>`)}</p></td>
+                                <td class="x_selected_td"><p>${strong(`[abc`)}</p></td>
+                                <td class="x_selected_td"><p>${strong(`def`)}</p></td>
+                                <td class="x_selected_td"><p>${strong(`]<br>`)}</p></td>
                             </tr>
                             <tr>
                                 <td><p><br></p></td>
@@ -311,20 +311,20 @@ describe('Format', () => {
         it('should make a few characters italic inside table', async () => {
             await testEditor(BasicEditor, {
                 contentBefore: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>[abc</p></td>
+                                <td class="x_selected_td"><p>[abc</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>def</p></td>
+                                <td class="x_selected_td"><p>def</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>]<br></p></td>
+                                <td class="x_selected_td"><p>]<br></p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
@@ -335,20 +335,20 @@ describe('Format', () => {
                     await triggerEvent(editor.editable, 'keydown', { key: 'i', ctrlKey: true });
                 },
                 contentAfterEdit: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>${em(`[abc`)}</p></td>
+                                <td class="x_selected_td"><p>${em(`[abc`)}</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>${em(`def`)}</p></td>
+                                <td class="x_selected_td"><p>${em(`def`)}</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>${em(`]<br>`)}</p></td>
+                                <td class="x_selected_td"><p>${em(`]<br>`)}</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
@@ -455,20 +455,20 @@ describe('Format', () => {
         it('should make a few characters underline inside table', async () => {
             await testEditor(BasicEditor, {
                 contentBefore: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>[abc</p></td>
+                                <td class="x_selected_td"><p>[abc</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>def</p></td>
+                                <td class="x_selected_td"><p>def</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>]<br></p></td>
+                                <td class="x_selected_td"><p>]<br></p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
@@ -479,20 +479,20 @@ describe('Format', () => {
                     await triggerEvent(editor.editable, 'keydown', { key: 'u', ctrlKey: true });
                 },
                 contentAfterEdit: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>${u(`[abc`)}</p></td>
+                                <td class="x_selected_td"><p>${u(`[abc`)}</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>${u(`def`)}</p></td>
+                                <td class="x_selected_td"><p>${u(`def`)}</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
                             <tr>
-                                <td class="o_selected_td"><p>${u(`]<br>`)}</p></td>
+                                <td class="x_selected_td"><p>${u(`]<br>`)}</p></td>
                                 <td><p><br></p></td>
                                 <td><p><br></p></td>
                             </tr>
@@ -599,12 +599,12 @@ describe('Format', () => {
         it('should make a few characters strikeThrough inside table', async () => {
             await testEditor(BasicEditor, {
                 contentBefore: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>[abc</p></td>
-                                <td class="o_selected_td"><p>def</p></td>
-                                <td class="o_selected_td"><p>]<br></p></td>
+                                <td class="x_selected_td"><p>[abc</p></td>
+                                <td class="x_selected_td"><p>def</p></td>
+                                <td class="x_selected_td"><p>]<br></p></td>
                             </tr>
                             <tr>
                                 <td><p><br></p></td>
@@ -623,12 +623,12 @@ describe('Format', () => {
                     await triggerEvent(editor.editable, 'keydown', { key: '5', ctrlKey: true });
                 },
                 contentAfterEdit: unformat(`
-                    <table class="table table-bordered o_table o_selected_table">
+                    <table class="table table-bordered x_table x_selected_table">
                         <tbody>
                             <tr>
-                                <td class="o_selected_td"><p>${s(`[abc`)}</p></td>
-                                <td class="o_selected_td"><p>${s(`def`)}</p></td>
-                                <td class="o_selected_td"><p>${s(`]<br>`)}</p></td>
+                                <td class="x_selected_td"><p>${s(`[abc`)}</p></td>
+                                <td class="x_selected_td"><p>${s(`def`)}</p></td>
+                                <td class="x_selected_td"><p>${s(`]<br>`)}</p></td>
                             </tr>
                             <tr>
                                 <td><p><br></p></td>
@@ -1069,21 +1069,21 @@ describe('Format', () => {
         });
         it('should add font size in selected table cells', async () => {
             await testEditor(BasicEditor, {
-                contentBefore: '<table><tbody><tr><td class="o_selected_td"><p>[<br></p></td><td class="o_selected_td"><p><br></p>]</td></tr><tr><td><p><br></p></td><td><p><br></p></td></tr></tbody></table>',
+                contentBefore: '<table><tbody><tr><td class="x_selected_td"><p>[<br></p></td><td class="x_selected_td"><p><br></p>]</td></tr><tr><td><p><br></p></td><td><p><br></p></td></tr></tbody></table>',
                 stepFunction: setFontSize('48px'),
                 contentAfter: '<table><tbody><tr><td><p><span style="font-size: 48px;">[]<br></span></p></td><td><p><span style="font-size: 48px;"><br></span></p></td></tr><tr><td><p><br></p></td><td><p><br></p></td></tr></tbody></table>',
             });
         });
         it('should add font size in all table cells', async () => {
             await testEditor(BasicEditor, {
-                contentBefore: '<table><tbody><tr><td class="o_selected_td"><p>[<br></p></td><td class="o_selected_td"><p><br></p></td></tr><tr><td class="o_selected_td"><p><br></p></td><td class="o_selected_td"><p><br>]</p></td></tr></tbody></table>',
+                contentBefore: '<table><tbody><tr><td class="x_selected_td"><p>[<br></p></td><td class="x_selected_td"><p><br></p></td></tr><tr><td class="x_selected_td"><p><br></p></td><td class="x_selected_td"><p><br>]</p></td></tr></tbody></table>',
                 stepFunction: setFontSize('36px'),
                 contentAfter: '<table><tbody><tr><td><p><span style="font-size: 36px;">[]<br></span></p></td><td><p><span style="font-size: 36px;"><br></span></p></td></tr><tr><td><p><span style="font-size: 36px;"><br></span></p></td><td><p><span style="font-size: 36px;"><br></span></p></td></tr></tbody></table>',
             });
         });
         it('should add font size in selected table cells with h1 as first child', async () => {
             await testEditor(BasicEditor, {
-                contentBefore: '<table><tbody><tr><td class="o_selected_td"><h1>[<br></h1></td><td class="o_selected_td"><h1><br>]</h1></td></tr><tr><td><h1><br></h1></td><td><h1><br></h1></td></tr></tbody></table>',
+                contentBefore: '<table><tbody><tr><td class="x_selected_td"><h1>[<br></h1></td><td class="x_selected_td"><h1><br>]</h1></td></tr><tr><td><h1><br></h1></td><td><h1><br></h1></td></tr></tbody></table>',
                 stepFunction: setFontSize('18px'),
                 contentAfter: '<table><tbody><tr><td><h1><span style="font-size: 18px;">[]<br></span></h1></td><td><h1><span style="font-size: 18px;"><br></span></h1></td></tr><tr><td><h1><br></h1></td><td><h1><br></h1></td></tr></tbody></table>',
             });
@@ -1123,9 +1123,9 @@ describe('Format', () => {
                 contentAfter: `<p><span style="font-size: 80px;"><font class="text-gradient" style="background-image: linear-gradient(135deg, rgb(214, 255, 127) 0%, rgb(0, 179, 204) 100%);">[abcdefg]</font></span></p>`,
             });
             await testEditor(BasicEditor, {
-                contentBefore: `<p><font class="bg-o-color-1 text-black">[abcdefg]</font></p>`,
+                contentBefore: `<p><font class="bg-x-color-1 text-black">[abcdefg]</font></p>`,
                 stepFunction: setFontSize("72px"),
-                contentAfter: `<p><span style="font-size: 72px;"><font class="bg-o-color-1 text-black">[abcdefg]</font></span></p>`,
+                contentAfter: `<p><span style="font-size: 72px;"><font class="bg-x-color-1 text-black">[abcdefg]</font></span></p>`,
             });
         });
     });
@@ -1265,7 +1265,7 @@ describe('Format', () => {
                 contentAfter: `<p>[abcdefg]</p>`
             });
             await testEditor(BasicEditor, {
-                contentBefore: `<p>[a<span class="h1-fs">bc</span>d</p><p>e<span class="o_small-fs">fg</span>h]</p>`,
+                contentBefore: `<p>[a<span class="h1-fs">bc</span>d</p><p>e<span class="x_small-fs">fg</span>h]</p>`,
                 stepFunction: editor => editor.execCommand('removeFormat'),
                 contentAfter: `<p>[abcd</p><p>efgh]</p>`
             });

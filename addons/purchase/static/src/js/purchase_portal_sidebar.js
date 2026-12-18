@@ -5,7 +5,7 @@ import PortalSidebar from "@portal/js/portal_sidebar";
 import { uniqueId } from "@web/core/utils/functions";
 
 publicWidget.registry.PurchasePortalSidebar = PortalSidebar.extend({
-    selector: ".o_portal_purchase_sidebar",
+    selector: ".x_portal_purchase_sidebar",
 
     /**
      * @constructor

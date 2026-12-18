@@ -12,7 +12,7 @@
                     <field name="authorize_transaction_key" password="True" required="code == 'authorize' and state != 'disabled'"/>
                     <field name="authorize_signature_key" password="True" required="code == 'authorize' and state != 'disabled'"/>
                     <label for="authorize_client_key"/>
-                    <div class="o_row" col="2">
+                    <div class="x_row" col="2">
                         <field name="authorize_client_key"/>
                         <button class="oe_link" icon="fa-refresh" type="object"
                                 name="action_update_merchant_details"

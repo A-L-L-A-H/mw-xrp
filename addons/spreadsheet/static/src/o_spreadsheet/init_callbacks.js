@@ -1,5 +1,5 @@
 /** @xrp-module */
 
-import { Registry } from "@xrp/o-spreadsheet";
+import { Registry } from "@xrp/x-spreadsheet";
 
 export const initCallbackRegistry = new Registry();

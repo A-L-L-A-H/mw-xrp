@@ -15,27 +15,27 @@ $cyan: #17a2b8 !default;
 //End Restore BS4 Colors
 
 // All of those are BS default
-$white:    $o-white !default;
-$gray-100: $o-gray-100 !default;
-$gray-200: $o-gray-200 !default;
-$gray-300: $o-gray-300 !default;
-$gray-400: $o-gray-400 !default;
-$gray-500: $o-gray-500 !default;
-$gray-600: $o-gray-600 !default;
-$gray-700: $o-gray-700 !default;
-$gray-800: $o-gray-800 !default;
-$gray-900: $o-gray-900 !default;
+$white:    $x-white !default;
+$gray-100: $x-gray-100 !default;
+$gray-200: $x-gray-200 !default;
+$gray-300: $x-gray-300 !default;
+$gray-400: $x-gray-400 !default;
+$gray-500: $x-gray-500 !default;
+$gray-600: $x-gray-600 !default;
+$gray-700: $x-gray-700 !default;
+$gray-800: $x-gray-800 !default;
+$gray-900: $x-gray-900 !default;
 
-$black:    $o-black !default;
+$black:    $x-black !default;
 
-$primary: $o-brand-primary !default;
+$primary: $x-brand-primary !default;
 $secondary: $gray-300 !default;
-$dark: $o-gray-900 !default;
+$dark: $x-gray-900 !default;
 
-$success: $o-success !default;
-$info: $o-info !default;
-$warning: $o-warning !default;
-$danger: $o-danger !default;
+$success: $x-success !default;
+$info: $x-info !default;
+$warning: $x-warning !default;
+$danger: $x-danger !default;
 
 
 // The contrast ratio to reach against white, to determine if color changes from "light" to "dark". Acceptable values for WCAG 2.0 are 3, 4.5 and 7.
@@ -57,20 +57,20 @@ $enable-negative-margins: true !default;
 $enable-cssgrid: true !default;
 
 // Spacing
-$spacer: $o-spacer !default;
+$spacer: $x-spacer !default;
 
 // Body
 //
 // Settings for the `<body>` element.
 
-$body-bg: $o-webclient-background-color !default;
-$body-color: $o-main-text-color !default;
+$body-bg: $x-webclient-background-color !default;
+$body-color: $x-main-text-color !default;
 
 // Links
 //
 // Style anchor elements.
 
-$link-color: $o-main-link-color !default;
+$link-color: $x-main-link-color !default;
 $link-decoration: none !default;
 $link-hover-decoration: none !default;
 $link-shade-percentage: 30% !default;
@@ -79,26 +79,26 @@ $link-shade-percentage: 30% !default;
 //
 // Style .text-muted elements
 
-$text-muted: $o-main-color-muted !default;
+$text-muted: $x-main-color-muted !default;
 
 // Grid columns
 //
 // Set the number of columns and specify the width of the gutters.
 
-$grid-gutter-width: $o-horizontal-padding * 2 !default;
+$grid-gutter-width: $x-horizontal-padding * 2 !default;
 
 // Components
 //
 // Define common padding and border radius sizes and more.
 
-$border-color: $o-border-color !default;
+$border-color: $x-border-color !default;
 
-$border-radius: $o-border-radius !default;
-$border-radius-sm: $o-border-radius-sm !default;
-$border-radius-lg: $o-border-radius-lg !default;
+$border-radius: $x-border-radius !default;
+$border-radius-sm: $x-border-radius-sm !default;
+$border-radius-lg: $x-border-radius-lg !default;
 
-$component-active-color: $o-component-active-color !default;
-$component-active-bg: $o-component-active-bg !default;
+$component-active-color: $x-component-active-color !default;
+$component-active-bg: $x-component-active-bg !default;
 
 $caret-width: 4px !default;
 
@@ -108,16 +108,16 @@ $caret-width: 4px !default;
 
 // Desired weights, not necessarily matching the final result on screen.
 // Check primary_variables.scss for more info.
-$font-weight-normal: $o-font-weight-normal !default;
-$font-weight-bold: $o-font-weight-medium !default;
+$font-weight-normal: $x-font-weight-normal !default;
+$font-weight-bold: $x-font-weight-medium !default;
 
-$font-family-sans-serif: $o-font-family-sans-serif !default;
+$font-family-sans-serif: $x-font-family-sans-serif !default;
 
-$font-size-base: $o-font-size-base !default;
-$font-size-sm: $o-font-size-base-small !default;
+$font-size-base: $x-font-size-base !default;
+$font-size-sm: $x-font-size-base-small !default;
 $small-font-size: $font-size-sm !default;
 
-$line-height-base: $o-line-height-base !default;
+$line-height-base: $x-line-height-base !default;
 
 $h1-font-size: $font-size-base * 2.0 !default;
 $h2-font-size: $font-size-base * 1.5 !default;
@@ -125,9 +125,9 @@ $h3-font-size: $font-size-base * 1.3 !default;
 $h4-font-size: $font-size-base * 1.2 !default;
 $h5-font-size: $font-size-base * 1.1 !default;
 
-$headings-font-family: $o-headings-font-family !default;
+$headings-font-family: $x-headings-font-family !default;
 $headings-font-weight: $font-weight-bold !default;
-$headings-color: $o-main-headings-color !default;
+$headings-color: $x-main-headings-color !default;
 
 // Tables
 //
@@ -153,21 +153,21 @@ $table-th-font-weight: $headings-font-weight !default;
 //
 // Shared variables that are reassigned to `$input-` and `$btn-` specific variables.
 
-$input-btn-padding-y: o-to-rem(5) !default;
-$input-btn-padding-x: o-to-rem(10) !default;
+$input-btn-padding-y: x-to-rem(5) !default;
+$input-btn-padding-x: x-to-rem(10) !default;
 
-$input-btn-padding-y-sm: o-to-rem(3) !default;
-$input-btn-padding-x-sm: o-to-rem(8) !default;
+$input-btn-padding-y-sm: x-to-rem(3) !default;
+$input-btn-padding-x-sm: x-to-rem(8) !default;
 
-$input-btn-padding-y-lg: o-to-rem(6) !default;
-$input-btn-padding-x-lg: o-to-rem(12) !default;
+$input-btn-padding-y-lg: x-to-rem(6) !default;
+$input-btn-padding-x-lg: x-to-rem(12) !default;
 
 // Buttons
 //
 // For each of Bootstrap's buttons, define text, background, and border color.
 
 $btn-font-weight: $font-weight-bold !default;
-$btn-disabled-opacity: $o-opacity-disabled !default;
+$btn-disabled-opacity: $x-opacity-disabled !default;
 $btn-border-radius-lg: $border-radius !default;
 
 // Dropdowns
@@ -176,25 +176,25 @@ $btn-border-radius-lg: $border-radius !default;
 
 $dropdown-border-color: $border-color !default;
 
-$dropdown-link-color: $o-main-text-color !default;
+$dropdown-link-color: $x-main-text-color !default;
 $dropdown-link-hover-color: $gray-900 !default;
 $dropdown-link-hover-bg: rgba($black, 0.08) !default;
 
 $dropdown-link-active-color: $gray-900 !default;
 $dropdown-link-active-bg: transparent !default;
 
-$dropdown-link-disabled-color: $o-main-color-muted !default;
+$dropdown-link-disabled-color: $x-main-color-muted !default;
 
-$dropdown-item-padding-y: $o-dropdown-vpadding !default;
-$dropdown-item-padding-x: $o-dropdown-hpadding !default;
+$dropdown-item-padding-y: $x-dropdown-vpadding !default;
+$dropdown-item-padding-x: $x-dropdown-hpadding !default;
 
 // List group
 
-$list-group-bg: $o-view-background-color !default;
+$list-group-bg: $x-view-background-color !default;
 $list-group-hover-bg: $dropdown-link-hover-bg !default;
 
-$list-group-active-color: $o-list-group-active-color !default;
-$list-group-active-bg: $o-list-group-active-bg !default;
+$list-group-active-color: $x-list-group-active-color !default;
+$list-group-active-bg: $x-list-group-active-bg !default;
 $list-group-action-hover-color: $gray-900 !default;
 
 // Z-index master list
@@ -221,13 +221,13 @@ $nav-tabs-link-active-bg: $white !default;
 
 $nav-pills-border-radius: 0 !default;
 $nav-pills-link-active-color: $white !default;
-$nav-pills-link-active-bg: $o-brand-primary !default;
+$nav-pills-link-active-bg: $x-brand-primary !default;
 
 // Tooltips
 
 $tooltip-font-size: $font-size-sm !default;
 $tooltip-max-width: 400px !default;
-$tooltip-color: $o-gray-200 !default;
+$tooltip-color: $x-gray-200 !default;
 $tooltip-opacity: 1 !default;
 
 // Popovers
@@ -250,11 +250,11 @@ $toast-header-background-color: $toast-background-color !default;
 // Modals
 
 // Padding applied to the modal body
-$modal-inner-padding: $o-horizontal-padding !default;
+$modal-inner-padding: $x-horizontal-padding !default;
 $modal-footer-margin-between: 1px !default;
 
-$modal-lg: $o-modal-lg !default;
-$modal-md: $o-modal-md !default;
+$modal-lg: $x-modal-lg !default;
+$modal-md: $x-modal-md !default;
 
 $modal-content-border-radius: $border-radius !default;
 
@@ -266,27 +266,27 @@ $breadcrumb-padding-y: 0 !default;
 $breadcrumb-padding-x: 0 !default;
 $breadcrumb-margin-bottom: 0 !default;
 
-$breadcrumb-bg: $o-control-panel-background-color !default;
+$breadcrumb-bg: $x-control-panel-background-color !default;
 $breadcrumb-item-padding: .2em !default;
 
 // Code
 
-$code-color: $o-main-code-color!default;
+$code-color: $x-main-code-color!default;
 
 // User input typically entered via keyboard
 
-$kbd-color: $o-gray-700 !default;
-$kbd-bg: $o-gray-100 !default;
-$kbd-box-shadow: 0px 1px 1px rgba($o-black, 0.2), inset 0px -1px 1px 1px rgba($o-gray-200, 0.8), inset 0px 2px 0px 0px rgba($o-white, 0.8) !default;
+$kbd-color: $x-gray-700 !default;
+$kbd-bg: $x-gray-100 !default;
+$kbd-box-shadow: 0px 1px 1px rgba($x-black, 0.2), inset 0px -1px 1px 1px rgba($x-gray-200, 0.8), inset 0px 2px 0px 0px rgba($x-white, 0.8) !default;
 
 // Input
 $input-bg: transparent !default;
-$input-focus-border-color: $o-brand-primary !default;
-$form-check-input-checked-color: $o-brand-lightsecondary !default;
-$form-check-input-checked-border-color: $o-brand-primary !default;
-$form-check-input-checked-bg-color: $o-brand-primary !default;
+$input-focus-border-color: $x-brand-primary !default;
+$form-check-input-checked-color: $x-brand-lightsecondary !default;
+$form-check-input-checked-border-color: $x-brand-primary !default;
+$form-check-input-checked-bg-color: $x-brand-primary !default;
 $form-switch-checked-color: $white !default;
-$form-switch-focus-color: mix($o-success, $input-bg) !default;
+$form-switch-focus-color: mix($x-success, $input-bg) !default;
 
 $form-range-thumb-bg: $primary !default;
 

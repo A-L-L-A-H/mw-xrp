@@ -73,15 +73,15 @@ export class Colorpicker extends Component {
 
             this.$el.on("click", this._onClick.bind(this));
             this.$el.on("keypress", this._onKeypress.bind(this));
-            this.$el.on("mousedown", ".o_color_pick_area", this._onMouseDownPicker.bind(this));
-            this.$el.on("mousedown", ".o_color_slider", this._onMouseDownSlider.bind(this));
+            this.$el.on("mousedown", ".x_color_pick_area", this._onMouseDownPicker.bind(this));
+            this.$el.on("mousedown", ".x_color_slider", this._onMouseDownSlider.bind(this));
             this.$el.on(
                 "mousedown",
-                ".o_opacity_slider",
+                ".x_opacity_slider",
                 this._onMouseDownOpacitySlider.bind(this)
             );
             const debouncedOnChangeInputs = debounce(this._onChangeInputs.bind(this), 10, true);
-            this.$el.on("change", ".o_color_picker_inputs", debouncedOnChangeInputs);
+            this.$el.on("change", ".x_color_picker_inputs", debouncedOnChangeInputs);
 
             this.start();
         });
@@ -116,12 +116,12 @@ export class Colorpicker extends Component {
      * @override
      */
     start() {
-        this.$colorpickerArea = this.$el.find(".o_color_pick_area");
-        this.$colorpickerPointer = this.$el.find(".o_picker_pointer");
-        this.$colorSlider = this.$el.find(".o_color_slider");
-        this.$colorSliderPointer = this.$el.find(".o_slider_pointer");
-        this.$opacitySlider = this.$el.find(".o_opacity_slider");
-        this.$opacitySliderPointer = this.$el.find(".o_opacity_pointer");
+        this.$colorpickerArea = this.$el.find(".x_color_pick_area");
+        this.$colorpickerPointer = this.$el.find(".x_picker_pointer");
+        this.$colorSlider = this.$el.find(".x_color_slider");
+        this.$colorSliderPointer = this.$el.find(".x_slider_pointer");
+        this.$opacitySlider = this.$el.find(".x_opacity_slider");
+        this.$opacitySliderPointer = this.$el.find(".x_opacity_pointer");
 
         const defaultCssColor = this.props.selectedColor
             ? this.props.selectedColor
@@ -226,7 +226,7 @@ export class Colorpicker extends Component {
         }
 
         // Update preview
-        this.$el.find(".o_color_preview").css("background-color", this.colorComponents.cssColor);
+        this.$el.find(".x_color_preview").css("background-color", this.colorComponents.cssColor);
 
         // Update picker area and picker pointer position
         this.$colorpickerArea.css(
@@ -402,8 +402,8 @@ export class Colorpicker extends Component {
         }
         ev.originalEvent.__isColorpickerClick = true;
         $(ev.target)
-            .find("> .o_opacity_pointer, > .o_slider_pointer, > .o_picker_pointer")
-            .addBack(".o_opacity_pointer, .o_slider_pointer, .o_picker_pointer")
+            .find("> .x_opacity_pointer, > .x_slider_pointer, > .x_picker_pointer")
+            .addBack(".x_opacity_pointer, .x_slider_pointer, .x_picker_pointer")
             .focus();
         if (ev.target.dataset.colorMethod === "hex" && !this.selectedHexValue) {
             ev.target.select();
@@ -519,20 +519,20 @@ export class Colorpicker extends Component {
                 return;
             case "rgb":
                 this._updateRgba(
-                    parseInt(this.$el.find(".o_red_input").val()),
-                    parseInt(this.$el.find(".o_green_input").val()),
-                    parseInt(this.$el.find(".o_blue_input").val())
+                    parseInt(this.$el.find(".x_red_input").val()),
+                    parseInt(this.$el.find(".x_green_input").val()),
+                    parseInt(this.$el.find(".x_blue_input").val())
                 );
                 break;
             case "hsl":
                 this._updateHsl(
-                    parseInt(this.$el.find(".o_hue_input").val()),
-                    parseInt(this.$el.find(".o_saturation_input").val()),
-                    parseInt(this.$el.find(".o_lightness_input").val())
+                    parseInt(this.$el.find(".x_hue_input").val()),
+                    parseInt(this.$el.find(".x_saturation_input").val()),
+                    parseInt(this.$el.find(".x_lightness_input").val())
                 );
                 break;
             case "opacity":
-                this._updateOpacity(parseInt(this.$el.find(".o_opacity_input").val()));
+                this._updateOpacity(parseInt(this.$el.find(".x_opacity_input").val()));
                 break;
         }
         this._updateUI();

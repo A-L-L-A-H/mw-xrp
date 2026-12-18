@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <xrp>
     <template id="portal_layout" name="Portal layout: timesheet menu entry" inherit_id="portal.portal_breadcrumbs" priority="35">
-        <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+        <xpath expr="//ol[hasclass('x_portal_submenu')]" position="inside">
             <li t-if="page_name == 'timesheet' or timesheet" t-attf-class="breadcrumb-item #{'active' if not timesheet else ''}">
                 <t>Timesheets</t>
             </li>
@@ -9,7 +9,7 @@
     </template>
 
     <template id="portal_my_home_timesheet" name="Show Timesheets" customize_show="True"  inherit_id="portal.portal_my_home" priority="45">
-        <xpath expr="//div[hasclass('o_portal_docs')]" position="before">
+        <xpath expr="//div[hasclass('x_portal_docs')]" position="before">
             <t t-set="portal_service_category_enable" t-value="True"/>
         </xpath>
         <div id="portal_service_category" position="inside">
@@ -139,7 +139,7 @@
     </template>
 
     <template id="portal_timesheet_table" name="Portal Timesheet Table">
-        <table class="o_portal_my_doc_table table table-sm">
+        <table class="x_portal_my_doc_table table table-sm">
             <thead>
               <tr>
                 <th>Date</th>

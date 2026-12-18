@@ -67,7 +67,7 @@ export class KanbanHeader extends Component {
         // FIXME: please do not override this getter in other modules.
         // The dropdown's container prop is only used here as a workaround of
         // a stacking context issue. It should be removed in the next release.
-        return this.rootRef.el.closest(`.o_kanban_group[data-id="${this.props.group.id}"]`);
+        return this.rootRef.el.closest(`.x_kanban_group[data-id="${this.props.group.id}"]`);
     }
 
     get configItems() {
@@ -247,7 +247,7 @@ kanbanHeaderConfigItems.add(
         method: "toggleGroup",
         isVisible: () => !utils.isSmall(),
         class: ({ props }) => ({
-            o_kanban_toggle_fold: true,
+            x_kanban_toggle_fold: true,
             disabled: props.list.model.useSampleModel,
         }),
     },
@@ -259,7 +259,7 @@ kanbanHeaderConfigItems.add(
         label: _t("Edit"),
         method: "editGroup",
         isVisible: ({ permissions }) => permissions.canEditGroup,
-        class: "o_column_edit",
+        class: "x_column_edit",
     },
     { sequence: 20 }
 );
@@ -269,7 +269,7 @@ kanbanHeaderConfigItems.add(
         label: _t("Delete"),
         method: "deleteGroup",
         isVisible: ({ permissions }) => permissions.canDeleteGroup,
-        class: "o_column_delete",
+        class: "x_column_delete",
     },
     { sequence: 30 }
 );
@@ -279,7 +279,7 @@ kanbanHeaderConfigItems.add(
         label: _t("Archive All"),
         method: "archiveGroup",
         isVisible: ({ permissions }) => permissions.canArchiveGroup,
-        class: "o_column_archive_records",
+        class: "x_column_archive_records",
     },
     { sequence: 40 }
 );
@@ -289,7 +289,7 @@ kanbanHeaderConfigItems.add(
         label: _t("Unarchive All"),
         method: "unarchiveGroup",
         isVisible: ({ permissions }) => permissions.canArchiveGroup,
-        class: "o_column_unarchive_records",
+        class: "x_column_unarchive_records",
     },
     { sequence: 50 }
 );

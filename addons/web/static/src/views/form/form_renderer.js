@@ -38,7 +38,7 @@ export class FormRenderer extends Component {
         this.templates = useViewCompiler(Compiler || FormCompiler, templates);
         useSubEnv({ model: record.model });
         useBounceButton(useRef("compiled_view_root"), (target) => {
-            return !record.isInEdition && !!target.closest(".oe_title, .o_inner_group");
+            return !record.isInEdition && !!target.closest(".oe_title, .x_inner_group");
         });
         this.uiService = useService("ui");
         this.onResize = useDebounced(this.render, 200);
@@ -64,7 +64,7 @@ export class FormRenderer extends Component {
                             (autofocusFieldId && rootEl.querySelector(`#${autofocusFieldId}`)) ||
                             rootEl.querySelector(
                                 focusableSelectors
-                                    .map((sel) => `.o_content .o_field_widget ${sel}`)
+                                    .map((sel) => `.x_content .x_field_widget ${sel}`)
                                     .join(", ")
                             );
                     }

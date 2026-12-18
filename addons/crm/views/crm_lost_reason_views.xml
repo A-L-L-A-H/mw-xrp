@@ -22,9 +22,9 @@
                     <div class="oe_button_box" name="button_box">
                         <button name="action_lost_leads" type="object"
                             class="oe_stat_button" icon="fa-star">
-                            <div class="o_stat_info">
-                                <field name="leads_count" class="o_stat_value"/>
-                                <span class="o_stat_text"> Leads</span>
+                            <div class="x_stat_info">
+                                <field name="leads_count" class="x_stat_value"/>
+                                <span class="x_stat_text"> Leads</span>
                             </div>
                         </button>
                     </div>
@@ -59,7 +59,7 @@
         <field name="res_model">crm.lost.reason</field>
         <field name="view_mode">tree,form</field>
         <field name="help" type="html">
-          <p class="o_view_nocontent_smiling_face">
+          <p class="x_view_nocontent_smiling_face">
             Create a Lost Reason
           </p><p>
             Use Lost Reasons to report on why opportunities are lost (e.g."Undercut by competitors").

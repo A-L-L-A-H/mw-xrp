@@ -6,7 +6,7 @@
         <field name="inherit_id" ref="hr.hr_department_view_kanban"/>
         <field name="arch" type="xml">
             <data>
-                <xpath expr="//div[hasclass('o_kanban_manage_reports')]" position="inside">
+                <xpath expr="//div[hasclass('x_kanban_manage_reports')]" position="inside">
                     <a role="menuitem" class="dropdown-item" name="%(hr_attendance_reporting)d" type="action" groups="hr_attendance.group_hr_attendance_officer">
                         Attendances
                     </a>

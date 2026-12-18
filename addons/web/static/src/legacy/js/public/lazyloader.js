@@ -67,7 +67,7 @@ let waitingLazy = false;
  * a form in any way should most of the time simulate a click on the submit
  * button if any anyway.
  *
- * @todo This function used to consider the o_wait_lazy_js class. In master, the
+ * @todo This function used to consider the x_wait_lazy_js class. In master, the
  * uses of this classes should be removed in XML templates.
  * @see stopWaitingLazy
  */
@@ -77,7 +77,7 @@ function waitLazy() {
     }
     waitingLazy = true;
 
-    document.body.classList.add('o_lazy_js_waiting');
+    document.body.classList.add('x_lazy_js_waiting');
 
     // TODO should probably find the wrapwrap another way but in future versions
     // the element will be gone anyway.
@@ -93,7 +93,7 @@ function waitLazy() {
             // this was added as a stable fix/imp, but this is a compromise: on
             // next page visits, the cache should limit to effect of the lazy
             // loading anyway.
-            return !el.classList.contains('o_no_wait_lazy_js')
+            return !el.classList.contains('x_no_wait_lazy_js')
                 // ... we also allow do not consider links with a href which is
                 // not "#". They could be linked to handlers that prevent their
                 // default behavior but we consider that following the link
@@ -117,7 +117,7 @@ function waitLazy() {
         }
     }
 
-    for (const formEl of document.querySelectorAll('form:not(.o_no_wait_lazy_js)')) {
+    for (const formEl of document.querySelectorAll('form:not(.x_no_wait_lazy_js)')) {
         registerLoadingEffectHandler(formEl, 'submit', ev => {
             ev.preventDefault();
             ev.stopImmediatePropagation();
@@ -133,7 +133,7 @@ function stopWaitingLazy() {
     }
     waitingLazy = false;
 
-    document.body.classList.remove('o_lazy_js_waiting');
+    document.body.classList.remove('x_lazy_js_waiting');
 
     for (const { el, type, handler } of loadingEffectHandlers) {
         el.removeEventListener(type, handler, {capture: true});

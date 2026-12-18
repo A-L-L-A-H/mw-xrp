@@ -137,7 +137,7 @@
                                 <field
                                     name="action_server_ids"
                                     widget="one2many"
-                                    class="o_base_automation_actions_field"
+                                    class="x_base_automation_actions_field"
                                     context="{'default_model_id': model_id, 'form_view_ref': 'base_automation.ir_actions_server_view_form_automation'}"
                                 >
                                     <kanban>
@@ -236,7 +236,7 @@
             <field name="arch" type="xml">
                 <kanban
                     string="Automation Rules"
-                    class="o_base_automation_kanban_view"
+                    class="x_base_automation_kanban_view"
                     records_draggable="false"
                     groups_draggable="false"
                     quick_create="false"
@@ -251,34 +251,34 @@
                                 <field name="model_name" invisible="1" />
                                 <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active" />
                                 <div class="d-flex flex-column flex-md-row gap-3 flex-grow-1">
-                                    <div class="d-flex align-items-center o_automation_base_info">
+                                    <div class="d-flex align-items-center x_automation_base_info">
                                         <div class="d-flex flex-column">
                                             <field name="name" class="fs-2 fw-bold"/>
                                             <field name="model_id" invisible="context.get('default_model_id')"/>
                                             <div class="d-flex align-items-center gap-1" invisible="trigger in ['on_time', 'on_time_created', 'on_time_updated']">
                                                 <field name="trigger" />
                                                 <field name="on_change_field_ids" invisible="trigger != 'on_change'" class="my-1" />
-                                                <field name="trg_selection_field_id" invisible="trigger not in ['on_state_set', 'on_priority_set']" class="o_tag o_tag_color_0 rounded-pill p-1 px-2" />
-                                                <field name="trg_field_ref_display_name" invisible="trigger not in ['on_stage_set', 'on_tag_set']" class="o_tag o_tag_color_0 rounded-pill p-1 px-2" />
+                                                <field name="trg_selection_field_id" invisible="trigger not in ['on_state_set', 'on_priority_set']" class="x_tag x_tag_color_0 rounded-pill p-1 px-2" />
+                                                <field name="trg_field_ref_display_name" invisible="trigger not in ['on_stage_set', 'on_tag_set']" class="x_tag x_tag_color_0 rounded-pill p-1 px-2" />
                                                 <field name="trigger_field_ids" invisible="trigger not in ['on_create_or_write']" class="my-1" />
                                             </div>
                                             <div class="d-flex align-items-center gap-1" invisible="trigger != 'on_time'">
                                                 <field name="trg_date_range"/>
                                                 <field name="trg_date_range_type" class="text-lowercase" />
                                                 <span class="flex-shrink-0">
-                                                    based on <field name="trg_date_id" invisible="trigger != 'on_time'"  class="o_tag o_tag_color_0 rounded-pill p-1 px-2" />
+                                                    based on <field name="trg_date_id" invisible="trigger != 'on_time'"  class="x_tag x_tag_color_0 rounded-pill p-1 px-2" />
                                                 </span>
                                             </div>
                                             <div class="d-flex align-items-center gap-1" invisible="trigger not in ['on_time_created', 'on_time_updated']">
                                                 <field name="trg_date_range"/>
                                                 <field name="trg_date_range_type" class="text-lowercase" />
                                                 <field name="trigger" class="text-lowercase" />
-                                                <field name="trg_date_id" invisible="trigger != 'on_time'"  class="o_tag o_tag_color_0 rounded-pill p-1 px-2" />
+                                                <field name="trg_date_id" invisible="trigger != 'on_time'"  class="x_tag x_tag_color_0 rounded-pill p-1 px-2" />
                                             </div>
                                             <field name="trg_date_calendar_id" invisible="not trg_date_id or trg_date_range_type != 'day'" />
                                         </div>
                                     </div>
-                                    <div class="d-none flex-grow-1 align-items-center gap-3 o_automation_actions" data-name="more-info">
+                                    <div class="d-none flex-grow-1 align-items-center gap-3 x_automation_actions" data-name="more-info">
                                         <i class="fa fa-2x fa-arrow-right text-primary" title="Actions" />
                                         <field name="action_server_ids" widget="base_automation_actions_one2many" class="align-self-center w-100 me-md-3" />
                                     </div>

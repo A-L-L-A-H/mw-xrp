@@ -28,7 +28,7 @@ messageActionsRegistry
     .add("toggle-star", {
         condition: (component) => component.canToggleStar,
         icon: (component) =>
-            component.props.message.isStarred ? "fa-star o-mail-Message-starred" : "fa-star-o",
+            component.props.message.isStarred ? "fa-star x-mail-Message-starred" : "fa-star-o",
         title: _t("Mark as Todo"),
         onClick: (component) => component.messageService.toggleStar(component.props.message),
         sequence: 30,
@@ -97,7 +97,7 @@ messageActionsRegistry
     .add("toggle-translation", {
         condition: (component) => component.translatable,
         icon: (component) =>
-            `fa-language ${component.state.showTranslation ? "o-mail-Message-translated" : ""}`,
+            `fa-language ${component.state.showTranslation ? "x-mail-Message-translated" : ""}`,
         title: (component) => (component.state.showTranslation ? _t("Revert") : _t("Translate")),
         onClick: (component) => component.onClickToggleTranslation(),
         sequence: 100,

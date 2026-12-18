@@ -39,12 +39,12 @@
                         </group>
                         <group name="advanced_address_formatting" string="Advanced Address Formatting" groups="base.group_no_one">
                             <label for="address_view_id"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="address_view_id"/>
                                 <div class="text-muted ms-2">Choose a subview of partners that includes only address fields, to change the way users can input addresses.</div>
                             </div>
                             <label for="address_format"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="address_format" placeholder="Address format..."/>
                                 <div name="div_address_format ms-2" class="text-muted">Change the way addresses are displayed in reports</div>
                             </div>
@@ -77,7 +77,7 @@
             <field name="name">Countries</field>
             <field name="res_model">res.country</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     No Country Found!
                 </p><p>
                     Manage the list of countries that can be set on your contacts.
@@ -117,7 +117,7 @@
             <field name="name">Country Group</field>
             <field name="res_model">res.country.group</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Create a Country Group
                 </p><p>
                     Use groups to organize countries that are frequently selected together (e.g. "LATAM", "BeNeLux", "ASEAN").
@@ -173,7 +173,7 @@
             <field name="res_model">res.country.state</field>
             <field name="view_id" ref="view_country_state_tree"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Create a State
                 </p><p>
                     Federal States belong to countries and are part of your contacts' addresses.

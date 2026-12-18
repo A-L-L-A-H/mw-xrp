@@ -4,7 +4,7 @@
         <!-- Replace the element found using the css selector by the content of the portalled
              template.  -->
         <t t-portal="`#product-${props.productId}-price`">
-            <span class="o_product_catalog_price">Unit price: <t t-out="price"/></span>
+            <span class="x_product_catalog_price">Unit price: <t t-out="price"/></span>
         </t>
         <div 
             t-if="props.readOnly and props.warning"
@@ -20,14 +20,14 @@
         </span>
         <div t-else="" class="d-flex justify-content-end align-items-center">
             <div t-if="isInOrder()"
-                    class="input-group o_product_catalog_quantity o_product_catalog_cancel_global_click w-50">
+                    class="input-group x_product_catalog_quantity x_product_catalog_cancel_global_click w-50">
                 <button class="btn btn-primary border"
                         t-on-click.stop="this.env.decreaseQuantity"
                         t-att-disabled="disableRemove"
                         t-att-data-tooltip="disabledButtonTooltip">
                     <i class="fa fa-minus center"/>
                 </button>
-                <input class="o_input form-control border text-center text-bg-light"
+                <input class="x_input form-control border text-center text-bg-light"
                         type="number"
                         t-att-value="quantity"
                         t-on-change="this.env.setQuantity"
@@ -46,7 +46,7 @@
                     t-out="props.warning"/>
             </t>
             <div 
-                class="ms-auto o_product_catalog_buttons o_product_catalog_cancel_global_click"
+                class="ms-auto x_product_catalog_buttons x_product_catalog_cancel_global_click"
                 style="min-width: max-content;">
                 <button t-if="!isInOrder()"
                         t-on-click.stop="() => this.env.addProduct()"
@@ -54,7 +54,7 @@
                     <i class="fa fa-shopping-cart"/>
                     Add
                 </button>
-                <div t-else="" class="o_tooltip_div_remove" t-att-data-tooltip="this.disabledButtonTooltip">
+                <div t-else="" class="x_tooltip_div_remove" t-att-data-tooltip="this.disabledButtonTooltip">
                     <button t-on-click.stop="this.env.removeProduct"
                             t-att-disabled="disableRemove"
                             class="btn btn-light border">

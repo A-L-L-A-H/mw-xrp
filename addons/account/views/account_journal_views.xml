@@ -35,8 +35,8 @@
                             <button class="oe_stat_button" type="action"
                                     name="%(action_account_moves_all_a)d" icon="fa-book"
                                     context="{'search_default_journal_id':id}">
-                                    <div class="o_stat_info">
-                                        <span class="o_stat_text">Journal Entries</span>
+                                    <div class="x_stat_info">
+                                        <span class="x_stat_text">Journal Entries</span>
                                     </div>
                             </button>
                         </div>
@@ -152,7 +152,7 @@
                                            invisible="type not in ('sale', 'purchase') or display_alias_fields">
                                         <div class="content-group" colspan="2">
                                             <a type='action' name='%(action_open_settings)d' class="btn btn-link" role="button">
-                                                <i class="oi oi-fw o_button_icon oi-arrow-right"/> Choose or Configure Email Servers
+                                                <i class="oi oi-fw x_button_icon oi-arrow-right"/> Choose or Configure Email Servers
                                             </a>
                                         </div>
                                     </group>
@@ -195,7 +195,7 @@
             <field name="model">account.journal</field>
             <field name="priority">1</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_mobile">
+                <kanban class="x_kanban_mobile">
                     <templates>
                         <t t-name="kanban-box">
                             <div t-attf-class="oe_kanban_content oe_kanban_global_click">
@@ -242,7 +242,7 @@
                 (0, 0, {'view_mode': 'kanban', 'view_id': ref('account_journal_view_kanban')}),
                 (0, 0, {'view_mode': 'form', 'view_id': ref('view_account_journal_form')})]"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Add a journal
               </p><p>
                 A journal is used to record transactions of all accounting data
@@ -289,7 +289,7 @@
             <field name="name">Journal Groups</field>
             <field name="res_model">account.journal.group</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Add a journal group
               </p><p>
                 Journal group are used in reporting to display relevant data together.

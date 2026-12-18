@@ -378,10 +378,10 @@ export function sanitize(nodeToSanitize, root = nodeToSanitize) {
         const maxId = Math.max(...[0, ...elementsWithId.map(node => +node.getAttribute('id').substring(8))]);
         let nextId = maxId + 1;
         const ids = [];
-        for (const node of block.querySelectorAll('[id^=checkId-], .o_checklist > li, .o_stars')) {
+        for (const node of block.querySelectorAll('[id^=checkId-], .x_checklist > li, .x_stars')) {
             if (
-                !node.classList.contains('o_stars') && (
-                    !node.parentElement.classList.contains('o_checklist') ||
+                !node.classList.contains('x_stars') && (
+                    !node.parentElement.classList.contains('x_checklist') ||
                     [...node.children].some(child => ['UL', 'OL'].includes(child.nodeName))
             )) {
                 // Remove unique ids from checklists and stars from elements

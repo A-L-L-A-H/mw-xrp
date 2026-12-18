@@ -12,7 +12,7 @@ patch(SettingsApp.prototype, {
     setup() {
         super.setup(...arguments);
         useEffect(() => {
-            const els = document.querySelectorAll('.o_field_upgrade_boolean');
+            const els = document.querySelectorAll('.x_field_upgrade_boolean');
             els.forEach(el => el.parentElement.parentElement.replaceChildren());
         })
     }

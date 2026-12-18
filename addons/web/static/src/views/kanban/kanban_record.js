@@ -262,9 +262,9 @@ export class KanbanRecord extends Component {
 
     getRecordClasses() {
         const { archInfo, canResequence, forceGlobalClick, record, progressBarState } = this.props;
-        const classes = ["o_kanban_record d-flex"];
+        const classes = ["x_kanban_record d-flex"];
         if (canResequence) {
-            classes.push("o_draggable");
+            classes.push("x_draggable");
         }
         if (forceGlobalClick || archInfo.openAction) {
             classes.push("oe_kanban_global_click");

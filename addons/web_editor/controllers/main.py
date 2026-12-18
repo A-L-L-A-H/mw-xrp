@@ -185,11 +185,11 @@ class Web_Editor(http.Controller):
             return value
 
         classname = li.get('class', '')
-        if ('o_checked' in classname) != checked:
+        if ('x_checked' in classname) != checked:
             if checked:
-                classname = '%s o_checked' % classname
+                classname = '%s x_checked' % classname
             else:
-                classname = re.sub(r"\s?o_checked\s?", '', classname)
+                classname = re.sub(r"\s?x_checked\s?", '', classname)
             li.set('class', classname)
         else:
             return value
@@ -676,7 +676,7 @@ class Web_Editor(http.Controller):
                 css_color_value = value
                 # Check that color is hex or rgb(a) to prevent arbitrary injection
                 if not re.match(r'(?i)^%s$|^%s$' % (regex_hex, regex_rgba), css_color_value.replace(' ', '')):
-                    if re.match('^o-color-([1-5])$', css_color_value):
+                    if re.match('^x-color-([1-5])$', css_color_value):
                         if not bundle_css:
                             bundle = 'web.assets_frontend'
                             asset = request.env["ir.qweb"]._get_asset_bundle(bundle)

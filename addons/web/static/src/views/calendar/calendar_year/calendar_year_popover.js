@@ -48,7 +48,7 @@ export class CalendarYearPopover extends Component {
         const { colorIndex } = record;
         const color = getColor(colorIndex);
         if (color && typeof color === "number") {
-            return `o_calendar_color_${color}`;
+            return `x_calendar_color_${color}`;
         }
         return "";
     }

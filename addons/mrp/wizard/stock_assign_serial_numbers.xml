@@ -14,7 +14,7 @@
                     </group>
                     <group>
                         <label for="next_serial_count"/>
-                        <div class="o_row">
+                        <div class="x_row">
                             <span><field name="next_serial_count"/></span>
                             <button name="generate_serial_numbers_production" type="object" class="btn btn-secondary" title="Generate Serial Numbers">
                                 <span>Generate</span>
@@ -27,7 +27,7 @@
                 </group>
                 <field name="multiple_lot_components_names" invisible="1"/>
                 <group col="1">
-                    <p class="o_form_label oe_inline text-danger" invisible="not multiple_lot_components_names">
+                    <p class="x_form_label oe_inline text-danger" invisible="not multiple_lot_components_names">
                         Note that components <field name="multiple_lot_components_names" readonly="True"/> have multiple lot reservations.<br/>
                         Do you want to confirm anyway ?
                     </p>
@@ -41,7 +41,7 @@
                     <group>
                         <field name="expected_qty" readonly="True"/>
                     </group>
-                    <p col="1" class="o_form_label oe_inline" invisible="not show_backorders">
+                    <p col="1" class="x_form_label oe_inline" invisible="not show_backorders">
                         You have entered less serial numbers than the quantity to produce.<br/>
                         Create a backorder if you expect to process the remaining quantities later.<br/>
                         Do not create a backorder if you will not process the remaining products.

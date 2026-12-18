@@ -1,10 +1,10 @@
 // KANBAN VIEW
-.o_survey_view_kanban_view .o_kanban_renderer {
+.x_survey_view_kanban_view .x_kanban_renderer {
     // Common: left semi-trophy icon for certifications
-    .o_survey_kanban_card_certification {
+    .x_survey_kanban_card_certification {
         background-image:
-            linear-gradient(rgba($o-view-background-color,.75),
-                            rgba($o-view-background-color,.75)),
+            linear-gradient(rgba($x-view-background-color,.75),
+                            rgba($x-view-background-color,.75)),
             url(/survey/static/src/img/trophy-solid.svg);
         background-repeat: no-repeat;
         background-position: bottom 6px left -45px;
@@ -12,42 +12,42 @@
     }
 
     // Grouped / Ungrouped sections hidding
-    &.o_kanban_grouped {
-        .o_survey_kanban_card_ungrouped {
+    &.x_kanban_grouped {
+        .x_survey_kanban_card_ungrouped {
             display:none !important;
         }
     }
-    &.o_kanban_ungrouped {
-        .o_survey_kanban_card_grouped {
+    &.x_kanban_ungrouped {
+        .x_survey_kanban_card_grouped {
             display:none !important;
         }
     }
 
     // Ungrouped display: whole length (kanban-list)
-    &.o_kanban_ungrouped {
+    &.x_kanban_ungrouped {
         padding: 0px;
 
-        .o_kanban_record {
+        .x_kanban_record {
             width: 100%;
             margin: 0px;
         }
 
-        .o_survey_kanban_card {
+        .x_survey_kanban_card {
             border-top: 0px !important;
         }
     }
 
     // Grouped specific
-    &.o_kanban_grouped {
+    &.x_kanban_grouped {
         // Set a minimal height otherwise display may have different card sized
-        .o_survey_kanban_card_grouped {
+        .x_survey_kanban_card_grouped {
             & > .row {
                 min-height: 60px;
             }
         }
 
         // Due to activity widget crashing if present twice, have to set absolute and tweak
-        .o_survey_kanban_card_bottom {
+        .x_survey_kanban_card_bottom {
             position: absolute;
             bottom: 10px;
             right: 10px;
@@ -55,22 +55,22 @@
     }
 
     // Ungrouped specific
-    &.o_kanban_ungrouped {
+    &.x_kanban_ungrouped {
         // Set a minimal height otherwise display may have different card sized
-        .o_survey_kanban_card_ungrouped {
+        .x_survey_kanban_card_ungrouped {
             &.row {
                 min-height: 60px;
             }
         }
 
         // Left semi-trophy icon for certifications: tweak display for list view
-        .o_survey_kanban_card_certification {
+        .x_survey_kanban_card_certification {
             background-position: center left -35px;
             background-size: auto 75%;
         }
 
         // Due to activity widget crashing if present twice, have to set absolute and tweak
-        .o_survey_kanban_card_bottom {
+        .x_survey_kanban_card_bottom {
             position: absolute;
             bottom: 4px;
             right: 19px;
@@ -87,7 +87,7 @@
 
     // RIBBON: Kanban specific
     // Ungrouped specific
-    .o_survey_kanban_card_ungrouped {
+    .x_survey_kanban_card_ungrouped {
         .ribbon {
             --Ribbon-wrapper-width: 6rem;
 
@@ -99,7 +99,7 @@
 }
 
 // FORM view
-.o_survey_form table.o_section_list_view tr.o_data_row.o_is_section {
+.x_survey_form table.x_section_list_view tr.x_data_row.x_is_section {
     font-weight: bold;
     background-color: var(--SurveyForm__section-background-color, #DDD);
     border-top: 1px solid #BBB;
@@ -109,7 +109,7 @@
         background: transparent;
     }
 }
-.o_survey_form table.o_section_list_view tr.o_data_row.o_is_section {
+.x_survey_form table.x_section_list_view tr.x_data_row.x_is_section {
     &:hover i {
         visibility: visible;
     }
@@ -124,21 +124,21 @@
 }
 
 /* Style of the tiles allowing the user to load a sample survey. */
-.o_survey_sample_container  {
+.x_survey_sample_container  {
     margin-top: .5rem;
 }
 
-.o_survey_sample_tile {
+.x_survey_sample_tile {
     max-width: 150px;
     padding: 1rem;
     font-size: .75rem;
-    .o_survey_sample_tile_cover {
+    .x_survey_sample_tile_cover {
         display: none;
         overflow-y: auto;
         cursor: pointer;
     }
     &:hover {
-        .o_survey_sample_tile_cover {
+        .x_survey_sample_tile_cover {
             display: flex;
             flex-direction: column;
             background: rgba(0, 0, 0, 0.9);
@@ -155,7 +155,7 @@
     }
 }
 
-.o_form_label.o_form_label_readonly.o_survey_label_survey_start_url{
+.x_form_label.x_form_label_readonly.x_survey_label_survey_start_url{
     opacity: 100;
     font-weight: 500;
 }

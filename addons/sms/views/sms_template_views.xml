@@ -20,9 +20,9 @@
                                 class="oe_stat_button"
                                 invisible="sidebar_action_id" icon="fa-plus"
                                 help="Add a contextual action on the related model to open a sms composer with this template">
-                            <div class="o_field_widget o_stat_info">
-                                <span class="o_stat_text">Add</span>
-                                <span class="o_stat_text">Context Action</span>
+                            <div class="x_field_widget x_stat_info">
+                                <span class="x_stat_text">Add</span>
+                                <span class="x_stat_text">Context Action</span>
                             </div>
                         </button>
                         <button name="action_unlink_sidebar_action" type="object"
@@ -30,14 +30,14 @@
                                 class="oe_stat_button" icon="fa-minus"
                                 invisible="not sidebar_action_id"
                                 help="Remove the contextual action of the related model" widget="statinfo">
-                            <div class="o_field_widget o_stat_info">
-                                <span class="o_stat_text">Remove</span>
-                                <span class="o_stat_text">Context Action</span>
+                            <div class="x_field_widget x_stat_info">
+                                <span class="x_stat_text">Remove</span>
+                                <span class="x_stat_text">Context Action</span>
                             </div>
                         </button>
                         <button class="oe_stat_button" name="%(sms_template_preview_action)d" icon="fa-search-plus" type="action" target="new">
-                            <div class="o_field_widget o_stat_info">
-                                <span class="o_stat_text">Preview</span>
+                            <div class="x_field_widget x_stat_info">
+                                <span class="x_stat_text">Preview</span>
                             </div>
                         </button>
                     </div>

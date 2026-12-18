@@ -1,17 +1,17 @@
 @include media-breakpoint-down(md) {
 
-    .o_base_settings_view .o_form_renderer {
+    .x_base_settings_view .x_form_renderer {
         flex-flow: column nowrap;
 
-        > .o_control_panel {
-            @include o-webclient-padding($top: 10px, $bottom: 10px);
+        > .x_control_panel {
+            @include x-webclient-padding($top: 10px, $bottom: 10px);
         }
 
-        .o_setting_container {
+        .x_setting_container {
             flex-flow: column nowrap;
 
             .settings_tab {
-                flex: 0 0 $o-base-settings-mobile-tabs-height;
+                flex: 0 0 $x-base-settings-mobile-tabs-height;
                 flex-direction: row;
                 position: relative;
                 overflow: hidden;
@@ -22,8 +22,8 @@
                 .tab {
                     display: block;
                     width: auto;
-                    height: $o-base-settings-mobile-tabs-height;
-                    padding: $o-base-settings-mobile-tabs-height*0.25 $o-base-settings-mobile-tabs-height*0.4;
+                    height: $x-base-settings-mobile-tabs-height;
+                    padding: $x-base-settings-mobile-tabs-height*0.25 $x-base-settings-mobile-tabs-height*0.4;
                     text-align: center;
                     font-size: 14px;
                     font-weight: 500;
@@ -39,9 +39,9 @@
 
                     &:after {
                         content: '';
-                        background: $o-brand-primary;
+                        background: $x-brand-primary;
                         opacity: 0;
-                        @include o-position-absolute(auto, 0, 0, 0);
+                        @include x-position-absolute(auto, 0, 0, 0);
                         width: 100%;
                         height: 3px;
                         transition: 0.2s all ease 0s;

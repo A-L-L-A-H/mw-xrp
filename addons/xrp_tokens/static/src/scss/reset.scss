@@ -33,8 +33,8 @@
 //
 // The value is the canvas token, which is a different colour in the
 // dark palette, so one rule covers both modes.
-body.o_web_client,
-body.o_web_client.f_dark_mode {
+body.x_web_client,
+body.x_web_client.f_dark_mode {
     background-color: var(--xrp-canvas, #f7f9f8) !important;
 }
 
@@ -42,7 +42,7 @@ body.o_web_client.f_dark_mode {
 //
 // The plane the work happens on. It sits on the canvas and is separated
 // from it by a hairline rather than by a shadow.
-.o_web_client .o_action_manager > .o_action > .o_content {
+.x_web_client .x_action_manager > .x_action > .x_content {
     background-color: var(--xrp-raised, #ffffff);
     border-color: var(--xrp-border-subtle, #e2e8e7);
 }
@@ -57,7 +57,7 @@ body.o_web_client.f_dark_mode {
 //
 // The background is set with `!important` because the brand's dark rules
 // paint the panel with it, and a plain rule would lose.
-body.o_web_client .o_control_panel {
+body.x_web_client .x_control_panel {
     --ControlPanel-border-bottom: 1px solid var(--xrp-border, #cbd4d3);
 
     background-color: var(--xrp-panel-bg, #ffffff) !important;
@@ -75,19 +75,19 @@ body.o_web_client .o_control_panel {
 // The header's cells are transparent, so the plane of the header shows
 // through them. The brand theme does the same thing, and with the same
 // weight, so the two agree.
-.o_list_renderer .o_list_table,
-.o_list_view .o_list_table {
+.x_list_renderer .x_list_table,
+.x_list_view .x_list_table {
     --table-bg: var(--xrp-table-bg, #ffffff);
     --ListRenderer-thead-bg-color: var(--xrp-table-header-bg, #eff3f2);
 }
 
-body.o_web_client .o_list_renderer .o_list_table thead,
-body.o_web_client .o_list_view .o_list_table thead {
+body.x_web_client .x_list_renderer .x_list_table thead,
+body.x_web_client .x_list_view .x_list_table thead {
     background-color: var(--xrp-table-header-bg, #eff3f2) !important;
 }
 
-body.o_web_client .o_list_renderer .o_list_table thead > tr > th,
-body.o_web_client .o_list_view .o_list_table thead > tr > th {
+body.x_web_client .x_list_renderer .x_list_table thead > tr > th,
+body.x_web_client .x_list_view .x_list_table thead > tr > th {
     background-color: transparent !important;
 }
 
@@ -99,11 +99,11 @@ body.o_web_client .o_list_view .o_list_table thead > tr > th {
 // The brand's dark rules paint the sheet with `!important`, so this rule
 // carries the same weight and names the body, which is what the brand's
 // selector names too.
-body.o_web_client .o_form_sheet_bg {
+body.x_web_client .x_form_sheet_bg {
     background-color: var(--xrp-canvas, #f7f9f8);
 }
 
-body.o_web_client .o_form_sheet_bg .o_form_sheet {
+body.x_web_client .x_form_sheet_bg .x_form_sheet {
     background-color: var(--xrp-raised, #ffffff) !important;
     border-color: var(--xrp-border-subtle, #e2e8e7);
     border-radius: var(--xrp-radius, 3px);
@@ -114,7 +114,7 @@ body.o_web_client .o_form_sheet_bg .o_form_sheet {
 // The client reads its background from `--SearchBar-background-color`, so
 // the property is what is set. The background is set as well, and with
 // `!important`, because the brand's dark rules paint the bar with it.
-body.o_web_client .o_searchview {
+body.x_web_client .x_searchview {
     --SearchBar-background-color: var(--xrp-search-bg, #ffffff);
 
     background-color: var(--xrp-search-bg, #ffffff) !important;
@@ -133,7 +133,7 @@ body.o_web_client .o_searchview {
 // expressed as a token, and a tinted plane is what the rest of the
 // product uses.
 #apps_menu,
-.o_apps_menu {
+.x_apps_menu {
     background-color: var(--xrp-canvas, #f7f9f8) !important;
     background-image: none !important;
 }
@@ -147,7 +147,7 @@ body.o_web_client .o_searchview {
 // The settings page is built out of these boxes, so this is also what
 // makes the settings page follow the palette: without it, the boxes
 // stay on the stock page colour whatever the mode is.
-body.o_web_client .o_setting_box {
+body.x_web_client .x_setting_box {
     background-color: var(--xrp-panel-bg, #ffffff);
     border: 1px solid var(--xrp-border-subtle, #e2e8e7);
     border-radius: var(--xrp-radius, 3px);
@@ -163,7 +163,7 @@ body.o_web_client .o_setting_box {
 // carries the same weight. The body is named so that the rule wins
 // against the brand's home-page rule, which names the navbar more
 // specifically but not more deeply.
-body.o_web_client .o_main_navbar {
+body.x_web_client .x_main_navbar {
     background-color: var(--xrp-inverse, #161d1c) !important;
     background-image: none !important;
     border-bottom-color: var(--xrp-border-subtle, #e2e8e7) !important;
@@ -180,16 +180,16 @@ body.o_web_client .o_main_navbar {
 //
 // The brand's dark rules paint the header, the body and the footer with
 // `!important`, so these rules carry the same weight and name the body.
-body.o_web_client .o_dialog .modal-content {
+body.x_web_client .x_dialog .modal-content {
     background-color: var(--xrp-overlay, #ffffff) !important;
     border-color: var(--xrp-border, #cbd4d3);
     border-radius: var(--xrp-radius, 3px);
     box-shadow: var(--xrp-shadow-overlay, 0 1px 2px rgba(22, 29, 28, .06), 0 8px 24px rgba(22, 29, 28, .10));
 }
 
-body.o_web_client .o_dialog .modal-header,
-body.o_web_client .o_dialog .modal-body,
-body.o_web_client .o_dialog .modal-footer {
+body.x_web_client .x_dialog .modal-header,
+body.x_web_client .x_dialog .modal-body,
+body.x_web_client .x_dialog .modal-footer {
     background-color: var(--xrp-overlay, #ffffff) !important;
     color: var(--xrp-text, #161d1c) !important;
     border-color: var(--xrp-border-subtle, #e2e8e7);

@@ -75,7 +75,7 @@ export class SignatureForm extends Component {
      * @returns {Promise}
      */
     async onClickSubmit() {
-        const button = document.querySelector('.o_portal_sign_submit')
+        const button = document.querySelector('.x_portal_sign_submit')
         const icon = button.removeChild(button.firstChild)
         const restoreBtnLoading = dom.addButtonLoadingEffect(button);
 

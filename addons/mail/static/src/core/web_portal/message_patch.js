@@ -10,7 +10,7 @@ patch(Message.prototype, {
         this.state.lastReadMoreIndex = 0;
         this.state.isReadMoreByIndex = new Map();
         onWillUnmount(() => {
-            this.messageBody.el?.querySelector(".o-mail-read-more-less")?.remove();
+            this.messageBody.el?.querySelector(".x-mail-read-more-less")?.remove();
         });
     },
 
@@ -20,13 +20,13 @@ patch(Message.prototype, {
      */
     prepareMessageBody(element) {
         const $el = $(element);
-        $el.find(".o-mail-read-more-less").remove();
+        $el.find(".x-mail-read-more-less").remove();
         this.insertReadMoreLess($el);
     },
 
     /**
      * Modifies the message to add the 'read more/read less' functionality
-     * All element nodes with 'data-o-mail-quote' attribute are concerned.
+     * All element nodes with 'data-x-mail-quote' attribute are concerned.
      * All text nodes after a ``#stopSpelling`` element are concerned.
      * Those text nodes need to be wrapped in a span (toggle functionality).
      * All consecutive elements are joined in one 'read more/read less'.
@@ -56,16 +56,16 @@ patch(Message.prototype, {
                 // Convert Text nodes to Element nodes
                 $child = $("<span>", {
                     text: child.textContent,
-                    "data-o-mail-quote": "1",
+                    "data-x-mail-quote": "1",
                 });
                 child.parentNode.replaceChild($child[0], child);
             }
 
             // Create array for each 'read more' with nodes to toggle
             if (
-                $child.attr("data-o-mail-quote") ||
+                $child.attr("data-x-mail-quote") ||
                 ($child.get(0).nodeName === "BR" &&
-                    $child.prev('[data-o-mail-quote="1"]').length > 0)
+                    $child.prev('[data-x-mail-quote="1"]').length > 0)
             ) {
                 if (!readMoreNodes) {
                     readMoreNodes = [];
@@ -83,7 +83,7 @@ patch(Message.prototype, {
             const index = this.state.lastReadMoreIndex++;
             // Insert link just before the first node
             const $readMoreLess = $("<a>", {
-                class: "o-mail-read-more-less d-block",
+                class: "x-mail-read-more-less d-block",
                 href: "#",
                 text: "Read More",
             }).insertBefore(group[0]);

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <templates xml:space="preserve">
-    <div t-name="hr_holidays.LeaveStatsComponent" class="o_leave_stats">
-        <div t-if="state.employee" id="o_leave_stats_employee">
-            <div class="o_hr_leave_subtitle">
+    <div t-name="hr_holidays.LeaveStatsComponent" class="x_leave_stats">
+        <div t-if="state.employee" id="x_leave_stats_employee">
+            <div class="x_hr_leave_subtitle">
                 <t t-esc="state.employee[1]"/> in <t t-esc="thisYear"/>
             </div>
             <div t-if="state.leaves.length === 0">
@@ -14,8 +14,8 @@
             </div>
         </div>
 
-        <div t-if="state.department" id="o_leave_stats_department">
-            <div class="o_horizontal_separator o_hr_leave_subtitle">
+        <div t-if="state.department" id="x_leave_stats_department">
+            <div class="x_horizontal_separator x_hr_leave_subtitle">
                 <t t-esc="state.department[1]"/>
             </div>
             <div t-if="state.departmentLeaves.length === 0">

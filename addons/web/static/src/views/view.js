@@ -289,7 +289,7 @@ export class View extends Component {
         const bannerRoute = archXmlDoc.getAttribute("banner_route");
         const sample = archXmlDoc.getAttribute("sample");
         const className = computeViewClassName(type, archXmlDoc, [
-            "o_view_controller",
+            "x_view_controller",
             ...(props.className || "").split(" "),
         ]);
 

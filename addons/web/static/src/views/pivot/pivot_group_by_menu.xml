@@ -2,13 +2,13 @@
 <templates xml:space="preserve">
 
     <t t-name="web.PivotGroupByMenu">
-        <Dropdown class="'o_group_by_menu btn-group'"
+        <Dropdown class="'x_group_by_menu btn-group'"
             togglerClass="'btn btn-light'"
             t-props="dropdownProps"
         >
             <t t-set-slot="toggler">
                 <i class="me-1" t-att-class="icon"/>
-                <span class="o_dropdown_title">Group By<t t-if="props.showCaretDown"> <i class="fa fa-caret-down ms-1"/></t></span>
+                <span class="x_dropdown_title">Group By<t t-if="props.showCaretDown"> <i class="fa fa-caret-down ms-1"/></t></span>
             </t>
             <t t-set="currentGroup" t-value="null"/>
             <t t-foreach="items" t-as="item" t-key="item.id">
@@ -19,7 +19,7 @@
                     <PropertiesGroupByItem item="item" onGroup.bind="onGroupBySelected"/>
                 </t>
                 <t t-elif="item.options">
-                    <Dropdown togglerClass="'o_menu_item' + (item.isActive ? ' selected' : '')">
+                    <Dropdown togglerClass="'x_menu_item' + (item.isActive ? ' selected' : '')">
                         <t t-set-slot="toggler">
                             <t t-esc="item.description"/>
                         </t>
@@ -28,7 +28,7 @@
                             <t t-if="subGroup !== null and subGroup !== option.groupNumber">
                                 <div class="dropdown-divider" role="separator"/>
                             </t>
-                            <CheckboxItem class="{ o_item_option: true, selected: option.isActive }"
+                            <CheckboxItem class="{ x_item_option: true, selected: option.isActive }"
                                 checked="option.isActive ? true : false"
                                 parentClosingMode="'none'"
                                 t-esc="option.description"
@@ -39,7 +39,7 @@
                     </Dropdown>
                 </t>
                 <t t-else="">
-                    <CheckboxItem class="{ o_menu_item: true, selected: item.isActive }"
+                    <CheckboxItem class="{ x_menu_item: true, selected: item.isActive }"
                         checked="item.isActive"
                         parentClosingMode="'none'"
                         t-esc="item.description"

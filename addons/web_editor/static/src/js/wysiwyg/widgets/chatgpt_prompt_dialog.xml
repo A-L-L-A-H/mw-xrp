@@ -13,12 +13,12 @@
                             t-att-src="message.author === 'user' ? userAvatarUrl : assistantAvatarUrl"/>
                     </div>
                 </div>
-                <div class="w-100 o-min-width-0">
+                <div class="w-100 x-min-width-0">
                     <div class="d-flex flex-wrap align-items-baseline mb-1 lh-1">
                         <strong class="me-1 text-truncate"><t t-esc="message.author === 'user' ? 'You' : 'XRPBot'"/></strong>
                     </div>
                     <div class="position-relative d-flex">
-                        <div class="o-min-width-0">
+                        <div class="x-min-width-0">
                             <div class="position-relative d-flex">
                                 <div class="position-relative overflow-x-auto d-inline-block">
                                     <div class="rounded-bottom-3 position-absolute top-0 start-0 w-100 h-100 border opacity-25"
@@ -27,11 +27,11 @@
                                             'border-info bg-info-light': message.author === 'assistant' and message.isError !== true,
                                             'border-danger bg-danger': message.isError,
                                         }"/>
-                                    <div class="position-relative text-break mb-0 py-2 px-3 align-self-start rounded-end-3 rounded-bottom-3 o-chatgpt-message">
+                                    <div class="position-relative text-break mb-0 py-2 px-3 align-self-start rounded-end-3 rounded-bottom-3 x-chatgpt-message">
                                         <!-- INSERT BUTTON -->
                                         <button t-if="message.author === 'assistant' and 'text' in message and message.isError !== true"
                                             t-att-data-message-id="message.id"
-                                            class="o-message-insert d-block float-end p-1 mb-1 btn btn-info opacity-75 fst-italic ms-3"
+                                            class="x-message-insert d-block float-end p-1 mb-1 btn btn-info opacity-75 fst-italic ms-3"
                                             t-on-click="insertMessage">Insert</button>
                                         <div class="d-inline">
                                             <!-- ASSISTANT IS THINKING -->
@@ -43,7 +43,7 @@
                                                 </p>
                                             </div>
                                             <!-- ASSISTANT OR USER MESSAGE -->
-                                            <div t-elif="message.isError" class="o-message-error">
+                                            <div t-elif="message.isError" class="x-message-error">
                                                 <t t-out="message.text"/>
                                             </div>
                                             <t t-else="">
@@ -63,7 +63,7 @@
         <!-- FOOTER -->
         <t t-set-slot="footer">
             <div class="md-8 mb-8 d-flex bg-view flex-grow-1 border rounded-3">
-                <div class="o-prompt-input position-relative flex-grow-1">
+                <div class="x-prompt-input position-relative flex-grow-1">
                     <textarea type="text" id="promptInput" t-ref="promptInput"
                         name="promptInput" t-on-keydown="onTextareaKeydown"
                         class="form-control bg-view px-3 border-0 overflow-auto"

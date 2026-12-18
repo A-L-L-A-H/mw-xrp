@@ -45,7 +45,7 @@ AccountMoveFormNotebook.props = {
 export class AccountMoveFormRenderer extends FormRenderer {
     async saveBeforeTabChange() {
         if (this.props.record.isInEdition && await this.props.record.isDirty()) {
-            const contentEl = document.querySelector('.o_content');
+            const contentEl = document.querySelector('.x_content');
             const scrollPos = contentEl.scrollTop;
             await this.props.record.save();
             if (scrollPos) {

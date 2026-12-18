@@ -53,7 +53,7 @@
                                 </span>
                             </div>
                             <div class="row flex-row flex-nowrap mt16" invisible="not crm_use_auto_assignment">
-                                <label string="Running" for="crm_auto_assignment_action" class="col-lg-3 o_light_label"/>
+                                <label string="Running" for="crm_auto_assignment_action" class="col-lg-3 x_light_label"/>
                                 <field name="crm_auto_assignment_action"
                                     required="crm_use_auto_assignment"/>
                                 <button name="action_crm_assign_leads" type="object" class="btn-link w-auto">
@@ -61,7 +61,7 @@
                                 </button>
                             </div>
                             <div class="row mt16" invisible="not crm_use_auto_assignment or crm_auto_assignment_action == 'manual'">
-                                <label string="Repeat every" for="crm_auto_assignment_interval_type" class="col-lg-3 o_light_label"/>
+                                <label string="Repeat every" for="crm_auto_assignment_interval_type" class="col-lg-3 x_light_label"/>
                                 <field name="crm_auto_assignment_interval_number"
                                     class="oe_inline me-2"
                                     required="crm_use_auto_assignment and crm_auto_assignment_action == 'auto'"/>
@@ -70,7 +70,7 @@
                                     required="crm_use_auto_assignment and crm_auto_assignment_action == 'auto'"/>
                             </div>
                             <div class="row" invisible="not crm_use_auto_assignment or crm_auto_assignment_action == 'manual'">
-                                <label string="Next Run" for="crm_auto_assignment_run_datetime" class="col-lg-3 o_light_label"/>
+                                <label string="Next Run" for="crm_auto_assignment_run_datetime" class="col-lg-3 x_light_label"/>
                                 <field name="crm_auto_assignment_run_datetime"/>
                             </div>
                         </setting>
@@ -80,7 +80,7 @@
                         <setting string="Lead Enrichment" help="Enrich your leads with company data based on their email addresses">
                             <field name="module_crm_iap_enrich"/>
                             <div class="mt8" invisible="not module_crm_iap_enrich">
-                                <field name="lead_enrich_auto" class="o_light_label" widget="radio" required="True"/>
+                                <field name="lead_enrich_auto" class="x_light_label" widget="radio" required="True"/>
                             </div>
                         </setting>
 

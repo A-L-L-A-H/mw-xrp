@@ -1,4 +1,4 @@
-.o_field_analytic_distribution {
+.x_field_analytic_distribution {
 
     height: auto;
 
@@ -7,7 +7,7 @@
         width: 20px;
     }
 
-    .o_input_dropdown {
+    .x_input_dropdown {
         flex: 1 0 20px;
 
         &:focus {
@@ -15,12 +15,12 @@
         }
 
         &:hover {
-            .o_dropdown_button {
+            .x_dropdown_button {
                 display: unset;
             }
         }
 
-        .o_dropdown_button {
+        .x_dropdown_button {
             display: none;
         }
     }
@@ -32,39 +32,39 @@
         padding-right: 0.6em;
         min-width: unset;
 
-        .o_delete {
+        .x_delete {
             padding-left: 4px;
         }
 
-        .o_tag_badge_text {
-            @include o-text-overflow(inline-block);
+        .x_tag_badge_text {
+            @include x-text-overflow(inline-block);
             max-width: 200px;
         }
     }
 
     .analytic_distribution_popup {
         min-width: 400px;
-        max-width: $o-form-sheet-min-width;
+        max-width: $x-form-sheet-min-width;
         max-height: 50vh;
         white-space: nowrap;
         cursor: default;
 
-        .o_input {
+        .x_input {
             border-width: 0;
             cursor: pointer;
         }
-        .o_analytic_account_name {
+        .x_analytic_account_name {
             width: 320px !important;
         }
-        .o_analytic_percentage {
+        .x_analytic_percentage {
             width: 45px !important;
         }
-        .o_analytic_status_invalid {
-            background-color: $o-danger;
+        .x_analytic_status_invalid {
+            background-color: $x-danger;
             margin-left:8px;
         }
-        .o_analytic_status_ok {
-            background-color: $o-success;
+        .x_analytic_status_ok {
+            background-color: $x-success;
             margin-left:8px;
         }
         tr:hover {

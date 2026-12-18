@@ -1,10 +1,10 @@
-.o_form_view .o_ace_view_editor {
+.x_form_view .x_ace_view_editor {
     background: transparent;
 }
 
-.o_profiling_qweb_view {
+.x_profiling_qweb_view {
     user-select: none;
-    .o_select_view_profiling {
+    .x_select_view_profiling {
         margin-bottom: 10px;
         .dropdown-menu {
             overflow: auto;
@@ -13,7 +13,7 @@
         a {
             margin: 3px 0;
             display: block;
-            .o_delay, .o_query {
+            .x_delay, .x_query {
                 font-size: 0.8em;
                 display: inline-block;
                 color: $body-color;
@@ -22,7 +22,7 @@
                 margin-right: 10px;
                 white-space: nowrap;
             }
-            .o_key {
+            .x_key {
                 display: inline-block;
                 margin-left: 10px;
                 font-size: 0.8em;
@@ -35,18 +35,18 @@
             cursor: default;
             pointer-events: all;
             position: relative;
-            .o_info {
+            .x_info {
                 display: none;
                 left: 8px;
                 top: 14px;
                 width: 100px;
-                .o_delay span, .o_query span {
+                .x_delay span, .x_query span {
                     text-align: left;
                     display: inline-block;
                     width: 40px;
                 }
             }
-            &:hover .o_info {
+            &:hover .x_info {
                 display: block;
                 &:hover {
                     display: none;
@@ -60,12 +60,12 @@
             width: 134px !important;
             overflow: visible;
         }
-        .ace_gutter-cell .o_info {
+        .ace_gutter-cell .x_info {
             display: block;
             float: left;
             font-size: 0.8em;
             white-space: nowrap;
-            .o_more {
+            .x_more {
                 float: left;
                 position: relative;
                 span {
@@ -73,7 +73,7 @@
                     cursor: default;
                     margin-left: -12px;
                 }
-                .o_detail {
+                .x_detail {
                     left: 30px;
                     top: -30px;
                     min-width: 120px;
@@ -94,14 +94,14 @@
                         padding-left: 10px;
                     }
                 }
-                &:hover > .o_detail {
+                &:hover > .x_detail {
                     display: block;
                     &:hover {
                         display: none;
                     }
                 }
             }
-            .o_delay, .o_query {
+            .x_delay, .x_query {
                 display: block;
                 float: left;
                 margin-right: 10px;
@@ -115,7 +115,7 @@
             z-index: 3;
         }
 
-        .o_detail {
+        .x_detail {
             position: absolute;
             z-index: 1;
             background: #ffedcb;

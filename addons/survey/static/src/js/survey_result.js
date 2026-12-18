@@ -14,8 +14,8 @@ var D3_COLORS = ["#1f77b4","#ff7f0e","#aec7e8","#ffbb78","#2ca02c","#98df8a","#d
 // -> this is ugly / not efficient, needs to be refactored
 publicWidget.registry.SurveyResultPagination = publicWidget.Widget.extend({
     events: {
-        'click li.o_survey_js_results_pagination a': '_onPageClick',
-        "click .o_survey_question_answers_show_btn": "_onShowAllAnswers",
+        'click li.x_survey_js_results_pagination a': '_onPageClick',
+        "click .x_survey_question_answers_show_btn": "_onShowAllAnswers",
     },
 
     //--------------------------------------------------------------------------
@@ -52,7 +52,7 @@ publicWidget.registry.SurveyResultPagination = publicWidget.Widget.extend({
      */
     _onPageClick: function (ev) {
         ev.preventDefault();
-        this.$('li.o_survey_js_results_pagination').removeClass('active');
+        this.$('li.x_survey_js_results_pagination').removeClass('active');
 
         var $target = $(ev.currentTarget);
         $target.closest('li').addClass('active');
@@ -468,9 +468,9 @@ publicWidget.registry.SurveyResultChart = publicWidget.Widget.extend({
 });
 
 publicWidget.registry.SurveyResultWidget = publicWidget.Widget.extend({
-    selector: '.o_survey_result',
+    selector: '.x_survey_result',
     events: {
-        'click .o_survey_results_topbar_clear_filters': '_onClearFiltersClick',
+        'click .x_survey_results_topbar_clear_filters': '_onClearFiltersClick',
         'click .filter-add-answer': '_onFilterAddAnswerClick',
         'click i.filter-remove-answer': '_onFilterRemoveAnswerClick',
         'click a.filter-finished-or-not': '_onFilterFinishedOrNotClick',
@@ -478,8 +478,8 @@ publicWidget.registry.SurveyResultWidget = publicWidget.Widget.extend({
         'click a.filter-failed': '_onFilterFailedClick',
         'click a.filter-passed': '_onFilterPassedClick',
         'click a.filter-passed-and-failed': '_onFilterPassedAndFailedClick',
-        'click .o_survey_answer_image': '_onAnswerImgClick',
-        "click .o_survey_results_print": "_onPrintResultsClick",
+        'click .x_survey_answer_image': '_onAnswerImgClick',
+        "click .x_survey_results_print": "_onPrintResultsClick",
     },
 
     //--------------------------------------------------------------------------

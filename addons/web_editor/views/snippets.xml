@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <xrp>
 <template id="snippets" groups="base.group_user">
-    <div class="o_we_website_top_actions">
-        <div class="o_we_external_history_buttons d-flex">
+    <div class="x_we_website_top_actions">
+        <div class="x_we_external_history_buttons d-flex">
             <button type="button" data-action="undo" class="btn btn-secondary fa fa-undo" disabled="true"/>
             <button type="button" data-action="redo" class="btn btn-secondary fa fa-repeat" disabled="true"/>
         </div>
@@ -14,28 +14,28 @@
         </form>
     </div>
     <div id="snippets_menu">
-        <button type="button" tabindex="1" class="o_we_add_snippet_btn active text-uppercase" accesskey="1">
+        <button type="button" tabindex="1" class="x_we_add_snippet_btn active text-uppercase" accesskey="1">
             <span>Blocks</span>
         </button>
-        <button type="button" tabindex="2" class="o_we_customize_snippet_btn text-uppercase">
+        <button type="button" tabindex="2" class="x_we_customize_snippet_btn text-uppercase">
             <span>Customize</span>
         </button>
     </div>
 
-    <div class="o_snippet_search_filter">
-        <input type="text" class="o_snippet_search_filter_input" placeholder="Search for a block (e.g. numbers, image wall, ...)"/>
-        <i role="button" class="fa fa-times o_snippet_search_filter_reset d-none"/>
+    <div class="x_snippet_search_filter">
+        <input type="text" class="x_snippet_search_filter_input" placeholder="Search for a block (e.g. numbers, image wall, ...)"/>
+        <i role="button" class="fa fa-times x_snippet_search_filter_reset d-none"/>
     </div>
 
-    <div id="o_scroll">
-        <div id="snippet_custom" class="o_panel d-none">
-            <div class="o_panel_header">Custom</div>
-            <div id="snippet_custom_body" class="o_panel_body"/>
+    <div id="x_scroll">
+        <div id="snippet_custom" class="x_panel d-none">
+            <div class="x_panel_header">Custom</div>
+            <div id="snippet_custom_body" class="x_panel_body"/>
         </div>
         <t id="default_snippets">
-            <div id="snippet_structure" class="o_panel">
-                <div class="o_panel_header">First Panel</div>
-                <div class="o_panel_body">
+            <div id="snippet_structure" class="x_panel">
+                <div class="x_panel_header">First Panel</div>
+                <div class="x_panel_body">
                     <t t-snippet="web_editor.s_hr" string="Separator" t-thumbnail="/web_editor/static/src/img/snippets_thumbs/s_hr.svg"/>
                 </div>
             </div>
@@ -49,7 +49,7 @@
 
 <template id="snippet_options_image_optimization_widgets">
     <t t-set="filter_label">Filter</t>
-    <we-select t-att-string="filter_label" t-att-class="indent and 'o_we_sublevel_2'">
+    <we-select t-att-string="filter_label" t-att-class="indent and 'x_we_sublevel_2'">
         <we-button data-gl-filter="">None</we-button>
         <we-button data-gl-filter="blur">Blur</we-button>
         <we-button data-gl-filter="1977">1977</we-button>
@@ -70,7 +70,7 @@
     <t t-set="brightness_label">Brightness</t>
     <t t-set="sepia_label">Sepia</t>
     <t t-set="blur_label">Blur</t>
-    <we-row t-att-string="color_label" t-att-class="indent and 'o_we_sublevel_3' or 'o_we_sublevel_1'">
+    <we-row t-att-string="color_label" t-att-class="indent and 'x_we_sublevel_3' or 'x_we_sublevel_1'">
         <we-select data-filter-property="blend" data-dependencies="custom_glfilter_opt">
             <we-button data-custom-filter="normal">Normal</we-button>
             <we-button data-custom-filter="overlay">overlay</we-button>
@@ -84,34 +84,34 @@
         <we-colorpicker data-dependencies="custom_glfilter_opt" data-custom-filter="" data-filter-property="filterColor" data-excluded="common, theme"/>
     </we-row>
     <we-range t-att-string="saturation_label"
-            t-att-class="indent and 'o_we_sublevel_3' or 'o_we_sublevel_1'"
+            t-att-class="indent and 'x_we_sublevel_3' or 'x_we_sublevel_1'"
             data-dependencies="custom_glfilter_opt"
             data-custom-filter=""
             data-filter-property="saturation"
             data-min="-100"
             data-step="10"/>
     <we-range t-att-string="contrast_label"
-            t-att-class="indent and 'o_we_sublevel_3' or 'o_we_sublevel_1'"
+            t-att-class="indent and 'x_we_sublevel_3' or 'x_we_sublevel_1'"
             data-dependencies="custom_glfilter_opt"
             data-custom-filter=""
             data-filter-property="contrast"
             data-min="-100"
             data-step="10"/>
     <we-range t-att-string="brightness_label"
-            t-att-class="indent and 'o_we_sublevel_3' or 'o_we_sublevel_1'"
+            t-att-class="indent and 'x_we_sublevel_3' or 'x_we_sublevel_1'"
             data-dependencies="custom_glfilter_opt"
             data-custom-filter=""
             data-filter-property="brightness"
             data-min="-100"
             data-step="10"/>
     <we-range t-att-string="sepia_label"
-            t-att-class="indent and 'o_we_sublevel_3' or 'o_we_sublevel_1'"
+            t-att-class="indent and 'x_we_sublevel_3' or 'x_we_sublevel_1'"
             data-dependencies="custom_glfilter_opt"
             data-custom-filter=""
             data-filter-property="sepia"
             data-step="5"/>
     <we-range t-att-string="blur_label"
-            t-att-class="indent and 'o_we_sublevel_3' or 'o_we_sublevel_1'"
+            t-att-class="indent and 'x_we_sublevel_3' or 'x_we_sublevel_1'"
             data-dependencies="custom_glfilter_opt"
             data-custom-filter=""
             data-filter-property="blur"
@@ -120,12 +120,12 @@
 
     <t t-set="format_label">Format</t>
     <we-select t-att-string="format_label"
-               t-att-class="indent and 'o_we_sublevel_2'"
+               t-att-class="indent and 'x_we_sublevel_2'"
                data-name="format_select_opt"/>
 
     <t t-set="quality_label">Quality</t>
     <we-range t-att-string="quality_label"
-              t-att-class="indent and 'o_we_sublevel_2'"
+              t-att-class="indent and 'x_we_sublevel_2'"
               data-name="quality_range_opt"
               data-set-quality=""/>
 </template>
@@ -147,7 +147,7 @@
          t-att-data-selector="selector"
          t-att-data-exclude="exclude"
          t-att-data-target="target">
-        <we-row t-if="with_colors or with_images" string="Background" class="o_we_full_row">
+        <we-row t-if="with_colors or with_images" string="Background" class="x_we_full_row">
             <t t-if="with_colors" t-call="web_editor.snippet_options_background_color_widget"/>
             <t t-if="with_images">
                 <we-button title="Image" class="ms-auto fa fa-fw fa-camera"
@@ -171,13 +171,13 @@
              t-att-data-selector="selector"
              t-att-data-exclude="exclude"
              t-att-data-target="target">
-            <we-row string="Image" class="o_we_sublevel_1">
+            <we-row string="Image" class="x_we_sublevel_1">
                 <we-imagepicker title="Edit image"
                                 data-background=""
                                 data-name="bg_image_opt"
                                 data-dependencies="bg_image_opt"/>
             </we-row>
-            <we-row string="Main Color" class="o_we_sublevel_2" title="Main Color" data-name="main_color_opt">
+            <we-row string="Main Color" class="x_we_sublevel_2" title="Main Color" data-name="main_color_opt">
                 <we-colorpicker data-dynamic-color="true" data-color-name="c1"/>
                 <we-colorpicker data-dynamic-color="true" data-color-name="c2"/>
                 <we-colorpicker data-dynamic-color="true" data-color-name="c3"/>
@@ -190,7 +190,7 @@
              t-att-data-selector="selector"
              t-att-data-exclude="exclude"
              t-att-data-target="target">
-            <we-row string="Position" class="o_we_sublevel_2">
+            <we-row string="Position" class="x_we_sublevel_2">
                 <we-select data-no-preview="true">
                     <we-button data-background-type="cover">Cover</we-button>
                     <we-button data-background-type="repeat-pattern" data-name="background_repeat_opt">Repeat pattern</we-button>
@@ -198,8 +198,8 @@
                 <we-button class="fa fa-fw fa-crosshairs" title="Background Position" data-background-position-overlay="true" data-no-preview="true"/>
             </we-row>
             <we-multi data-css-property="background-size" data-dependencies="background_repeat_opt">
-                <we-input string="Width" class="o_we_sublevel_3" data-select-style="auto" placeholder="auto" data-unit="px"/>
-                <we-input string="Height" class="o_we_sublevel_3" data-select-style="auto" placeholder="auto" data-unit="px"/>
+                <we-input string="Width" class="x_we_sublevel_3" data-select-style="auto" placeholder="auto" data-unit="px"/>
+                <we-input string="Height" class="x_we_sublevel_3" data-select-style="auto" placeholder="auto" data-unit="px"/>
             </we-multi>
         </div>
 
@@ -219,7 +219,7 @@
              t-att-data-target="target">
             <t t-set="color_filter_dependencies" t-valuef="bg_image_toggle_opt"/>
             <we-colorpicker string="Color filter"
-                            class="o_we_sublevel_2"
+                            class="x_we_sublevel_2"
                             t-att-data-dependencies="color_filter_dependencies"
                             data-name="bg_filter_opt"
                             data-select-filter-color=""
@@ -235,27 +235,27 @@
              t-att-data-selector="selector"
              t-att-data-exclude="exclude"
              t-att-data-target="target">
-            <we-row string="Shape" class="o_we_sublevel_1">
-                <we-select-pager class="o_we_bg_shape_menu" data-dependencies="!shape_none_opt" data-name="bg_shape_opt">
-                    <header class="o_pager_nav d-flex flex-column flex-wrap flex-shrink-0 mh-100">
+            <we-row string="Shape" class="x_we_sublevel_1">
+                <we-select-pager class="x_we_bg_shape_menu" data-dependencies="!shape_none_opt" data-name="bg_shape_opt">
+                    <header class="x_pager_nav d-flex flex-column flex-wrap flex-shrink-0 mh-100">
                         <div class="d-flex align-items-center">
-                            <button class="o_pager_nav_angle fa fa-angle-left btn btn-secondary bg-transparent border-0"/>
-                            <h5 class="o_pager_nav_title mb-0 text-white">Background Shapes</h5>
+                            <button class="x_pager_nav_angle fa fa-angle-left btn btn-secondary bg-transparent border-0"/>
+                            <h5 class="x_pager_nav_title mb-0 text-white">Background Shapes</h5>
                         </div>
                         <div class="d-flex">
-                            <button type="button" class="o_pager_nav_btn p-0 text-uppercase active" data-scroll-to="o_scroll_bgshapes_basic">
+                            <button type="button" class="x_pager_nav_btn p-0 text-uppercase active" data-scroll-to="x_scroll_bgshapes_basic">
                                 <span class="w-100">Basic</span>
                             </button>
-                            <button type="button" class="o_pager_nav_btn p-0 text-uppercase" data-scroll-to="o_scroll_bgshapes_linear">
+                            <button type="button" class="x_pager_nav_btn p-0 text-uppercase" data-scroll-to="x_scroll_bgshapes_linear">
                                 <span class="w-100">Linear</span>
                             </button>
-                            <button type="button" class="o_pager_nav_btn p-0 text-uppercase" data-scroll-to="o_scroll_bgshapes_creative">
+                            <button type="button" class="x_pager_nav_btn p-0 text-uppercase" data-scroll-to="x_scroll_bgshapes_creative">
                                 <span class="w-100">Creative</span>
                             </button>
                         </div>
                     </header>
-                    <div class="o_pager_container">
-                        <div class="o_scroll_bgshapes_basic">
+                    <div class="x_pager_container">
+                        <div class="x_scroll_bgshapes_basic">
                             <we-title>Origins</we-title>
                             <we-select-page string="Origins">
                                 <we-button data-shape="web_editor/Origins/02_001" data-select-label="Origins 01"/>
@@ -302,7 +302,7 @@
                                 <we-button data-shape="web_editor/Blobs/12" data-select-label="Blobs 12"/>
                             </we-select-page>
                         </div>
-                        <div class="o_scroll_bgshapes_linear">
+                        <div class="x_scroll_bgshapes_linear">
                             <we-title>Airy &amp; Zigs</we-title>
                             <we-select-page string="Airy &amp; Zigs">
                                 <we-button data-shape="web_editor/Airy/01" data-select-label="Airy 01"/>
@@ -327,7 +327,7 @@
                                 <we-button data-shape="web_editor/Zigs/06" data-select-label="Zigs 06"/>
                             </we-select-page>
                         </div>
-                        <div class="o_scroll_bgshapes_creative">
+                        <div class="x_scroll_bgshapes_creative">
                             <we-title>Wavy</we-title>
                             <we-select-page string="Wavy">
                                 <we-button data-shape="web_editor/Wavy/01_001" data-select-label="Wavy 01"/>
@@ -396,17 +396,17 @@
                         </div>
                     </div>
                 </we-select-pager>
-                <we-button class="o_we_device" data-show-on-mobile="false" title="Show/Hide on Mobile"
+                <we-button class="x_we_device" data-show-on-mobile="false" title="Show/Hide on Mobile"
                     data-dependencies="!shape_none_opt" data-no-preview="true"
                     data-img="/website/static/src/img/snippets_options/mobile_invisible.svg"/>
-                <we-button data-shape="" data-name="shape_none_opt" data-dependencies="!shape_none_opt" data-no-preview="true" class="o_we_image_shape_remove o_we_bg_danger fa fa-fw fa-times"/>
+                <we-button data-shape="" data-name="shape_none_opt" data-dependencies="!shape_none_opt" data-no-preview="true" class="x_we_image_shape_remove x_we_bg_danger fa fa-fw fa-times"/>
             </we-row>
-            <we-row string="Flip" class="o_we_sublevel_2">
+            <we-row string="Flip" class="x_we_sublevel_2">
                 <we-button class="oi oi-fw oi-arrows-h" data-flip-x="true" data-no-preview="true" data-dependencies="!shape_none_opt"/>
                 <we-button class="oi oi-fw oi-arrows-v" data-flip-y="true" data-no-preview="true" data-dependencies="!shape_none_opt"/>
             </we-row>
-            <we-row string="Colors" class="o_we_sublevel_2" data-name="colors">
-                <we-colorpicker data-select-style="" data-css-property="background-color" data-color-prefix="bg-" data-apply-to="> .o_we_shape"/>
+            <we-row string="Colors" class="x_we_sublevel_2" data-name="colors">
+                <we-colorpicker data-select-style="" data-css-property="background-color" data-color-prefix="bg-" data-apply-to="> .x_we_shape"/>
             </we-row>
         </div>
     </t>
@@ -431,7 +431,7 @@
          data-selector="img, .media_iframe_video, span.fa, i.fa"
          data-exclude="[data-oe-xpath], a[href^='/website/social/'] > i.fa, a[class*='s_share_'] > i.fa">
         <we-row string="Media">
-            <we-button class="o_we_bg_success" data-replace-media="true" data-no-preview="true">Replace</we-button>
+            <we-button class="x_we_bg_success" data-replace-media="true" data-no-preview="true">Replace</we-button>
             <div>
                 <we-button class="fa fa-link"
                     data-name="media_link_opt"
@@ -440,13 +440,13 @@
             </div>
         </we-row>
         <we-input string="Your URL"
-            class="o_we_sublevel_1 o_we_large"
+            class="x_we_sublevel_1 x_we_large"
             data-name="media_url_opt" data-dependencies="media_link_opt"
             data-set-url="" data-no-preview="true"
             placeholder="www.example.com"
             data-request-focus="true"/>
         <we-checkbox string="Open in new window"
-            class="o_we_sublevel_1"
+            class="x_we_sublevel_1"
             data-dependencies="media_url_opt"
             data-set-new-window="true" data-no-preview="true"/>
     </div>
@@ -484,28 +484,28 @@
     <t t-set="no_animations" t-value="False"/>
     <div data-js="ImageTools"
          data-selector="img">
-        <div class="o_we_image_shape">
-            <we-row string="Shape" class="o_we_full_row">
-                <we-select-pager data-name="shape_img_opt" class="o_we_fake_transparent_background">
-                    <header class="o_pager_nav d-flex flex-column flex-wrap flex-shrink-0 mh-100">
+        <div class="x_we_image_shape">
+            <we-row string="Shape" class="x_we_full_row">
+                <we-select-pager data-name="shape_img_opt" class="x_we_fake_transparent_background">
+                    <header class="x_pager_nav d-flex flex-column flex-wrap flex-shrink-0 mh-100">
                         <div class="d-flex align-items-center">
-                            <button class="o_pager_nav_angle fa fa-angle-left btn btn-secondary bg-transparent border-0"/>
-                            <h5 class="o_pager_nav_title mb-0 text-white">Shapes</h5>
+                            <button class="x_pager_nav_angle fa fa-angle-left btn btn-secondary bg-transparent border-0"/>
+                            <h5 class="x_pager_nav_title mb-0 text-white">Shapes</h5>
                         </div>
                         <div class="d-flex">
-                            <button type="button" class="o_pager_nav_btn p-0 text-uppercase active" data-scroll-to="o_scroll_shapes_basic">
+                            <button type="button" class="x_pager_nav_btn p-0 text-uppercase active" data-scroll-to="x_scroll_shapes_basic">
                                 <span class="w-100">Basic</span>
                             </button>
-                            <button type="button" class="o_pager_nav_btn p-0 text-uppercase" data-scroll-to="o_scroll_shapes_decorative">
+                            <button type="button" class="x_pager_nav_btn p-0 text-uppercase" data-scroll-to="x_scroll_shapes_decorative">
                                 <span class="w-100">Decorative</span>
                             </button>
-                            <button type="button" class="o_pager_nav_btn p-0 text-uppercase" data-scroll-to="o_scroll_shapes_devices">
+                            <button type="button" class="x_pager_nav_btn p-0 text-uppercase" data-scroll-to="x_scroll_shapes_devices">
                                 <span class="w-100">Devices</span>
                             </button>
                         </div>
                     </header>
-                    <div class="o_pager_container">
-                        <div class="o_scroll_shapes_basic">
+                    <div class="x_pager_container">
+                        <div class="x_scroll_shapes_basic">
                             <we-title class="">Geometrics</we-title>
                             <we-select-page string="Geometrics">
                                 <we-button data-set-img-shape="web_editor/geometric/geo_square" data-no-transform="true" data-name="shape_img_square_opt"/> <!-- hidden and only used for hover effects -->
@@ -590,7 +590,7 @@
                                 <we-button data-set-img-shape="web_editor/composite/composite_cut_circle" data-select-label="Cut Circle"/>
                             </we-select-page>
                         </div>
-                        <div class="o_scroll_shapes_decorative">
+                        <div class="x_scroll_shapes_decorative">
                             <we-title>Brushed</we-title>
                             <we-select-page string="Brushed">
                                 <we-button data-set-img-shape="web_editor/brushed/brush_1" data-select-label="Brush 1"/>
@@ -666,7 +666,7 @@
                                 <we-button data-set-img-shape="web_editor/special/special_organic" data-select-label="Organic" data-animated="true"/>
                             </we-select-page>
                         </div>
-                        <div class="o_scroll_shapes_devices">
+                        <div class="x_scroll_shapes_devices">
                             <we-title>Devices</we-title>
                             <we-select-page string="Devices">
                                 <we-button data-set-img-shape="web_editor/devices/iphone_front_portrait" data-select-label="iPhone #1" data-img-size="0.46:1"/>
@@ -701,16 +701,16 @@
                     </div>
                 </we-select-pager>
                 <we-button data-set-img-shape="" data-no-preview="true" data-label="None" data-dependencies="shape_img_opt"
-                    class="o_we_image_shape_remove o_we_bg_danger fa fa-fw fa-times" data-name="remove_img_shape_opt"/>
+                    class="x_we_image_shape_remove x_we_bg_danger fa fa-fw fa-times" data-name="remove_img_shape_opt"/>
             </we-row>
-            <we-row string="Colors" class="o_we_sublevel_1">
+            <we-row string="Colors" class="x_we_sublevel_1">
                 <we-colorpicker data-set-img-shape-color="true" data-dependencies="shape_img_opt" data-name="img-shape-color-0" data-color-id="0"/>
                 <we-colorpicker data-set-img-shape-color="true" data-dependencies="shape_img_opt" data-name="img-shape-color-1" data-color-id="1"/>
                 <we-colorpicker data-set-img-shape-color="true" data-dependencies="shape_img_opt" data-name="img-shape-color-2" data-color-id="2"/>
                 <we-colorpicker data-set-img-shape-color="true" data-dependencies="shape_img_opt" data-name="img-shape-color-3" data-color-id="3"/>
                 <we-colorpicker data-set-img-shape-color="true" data-dependencies="shape_img_opt" data-name="img-shape-color-4" data-color-id="4"/>
             </we-row>
-            <we-row string="Transform" class="o_we_sublevel_1">
+            <we-row string="Transform" class="x_we_sublevel_1">
                 <we-button class="oi oi-fw oi-arrows-h" data-name="img_shape_transform_flip_x_opt" data-set-img-shape-flip-x="true"
                     data-no-preview="true" data-dependencies="shape_img_opt" title="Horizontal mirror"/>
                 <we-button class="oi oi-fw oi-arrows-v" data-name="img_shape_transform_flip_y_opt" data-set-img-shape-flip-y="true"
@@ -721,17 +721,17 @@
                     data-no-preview="true" data-dependencies="shape_img_opt" title="Rotate right"/>
             </we-row>
         </div>
-        <we-input string="Description" class="o_we_large"
+        <we-input string="Description" class="x_we_large"
             data-select-attribute="" data-attribute-name="alt"
             placeholder="Alt tag"
             title="'Alt tag' specifies an alternate text for an image, if the image cannot be displayed (slow connection, missing image, screen reader ...)."/>
-        <we-input string="Tooltip" class="o_we_large"
+        <we-input string="Tooltip" class="x_we_large"
             data-select-attribute="" data-attribute-name="title"
             placeholder="Title tag"
             title="'Title tag' is shown as a tooltip when you hover the picture."/>
         <we-row string="Transform">
             <we-button class="fa fa-fw fa-crop" data-crop="true" data-no-preview="true" title="Crop Image"/>
-            <we-button class="o_we_bg_danger ms-0 border-start-0" data-reset-crop="" data-no-preview="true" title="Reset crop">
+            <we-button class="x_we_bg_danger ms-0 border-start-0" data-reset-crop="" data-no-preview="true" title="Reset crop">
                 Reset
             </we-button>
             <we-button class="fa fa-fw fa-object-ungroup" data-name="image_transform_opt" data-transform="true" data-no-preview="true" title="Transform the picture"/>
@@ -750,7 +750,7 @@
         </we-button-group>
     </div>
 
-    <div data-selector="span.fa, i.fa, img" data-exclude="[data-oe-type='image'] > img, [data-oe-xpath]" class="o_we_image_options">
+    <div data-selector="span.fa, i.fa, img" data-exclude="[data-oe-type='image'] > img, [data-oe-xpath]" class="x_we_image_options">
         <we-select string="Alignment" data-state-to-first-class="true">
             <we-button data-select-class="" title="Unalign">None</we-button>
             <we-button data-select-class="me-auto float-start" title="Align Left">Left</we-button>

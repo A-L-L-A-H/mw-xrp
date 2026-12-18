@@ -7,7 +7,7 @@
             <field name="res_model">im_livechat.channel</field>
             <field name="view_mode">kanban,form</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Define a new website live chat channel
               </p><p>
                 You can create channels for each website on which you want
@@ -39,8 +39,8 @@
                             </div>
                         </t>
                         <t t-name="kanban-box">
-                            <div class="oe_kanban_global_click px-4" t-att-class="{'o-livechat-ChannelKanban-highlighted': record.available_operator_ids.raw_value.length > 0}">
-                                <div class="o_kanban_image" t-if="record.image_128.raw_value">
+                            <div class="oe_kanban_global_click px-4" t-att-class="{'x-livechat-ChannelKanban-highlighted': record.available_operator_ids.raw_value.length > 0}">
+                                <div class="x_kanban_image" t-if="record.image_128.raw_value">
                                     <img t-att-src="kanban_image('im_livechat.channel', 'image_128', record.id.raw_value)" class="img-fluid" alt="Channel"/>
                                 </div>
                                 <div class="oe_kanban_details">
@@ -54,7 +54,7 @@
                                             <button t-if="!record.are_you_inside.raw_value" name="action_join" type="object" class="btn btn-secondary">Join</button>
                                         </div>
                                     </div>
-                                    <div class="o_kanban_record_bottom">
+                                    <div class="x_kanban_record_bottom">
                                         <field class="oe_kanban_bottom_left" name="available_operator_ids" widget="many2many_avatar_user" readonly="True"/>
                                         <div t-if="record.rating_count.raw_value > 0" class="oe_kanban_bottom_right">
                                             <a name="action_view_rating" type="object" tabindex="10">
@@ -110,12 +110,12 @@
                                             <templates>
                                                 <t t-name="kanban-box">
                                                     <div class="oe_kanban_global_click">
-                                                        <div class="o_kanban_image">
+                                                        <div class="x_kanban_image">
                                                             <img t-att-src="kanban_image('res.users', 'avatar_1024', record.id.raw_value)" alt="User"/>
                                                         </div>
-                                                        <div class="o_kanban_details">
+                                                        <div class="x_kanban_details">
                                                             <div class="d-flex justify-content-between align-items-baseline">
-                                                                <h4 class="o_kanban_record_title"><field name="name"/></h4>
+                                                                <h4 class="x_kanban_record_title"><field name="name"/></h4>
                                                                 <a class="btn p-0 opacity-75 opacity-100-hover" role="button" groups="im_livechat.im_livechat_group_manager" type="delete">
                                                                     <i title="Remove operator" class="fa fa-fw fa-lg fa-close"/>
                                                                 </a>
@@ -136,9 +136,9 @@
                                     <group string="Livechat Button">
                                         <field name="button_text" string="Notification text" help="Text to display on the notification"/>
                                         <label for="button_background_color" string="Livechat Button Color" />
-                                        <div class="o_livechat_layout_colors d-flex align-items-center align-middle">
-                                            <field name="button_background_color" widget="color" class="mb-4 w-auto o_im_livechat_field_widget_color"/>
-                                            <field name="button_text_color" widget="color" class="mb-4 w-auto o_im_livechat_field_widget_color"/>
+                                        <div class="x_livechat_layout_colors d-flex align-items-center align-middle">
+                                            <field name="button_background_color" widget="color" class="mb-4 w-auto x_im_livechat_field_widget_color"/>
+                                            <field name="button_text_color" widget="color" class="mb-4 w-auto x_im_livechat_field_widget_color"/>
                                             <widget name="colors_reset_button" options="{'default_colors': {'button_background_color': '#878787', 'button_text_color': '#FFFFFF'}}" />
                                         </div>
                                     </group>
@@ -146,9 +146,9 @@
                                         <field name="default_message" placeholder="e.g. Hello, how may I help you?"/>
                                         <field name="input_placeholder"/>
                                         <label for="header_background_color" string="Channel Header Color" />
-                                        <div class="o_livechat_layout_colors d-flex align-items-center align-middle">
-                                            <field name="header_background_color" widget="color" class="mb-4 w-auto o_im_livechat_field_widget_color"/>
-                                            <field name="title_color" widget="color" class="mb-4 w-auto o_im_livechat_field_widget_color"/>
+                                        <div class="x_livechat_layout_colors d-flex align-items-center align-middle">
+                                            <field name="header_background_color" widget="color" class="mb-4 w-auto x_im_livechat_field_widget_color"/>
+                                            <field name="title_color" widget="color" class="mb-4 w-auto x_im_livechat_field_widget_color"/>
                                             <widget name="colors_reset_button" options="{'default_colors': {'header_background_color': '#0e7c66', 'title_color': '#FFFFFF'}}" />
                                         </div>
                                     </group>
@@ -230,7 +230,7 @@
             <field name="name">im_livechat.channel.rule.form</field>
             <field name="model">im_livechat.channel.rule</field>
             <field name="arch" type="xml">
-                <form string="Channel Rule" class="o_livechat_rules_form">
+                <form string="Channel Rule" class="x_livechat_rules_form">
                     <sheet>
                         <group>
                             <field name="action" widget="radio"/>

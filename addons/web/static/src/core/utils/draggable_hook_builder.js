@@ -81,8 +81,8 @@ import { hasTouch, isBrowserFirefox, isIOS } from "../browser/feature_detection"
  * @typedef {DOMHelpers & Position & { element: HTMLElement }} DraggableHandlerParams
  */
 
-const DRAGGABLE_CLASS = "o_draggable";
-export const DRAGGED_CLASS = "o_dragged";
+const DRAGGABLE_CLASS = "x_draggable";
+export const DRAGGED_CLASS = "x_dragged";
 
 const DEFAULT_ACCEPTED_PARAMS = {
     enable: [Boolean, Function],
@@ -661,7 +661,7 @@ export function makeDraggableHook(hookParams) {
 
                 // In FireFox: elements with `overflow: hidden` will prevent mouseenter and mouseleave
                 // events from firing on elements underneath them. This is the case when dragging a card
-                // by the `.o_kanban_record_headings` element. In such cases, we can prevent the default
+                // by the `.x_kanban_record_headings` element. In such cases, we can prevent the default
                 // action on the pointerdown event to allow pointer events to fire properly.
                 // https://bugzilla.mozilla.org/show_bug.cgi?id=1352061
                 // https://bugzilla.mozilla.org/show_bug.cgi?id=339293
@@ -684,7 +684,7 @@ export function makeDraggableHook(hookParams) {
                 if (initiationDelay) {
                     if (hasTouch()) {
                         if (ev.pointerType === "touch") {
-                            dom.addClass(target.closest(ctx.elementSelector), "o_touch_bounce");
+                            dom.addClass(target.closest(ctx.elementSelector), "x_touch_bounce");
                         }
                         if (isBrowserFirefox()) {
                             // On Firefox mobile, long-touch events trigger an unpreventable

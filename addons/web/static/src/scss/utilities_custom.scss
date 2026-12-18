@@ -15,7 +15,7 @@ $rounded-sizes: map-merge(
 );
 
 $utilities-opacity: () !default;
-$utilities-opacity: map-merge($utilities-opacity, $o-opacities);
+$utilities-opacity: map-merge($utilities-opacity, $x-opacities);
 
 $utilities-sizes: () !default;
 $utilities-sizes: map-merge(
@@ -213,5 +213,5 @@ $utilities: map-merge(
 
 // Define a smaller font-size
 .smaller {
-    font-size: $o-font-size-base-smaller;
+    font-size: $x-font-size-base-smaller;
 }

@@ -12,7 +12,7 @@ export class SlidesViewer extends GoogleSlideViewer {
 export const slidesViewer = {
     ...googleSlideViewer,
     component: SlidesViewer,
-    additionalClasses: ["o_field_google_slide_viewer"],
+    additionalClasses: ["x_field_google_slide_viewer"],
 }
 
 registry.category("fields").add("embed_viewer", slidesViewer, { force: true });

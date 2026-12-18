@@ -5,7 +5,7 @@
         <field name="res_model">stock.picking.type</field>
         <field name="view_mode">tree,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 No transfer found. Let's create one!
             </p><p>
                 Transfers allow you to move products from one location to another.
@@ -18,7 +18,7 @@
         <field name="res_model">stock.picking.type</field>
         <field name="view_mode">kanban,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             Create a new operation type
             </p><p>
             The operation type system allows you to assign each stock
@@ -92,7 +92,7 @@
                                     <field name="warehouse_id" groups="stock.group_stock_multi_warehouses" force_save="1"/>
                                     <field name="reservation_method" invisible="hide_reservation_method" widget="radio"/>
                                     <label for="reservation_days_before" string="Reserve before scheduled date" invisible="code == 'incoming' or reservation_method != 'by_date'"/>
-                                    <div class="o_row" invisible="code == 'incoming' or reservation_method != 'by_date'">
+                                    <div class="x_row" invisible="code == 'incoming' or reservation_method != 'by_date'">
                                         <span><field name="reservation_days_before" style="width: 23px;"/> days before/</span>
                                         <span><field name="reservation_days_before_priority" style="width: 23px;"/> days before when starred</span>
                                     </div>
@@ -128,13 +128,13 @@
                                     <field name="auto_print_delivery_slip" string="Delivery Slip"/>
                                     <field name="auto_print_return_slip" string="Return Slip"/>
                                     <label for="auto_print_product_labels" string="Product Labels"/>
-                                    <div class="o_row">
+                                    <div class="x_row">
                                         <field name="auto_print_product_labels" string="Product Labels"/>
                                         <label for="product_label_format" string="Print label as:" invisible="not auto_print_product_labels" class="fw-bold"/>
                                         <field name="product_label_format" invisible="not auto_print_product_labels"/>
                                     </div>
                                     <label for="auto_print_lot_labels" string="Lot/SN Labels" groups="stock.group_production_lot"/>
-                                    <div class="o_row" groups="stock.group_production_lot">
+                                    <div class="x_row" groups="stock.group_production_lot">
                                         <field name="auto_print_lot_labels" string="Lot/SN Labels"/>
                                         <label for="lot_label_format" string="Print label as:" invisible="not auto_print_lot_labels" class="fw-bold"/>
                                         <field name="lot_label_format" invisible="not auto_print_lot_labels"/>
@@ -156,7 +156,7 @@
                                 </group>
                                 <group string='Print on "Put in Pack"' groups="stock.group_tracking_lot">
                                     <label for="auto_print_package_label" string="Package Label"/>
-                                    <div class="o_row">
+                                    <div class="x_row">
                                         <field name="auto_print_package_label" string="Package Label"/>
                                         <label for="package_label_to_print" string="Print label as:" invisible="not auto_print_package_label" class="fw-bold"/>
                                         <field name="package_label_to_print" invisible="not auto_print_package_label"/>
@@ -174,7 +174,7 @@
         <field name="name">stock.picking.type.kanban</field>
         <field name="model">stock.picking.type</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_dashboard o_emphasize_colors" create="0" group_create="false">
+            <kanban class="x_kanban_dashboard x_emphasize_colors" create="0" group_create="false">
                 <field name="color"/>
                 <field name="code" readonly="1"/>
                 <field name="count_picking_ready"/>
@@ -187,8 +187,8 @@
                     <t t-name="kanban-menu" t-if="!selection_mode">
                         <div class="container" t-if="record.show_picking_type.raw_value">
                             <div class="row">
-                                <div class="col-6 o_kanban_card_manage_section o_kanban_manage_view">
-                                    <h5 role="menuitem" class="o_kanban_card_manage_title">
+                                <div class="col-6 x_kanban_card_manage_section x_kanban_manage_view">
+                                    <h5 role="menuitem" class="x_kanban_card_manage_title">
                                         <span t-if="record.code.raw_value == 'internal'">Transfers</span>
                                         <span t-else="">View</span>
                                     </h5>
@@ -205,14 +205,14 @@
                                         <a name="get_action_picking_type_operations" type="object">Operations</a>
                                     </div>
                                 </div>
-                                <div class="col-6 o_kanban_card_manage_section o_kanban_manage_new">
-                                    <h5 role="menuitem" class="o_kanban_card_manage_title">
+                                <div class="col-6 x_kanban_card_manage_section x_kanban_manage_new">
+                                    <h5 role="menuitem" class="x_kanban_card_manage_title">
                                         <a name="%(action_picking_form)d" type="action">New</a>
                                     </h5>
                                 </div>
                             </div>
 
-                            <div t-if="widget.editable" class="o_kanban_card_manage_settings row">
+                            <div t-if="widget.editable" class="x_kanban_card_manage_settings row">
                                 <div class="col-8" role="menuitem" aria-haspopup="true">
                                     <ul class="oe_kanban_colorpicker" data-field="color" role="menu"/>
                                 </div>
@@ -224,27 +224,27 @@
                     </t>
                     <t t-name="kanban-box">
                         <div t-if="record.show_picking_type.raw_value" t-attf-class="#{!selection_mode ? kanban_color(record.color.raw_value) : ''}" name="stock_picking">
-                            <div t-attf-class="o_kanban_card_header">
-                                <div class="o_kanban_card_header_title">
-                                    <div class="o_primary" t-if="!selection_mode">
+                            <div t-attf-class="x_kanban_card_header">
+                                <div class="x_kanban_card_header_title">
+                                    <div class="x_primary" t-if="!selection_mode">
                                         <a type="object" name="get_stock_picking_action_picking_type">
                                             <field name="name"/>
                                         </a>
                                     </div>
-                                    <div class="o_primary" t-if="selection_mode">
+                                    <div class="x_primary" t-if="selection_mode">
                                         <field name="name"/>
                                     </div>
-                                    <div class="o_secondary"><field class="o_secondary"  name="warehouse_id" readonly="1" groups="stock.group_stock_multi_warehouses"/></div>
+                                    <div class="x_secondary"><field class="x_secondary"  name="warehouse_id" readonly="1" groups="stock.group_stock_multi_warehouses"/></div>
                                 </div>
                             </div>
-                            <div class="container o_kanban_card_content" t-if="!selection_mode">
+                            <div class="container x_kanban_card_content" t-if="!selection_mode">
                                 <div class="row">
-                                    <div class="col-6 o_kanban_primary_left">
+                                    <div class="col-6 x_kanban_primary_left">
                                         <button class="btn btn-primary" name="get_action_picking_tree_ready" type="object">
                                             <span><t t-esc="record.count_picking_ready.value"/> To Process</span>
                                         </button>
                                     </div>
-                                    <div class="col-6 o_kanban_primary_right">
+                                    <div class="col-6 x_kanban_primary_right">
                                         <div t-if="record.count_picking_ready.raw_value > 0" class="row">
                                         </div>
 

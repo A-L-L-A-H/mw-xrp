@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 import { _t } from "@web/core/l10n/translation";
 import { XRPChart } from "./xrp_chart";
 import { LINE_FILL_TRANSPARENCY } from "@web/views/graph/graph_renderer";

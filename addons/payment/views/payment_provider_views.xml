@@ -34,8 +34,8 @@
                                 class="oe_stat_button"
                                 type="object"
                                 icon="fa-globe">
-                            <div class="o_stat_info o_field_widget">
-                                <span class="o_stat_text text-success">Published</span>
+                            <div class="x_stat_info x_field_widget">
+                                <span class="x_stat_text text-success">Published</span>
                             </div>
                         </button>
                         <button name="action_toggle_is_published"
@@ -43,8 +43,8 @@
                                 class="oe_stat_button"
                                 type="object"
                                 icon="fa-eye-slash">
-                            <div class="o_stat_info o_field_widget">
-                                <span class="o_stat_text text-danger">Unpublished</span>
+                            <div class="x_stat_info x_field_widget">
+                                <span class="x_stat_text text-danger">Unpublished</span>
                             </div>
                         </button>
                     </div>
@@ -91,7 +91,7 @@
                                            role="button"
                                            invisible="state == 'disabled'"
                                         >
-                                            <i class="oi oi-fw o_button_icon oi-arrow-right"/>
+                                            <i class="oi oi-fw x_button_icon oi-arrow-right"/>
                                             Enable Payment Methods
                                         </a>
                                     </div>
@@ -102,8 +102,8 @@
                                 <group string="Availability" name="availability">
                                     <field name="maximum_amount"/>
                                     <label for="available_currency_ids"/>
-                                    <!-- Use `o_row` to allow placing a button next to the field in overrides. -->
-                                    <div name="available_currencies" class="o_row">
+                                    <!-- Use `x_row` to allow placing a button next to the field in overrides. -->
+                                    <div name="available_currencies" class="x_row">
                                         <field name="available_currency_ids"
                                                widget="many2many_tags"
                                                placeholder="Select currencies. Leave empty not to restrict any."
@@ -155,7 +155,7 @@
         <field name="name">payment.provider.kanban</field>
         <field name="model">payment.provider</field>
         <field name="arch" type="xml">
-            <kanban create="false" quick_create="false" class="o_kanban_dashboard">
+            <kanban create="false" quick_create="false" class="x_kanban_dashboard">
                 <field name="id"/>
                 <field name="name"/>
                 <field name="state"/>
@@ -173,13 +173,13 @@
                         <t t-set="is_published" t-value="record.is_published.raw_value === true"/>
                         <t t-set="to_upgrade" t-value="!installed and to_buy"/>
                         <div t-attf-class="oe_kanban_global_click" class="d-flex p-2">
-                            <div class="o_payment_provider_desc d-flex gap-2">
+                            <div class="x_payment_provider_desc d-flex gap-2">
                                 <img type="open"
                                      t-att-src="kanban_image('payment.provider', 'image_128', record.id.raw_value)"
-                                     class="mb-0 o_image_64_max"
+                                     class="mb-0 x_image_64_max"
                                      alt="provider"/>
                                 <div class="d-flex flex-column justify-content-between w-100">
-                                    <div class="o_payment_kanban_info">
+                                    <div class="x_payment_kanban_info">
                                         <h4 class="mb-0"><t t-esc="record.name.value"/></h4>
                                         <t t-if="installed">
                                             <field name="state"
@@ -198,7 +198,7 @@
                                         </t>
                                         <span t-if="to_upgrade" class="badge text-bg-primary ms-1">Enterprise</span>
                                     </div>
-                                    <div class="o_payment_kanban_button text-end">
+                                    <div class="x_payment_kanban_button text-end">
                                         <button t-if="!installed and !selection_mode and !to_buy" type="object" class="btn btn-sm btn-primary float-end" name="button_immediate_install">Install</button>
                                         <button t-if="installed and is_disabled and !selection_mode" type="edit" class="btn btn-sm btn-secondary float-end">Activate</button>
                                         <button t-if="!installed and to_buy" href="https://flectrahq.com/pricing?utm_source=db&amp;utm_medium=module" target="_blank" class="btn btn-sm btn-primary float-end">Upgrade</button>
@@ -242,7 +242,7 @@
         <field name="res_model">payment.provider</field>
         <field name="view_mode">kanban,tree,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 Create a new payment provider
             </p>
         </field>

@@ -35,18 +35,18 @@ $enable-deprecation-messages: false !default;
 }
 
 // This placeholder regroups the rules that will apply on all elements with a
-// bg-* class (see o-bg-color, bg-variant). The optimized-css way would be to
+// bg-* class (see x-bg-color, bg-variant). The optimized-css way would be to
 // have a common class for them all.
-%o-bg-color-component-color-reset {
+%x-bg-color-component-color-reset {
     h1, h2, h3, h4, h5, h6 {
         color: inherit;
     }
 }
 
-$o-yiq-min-opacity-threshold: 0.3 !default;
-$o-color-extras-nesting-selector: '&' !default;
+$x-yiq-min-opacity-threshold: 0.3 !default;
+$x-color-extras-nesting-selector: '&' !default;
 
-@mixin o-bg-color($color, $text-color: null, $with-extras: true, $important: true, $yiq-min-opacity-threshold: $o-yiq-min-opacity-threshold, $background: $body-bg, $nesting-selector: $o-color-extras-nesting-selector) {
+@mixin x-bg-color($color, $text-color: null, $with-extras: true, $important: true, $yiq-min-opacity-threshold: $x-yiq-min-opacity-threshold, $background: $body-bg, $nesting-selector: $x-color-extras-nesting-selector) {
     @if ($color) {
         $-yiq-threshold-met: alpha($color) > $yiq-min-opacity-threshold;
 
@@ -56,7 +56,7 @@ $o-color-extras-nesting-selector: '&' !default;
 
         @if $with-extras and $-yiq-threshold-met {
             #{$nesting-selector} {
-                @extend %o-bg-color-component-color-reset;
+                @extend %x-bg-color-component-color-reset;
 
                 .text-muted {
                     // Always important since the basic BS rule is important
@@ -72,18 +72,18 @@ $o-color-extras-nesting-selector: '&' !default;
 // the way .text-muted elements are rendered in those environments.
 @mixin bg-variant($parent, $color, $text-color: null) {
     #{$parent} {
-        @include o-bg-color($color, $text-color);
+        @include x-bg-color($color, $text-color);
     }
     a#{$parent},
     button#{$parent} {
         &:hover, &:focus {
-            @include o-bg-color(darken($color, 10%), $text-color, false);
+            @include x-bg-color(darken($color, 10%), $text-color, false);
         }
     }
 }
 @mixin bg-gradient-variant($parent, $color, $text-color: null) {
     #{$parent} {
-        @include o-bg-color($color, $text-color);
+        @include x-bg-color($color, $text-color);
         background-image: linear-gradient(180deg, mix($body-bg, $color, 15%), $color) !important;
         background-repeat: repeat-x !important;
     }

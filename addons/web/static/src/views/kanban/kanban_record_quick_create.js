@@ -32,9 +32,9 @@ const DEFAULT_QUICK_CREATE_FIELDS = {
 };
 
 const ACTION_SELECTORS = [
-    ".o_kanban_quick_add",
-    ".o_kanban_load_more button",
-    ".o-kanban-button-new",
+    ".x_kanban_quick_add",
+    ".x_kanban_load_more button",
+    ".x-kanban-button-new",
 ];
 
 class KanbanQuickCreateController extends Component {
@@ -103,7 +103,7 @@ class KanbanQuickCreateController extends Component {
                 const target = this.mousedownTarget || ev.target;
                 // accounts for clicking on datetime picker and legacy autocomplete
                 const gotClickedInside =
-                    target.closest(".o_datetime_picker") ||
+                    target.closest(".x_datetime_picker") ||
                     target.closest(".ui-autocomplete") ||
                     this.rootRef.el.contains(target);
                 if (!gotClickedInside) {
@@ -136,7 +136,7 @@ class KanbanQuickCreateController extends Component {
 
         const keys = Object.keys(this.model.root.activeFields);
         if (keys.length === 1 && keys[0] === "display_name") {
-            const isValid = await this.model.root.checkValidity(); // needed to put the class o_field_invalid in the field
+            const isValid = await this.model.root.checkValidity(); // needed to put the class x_field_invalid in the field
             if (isValid) {
                 try {
                     [resId] = await this.model.orm.call(
@@ -203,7 +203,7 @@ class KanbanQuickCreateController extends Component {
     }
 
     get className() {
-        return "o_kanban_quick_create o_field_highlight shadow";
+        return "x_kanban_quick_create x_field_highlight shadow";
     }
 }
 

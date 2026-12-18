@@ -2,12 +2,12 @@
 <templates xml:space="preserve">
 
     <t t-name="web.PriorityField">
-        <div class="o_priority" role="radiogroup" name="priority" aria-label="Priority">
+        <div class="x_priority" role="radiogroup" name="priority" aria-label="Priority">
             <t t-foreach="options" t-as="value" t-key="value">
                 <t t-if="!value_first">
                     <t t-if="props.readonly">
                         <span
-                            class="o_priority_star fa"
+                            class="x_priority_star fa"
                             role="radio"
                             t-att-class="value_index lte index ? 'fa-star' : 'fa-star-o'"
                             tabindex="0"
@@ -19,7 +19,7 @@
                     <t t-else="">
                         <a
                             href="#"
-                            class="o_priority_star fa"
+                            class="x_priority_star fa"
                             role="radio"
                             t-att-class="value_index lte index ? 'fa-star' : 'fa-star-o'"
                             tabindex="0"

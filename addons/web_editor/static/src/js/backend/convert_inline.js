@@ -52,16 +52,16 @@ export const TABLE_STYLES = {
  */
 function addTables($editable) {
     const editable = $editable.get(0);
-    for (const snippet of editable.querySelectorAll('.o_mail_snippet_general, .o_layout')) {
+    for (const snippet of editable.querySelectorAll('.x_mail_snippet_general, .x_layout')) {
         // Convert all snippets and the mailing itself into table > tr > td
         const table = _createTable(snippet.attributes);
 
         const row = document.createElement('tr');
         let col = document.createElement('td');
         row.appendChild(col);
-        if (snippet.classList.contains('o_basic_theme')) {
+        if (snippet.classList.contains('x_basic_theme')) {
             const div = document.createElement('div');
-            div.classList.add('o_apple_wrapper_padding');
+            div.classList.add('x_apple_wrapper_padding');
             col.appendChild(div);
             col = div;
             const style = document.createElement('style');
@@ -69,8 +69,8 @@ function addTables($editable) {
             // handful of clients, including Apple Mail, and we actually only
             // want this for Apple Mail.
             const padding = '34px'; // This is what's needed to align the content with Apple Mail's header.
-            style.textContent = `@media{@media{.o_basic_theme div.o_apple_wrapper_padding{padding:${snippet.style.padding};}}}` +
-                `@media(min-width:961px){@media{@media{.o_basic_theme div.o_apple_wrapper_padding{padding-left:${padding};}}}}`;
+            style.textContent = `@media{@media{.x_basic_theme div.x_apple_wrapper_padding{padding:${snippet.style.padding};}}}` +
+                `@media(min-width:961px){@media{@media{.x_basic_theme div.x_apple_wrapper_padding{padding-left:${padding};}}}}`;
             div.before(style);
         }
         table.appendChild(row);
@@ -132,11 +132,11 @@ function bootstrapToTable(editable) {
     for (const rowInColumn of [...editable.querySelectorAll('.row')].filter(row => RE_COL_MATCH.test(row.parentElement.className))) {
         const parentColumn = rowInColumn.parentElement;
         const previous = rowInColumn.previousElementSibling;
-        if (previous && previous.classList.contains('o_fake_table')) {
+        if (previous && previous.classList.contains('x_fake_table')) {
             // If a container was already created there, append to it.
             previous.append(rowInColumn);
         } else {
-            _wrap(rowInColumn, 'div', 'o_fake_table');
+            _wrap(rowInColumn, 'div', 'x_fake_table');
         }
         // Bootstrap rows have negative left and right margins, which are not
         // supported by GMail and Outlook. Add up the padding of the column with
@@ -159,34 +159,34 @@ function bootstrapToTable(editable) {
     for(const masonryTopInnerContainer of editable.querySelectorAll('.s_masonry_block > .container')) {
         masonryTopInnerContainer.style.setProperty('height', '100%');
     }
-    for (const masonryGrid of editable.querySelectorAll('.o_masonry_grid_container')) {
+    for (const masonryGrid of editable.querySelectorAll('.x_masonry_grid_container')) {
         masonryGrid.style.setProperty('padding', 0);
-        for (const fakeTable of [...masonryGrid.children].filter(c => c.classList.contains('o_fake_table'))) {
+        for (const fakeTable of [...masonryGrid.children].filter(c => c.classList.contains('x_fake_table'))) {
             fakeTable.style.setProperty('height', _getHeight(fakeTable) + 'px');
         }
     }
-    for (const masonryRow of editable.querySelectorAll('.o_masonry_grid_container > .o_fake_table > .row.h-100')) {
+    for (const masonryRow of editable.querySelectorAll('.x_masonry_grid_container > .x_fake_table > .row.h-100')) {
         masonryRow.style.removeProperty('height');
         masonryRow.parentElement.style.setProperty('height', '100%');
     }
 
-    const containers = editable.querySelectorAll('.container, .container-fluid, .o_fake_table, .o_text_columns');
+    const containers = editable.querySelectorAll('.container, .container-fluid, .x_fake_table, .x_text_columns');
     // Capture the widths of the containers before manipulating it.
     for (const container of containers) {
-        container.setAttribute('o-temp-width', _getWidth(container));
+        container.setAttribute('x-temp-width', _getWidth(container));
     }
     // Now convert all containers with rows to tables.
     for (const container of [...containers].filter(n => [...n.children].some(c => c.classList.contains('row')))) {
         // The width of the table was stored in a temporary attribute. Fetch it
         // for use in `_applyColspan` and remove the attribute at the end.
-        const containerWidth = parseFloat(container.getAttribute('o-temp-width'));
+        const containerWidth = parseFloat(container.getAttribute('x-temp-width'));
 
         // TABLE
         const table = _createTable(container.attributes);
         for (const child of [...container.childNodes]) {
             table.append(child);
         }
-        table.classList.remove('container', 'container-fluid', 'o_fake_table');
+        table.classList.remove('container', 'container-fluid', 'x_fake_table');
         if (!table.className) {
             table.removeAttribute('class');
         }
@@ -324,7 +324,7 @@ function bootstrapToTable(editable) {
         }
     }
     for (const table of editable.querySelectorAll('table')) {
-        table.removeAttribute('o-temp-width');
+        table.removeAttribute('x-temp-width');
     }
     // Merge tables in tds into one common table, each in its own row.
     const tds = [...editable.querySelectorAll('td')]
@@ -477,7 +477,7 @@ function classToStyle($editable, cssRules) {
             writes.push(() => { node.appendChild(document.createTextNode('\u00A0')); });
         }
         if (node.nodeName === 'IMG' && node.classList.contains('mx-auto') && node.classList.contains('d-block')) {
-            writes.push(() => { _wrap(node, 'p', 'o_outlook_hack', 'text-align:center;margin:0'); });
+            writes.push(() => { _wrap(node, 'p', 'x_outlook_hack', 'text-align:center;margin:0'); });
         }
 
         // Compute dynamic styles (var, calc).
@@ -516,8 +516,8 @@ function classToStyle($editable, cssRules) {
  */
 function enforceTablesResponsivity(editable) {
     // Trying this: https://www.litmus.com/blog/mobile-responsive-email-stacking/
-    const trs = [...editable.querySelectorAll('.o_mail_wrapper tr')]
-        .filter(tr => [...tr.children].some(td => td.classList.contains('o_converted_col')))
+    const trs = [...editable.querySelectorAll('.x_mail_wrapper tr')]
+        .filter(tr => [...tr.children].some(td => td.classList.contains('x_converted_col')))
         .reverse();
     for (const tr of trs) {
         const commonTable = _createTable();
@@ -533,11 +533,11 @@ function enforceTablesResponsivity(editable) {
             const div = document.createElement('div');
             div.style.display = 'inline-block';
             div.style.verticalAlign = 'top';
-            div.classList.add('o_stacking_wrapper');
+            div.classList.add('x_stacking_wrapper');
             commonTd.appendChild(div);
             const newTable = _createTable();
             newTable.style.width = width;
-            newTable.classList.add('o_stacking_wrapper');
+            newTable.classList.add('x_stacking_wrapper');
             div.appendChild(newTable);
             const newTr = document.createElement('tr');
             newTable.appendChild(newTr);
@@ -570,10 +570,10 @@ function handleMasonry(editable) {
         const tds = [...tr.children].filter(child => child.nodeName === 'TD');
         const tdsWithTable = tds.filter(td => [...td.children].some(child => child.nodeName === 'TABLE'));
         if (tdsWithTable.length) {
-            // TODO: this seems a duplicate of the other o_desktop_h100 set below.
+            // TODO: this seems a duplicate of the other x_desktop_h100 set below.
             // Set the cells' heights to fill their parents.
             for (const tdWithTable of tdsWithTable) {
-                tdWithTable.classList.add('o_desktop_h100');
+                tdWithTable.classList.add('x_desktop_h100');
                 tdWithTable.style.setProperty('height', '100%');
             }
             // We also have to set the same height on the cells' sibling TDs.
@@ -590,10 +590,10 @@ function handleMasonry(editable) {
     }
     for (const tr of masonryTrs) {
         const height = tr.style.height.includes('px') ? parseFloat(tr.style.height.replace('px', '').trim()) : _getHeight(tr);
-        tr.closest('table').classList.add('o_desktop_h100');
-        tr.classList.add('o_desktop_h100');
+        tr.closest('table').classList.add('x_desktop_h100');
+        tr.classList.add('x_desktop_h100');
         for (const td of [...tr.children].filter(child => child.nodeName === 'TD')) {
-            td.classList.add('o_desktop_h100');
+            td.classList.add('x_desktop_h100');
             td.style.setProperty('height', '100%');
             const childrenNames = [...td.children].map(child => child.nodeName);
             if (!childrenNames.includes('TABLE')) {
@@ -784,7 +784,7 @@ export async function toInline($editable, cssRules, $iframe) {
     // Styles were applied inline, we don't need a style element anymore.
     $editable.find('style').remove();
 
-    editable.querySelectorAll('.o_converted_col').forEach(node => node.classList.remove('o_converted_col'));
+    editable.querySelectorAll('.x_converted_col').forEach(node => node.classList.remove('x_converted_col'));
 
     for (const [node, displayValue] of displaysToRestore) {
         node.style.setProperty('display', displayValue);
@@ -923,7 +923,7 @@ function fontToImg($editable) {
 function formatTables($editable) {
     const editable = $editable.get(0);
     const writes = [];
-    for (const table of editable.querySelectorAll('table.o_mail_snippet_general, .o_mail_snippet_general table')) {
+    for (const table of editable.querySelectorAll('table.x_mail_snippet_general, .x_mail_snippet_general table')) {
         const tablePaddingTop = parseFloat(_getStylePropertyValue(table, 'padding-top').match(RE_PADDING)[1]);
         const tablePaddingRight = parseFloat(_getStylePropertyValue(table, 'padding-right').match(RE_PADDING)[1]);
         const tablePaddingBottom = parseFloat(_getStylePropertyValue(table, 'padding-bottom').match(RE_PADDING)[1]);
@@ -1010,7 +1010,7 @@ function formatTables($editable) {
         } else if (alignItems === 'flex-end' || alignItems === 'baseline') {
             row.style.verticalAlign = 'bottom';
         } else if (alignItems === 'stretch') {
-            const columns = [...row.querySelectorAll('td.o_converted_col')];
+            const columns = [...row.querySelectorAll('td.x_converted_col')];
             if (columns.length > 1) {
                 const commonAncestor = commonParentGet(columns[0], columns[1]);
                 const biggestHeight = commonAncestor.clientHeight;
@@ -1083,9 +1083,9 @@ export function getCSSRules(doc) {
                         cssRules.push({ selector: selector.trim(), rawRule: subRule });
                         if (selector === 'body') {
                             // The top element of a mailing has the class
-                            // 'o_layout'. Give it the body's styles so they can
+                            // 'x_layout'. Give it the body's styles so they can
                             // trickle down.
-                            cssRules.push({ selector: '.o_layout', rawRule: subRule, specificity: 1 });
+                            cssRules.push({ selector: '.x_layout', rawRule: subRule, specificity: 1 });
                         }
                     }
                 }
@@ -1192,7 +1192,7 @@ function normalizeRem($editable, rootFontSize=16) {
  */
  function responsiveToStaticForOutlook(editable) {
     // Replace the responsive tables with static ones for Outlook
-    for (const td of editable.querySelectorAll('td.o_converted_col:not(.mso-hide)')) {
+    for (const td of editable.querySelectorAll('td.x_converted_col:not(.mso-hide)')) {
         const tdStyle = td.getAttribute('style') || '';
         const msoAttributes = [...td.attributes].filter(attr => attr.name !== 'style' && attr.name !== 'width');
         const msoWidth = td.style.getPropertyValue('max-width');
@@ -1270,7 +1270,7 @@ async function convertToPng(img) {
 
 function equalizeCardHeights(editable) {
     for (const td of editable.querySelectorAll(".s_three_columns .align-items-stretch td")) {
-        const cards = [...td.querySelectorAll(":scope > div.o_stacking_wrapper table.card")];
+        const cards = [...td.querySelectorAll(":scope > div.x_stacking_wrapper table.card")];
         if (cards.length < 2) {
             continue;
         }
@@ -1386,7 +1386,7 @@ function _applyColspan(element, colspan, tableWidth) {
     // Round to 2 decimal places.
     const width = Math.round(tableWidth * widthPercentage * 100) / 100;
     element.style.setProperty('max-width', width + 'px');
-    element.classList.add('o_converted_col');
+    element.classList.add('x_converted_col');
 }
 /**
  * Take an element with a background image and return a string containing the
@@ -1526,7 +1526,7 @@ function _createTable(attributes = []) {
         }
     }
     table.style.setProperty('width', '100%', 'important');
-    if (table.classList.contains('o_layout')) {
+    if (table.classList.contains('x_layout')) {
         // The top mailing element inherits the body's font size and line-height
         // and should keep them.
         const layoutStyles = {...TABLE_STYLES};

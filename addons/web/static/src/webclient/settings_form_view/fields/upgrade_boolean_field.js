@@ -38,7 +38,7 @@ export const upgradeBooleanField = {
     ...booleanField,
     component: UpgradeBooleanField,
     isUpgradeField: true,
-    additionalClasses: [...(booleanField.additionalClasses || []), "o_field_boolean"],
+    additionalClasses: [...(booleanField.additionalClasses || []), "x_field_boolean"],
 };
 
 registry.category("fields").add("upgrade_boolean", upgradeBooleanField);

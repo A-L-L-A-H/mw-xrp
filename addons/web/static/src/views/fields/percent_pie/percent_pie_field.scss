@@ -1,6 +1,6 @@
-.o_field_percent_pie {
-    .o_pie {
-        --PercentPieField-color-active: #{$o-action};
+.x_field_percent_pie {
+    .x_pie {
+        --PercentPieField-color-active: #{$x-action};
         --PercentPieField-color-static: #{rgba(#000, .15)};
 
         height: var(--PercentPieField-size, #{$font-size-lg});
@@ -9,10 +9,10 @@
     }
 }
 
-.o_field_percent_pie .o_pie_text {
+.x_field_percent_pie .x_pie_text {
     display: none;
 }
 
-.oe_stat_button .o_field_percent_pie .o_pie_text {
+.oe_stat_button .x_field_percent_pie .x_pie_text {
     display: block;
 }

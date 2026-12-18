@@ -22,7 +22,7 @@ EmojisTextField.components = { ...TextField.components };
 export const emojisTextField = {
     ...textField,
     component: EmojisTextField,
-    additionalClasses: [...(textField.additionalClasses || []), "o_field_text"],
+    additionalClasses: [...(textField.additionalClasses || []), "x_field_text"],
 };
 
 registry.category("fields").add("text_emojis", emojisTextField);

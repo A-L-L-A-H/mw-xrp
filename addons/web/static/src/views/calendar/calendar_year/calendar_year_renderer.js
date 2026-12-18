@@ -96,7 +96,7 @@ export class CalendarYearRenderer extends Component {
         };
     }
     openPopover(target, date, records) {
-        this.popover.open(target, this.getPopoverProps(date, records), "o_cw_popover");
+        this.popover.open(target, this.getPopoverProps(date, records), "x_cw_popover");
     }
     unselect() {
         for (const fc of Object.values(this.fcs)) {
@@ -138,29 +138,29 @@ export class CalendarYearRenderer extends Component {
     onDayRender(info) {
         const date = luxon.DateTime.fromJSDate(info.date).toISODate();
         if (this.props.model.unusualDays.includes(date)) {
-            info.el.classList.add("o_calendar_disabled");
+            info.el.classList.add("x_calendar_disabled");
         }
     }
     onEventRender(info) {
         const { el, event } = info;
         el.dataset.eventId = event.id;
-        el.classList.add("o_event");
+        el.classList.add("x_event");
         const record = this.props.model.records[event.id];
         if (record) {
             const color = getColor(record.colorIndex);
             if (typeof color === "string") {
                 el.style.backgroundColor = color;
             } else if (typeof color === "number") {
-                el.classList.add(`o_calendar_color_${color}`);
+                el.classList.add(`x_calendar_color_${color}`);
             } else {
-                el.classList.add("o_calendar_color_0");
+                el.classList.add("x_calendar_color_0");
             }
 
             if (record.isHatched) {
-                el.classList.add("o_event_hatched");
+                el.classList.add("x_event_hatched");
             }
             if (record.isStriked) {
-                el.classList.add("o_event_striked");
+                el.classList.add("x_event_striked");
             }
         }
     }

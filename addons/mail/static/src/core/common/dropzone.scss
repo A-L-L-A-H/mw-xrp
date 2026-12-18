@@ -1,8 +1,8 @@
-.o-mail-Dropzone {
+.x-mail-Dropzone {
     border: 2px dashed;
     z-index: 1000; // above chat window
 
-    &.o-dragging-inside {
+    &.x-dragging-inside {
         border-width: 5px;
     }
 }

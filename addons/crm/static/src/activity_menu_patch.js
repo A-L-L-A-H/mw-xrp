@@ -21,7 +21,7 @@ patch(ActivityMenu.prototype, {
     },
 
     openActivityGroup(group, filter = "all") {
-        // fetch the data from the button otherwise fetch the ones from the parent (.o_ActivityMenuView_activityGroup).
+        // fetch the data from the button otherwise fetch the ones from the parent (.x_ActivityMenuView_activityGroup).
         const context = {};
         if (group.model === "crm.lead") {
             document.body.click(); // hack to close dropdown

@@ -6,7 +6,7 @@
             <field name="auth_endpoint">https://accounts.flectrahq.com/oauth2/auth</field>
             <field name="scope">userinfo</field>
             <field name="validation_endpoint">https://accounts.flectrahq.com/oauth2/tokeninfo</field>
-            <field name="css_class">fa fa-fw o_custom_icon</field>
+            <field name="css_class">fa fa-fw x_custom_icon</field>
             <field name="body">Log in with XRP.com</field>
             <field name="enabled" eval="True"/>
         </record>

@@ -1,5 +1,5 @@
-.o_field_project_task_state_selection{
-    .o_status {
+.x_field_project_task_state_selection{
+    .x_status {
         width: 19.5px;
         height: 19.5px;
         text-align: center;
@@ -18,14 +18,14 @@
         margin-top: 0.5px !important;
     }
 
-    .o_task_state_list_view {
-        height: $o-line-size;
+    .x_task_state_list_view {
+        height: $x-line-size;
 
         .fa-lg {
             font-size: 1.315em;
             vertical-align: -6%;
         }
-        .o_status {
+        .x_status {
             width: 14.65px;
             height: 14.65px;
             text-align: center;
@@ -44,7 +44,7 @@
             transform: translateX(-50%);
         }
 
-        .o_status {
+        .x_status {
             margin-top: 1px;
             width: 14.65px;
             height: 14.65px;
@@ -52,7 +52,7 @@
         }
     }
 
-    .o_status_changes_requested {
+    .x_status_changes_requested {
         color: $warning;
     }
 }

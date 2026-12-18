@@ -49,7 +49,7 @@
                         </group>
                         <group name="right_details">
                             <label for="duration"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="duration"/>
                                 <field name="interval"/>
                             </div>
@@ -204,7 +204,7 @@
                             <field name="access_token" invisible="1" force_save="1"/>
                             <field name="categ_ids" widget="many2many_tags" options="{'color_field': 'color', 'no_create_edit': True}" readonly="not user_can_edit"/>
                             <label for="privacy"/>
-                                    <div class="o_row">
+                                    <div class="x_row">
                                         <field name="show_as" readonly="not user_can_edit" nolabel="1"/>
                                         <field name="privacy" readonly="not user_can_edit" nolabel="1"/>
                                     </div>
@@ -215,7 +215,7 @@
                             <field name="should_show_status" invisible="1"/>
                             <field name="current_status" class="w-auto" required="should_show_status" readonly="not should_show_status" invisible="not should_show_status"/>
                             <field name="alarm_ids" widget="many2many_tags" options="{'no_quick_create': True}" readonly="not user_can_edit"/>
-                            <div class="o_row" colspan="2">
+                            <div class="x_row" colspan="2">
                                 <div colspan="1">
                                     <field name="attendees_count" class="w-auto oe_inline" nolabel="1"/><span> Attendees</span>
                                 </div>
@@ -239,7 +239,7 @@
                                     readonly="not user_can_edit"
                                 />
                             </div>
-                            <div class="alert alert-warning o_form_header mt-2" colspan="2" invisible="not invalid_email_partner_ids" role="status">
+                            <div class="alert alert-warning x_form_header mt-2" colspan="2" invisible="not invalid_email_partner_ids" role="status">
                                 <p><strong>The following attendees have invalid email addresses and won't receive any email notifications:</strong></p>
                                 <field name="invalid_email_partner_ids" widget="many2manyattendee" class="oe_inline"/>
                             </div>
@@ -258,7 +258,7 @@
                                     <button name="do_accept" string="Accept" invisible="state not in ('needsAction', 'tentative', 'declined')" type="object" icon="fa-check text-success"/>
                                     <button name="do_decline" string="Decline" invisible="state not in ('needsAction', 'tentative', 'accepted')" type="object" icon="fa-times-circle text-danger"/>
                                 </tree>
-                                <kanban class="o_kanban_mobile" create="false" delete="false">
+                                <kanban class="x_kanban_mobile" create="false" delete="false">
                                     <field name="partner_id" />
                                     <field name="state" />
                                     <field name="email" widget="email"/>
@@ -301,7 +301,7 @@
                     <field name="recurrence_update" invisible="1"/>
                     <field name="videocall_source" invisible="1"/>
                     <field name="access_token" invisible="1" force_save="1"/>
-                    <div class="o_row">
+                    <div class="x_row">
                         <h1 class="w-100"><field name="name" nolabel="1" placeholder="Add title" colspan="2"/></h1>
                     </div>
                     <group>
@@ -421,7 +421,7 @@
         <field name="view_id" ref="view_calendar_event_calendar"/>
         <field name="search_view_id" ref="view_calendar_event_search"/>
         <field name="help" type="html">
-          <p class="o_view_nocontent_smiling_face">
+          <p class="x_view_nocontent_smiling_face">
             No meetings found. Let's schedule one!
           </p><p>
             The calendar is shared between employees and fully integrated with

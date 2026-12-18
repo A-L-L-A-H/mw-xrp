@@ -1,10 +1,10 @@
-.modal.o_technical_modal {
+.modal.x_technical_modal {
     .modal-content {
-        .modal-body.o_act_window {
+        .modal-body.x_act_window {
             padding: 0;
 
             @include media-breakpoint-down(md) {
-                .o_action {
+                .x_action {
                     display: flex;
                     flex-direction: column;
                     height: 100%;

@@ -32,7 +32,7 @@ patch(Message.prototype, {
     get authorAvatarAttClass() {
         return {
             ...super.authorAvatarAttClass,
-            "o_redirect cursor-pointer": this.hasAuthorClickable(),
+            "x_redirect cursor-pointer": this.hasAuthorClickable(),
         };
     },
     getAuthorText() {

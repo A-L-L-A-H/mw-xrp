@@ -12,33 +12,33 @@ registry.category("web_tour.tours").add('account_tour', {
     steps: () => [
     ...stepUtils.goToAppSteps('account.menu_finance', markup(_t('Send invoices to your customers in no time with the <b>Invoicing app</b>.'))),
     {
-        trigger: "a.o_onboarding_step_action[data-method=action_open_step_company_data]",
+        trigger: "a.x_onboarding_step_action[data-method=action_open_step_company_data]",
         content: _t("Start by checking your company's data."),
         position: "bottom",
-        skip_trigger: 'a[data-method=action_open_step_company_data].o_onboarding_step_action__done',
+        skip_trigger: 'a[data-method=action_open_step_company_data].x_onboarding_step_action__done',
     }, {
-        trigger: "button.o_form_button_save",
-        extra_trigger: "a.o_onboarding_step_action[data-method=action_open_step_company_data]",
+        trigger: "button.x_form_button_save",
+        extra_trigger: "a.x_onboarding_step_action[data-method=action_open_step_company_data]",
         content: _t("Fill your company data and let's continue."),
         position: "bottom",
-        skip_trigger: 'a[data-method=action_open_step_company_data].o_onboarding_step_action__done',
+        skip_trigger: 'a[data-method=action_open_step_company_data].x_onboarding_step_action__done',
     }, {
-        trigger: "a.o_onboarding_step_action[data-method=action_open_step_base_document_layout]",
+        trigger: "a.x_onboarding_step_action[data-method=action_open_step_base_document_layout]",
         content: _t("Customize your layout."),
         position: "bottom",
-        skip_trigger: 'a[data-method=action_open_step_base_document_layout].o_onboarding_step_action__done',
+        skip_trigger: 'a[data-method=action_open_step_base_document_layout].x_onboarding_step_action__done',
     }, {
         trigger: "button[name=document_layout_save]",
-        extra_trigger: "a.o_onboarding_step_action[data-method=action_open_step_base_document_layout]",
+        extra_trigger: "a.x_onboarding_step_action[data-method=action_open_step_base_document_layout]",
         content: _t("Once everything is as you want it, validate."),
         position: "top",
-        skip_trigger: 'a[data-method=action_open_step_base_document_layout].o_onboarding_step_action__done',
+        skip_trigger: 'a[data-method=action_open_step_base_document_layout].x_onboarding_step_action__done',
     }, {
-        trigger: "a.o_onboarding_step_action[data-method=action_open_step_create_invoice]",
+        trigger: "a.x_onboarding_step_action[data-method=action_open_step_create_invoice]",
         content: _t("Now, we'll create your first invoice."),
         position: "bottom",
     }, {
-        trigger: "div[name=partner_id] .o_input_dropdown",
+        trigger: "div[name=partner_id] .x_input_dropdown",
         extra_trigger: "[name=move_type] [raw-value=out_invoice]",
         content: markup(_t("Write a customer name to <b>create one</b> or <b>see suggestions</b>.")),
         position: "right",
@@ -46,7 +46,7 @@ registry.category("web_tour.tours").add('account_tour', {
         trigger: "div[name=partner_id] input",
         auto: true,
     }, {
-        trigger: ".o_m2o_dropdown_option a:contains('Create')",
+        trigger: ".x_m2o_dropdown_option a:contains('Create')",
         extra_trigger: "[name=move_type] [raw-value=out_invoice]",
         content: _t("Select first partner"),
         auto: true,
@@ -56,7 +56,7 @@ registry.category("web_tour.tours").add('account_tour', {
         content: markup(_t("Once everything is set, you are good to continue. You will be able to edit this later in the <b>Customers</b> menu.")),
         auto: true,
     }, {
-        trigger: "div[name=invoice_line_ids] .o_field_x2many_list_row_add a",
+        trigger: "div[name=invoice_line_ids] .x_field_x2many_list_row_add a",
         extra_trigger: "[name=move_type] [raw-value=out_invoice]",
         content: _t("Add a line to your invoice"),
     }, {
@@ -74,7 +74,7 @@ registry.category("web_tour.tours").add('account_tour', {
     ...stepUtils.saveForm(),
     {
         trigger: "button[name=action_post]",
-        extra_trigger: "button.o_form_button_create",
+        extra_trigger: "button.x_form_button_create",
         content: _t("Once your invoice is ready, confirm it."),
     }, {
         trigger: "button[name=action_invoice_sent]",
@@ -86,14 +86,14 @@ registry.category("web_tour.tours").add('account_tour', {
         extra_trigger: "[name=move_type] [raw-value=out_invoice]",
         content: _t("Complete the partner data with email"),
     }, {
-        trigger: ".o_field_widget[name=email] input, input[name=email]",
+        trigger: ".x_field_widget[name=email] input, input[name=email]",
         content: markup(_t("Write here <b>your own email address</b> to test the flow.")),
         run: 'text customer@example.com',
         auto: true,
     },
     ...stepUtils.saveForm(),
     {
-        trigger: '.breadcrumb .o_back_button',
+        trigger: '.breadcrumb .x_back_button',
         content: _t('Go back'),
         position: 'bottom',
     }, {

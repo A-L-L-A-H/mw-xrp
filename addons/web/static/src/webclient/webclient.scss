@@ -1,7 +1,7 @@
 :root {
-  --o-webclient-color-scheme:#{$o-webclient-color-scheme};
+  --x-webclient-color-scheme:#{$x-webclient-color-scheme};
 
-  font-size: $o-root-font-size;
+  font-size: $x-root-font-size;
 }
 
 html, body {
@@ -20,11 +20,11 @@ tfoot {
 // ------------------------------------------------------------------
 //  General
 // ------------------------------------------------------------------
-.o_web_client {
+.x_web_client {
   direction: ltr;
   position: relative; // normally useless but required by bootstrap-datepicker
-  background-color: $o-webclient-background-color;
-  color-scheme: $o-webclient-color-scheme;
+  background-color: $x-webclient-background-color;
+  color-scheme: $x-webclient-color-scheme;
 }
 
 // ------------------------------------------------------------------
@@ -32,7 +32,7 @@ tfoot {
 // ------------------------------------------------------------------
 
 // Buttons
-.o_icon_button {
+.x_icon_button {
   background-color: transparent;
   border: 0;
   padding: 0;
@@ -42,19 +42,19 @@ tfoot {
 
 // User input typically entered via keyboard
 kbd {
-  border: 1px solid $o-gray-200;
+  border: 1px solid $x-gray-200;
   box-shadow: $kbd-box-shadow;
 }  
 
 //== Backgound light colors variations (bootstrap extensions)
 @each $-name, $-bg-color in $theme-colors {
-  $-safe-text-color: color-contrast(mix($-bg-color, $o-view-background-color));
+  $-safe-text-color: color-contrast(mix($-bg-color, $x-view-background-color));
   @include bg-variant(".bg-#{$-name}-light", rgba(map-get($theme-colors, $-name), 0.5), $-safe-text-color);
 }
 
 //== Badges
 .badge {
-  min-width: $o-badge-min-width;
+  min-width: $x-badge-min-width;
   line-height: 1.1;
 }
 
@@ -71,7 +71,7 @@ kbd {
 
     &:not(.dropdown-item_active_noarrow) {
       &:before {
-        @include o-position-absolute(0);
+        @include x-position-absolute(0);
         transform: translate(-1.5em, 90%);
         font: .7em/1em FontAwesome;
         color: $link-color;
@@ -86,10 +86,10 @@ kbd {
 }
 
 /*!rtl:begin:ignore*/
-.o-dropdown.dropstart > .dropdown-item.dropdown-toggle:not(.dropdown-item_active_noarrow) {
+.x-dropdown.dropstart > .dropdown-item.dropdown-toggle:not(.dropdown-item_active_noarrow) {
   &.active, &.selected {
     &::after {
-      @include o-position-absolute(0, $left: 90%);
+      @include x-position-absolute(0, $left: 90%);
       transform: translate(0, 90%);
       font: .7em/1em FontAwesome;
       color: $link-color;
@@ -133,11 +133,11 @@ kbd {
   cursor: pointer !important;
 }
 
-.o_web_client.o_touch_device {
+.x_web_client.x_touch_device {
   .btn {
       &, .btn-sm {
           font-size: $font-size-base;
-          padding: $o-touch-btn-padding;
+          padding: $x-touch-btn-padding;
       }
 
       &.fa {
@@ -148,7 +148,7 @@ kbd {
 }
 
 //------------------------------------------------------------------------------
-// Inputs and selects (note: put the o_input class to have the style)
+// Inputs and selects (note: put the x_input class to have the style)
 //------------------------------------------------------------------------------
 [type="text"],
 [type="password"],
@@ -168,10 +168,10 @@ select {
   min-width: 50px;
 
   appearance: none;
-  background: transparent $o-caret-down no-repeat right center;
+  background: transparent $x-caret-down no-repeat right center;
   border-radius: 0; // webkit OSX browsers have a border-radius on select
 
-  color: $o-main-text-color;
+  color: $x-main-text-color;
 
   > option {
     background: $light;
@@ -180,28 +180,28 @@ select {
   // This is a hack to remove the outline in FF
   &:-moz-focusring {
     color: transparent;
-    text-shadow: 0 0 0 $o-main-text-color;
+    text-shadow: 0 0 0 $x-main-text-color;
     > option {
-      color: $o-main-text-color;
+      color: $x-main-text-color;
     }
   }
 }
 
-@mixin o-placeholder {
+@mixin x-placeholder {
   // Rules below need to be separeted. Otherwise all browsers will discard the whole rule.
   color: $input-placeholder-color;
 }
 ::-webkit-input-placeholder {
   // WebKit, Blink, Edge
-  @include o-placeholder;
+  @include x-placeholder;
 }
 ::-moz-placeholder {
   // Mozilla Firefox 19+
-  @include o-placeholder;
+  @include x-placeholder;
 }
 :-ms-input-placeholder {
   // Internet Explorer 10-11
-  @include o-placeholder;
+  @include x-placeholder;
 }
 
 //------------------------------------------------------------------------------
@@ -218,7 +218,7 @@ select {
   h4,
   h5,
   h6 {
-    font-size: $o-font-size-base-touch;
+    font-size: $x-font-size-base-touch;
   }
 }
 
@@ -238,7 +238,7 @@ select {
 //== Badges
 .badge {
     &.text-bg-default, &.bg-light, &.text-bg-light, &.bg-default, &.text-primary{
-        outline: 1px solid $o-brand-primary;
+        outline: 1px solid $x-brand-primary;
         outline-offset: -1px;
     }
 }

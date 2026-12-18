@@ -20,7 +20,7 @@ registry.category("web_tour.tours").add('hr_holidays_tour', {
     steps: () => [
     stepUtils.showAppsMenuItem(),
     {
-        trigger: '.o_app[data-menu-xmlid="hr_holidays.menu_hr_holidays_root"]',
+        trigger: '.x_app[data-menu-xmlid="hr_holidays.menu_hr_holidays_root"]',
         content: _t("Let's discover the Time Off application"),
         position: 'bottom',
     },
@@ -42,7 +42,7 @@ registry.category("web_tour.tours").add('hr_holidays_tour', {
     },
     {
         trigger: 'input[data-field=request_date_from]',
-        extra_trigger: `.o_field_widget[name='holiday_status_id'] input:propValue("${leaveType}")`,
+        extra_trigger: `.x_field_widget[name='holiday_status_id'] input:propValue("${leaveType}")`,
         content: _t("You can select the period you need to take off, from start date to end date"),
         position: 'right',
         run: `text ${leaveDateFrom}`,
@@ -75,11 +75,11 @@ registry.category("web_tour.tours").add('hr_holidays_tour', {
         position: 'right'
     },
     {
-        trigger: 'table.o_list_table',
+        trigger: 'table.x_list_table',
         content: _t("Select the request you just created"),
         position: 'bottom',
         run: function(actions) {
-            const rows = this.$anchor.find('tr.o_data_row');
+            const rows = this.$anchor.find('tr.x_data_row');
             actions.click(rows[0]);
         }
     },
@@ -89,7 +89,7 @@ registry.category("web_tour.tours").add('hr_holidays_tour', {
         position: 'bottom',
     },
     {
-        trigger: `tr.o_data_row:first:not(:has(button[name="action_approve"])),table tbody:not(tr.o_data_row)`,
+        trigger: `tr.x_data_row:first:not(:has(button[name="action_approve"])),table tbody:not(tr.x_data_row)`,
         content: "Verify leave is approved",
         auto: true,
         isCheck: true,
@@ -101,11 +101,11 @@ registry.category("web_tour.tours").add('hr_holidays_launch', {
     steps: () => [
         stepUtils.showAppsMenuItem(),
         {
-            trigger: '.o_app[data-menu-xmlid="hr_holidays.menu_hr_holidays_root"]',
+            trigger: '.x_app[data-menu-xmlid="hr_holidays.menu_hr_holidays_root"]',
             run: "click",
         },
         {
-            trigger: '.o_calendar_container',
+            trigger: '.x_calendar_container',
             run: ()=>{},
         },
     ]
@@ -116,11 +116,11 @@ registry.category("web_tour.tours").add("hr_leave_mandatory_days_hebrew_tour", {
     steps: () => [
         stepUtils.showAppsMenuItem(),
         {
-            trigger: '.o_app[data-menu-xmlid="hr_holidays.menu_hr_holidays_root"]',
+            trigger: '.x_app[data-menu-xmlid="hr_holidays.menu_hr_holidays_root"]',
             run: "click",
         },
         {
-            trigger: '.o_calendar_renderer',
+            trigger: '.x_calendar_renderer',
             content: "Verify that the today has the hr_mandatory_day class.",
             run: () => {
                 const td = document.querySelector(`td[data-date="${todayDate()}"]`);

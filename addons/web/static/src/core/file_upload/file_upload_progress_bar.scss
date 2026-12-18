@@ -1,11 +1,11 @@
-.o-file-upload-progress-bar-value {
+.x-file-upload-progress-bar-value {
     transition: width 0.1s;
-    border-right: 1px solid darken($o-brand-primary, 7.5%);
-    background-color: $o-brand-primary;
+    border-right: 1px solid darken($x-brand-primary, 7.5%);
+    background-color: $x-brand-primary;
     opacity: 0.5;
 }
 
-.o-file-upload-progress-bar-abort {
+.x-file-upload-progress-bar-abort {
     padding: 4px;
     color: #963535;
     font-size: 16px;
@@ -14,6 +14,6 @@
     }
 }
 
-div:not(:hover) .o-file-upload-progress-bar-abort {
+div:not(:hover) .x-file-upload-progress-bar-abort {
     display: none;
 }

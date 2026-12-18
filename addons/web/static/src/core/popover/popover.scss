@@ -1,34 +1,34 @@
 /*!rtl:begin:ignore*/
-.o_popover {
-	&.o-popover-top, &.o-popover-auto[x-placement^="top"] {
+.x_popover {
+	&.x-popover-top, &.x-popover-auto[x-placement^="top"] {
 		margin-top: -0.5rem;
 	}
 
-	&.o-popover-right, &.o-popover-auto[x-placement^="right"] {
+	&.x-popover-right, &.x-popover-auto[x-placement^="right"] {
 		margin-left: 0.5rem;
 	}
 
-	&.o-popover-bottom, &.o-popover-auto[x-placement^="bottom"] {
+	&.x-popover-bottom, &.x-popover-auto[x-placement^="bottom"] {
 		margin-top: 0.5rem;
 	}
 
-	&.o-popover-left, &.o-popover-auto[x-placement^="left"] {
+	&.x-popover-left, &.x-popover-auto[x-placement^="left"] {
 		margin-left: -0.5rem;
 	}
 
-	&.o-popover--ts .popover-arrow, &.o-popover--bs .popover-arrow {
+	&.x-popover--ts .popover-arrow, &.x-popover--bs .popover-arrow {
 		left: $popover-border-radius;
 	}
 
-	&.o-popover--te .popover-arrow, &.o-popover--be .popover-arrow {
+	&.x-popover--te .popover-arrow, &.x-popover--be .popover-arrow {
 		right: $popover-border-radius;
 	}
 
-	&.o-popover--ls .popover-arrow, &.o-popover--rs .popover-arrow {
+	&.x-popover--ls .popover-arrow, &.x-popover--rs .popover-arrow {
 		top: $popover-border-radius;
 	}
 
-	&.o-popover--le .popover-arrow, &.o-popover--re .popover-arrow {
+	&.x-popover--le .popover-arrow, &.x-popover--re .popover-arrow {
 		bottom: $popover-border-radius;
 	}
 }

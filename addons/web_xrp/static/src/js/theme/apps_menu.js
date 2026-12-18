@@ -51,7 +51,7 @@ patch(NavBar.prototype, {
 
     async onClickSideBarMenu(ev){
          ev.preventDefault();
-         $('.o-menu-slide > i').toggleClass('fa-compress fa-expand');
+         $('.x-menu-slide > i').toggleClass('fa-compress fa-expand');
          $('.f_launcher_content').toggleClass('mobile_views_menu_force');
          this.updateSidebar();
     },
@@ -74,7 +74,7 @@ patch(NavBar.prototype, {
     },
 
     updateSidebar: function () {
-        var btn = $('.o-menu-slide');
+        var btn = $('.x-menu-slide');
         var $fLauncherContent = $('.f_launcher_content');
         if (!$fLauncherContent.length || window.matchMedia('(max-device-width: 1024px)').matches) {
             btn.hide();
@@ -85,11 +85,11 @@ patch(NavBar.prototype, {
         if ($fLauncherContent.hasClass('mobile_views_menu_force') || window.matchMedia('(max-device-width: 1024px)').matches) {
             $('.f_launcher_content .app_name, .more-less, .oe_secondary_menu').addClass('hidden');
             $fLauncherContent.addClass('mobile_views_menu');
-            $('.o_action_manager').addClass('force_mobile');
+            $('.x_action_manager').addClass('force_mobile');
         } else {
             $('.f_launcher_content .app_name, .more-less, .oe_secondary_menu').removeClass('hidden');
             $fLauncherContent.removeClass('mobile_views_menu');
-            $('.o_action_manager').removeClass('force_mobile');
+            $('.x_action_manager').removeClass('force_mobile');
         }
     }
 

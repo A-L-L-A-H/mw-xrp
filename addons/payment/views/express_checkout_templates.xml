@@ -27,7 +27,7 @@
                                     called `payment_access_token` to prevent mixing up with the
                                     `access_token` used for abandoned carts.
         -->
-        <form name="o_payment_express_checkout_form" class="container"
+        <form name="x_payment_express_checkout_form" class="container"
               t-att-data-reference-prefix="reference_prefix"
               t-att-data-amount="amount"
               t-att-data-minor-amount="minor_amount"

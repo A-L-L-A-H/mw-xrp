@@ -1,7 +1,7 @@
 // Duplicate :root/body rules into :host ruleset in order to make them work
 // in the shadow DOM.
 
-$o-livechat-font-size: 14px !default;
+$x-livechat-font-size: 14px !default;
 
 // Source: bootstrap/scss/_root.scss
 :host {
@@ -75,14 +75,14 @@ $o-livechat-font-size: 14px !default;
 
 // Source: webclient.scss
 :host {
-    --o-webclient-color-scheme: #{$o-webclient-color-scheme};
-    font-size: $o-livechat-font-size;
+    --x-webclient-color-scheme: #{$x-webclient-color-scheme};
+    font-size: $x-livechat-font-size;
 }
 
 
 // Source: ui.scss
 :host {
-    & .o_hidden {
+    & .x_hidden {
         display: none!important;
     }
 }

@@ -29,7 +29,7 @@ export const ExpenseDocumentDropZone = (T) => class ExpenseDocumentDropZone exte
                     el.removeEventListener("drop", drop);
                 };
             },
-            () => [document.querySelector('.o_content')]
+            () => [document.querySelector('.x_content')]
         );
     }
 

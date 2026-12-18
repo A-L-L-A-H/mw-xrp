@@ -74,7 +74,7 @@
             <field name="name">hr.department.kanban</field>
             <field name="model">hr.department</field>
             <field name="arch" type="xml">
-                <kanban class="o_kanban_dashboard o_hr_department_kanban o_kanban_small_column" sample="1">
+                <kanban class="x_kanban_dashboard x_hr_department_kanban x_kanban_small_column" sample="1">
                     <field name="name"/>
                     <field name="company_id"/>
                     <field name="manager_id"/>
@@ -82,9 +82,9 @@
                     <field name="total_employee"/>
                     <templates>
                         <t t-name="kanban-menu" t-if="!selection_mode">
-                            <div class="o_kanban_card_manage_section">
-                                <div role="menuitem" class="o_kanban_manage_reports">
-                                    <div class="o_kanban_card_manage_title ps-4 pb-1">
+                            <div class="x_kanban_card_manage_section">
+                                <div role="menuitem" class="x_kanban_manage_reports">
+                                    <div class="x_kanban_card_manage_title ps-4 pb-1">
                                         <span class="fw-bolder">Reporting</span>
                                     </div>
                                 </div>
@@ -94,27 +94,27 @@
                         </t>
                         <t t-name="kanban-box">
                             <div t-attf-class="#{!selection_mode ? kanban_color(record.color.raw_value) : ''}">
-                                <div t-attf-class="o_kanban_card_header oe_kanban_details">
-                                    <div class="o_kanban_card_header_title">
-                                        <div class="o_primary"><a type="edit"><field name="name"/></a></div>
-                                        <div class="o_secondary" groups="base.group_multi_company">
+                                <div t-attf-class="x_kanban_card_header oe_kanban_details">
+                                    <div class="x_kanban_card_header_title">
+                                        <div class="x_primary"><a type="edit"><field name="name"/></a></div>
+                                        <div class="x_secondary" groups="base.group_multi_company">
                                             <small>
                                                 <i class="fa fa-building-o" role="img" aria-label="Company" title="Company"/> <field name="company_id"/>
                                             </small>
                                         </div>
                                     </div>
                                 </div>
-                                <div class="container o_kanban_card_content" t-if="!selection_mode">
-                                    <div class="row o_kanban_card_upper_content">
-                                        <div class="col-6 o_kanban_primary_left">
+                                <div class="container x_kanban_card_content" t-if="!selection_mode">
+                                    <div class="row x_kanban_card_upper_content">
+                                        <div class="col-6 x_kanban_primary_left">
                                             <button class="btn btn-primary" name="%(act_employee_from_department)d" type="action">
                                                 <t t-out="record.total_employee.raw_value"/> Employees
                                             </button>
                                         </div>
-                                        <div class="col-6 o_kanban_primary_right">
+                                        <div class="col-6 x_kanban_primary_right">
                                         </div>
                                     </div>
-                                    <div class="o_kanban_card_lower_content"
+                                    <div class="x_kanban_card_lower_content"
                                          style="justify-content: end">
                                         <!-- placeholder for bottom content -->
                                     </div>
@@ -132,7 +132,7 @@
             <field name="view_mode">kanban,tree,form</field>
             <field name="search_view_id" ref="view_department_filter"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new department
               </p><p>
                 XRP's department structure is used to manage all documents
@@ -147,7 +147,7 @@
             <field name="view_mode">tree,form,kanban</field>
             <field name="search_view_id" ref="view_department_filter"/>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Create a new department
                 </p><p>
                     XRP's department structure is used to manage all documents

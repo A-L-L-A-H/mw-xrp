@@ -7,11 +7,11 @@
         </xpath>
 
          <xpath expr="//t[@t-set='body_classname']" position="attributes">
-            <attribute name="t-value" add="+ ' o_chatter_position_' + (request.env.user.chatter_position or 'sided')" separator=" " />
+            <attribute name="t-value" add="+ ' x_chatter_position_' + (request.env.user.chatter_position or 'sided')" separator=" " />
         </xpath>
 
         <xpath expr="//t[@t-set='body_classname']" position="attributes">
-            <attribute name="t-value" add="+ (' o_menu_sided ' if request.env.company.theme_menu_style == 'sidemenu' else ' ') + (request.env.user.chatter_position or 'sided') + (' web_flc_menu_bg_image ' if request.env.company.menu_bg_image  else ' ')" separator=" " />
+            <attribute name="t-value" add="+ (' x_menu_sided ' if request.env.company.theme_menu_style == 'sidemenu' else ' ') + (request.env.user.chatter_position or 'sided') + (' web_flc_menu_bg_image ' if request.env.company.menu_bg_image  else ' ')" separator=" " />
         </xpath>
 
         <xpath expr="//t[@t-set='body_classname']" position="after">
@@ -87,7 +87,7 @@
         </div>
     </template>
     <template id="web_xrp.menu_secondary">
-        <div class="o_menu_content">
+        <div class="x_menu_content">
             <t t-foreach="menu_data" t-as="menu">
                 <div style="display: none" class="oe_secondary_menu" t-att-data-menu-parent="menu_data[menu]['id']">
                     <t t-foreach="menu_data[menu]['children']" t-as="menu">

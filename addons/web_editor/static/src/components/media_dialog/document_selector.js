@@ -69,7 +69,7 @@ export class DocumentSelector extends FileSelector {
         }));
     }
 }
-DocumentSelector.mediaSpecificClasses = ['o_image'];
+DocumentSelector.mediaSpecificClasses = ['x_image'];
 DocumentSelector.mediaSpecificStyles = [];
 DocumentSelector.mediaExtraClasses = [];
 DocumentSelector.tagNames = ['A'];

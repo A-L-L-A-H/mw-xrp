@@ -15,14 +15,14 @@
 
     <template id="custom_transaction_status" inherit_id="payment.transaction_status">
 
-        <xpath expr="//div[@name='o_payment_status_alert']" position="before">
+        <xpath expr="//div[@name='x_payment_status_alert']" position="before">
             <h1 t-if=" tx.provider_id.sudo().code == 'custom' and tx.state == 'pending'"
                 class="mb-3">
                 Finalize your payment
             </h1>
         </xpath>
 
-        <xpath expr="//div[@name='o_payment_status_alert']" position="inside">
+        <xpath expr="//div[@name='x_payment_status_alert']" position="inside">
             <t t-set="qr_code"
                t-value="tx.provider_id.sudo().qr_code and tx.company_id.sudo().partner_id.bank_ids[:1].build_qr_code_base64(tx.amount, tx._get_communication(), None, tx.currency_id, tx.partner_id)"
             />
@@ -34,7 +34,7 @@
                     <hr class="d-inline d-md-none w-100"/>
                     <div class="vr d-none d-md-block h-100 mx-auto"/>
                 </div>
-                <div class="o_qr_code_card card order-1 order-md-3 bg-info flex-shrink-0">
+                <div class="x_qr_code_card card order-1 order-md-3 bg-info flex-shrink-0">
                     <div class="card-body d-flex flex-column align-items-center justify-content-center pb-3">
                         <img class="mb-2 border border-dark rounded" t-att-src="qr_code"/>
                         <small class="text-center text-wrap lh-sm">Scan me in your banking app</small>
@@ -43,22 +43,22 @@
             </t>
         </xpath>
 
-        <xpath expr="//t[@t-set='o_payment_status_alert_class']" position="replace">
+        <xpath expr="//t[@t-set='x_payment_status_alert_class']" position="replace">
             <t t-if="tx.provider_id.sudo().code == 'custom'">
-               <t t-set="o_payment_status_alert_class"
+               <t t-set="x_payment_status_alert_class"
                   t-value="'d-flex flex-column flex-md-row align-items-stretch gap-2 gap-md-3 mb32'"
                />
             </t>
             <t t-else="">$0</t>
         </xpath>
 
-        <xpath expr="//div[@id='o_payment_status_icon']" position="attributes">
+        <xpath expr="//div[@id='x_payment_status_icon']" position="attributes">
             <attribute name="t-if">tx.provider_id.sudo().code != 'custom'</attribute>
         </xpath>
 
-        <xpath expr="//div[@id='o_payment_status_message']" position="replace">
+        <xpath expr="//div[@id='x_payment_status_message']" position="replace">
             <div t-if="tx.provider_id.sudo().code == 'custom'"
-                 id="o_payment_status_message"
+                 id="x_payment_status_message"
                  class="order-3 order-md-1 flex-grow-1"
             >
                 <div class="card flex-grow-1">

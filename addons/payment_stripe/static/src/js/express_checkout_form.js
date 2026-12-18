@@ -96,11 +96,11 @@ paymentExpressCheckoutForm.include({
         const canMakePayment = await paymentRequest.canMakePayment();
         if (canMakePayment) {
             paymentRequestButton.mount(
-                `#o_stripe_express_checkout_container_${providerData.providerId}`
+                `#x_stripe_express_checkout_container_${providerData.providerId}`
             );
         } else {
             document.querySelector(
-                `#o_stripe_express_checkout_container_${providerData.providerId}`
+                `#x_stripe_express_checkout_container_${providerData.providerId}`
             ).style.display = 'none';
         }
 

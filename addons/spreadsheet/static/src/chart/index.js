@@ -1,6 +1,6 @@
 /** @xrp-module */
 
-import * as spreadsheet from "@xrp/o-spreadsheet";
+import * as spreadsheet from "@xrp/x-spreadsheet";
 
 const { chartComponentRegistry } = spreadsheet.registries;
 const { ChartJsComponent } = spreadsheet.components;

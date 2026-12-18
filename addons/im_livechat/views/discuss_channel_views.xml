@@ -57,9 +57,9 @@
                             </group>
                         </div>
 
-                        <group string="History" class="o_history_container">
-                            <div class="o_history_kanban_container w-100 p-3" colspan="2">
-                                <div class="o_history_kanban_sub_container">
+                        <group string="History" class="x_history_container">
+                            <div class="x_history_kanban_container w-100 p-3" colspan="2">
+                                <div class="x_history_kanban_sub_container">
                                     <field name="message_ids" mode="kanban">
                                         <kanban default_order="create_date DESC">
                                             <field name="author_id"/>
@@ -89,7 +89,7 @@
                                                                 <strong>
                                                                     <field name="parent_author_name"/>
                                                                 </strong>
-                                                                <div class="o-livechat-HistoryKanban-body bg-200 p-2 rounded">
+                                                                <div class="x-livechat-HistoryKanban-body bg-200 p-2 rounded">
                                                                     <field name="parent_body" widget="html"/>
                                                                 </div>
                                                             </div>
@@ -97,15 +97,15 @@
                                                         </div>
                                                         <div class="d-flex" t-att-class="{'ms-3': isMessageReply}">
                                                             <t t-if="record.author_avatar.raw_value">
-                                                                <img t-att-src="kanban_image('mail.message', 'author_avatar', record.id.raw_value)" alt="Avatar" class="o_image_64_cover o-livechat-HistoryKanban-authorAvatar rounded"/>
+                                                                <img t-att-src="kanban_image('mail.message', 'author_avatar', record.id.raw_value)" alt="Avatar" class="x_image_64_cover x-livechat-HistoryKanban-authorAvatar rounded"/>
                                                              </t>
-                                                             <t t-else=""><img alt="Anonymous" src="/mail/static/src/img/smiley/avatar.jpg" class="o_image_64_cover o-livechat-HistoryKanban-authorAvatar rounded"/></t>
+                                                             <t t-else=""><img alt="Anonymous" src="/mail/static/src/img/smiley/avatar.jpg" class="x_image_64_cover x-livechat-HistoryKanban-authorAvatar rounded"/></t>
                                                             <div class="ms-2 flex-grow-1">
                                                                 <p class="m-0"><strong>
                                                                     <t t-if="record.author_id.raw_value"><field name="author_id"/></t>
                                                                     <t t-else=""><field name="author_guest_id"/></t>
                                                                 </strong></p>
-                                                                <p class="m-0 o-livechat-HistoryKanban-body">
+                                                                <p class="m-0 x-livechat-HistoryKanban-body">
                                                                     <t t-if="record.body.raw_value"><field name="body" widget="html"/></t>
                                                                 </p>
                                                             </div>
@@ -134,7 +134,7 @@
             <field name="domain">[('livechat_channel_id', '!=', None)]</field>
             <field name="context">{'search_default_session_not_empty': 1}</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_empty_folder">
+                <p class="x_view_nocontent_empty_folder">
                     Your chatter history is empty
                 </p><p>
                     Create a channel and start chatting to fill up your history.

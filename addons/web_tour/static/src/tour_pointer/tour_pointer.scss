@@ -1,13 +1,13 @@
-$o-tour-pointer-width: 28px;
-$o-tour-pointer-height: 38px;
-$o-tour-pointer-border-width: 3px;
-$o-tour-pointer-arrow-size: 12px;
+$x-tour-pointer-width: 28px;
+$x-tour-pointer-height: 38px;
+$x-tour-pointer-border-width: 3px;
+$x-tour-pointer-arrow-size: 12px;
 
-$o-tour-pointer-duration-in: 200ms;
-$o-tour-pointer-size-duration-in: floor($o-tour-pointer-duration-in * 3 / 4);
-$o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-size-duration-in;
+$x-tour-pointer-duration-in: 200ms;
+$x-tour-pointer-size-duration-in: floor($x-tour-pointer-duration-in * 3 / 4);
+$x-tour-pointer-size-delay-in: $x-tour-pointer-duration-in - $x-tour-pointer-size-duration-in;
 
-@keyframes o-tour-pointer-bounce-horizontal {
+@keyframes x-tour-pointer-bounce-horizontal {
     from {
         transform: translateX(calc(var(--TourPointer__bounce-offset) * -1));
     }
@@ -16,7 +16,7 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
     }
 }
 
-@keyframes o-tour-pointer-bounce-vertical {
+@keyframes x-tour-pointer-bounce-vertical {
     from {
         transform: translateY(calc(var(--TourPointer__bounce-offset) * -1));
     }
@@ -25,26 +25,26 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
     }
 }
 
-@keyframes o-tour-pointer-fade-in {
+@keyframes x-tour-pointer-fade-in {
     from {
         opacity: 0;
     }
 }
 
-@keyframes o-tour-pointer-info-expand {
+@keyframes x-tour-pointer-info-expand {
     from {
         width: 0;
         height: 0;
     }
 }
 
-.o_tour_pointer {
+.x_tour_pointer {
     --TourPointer__anchor-space: 0;
     --TourPointer__bounce-offset: 3px;
     --TourPointer__offset: 8px;
     --TourPointer__scale: 1.12;
-    --TourPointer__color: #{$o-enterprise-color};
-    --TourPointer__color-accent: #{lighten($o-enterprise-color, 7%)};
+    --TourPointer__color: #{$x-enterprise-color};
+    --TourPointer__color-accent: #{lighten($x-enterprise-color, 7%)};
     --TourPointer__border-width: 1px;
     --TourPointer__border-color-rgb: 255, 255, 255;
     --TourPointer__border-color: rgba(var(--TourPointer__border-color-rgb), 1);
@@ -52,7 +52,7 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
     --TourPointer__animation-duration: 500ms;
     --TourPointer__expand-duration: 200ms;
     --TourPointer__text-color: black;
-    --TourPointer__reveal-animation: o-tour-pointer-fade-in 400ms ease;
+    --TourPointer__reveal-animation: x-tour-pointer-fade-in 400ms ease;
 
     --TourPointer__translate-x: 0;
     --TourPointer__translate-y: 0;
@@ -64,23 +64,23 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
     transition: width var(--TourPointer__expand-duration),
         height var(--TourPointer__expand-duration);
 
-    &.o_bouncing {
-        &.o_left,
-        &.o_right {
-            animation: o-tour-pointer-bounce-horizontal var(--TourPointer__animation-duration)
+    &.x_bouncing {
+        &.x_left,
+        &.x_right {
+            animation: x-tour-pointer-bounce-horizontal var(--TourPointer__animation-duration)
                     ease-in infinite alternate,
                 var(--TourPointer__reveal-animation);
         }
 
-        &.o_top,
-        &.o_bottom {
-            animation: o-tour-pointer-bounce-vertical var(--TourPointer__animation-duration) ease-in
+        &.x_top,
+        &.x_bottom {
+            animation: x-tour-pointer-bounce-vertical var(--TourPointer__animation-duration) ease-in
                     infinite alternate,
                 var(--TourPointer__reveal-animation);
         }
     }
 
-    .o_tour_pointer_tip {
+    .x_tour_pointer_tip {
         width: var(--TourPointer__width);
         height: var(--TourPointer__height);
         border: var(--TourPointer__border-width) solid white;
@@ -92,7 +92,7 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
         box-shadow: 0 0 40px 2px rgba(var(--TourPointer__border-color-rgb), 0.5);
     }
 
-    .o_tour_pointer_content {
+    .x_tour_pointer_content {
         background-color: $light;
         color: transparent;
         transition: color 0s ease var(--TourPointer__expand-duration);
@@ -103,7 +103,7 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
         font-family: $font-family-sans-serif;
         font-weight: normal;
 
-        .o_skip_tour {
+        .x_skip_tour {
             display: inline-block;
             margin-top: 4px;
             color: gray;
@@ -119,48 +119,48 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
         }
     }
 
-    &.o_left .o_tour_pointer_tip {
+    &.x_left .x_tour_pointer_tip {
         transform: rotate(90deg) translateY(var(--TourPointer__offset))
             scaleY(var(--TourPointer__scale)) rotate(45deg);
     }
 
-    &.o_right .o_tour_pointer_tip {
+    &.x_right .x_tour_pointer_tip {
         transform: rotate(270deg) translateY(var(--TourPointer__offset))
             scaleY(var(--TourPointer__scale)) rotate(45deg);
     }
 
-    &.o_top .o_tour_pointer_tip {
+    &.x_top .x_tour_pointer_tip {
         transform: rotate(180deg) translateY(var(--TourPointer__offset))
             scaleY(var(--TourPointer__scale)) rotate(45deg);
     }
 
-    &.o_bottom .o_tour_pointer_tip {
+    &.x_bottom .x_tour_pointer_tip {
         transform: rotate(0deg) translateY(var(--TourPointer__offset))
             scaleY(var(--TourPointer__scale)) rotate(45deg);
     }
 
-    &.o_open {
-        border-color: #{$o-gray-400};
-        background-color: #{$o-gray-300};
+    &.x_open {
+        border-color: #{$x-gray-400};
+        background-color: #{$x-gray-300};
         animation: var(--TourPointer__reveal-animation);
 
-        .o_tour_pointer_tip {
+        .x_tour_pointer_tip {
             width: var(--TourPointer__arrow-size);
             height: var(--TourPointer__arrow-size);
-            border-color: #{$o-gray-400};
+            border-color: #{$x-gray-400};
             border-radius: 0;
             background: $light;
             box-shadow: none;
         }
 
-        .o_tour_pointer_content {
-            color: $o-black;
+        .x_tour_pointer_content {
+            color: $x-black;
         }
 
-        &.o_left {
+        &.x_left {
             --TourPointer__translate-x: calc(var(--TourPointer__arrow-size) / -2);
 
-            .o_tour_pointer_tip {
+            .x_tour_pointer_tip {
                 transform: translateX(-50%) rotate(45deg);
                 /*rtl:begin:ignore*/
                 right: calc(var(--TourPointer__arrow-size) * -1);
@@ -169,10 +169,10 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
             }
         }
 
-        &.o_right {
+        &.x_right {
             --TourPointer__translate-x: calc(var(--TourPointer__arrow-size) / 2);
 
-            .o_tour_pointer_tip {
+            .x_tour_pointer_tip {
                 transform: translateX(50%) rotate(45deg);
                 /*rtl:begin:ignore*/
                 left: calc(var(--TourPointer__arrow-size) * -1);
@@ -181,10 +181,10 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
             }
         }
 
-        &.o_top {
+        &.x_top {
             --TourPointer__translate-y: calc(var(--TourPointer__arrow-size) / -2);
 
-            .o_tour_pointer_tip {
+            .x_tour_pointer_tip {
                 transform: translateY(-50%) rotate(45deg);
                 /*rtl:begin:ignore*/
                 bottom: calc(var(--TourPointer__arrow-size) * -1);
@@ -193,10 +193,10 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
             }
         }
 
-        &.o_bottom {
+        &.x_bottom {
             --TourPointer__translate-y: calc(var(--TourPointer__arrow-size) / 2);
 
-            .o_tour_pointer_tip {
+            .x_tour_pointer_tip {
                 transform: translateY(50%) rotate(45deg);
                 /*rtl:begin:ignore*/
                 top: calc(var(--TourPointer__arrow-size) * -1);
@@ -207,14 +207,14 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
 
         // Exception for when the info bubble would overflow to the right:
         // we offset the content to the left
-        &.o_expand_left {
-            &.o_top,
-            &.o_bottom {
+        &.x_expand_left {
+            &.x_top,
+            &.x_bottom {
                 --TourPointer__translate-x: calc(
                     var(--TourPointer__width) + var(--TourPointer__border-width) - 100%
                 );
 
-                .o_tour_pointer_tip {
+                .x_tour_pointer_tip {
                     /*rtl:begin:ignore*/
                     left: initial;
                     right: calc(var(--TourPointer__arrow-size) / 2);
@@ -226,7 +226,7 @@ $o-tour-pointer-size-delay-in: $o-tour-pointer-duration-in - $o-tour-pointer-siz
 }
 
 @media print {
-    .o_tour_pointer {
+    .x_tour_pointer {
         display: none !important;
     }
 }

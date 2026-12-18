@@ -59,7 +59,7 @@ export class RecordAutocomplete extends Component {
             options.push({
                 label: _t("Search More..."),
                 action: this.onSearchMore.bind(this, name),
-                classList: "o_m2o_dropdown_option",
+                classList: "x_m2o_dropdown_option",
             });
         }
         if (options.length === 0) {

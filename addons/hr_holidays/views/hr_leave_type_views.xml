@@ -27,9 +27,9 @@
                                 icon="fa-calendar"
                                 invisible="requires_allocation == 'no' or not id"
                                 help="Count of allocations for this time off type (approved or waiting for approbation) with a validity period starting this year.">
-                            <div class="o_stat_info">
-                                <field name="allocation_count" class="o_stat_value"/>
-                                <span class="o_stat_text">Allocations</span>
+                            <div class="x_stat_info">
+                                <field name="allocation_count" class="x_stat_value"/>
+                                <span class="x_stat_text">Allocations</span>
                             </div>
                         </button>
                         <button class="oe_stat_button"
@@ -38,9 +38,9 @@
                                 icon="fa-calendar"
                                 invisible="not id"
                                 help="Count of time off requests for this time off type (approved or waiting for approbation) with a start date in the current year.">
-                            <div class="o_stat_info">
-                                <field name="group_days_leave" class="o_stat_value"/>
-                                <span class="o_stat_text">Time Off</span>
+                            <div class="x_stat_info">
+                                <field name="group_days_leave" class="x_stat_value"/>
+                                <span class="x_stat_text">Time Off</span>
                             </div>
                         </button>
                         <button class="oe_stat_button"
@@ -49,9 +49,9 @@
                                 icon="fa-calendar"
                                 invisible="not id or accrual_count == 0"
                                 help="Count of plans linked to this time off type.">
-                            <div class="o_stat_info">
-                                <field name="accrual_count" class="o_stat_value"/>
-                                <span class="o_stat_text">Accruals</span>
+                            <div class="x_stat_info">
+                                <field name="accrual_count" class="x_stat_value"/>
+                                <span class="x_stat_text">Accruals</span>
                             </div>
                         </button>
                     </div>
@@ -86,14 +86,14 @@
                             invisible="requires_allocation == 'no'">
                             <field name="allows_negative"/>
                             <field name="max_allowed_negative"
-                                class="o_hr_narrow_field"
+                                class="x_hr_narrow_field"
                                 invisible="not allows_negative"
                                 required="requires_allocation == 'yes' and allows_negative"/>
                         </group>
                     </group>
                     <group name="visual" id="visual" string="Display Option" class="mw-100 col-lg-12">
                         <field name="color" widget="color_picker" />
-                        <field class="o_time_off_icon_types d-flex flex-wrap" name="icon_id" widget="hr_holidays_radio_image" options="{'horizontal': true}"/>
+                        <field class="x_time_off_icon_types d-flex flex-wrap" name="icon_id" widget="hr_holidays_radio_image" options="{'horizontal': true}"/>
                     </group>
                 </sheet>
             </form>
@@ -104,7 +104,7 @@
         <field name="name">hr.leave.type.kanban</field>
         <field name="model">hr.leave.type</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_mobile">
+            <kanban class="x_kanban_mobile">
                 <templates>
                     <t t-name="kanban-box">
                         <div t-attf-class="oe_kanban_global_click">

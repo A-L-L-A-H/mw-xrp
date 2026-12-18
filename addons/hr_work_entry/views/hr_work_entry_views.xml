@@ -18,7 +18,7 @@
             'search_default_work_entries_error': True
         }</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_empty_folder">
+            <p class="x_view_nocontent_empty_folder">
                 No data to display
             </p>
             <p>
@@ -67,11 +67,11 @@
                             <field name="date_start" readonly="state != 'draft'" />
                             <field name="date_stop" required="1" readonly="state != 'draft'"/>
                             <label for="duration"/>
-                            <div class="o_row mw-50 mw-sm-25">
+                            <div class="x_row mw-50 mw-sm-25">
                                 <field name="duration"
                                     nolabel="1"
                                     widget="float_time"
-                                    class="o_hr_narrow_field"
+                                    class="x_hr_narrow_field"
                                     readonly="state != 'draft'" />
                                 <span>Hours</span>
                             </div>
@@ -158,7 +158,7 @@
         <field name="view_mode">tree,kanban,form</field>
         <field name="search_view_id" ref="hr_work_entry_type_view_search"/>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 Create a new work entry type
             </p>
         </field>
@@ -189,7 +189,7 @@
                         </h1>
                     </div>
                     <group name="main_group">
-                        <group name="identification" class="o_form_fw_labels">
+                        <group name="identification" class="x_form_fw_labels">
                             <field name="active" invisible="1"/>
                             <field name="code"/>
                             <field name="external_code"/>
@@ -198,7 +198,7 @@
                         </group>
                     </group>
                     <group name="other">
-                        <group name="time_off" string="Time Off Options" class="o_form_fw_labels"/>
+                        <group name="time_off" string="Time Off Options" class="x_form_fw_labels"/>
                     </group>
                 </sheet>
             </form>
@@ -219,10 +219,10 @@
                         <div t-attf-class="#{!selection_mode ? kanban_color(record.color.raw_value) : ''} oe_kanban_global_click">
                             <div class="oe_kanban_content">
                                 <div>
-                                    <strong class="o_kanban_record_title"><span><field name="name"/></span></strong>
+                                    <strong class="x_kanban_record_title"><span><field name="name"/></span></strong>
                                 </div>
                                 <div>
-                                    <span class="text-muted o_kanban_record_subtitle"><field name="code"/></span>
+                                    <span class="text-muted x_kanban_record_subtitle"><field name="code"/></span>
                                 </div>
                             </div>
                         </div>

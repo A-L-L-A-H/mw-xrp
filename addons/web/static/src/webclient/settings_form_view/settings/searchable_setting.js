@@ -28,7 +28,7 @@ export class SearchableSetting extends Setting {
 
     get classNames() {
         const classNames = super.classNames;
-        classNames.o_searchable_setting = Boolean(this.labels.length);
+        classNames.x_searchable_setting = Boolean(this.labels.length);
         return classNames;
     }
 

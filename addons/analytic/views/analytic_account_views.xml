@@ -9,9 +9,9 @@
                     <sheet string="Analytic Account">
                         <div class="oe_button_box" name="button_box">
                             <button class="oe_stat_button" type="action" name="%(account_analytic_line_action)d" icon="fa-usd">
-                                <div class="o_form_field o_stat_info">
-                                    <span class="o_stat_text">Gross Margin</span>
-                                    <span class="o_stat_value">
+                                <div class="x_form_field x_stat_info">
+                                    <span class="x_stat_text">Gross Margin</span>
+                                    <span class="x_stat_value">
                                         <field name="balance" widget='monetary'/>
                                     </span>
                                 </div>
@@ -84,7 +84,7 @@
             <field name="name">account.analytic.account.kanban</field>
             <field name="model">account.analytic.account</field>
             <field name="arch" type="xml">
-               <kanban class="o_kanban_mobile">
+               <kanban class="x_kanban_mobile">
                    <field name="display_name"/>
                    <field name="balance"/>
                    <field name="currency_id"/>
@@ -133,7 +133,7 @@
             <field name="context">{'search_default_active':1}</field>
             <field name="view_id" ref="view_account_analytic_account_list"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Add a new analytic account
               </p>
             </field>
@@ -146,7 +146,7 @@
             <field name="context">{'search_default_active':1}</field>
             <field name="view_mode">tree,kanban,form</field>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Add a new analytic account
               </p>
             </field>

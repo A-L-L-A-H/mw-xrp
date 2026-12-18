@@ -106,9 +106,9 @@ describe('applyColor', () => {
         await testEditor(BasicEditor, {
             contentBefore: unformat(`
                 <table><tbody>
-                    <tr><td class="o_selected_td">[ab</td></tr>
-                    <tr><td contenteditable="false" class="o_selected_td">cd</td></tr>
-                    <tr><td class="o_selected_td">ef]</td></tr>
+                    <tr><td class="x_selected_td">[ab</td></tr>
+                    <tr><td contenteditable="false" class="x_selected_td">cd</td></tr>
+                    <tr><td class="x_selected_td">ef]</td></tr>
                 </tbody></table>
             `),
             stepFunction: setColor('rgb(255, 0, 0)', 'backgroundColor'),

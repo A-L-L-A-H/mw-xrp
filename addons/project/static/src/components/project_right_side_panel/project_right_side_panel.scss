@@ -1,20 +1,20 @@
-$o-rightpanel-p: $o-horizontal-padding;
-$o-rightpanel-p-small: $o-horizontal-padding*0.5;
-$o-rightpanel-p-tiny: $o-rightpanel-p-small*0.5;
+$x-rightpanel-p: $x-horizontal-padding;
+$x-rightpanel-p-small: $x-horizontal-padding*0.5;
+$x-rightpanel-p-tiny: $x-rightpanel-p-small*0.5;
 
-.o_controller_with_rightpanel .o_content {
+.x_controller_with_rightpanel .x_content {
     overflow: hidden;
     display: flex;
     flex-direction: row-reverse;
     justify-content: space-between;
 
-    .o_renderer {
+    .x_renderer {
         flex: 1 1 auto;
         max-height: 100%;
         position: relative;
         padding: 0;
 
-        .o_kanban_record {
+        .x_kanban_record {
             width: 100%;
             margin: 0;
             border-top: 0;
@@ -23,16 +23,16 @@ $o-rightpanel-p-tiny: $o-rightpanel-p-small*0.5;
     }
 }
 
-.o_rightpanel {
+.x_rightpanel {
     flex: 0 0 37%;
-    padding: $o-rightpanel-p-small $o-rightpanel-p $o-rightpanel-p*2 $o-rightpanel-p;
+    padding: $x-rightpanel-p-small $x-rightpanel-p $x-rightpanel-p*2 $x-rightpanel-p;
     min-width: 400px;
     max-width: 1140px;
 
-    .o_rightpanel_section {
-        .o_form_view {
+    .x_rightpanel_section {
+        .x_form_view {
             .oe_button_box {
-                margin: -1px (-$o-rightpanel-p) 0;
+                margin: -1px (-$x-rightpanel-p) 0;
                 box-shadow: inset 0 -1px 0 $border-color;
 
                 .oe_stat_button {
@@ -43,7 +43,7 @@ $o-rightpanel-p-tiny: $o-rightpanel-p-small*0.5;
                         border-right-width: 0;
                     }
 
-                    .o_stat_text {
+                    .x_stat_text {
                         white-space: normal;
                     }
                 }
@@ -74,10 +74,10 @@ $o-rightpanel-p-tiny: $o-rightpanel-p-small*0.5;
             }
         }
 
-        .o_rightpanel_header {
-            padding-left: $o-rightpanel-p;
-            padding-right: $o-rightpanel-p;
-            margin: 0 $o-rightpanel-p * -1;
+        .x_rightpanel_header {
+            padding-left: $x-rightpanel-p;
+            padding-right: $x-rightpanel-p;
+            margin: 0 $x-rightpanel-p * -1;
 
             @include media-breakpoint-down(md) {
                 cursor: pointer;
@@ -89,16 +89,16 @@ $o-rightpanel-p-tiny: $o-rightpanel-p-small*0.5;
         }
     }
 
-    .o_rightpanel_full_width {
-        margin: 0 $o-rightpanel-p * -1;
+    .x_rightpanel_full_width {
+        margin: 0 $x-rightpanel-p * -1;
 
         th, td {
             &:first-child {
-                padding-left: $o-rightpanel-p;
+                padding-left: $x-rightpanel-p;
             }
 
             &:last-child {
-                padding-right: $o-rightpanel-p;
+                padding-right: $x-rightpanel-p;
             }
         }
     }

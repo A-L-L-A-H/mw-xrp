@@ -5,8 +5,8 @@
             <attribute name="t-att-dir" add="request.env['res.lang']._lang_get_direction(request.env.lang)" separator=" "/>
         </xpath>
         <xpath expr="//div[@id='wrapwrap']" position="attributes">
-            <attribute name="t-attf-class" add="#{request.env['res.lang']._lang_get_direction(request.env.lang) == 'rtl' and 'o_rtl' or ''}" separator=" "/>
-            <attribute name="t-attf-class" add="#{'o_portal' if is_portal else ''}" separator=" "/>
+            <attribute name="t-attf-class" add="#{request.env['res.lang']._lang_get_direction(request.env.lang) == 'rtl' and 'x_rtl' or ''}" separator=" "/>
+            <attribute name="t-attf-class" add="#{'x_portal' if is_portal else ''}" separator=" "/>
         </xpath>
         <xpath expr="//div[@id='wrapwrap']/header/img" position="replace">
             <t t-cache="res_company">
@@ -32,9 +32,9 @@
             </t>
         </xpath>
         <xpath expr="//div[@id='wrapwrap']/main/t[@t-out='0']" position="before">
-            <div t-if="o_portal_fullwidth_alert" class="container mt-3">
+            <div t-if="x_portal_fullwidth_alert" class="container mt-3">
                 <div class="alert alert-info alert-dismissible fade show d-print-none css_editable_mode_hidden">
-                    <t t-out="o_portal_fullwidth_alert"/>
+                    <t t-out="x_portal_fullwidth_alert"/>
                 </div>
             </div>
         </xpath>
@@ -64,7 +64,7 @@
 
     <!-- Added by another template so that it can be disabled if needed -->
     <template id="footer_language_selector" inherit_id="portal.frontend_layout" name="Footer Language Selector">
-        <xpath expr="//*[hasclass('o_footer_copyright_name')]" position="after">
+        <xpath expr="//*[hasclass('x_footer_copyright_name')]" position="after">
             <t id="language_selector_call" t-call="portal.language_selector">
                 <t t-set="_div_classes" t-value="(_div_classes or '') + ' dropup'"/>
             </t>
@@ -116,11 +116,11 @@
            t-nocache-_link_class="_link_class"
            t-nocache-_dropdown_menu_class="_dropdown_menu_class">
             <t t-set="is_connected" t-value="not user_id._is_public()"/>
-            <li t-if="is_connected" t-attf-class="#{_item_class} o_no_autohide_item">
+            <li t-if="is_connected" t-attf-class="#{_item_class} x_no_autohide_item">
                 <a href="#" role="button" data-bs-toggle="dropdown" t-attf-class="#{'' if _no_caret else 'dropdown-toggle'} btn #{_link_class}">
                     <t t-if="_avatar">
                         <t t-set="avatar_source" t-value="image_data_uri(user_id.avatar_256)"/>
-                        <img t-att-src="avatar_source" t-attf-class="rounded-circle o_object_fit_cover #{_avatar_class}" width="24" height="24" alt="" loading="eager"/>
+                        <img t-att-src="avatar_source" t-attf-class="rounded-circle x_object_fit_cover #{_avatar_class}" width="24" height="24" alt="" loading="eager"/>
                     </t>
                     <div t-if="_icon" t-attf-class="#{_icon_wrap_class}">
                         <i t-attf-class="fa fa-1x fa-fw fa-user #{_icon_class}"/>
@@ -128,11 +128,11 @@
                     <span t-if="_user_name" t-attf-class="#{_user_name_class}" t-esc="user_id.name[:23] + '...' if user_id.name and len(user_id.name) &gt; 25 else user_id.name"/>
                 </a>
                 <div t-attf-class="dropdown-menu js_usermenu #{_dropdown_menu_class}" role="menu">
-                    <a groups="base.group_user" href="/web" role="menuitem" class="dropdown-item ps-3" id="o_backend_user_dropdown_link">
+                    <a groups="base.group_user" href="/web" role="menuitem" class="dropdown-item ps-3" id="x_backend_user_dropdown_link">
                         <i class="fa fa-fw fa-th me-1 small text-primary"/> Apps
                     </a>
-                    <div id="o_logout_divider" class="dropdown-divider"/>
-                    <a t-attf-href="/web/session/logout?redirect=/" role="menuitem" id="o_logout" class="dropdown-item ps-3">
+                    <div id="x_logout_divider" class="dropdown-divider"/>
+                    <a t-attf-href="/web/session/logout?redirect=/" role="menuitem" id="x_logout" class="dropdown-item ps-3">
                         <i class="fa fa-fw fa-sign-out me-1 small text-primary"/> Logout
                     </a>
                 </div>
@@ -141,7 +141,7 @@
     </template>
 
     <template id="portal_breadcrumbs" name="Portal Breadcrumbs">
-        <ol t-if="page_name != 'home'" class="o_portal_submenu breadcrumb mb-0 flex-grow-1 px-0">
+        <ol t-if="page_name != 'home'" class="x_portal_submenu breadcrumb mb-0 flex-grow-1 px-0">
             <li class="breadcrumb-item ms-1"><a href="/my/home" aria-label="Home" title="Home"><i class="fa fa-home"/></a></li>
             <li t-if="page_name == 'my_details'" class="breadcrumb-item">Details</li>
         </ol>
@@ -160,13 +160,13 @@
         <t t-call="portal.frontend_layout">
             <t t-set="is_portal" t-value="True"/>
 
-            <div t-if="not no_breadcrumbs and not my_details and not breadcrumbs_searchbar" class="o_portal container mt-3">
+            <div t-if="not no_breadcrumbs and not my_details and not breadcrumbs_searchbar" class="x_portal container mt-3">
                 <div class="d-flex justify-content-between align-items-center">
                     <t t-call="portal.portal_breadcrumbs"/>
                     <t t-if="prev_record or next_record" t-call='portal.record_pager'/>
                 </div>
             </div>
-            <div id="wrap" class='o_portal_wrap'>
+            <div id="wrap" class='x_portal_wrap'>
                 <div class="container pt-3">
                     <t t-if="my_details">
                         <div class="wrapper col-12 d-flex flex-wrap justify-content-between align-items-center">
@@ -174,12 +174,12 @@
                             <button class="btn py-0 d-flex align-items-center gap-2 d-lg-none ms-auto"
                             data-bs-toggle="offcanvas"
                             data-bs-target="#accountOffCanvas">
-                                <img class="o_avatar rounded"
+                                <img class="x_avatar rounded"
                                 t-att-src="image_data_uri(user_id.partner_id.avatar_1024)" alt="Contact"/>
                             </button>
                         </div>
                         <div class="row justify-content-between">
-                            <div t-attf-class="o_portal_content col-12 col-lg-8 mb-5">
+                            <div t-attf-class="x_portal_content col-12 col-lg-8 mb-5">
                                 <t t-out="0"/>
                             </div>
                             <div class="d-none d-lg-flex justify-content-end col-lg-4">
@@ -207,7 +207,7 @@
             <li t-nocache="Profile session and user group can change unrelated to parent caches."
                 t-nocache-_item_class="_item_class"
                 t-nocache-_link_class="_link_class"
-                groups="base.group_public" t-attf-class="#{_item_class} o_no_autohide_item">
+                groups="base.group_public" t-attf-class="#{_item_class} x_no_autohide_item">
                 <a t-attf-href="/web/login" t-attf-class="#{_link_class}">Sign in<span t-if="request.session.profile_session" class="text-danger fa fa-circle"/></a>
             </li>
         </xpath>
@@ -222,15 +222,15 @@
     <template id="portal_my_home" name="My Portal">
         <t t-call="portal.portal_layout">
             <t t-set="my_details" t-value="True"/>
-            <div class="o_portal_my_home">
+            <div class="x_portal_my_home">
                 <div class="oe_structure" id="oe_structure_portal_my_home_1"/>
-                <div class="o_portal_docs row g-2">
-                    <div class="o_portal_doc_spinner spinner-border text-o-color-2 align-self-center mt-5"/>
-                    <div t-if="portal_alert_category_enable" class="o_portal_category row g-2 mt-3" id="portal_alert_category"/>
-                    <div t-if="portal_client_category_enable" class="o_portal_category row g-2 mt-3" id="portal_client_category"/>
-                    <div t-if="portal_service_category_enable" class="o_portal_category row g-2 mt-3" id="portal_service_category"/>
-                    <div t-if="portal_vendor_category_enable" class="o_portal_category row g-2 mt-3" id="portal_vendor_category"/>
-                    <div class="o_portal_category row g-2 mt-3" id="portal_common_category">
+                <div class="x_portal_docs row g-2">
+                    <div class="x_portal_doc_spinner spinner-border text-x-color-2 align-self-center mt-5"/>
+                    <div t-if="portal_alert_category_enable" class="x_portal_category row g-2 mt-3" id="portal_alert_category"/>
+                    <div t-if="portal_client_category_enable" class="x_portal_category row g-2 mt-3" id="portal_client_category"/>
+                    <div t-if="portal_service_category_enable" class="x_portal_category row g-2 mt-3" id="portal_service_category"/>
+                    <div t-if="portal_vendor_category_enable" class="x_portal_category row g-2 mt-3" id="portal_vendor_category"/>
+                    <div class="x_portal_category row g-2 mt-3" id="portal_common_category">
                         <t t-call="portal.portal_docs_entry" t-if="False"/>
                         <t t-call="portal.portal_docs_entry">
                             <t t-set="icon" t-value="'/portal/static/src/img/portal-connection.svg'"/>
@@ -247,9 +247,9 @@
     </template>
 
     <template id="portal_docs_entry" name="My Portal Docs Entry">
-        <div t-att-class="'o_portal_index_card ' +  ('' if config_card else 'd-none ') + ('col-12 order-0' if show_count else 'col-md-6 order-2')">
+        <div t-att-class="'x_portal_index_card ' +  ('' if config_card else 'd-none ') + ('col-12 order-0' if show_count else 'col-md-6 order-2')">
             <a t-att-href="url" t-att-title="title" t-attf-class="d-flex justify-content-start gap-2 gap-md-3 align-items-center py-3 pe-2 px-md-3 h-100 rounded text-decoration-none text-reset #{bg_color if bg_color else 'text-bg-light'}">
-                <div t-if="icon" class="o_portal_icon align-self-start">
+                <div t-if="icon" class="x_portal_icon align-self-start">
                     <img t-attf-src="#{icon}"/>
                 </div>
                 <div>
@@ -268,18 +268,18 @@
 
     <template id="portal_table" name="My Portal Table">
         <div t-attf-class="table-responsive border-0 #{classes if classes else ''}">
-            <table class="o_list_table position-relative table table-sm o_list_table_ungrouped table-striped o_portal_my_doc_table mb-0">
+            <table class="x_list_table position-relative table table-sm x_list_table_ungrouped table-striped x_portal_my_doc_table mb-0">
                 <t t-out="0"/>
             </table>
         </div>
-        <div t-if="pager" class="o_portal_pager d-flex justify-content-center my-3">
+        <div t-if="pager" class="x_portal_pager d-flex justify-content-center my-3">
             <t t-call="portal.pager"/>
         </div>
     </template>
 
     <template id="portal_record_sidebar" name="My Portal Record Sidebar">
         <div t-attf-class="#{classes}">
-            <div class="o_portal_sidebar_content d-lg-inline-block mb-4 mb-lg-0 p-3 p-lg-0" id="sidebar_content">
+            <div class="x_portal_sidebar_content d-lg-inline-block mb-4 mb-lg-0 p-3 p-lg-0" id="sidebar_content">
                 <div t-if="title" class="position-relative d-flex align-items-center justify-content-md-center justify-content-lg-between flex-wrap gap-2">
                     <t t-out="title"/>
                 </div>
@@ -307,13 +307,13 @@
         :param string filterby : name of the filter criteria
         :param default_url : the base url of the pages (like '/my/orders')
         :param boolean breadcrumbs_searchbar : set to True to show breadcrumbs rather than the title
-        :param boolean o_portal_search_panel : set to True to active the input search
+        :param boolean x_portal_search_panel : set to True to active the input search
         :param html $0 : content of the t-call
         :param title : bavbar title
         :param classes : navbar classes
     -->
     <template id="portal_searchbar" name="Portal Search Bar">
-        <nav t-attf-class="navbar navbar-expand-lg flex-wrap mb-4 p-0 o_portal_navbar {{classes if classes else ''}}">
+        <nav t-attf-class="navbar navbar-expand-lg flex-wrap mb-4 p-0 x_portal_navbar {{classes if classes else ''}}">
             <!--  Navbar breadcrumb or title  -->
             <t t-if="breadcrumbs_searchbar">
                 <t t-call="portal.portal_breadcrumbs"/>
@@ -321,12 +321,12 @@
             <span t-else="" class="navbar-brand mb-0 h1 me-auto" t-esc="title or 'No title'"/>
 
             <!--  Collapse button -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#o_portal_navbar_content" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle filters">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#x_portal_navbar_content" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle filters">
                 <span class="fa fa-fw fa-bars"/>
             </button>
 
             <!--  Collapsable content  -->
-            <div class="collapse navbar-collapse flex-wrap-reverse justify-content-end gap-3" id="o_portal_navbar_content">
+            <div class="collapse navbar-collapse flex-wrap-reverse justify-content-end gap-3" id="x_portal_navbar_content">
                 <div class="nav flex-column flex-sm-row gap-2 ms-auto p-0 mb-3 mb-lg-0 mt-1 mt-lg-0">
                     <div t-if="searchbar_sortings">
                         <span class="small me-1 navbar-text">Sort By:</span>
@@ -378,7 +378,7 @@
                     </div>
                     <t t-out="0"/>
                 </div>
-                <form t-if="searchbar_inputs" class="o_portal_search_panel col-md-5 col-xl-4 ms-lg-2">
+                <form t-if="searchbar_inputs" class="x_portal_search_panel col-md-5 col-xl-4 ms-lg-2">
                     <div class="input-group w-100">
                         <button type="button" class="btn btn-secondary border-end dropdown-toggle" data-bs-toggle="dropdown"/>
                         <div class="dropdown-menu dropdown-menu-end" role="menu">
@@ -390,7 +390,7 @@
                             </t>
                         </div>
                         <input type="text" class="form-control" placeholder="Search" t-att-value='search' name="search"/>
-                        <button class="btn btn-secondary o_wait_lazy_js" type="submit">
+                        <button class="btn btn-secondary x_wait_lazy_js" type="submit">
                             <span class="oi oi-search"/>
                         </button>
                     </div>
@@ -411,7 +411,7 @@
     </template>
 
     <template id="portal_contact" name="Contact">
-        <div class="o_portal_contact_details mb-5">
+        <div class="x_portal_contact_details mb-5">
             <h4>Your contact</h4>
             <hr class="mt-1 mb0"/>
             <h6 class="mb-1"><b t-esc="sales_user.name"/></h6>
@@ -443,17 +443,17 @@
                 <br/>Please contact us directly for that operation.
             </small>
         </div>
-        <div t-attf-class="mb-3 #{error.get('name') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('name') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label" for="name">Name</label>
             <input type="text" name="name" t-attf-class="form-control #{error.get('name') and 'is-invalid' or ''}" t-att-value="name or partner.name" />
         </div>
-        <div t-attf-class="mb-3 #{error.get('email') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('email') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label" for="email">Email</label>
             <input type="email" name="email" t-attf-class="form-control #{error.get('email') and 'is-invalid' or ''}" t-att-value="email or partner.email" />
         </div>
 
         <div class="clearfix" />
-        <div t-attf-class="mb-1 #{error.get('company_name') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-1 #{error.get('company_name') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label label-optional" for="company_name">Company Name</label>
             <!-- The <input> use "disabled" attribute to avoid sending an unauthorized value on form submit.
                  The user might not have rights to change company_name but should still be able to see it.
@@ -463,7 +463,7 @@
                 Changing company name is not allowed once document(s) have been issued for your account. Please contact us directly for this operation.
             </small>
         </div>
-        <div t-attf-class="mb-1 #{error.get('vat') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-1 #{error.get('vat') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label label-optional" for="vat">VAT Number</label>
             <!-- The <input> use "disabled" attribute to avoid sending an unauthorized value on form submit.
                  The user might not have rights to change company_name but should still be able to see it.
@@ -471,25 +471,25 @@
             <input type="text" name="vat" t-attf-class="form-control #{error.get('vat') and 'is-invalid' or ''}" t-att-value="vat or partner.vat" t-att-disabled="None if partner_can_edit_vat else '1'" />
             <small t-if="not partner_can_edit_vat" class="form-text text-muted d-block d-xl-none">Changing VAT number is not allowed once document(s) have been issued for your account. Please contact us directly for this operation.</small>
         </div>
-        <div t-attf-class="mb-3 #{error.get('phone') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('phone') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label" for="phone">Phone</label>
             <input type="tel" name="phone" t-attf-class="form-control #{error.get('phone') and 'is-invalid' or ''}" t-att-value="phone or partner.phone" />
         </div>
 
         <div class="clearfix" />
-        <div t-attf-class="mb-3 #{error.get('street') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('street') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label" for="street">Street</label>
             <input type="text" name="street" t-attf-class="form-control #{error.get('street') and 'is-invalid' or ''}" t-att-value="street or partner.street"/>
         </div>
-        <div t-attf-class="mb-3 #{error.get('city') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('city') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label" for="city">City</label>
             <input type="text" name="city" t-attf-class="form-control #{error.get('city') and 'is-invalid' or ''}" t-att-value="city or partner.city" />
         </div>
-        <div t-attf-class="mb-3 #{error.get('zip') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('zip') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label label-optional" for="zipcode">Zip / Postal Code</label>
             <input type="text" name="zipcode" t-attf-class="form-control #{error.get('zip') and 'is-invalid' or ''}" t-att-value="zipcode or partner.zip" />
         </div>
-        <div t-attf-class="mb-3 #{error.get('country_id') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('country_id') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label" for="country_id">Country</label>
             <select name="country_id" t-attf-class="form-select #{error.get('country_id') and 'is-invalid' or ''}" t-att-disabled="None if partner_can_edit_vat else '1'">
                 <option value="">Country...</option>
@@ -501,7 +501,7 @@
             </select>
             <small t-if="not partner_can_edit_vat" class="form-text text-muted d-block d-xl-none">Changing the country is not allowed once document(s) have been issued for your account. Please contact us directly for this operation.</small>
         </div>
-        <div t-attf-class="mb-3 #{error.get('state_id') and 'o_has_error' or ''} col-xl-6">
+        <div t-attf-class="mb-3 #{error.get('state_id') and 'x_has_error' or ''} col-xl-6">
             <label class="col-form-label label-optional" for="state_id">State / Province</label>
             <select name="state_id" t-attf-class="form-select #{error.get('state_id') and 'is-invalid' or ''}">
                 <option value="">select...</option>
@@ -518,7 +518,7 @@
         <t t-call="portal.portal_layout">
             <t t-set="additional_title">Contact Details</t>
             <form action="/my/account" method="post">
-                <div class="row o_portal_details">
+                <div class="row x_portal_details">
                     <div class="col-lg-8">
                         <div class="row">
                             <t t-call="portal.portal_my_details_fields"/>
@@ -539,7 +539,7 @@
     </template>
 
     <template id="portal_my_security">
-        <t t-call="portal.portal_layout"><div class="o_portal_security_body w-md-75 w-lg-50 pb-5">
+        <t t-call="portal.portal_layout"><div class="x_portal_security_body w-md-75 w-lg-50 pb-5">
             <t t-set="additional_title">Security</t>
             <t t-set="no_breadcrumbs" t-value="1"/>
             <div class="alert alert-danger" role="alert" t-if="get_error(errors)">
@@ -602,11 +602,11 @@
                 <h4>
                 Developer API Keys
                     <a href="/doc/developer/misc/api/external_api.html#api-keys" target="_blank">
-                        <i title="Documentation" class="fa fa-fw o_button_icon fa-info-circle"></i>
+                        <i title="Documentation" class="fa fa-fw x_button_icon fa-info-circle"></i>
                     </a>
                 </h4>
                 <div>
-                    <table class="table o_main_table">
+                    <table class="table x_main_table">
                         <thead>
                             <tr>
                                 <th>Description</th>
@@ -622,7 +622,7 @@
                                     <td><span t-field="key.scope"/></td>
                                     <td><span t-field="key.create_date"/></td>
                                     <td>
-                                        <i class="fa fa-trash text-danger o_portal_remove_api_key" type="button" t-att-id="key.id"/>
+                                        <i class="fa fa-trash text-danger x_portal_remove_api_key" type="button" t-att-id="key.id"/>
                                     </td>
                                 </tr>
                             </t>
@@ -630,7 +630,7 @@
                     </table>
                 </div>
                 <div>
-                    <button type="submit" class="btn btn-secondary o_portal_new_api_key">New API Key</button>
+                    <button type="submit" class="btn btn-secondary x_portal_new_api_key">New API Key</button>
                 </div>
             </section>
             <section name="portal_deactivate_account" groups="base.group_portal">
@@ -729,7 +729,7 @@
     </template>
 
     <template id="my_account_link" name="Link to frontend portal" inherit_id="portal.user_dropdown">
-        <xpath expr="//*[@id='o_logout_divider']" position="before">
+        <xpath expr="//*[@id='x_logout_divider']" position="before">
             <a href="/my/home" role="menuitem" class="dropdown-item ps-3">
                 <i class="fa fa-fw fa-id-card-o me-1 small text-primary"/> My Account
             </a>
@@ -752,7 +752,7 @@
     -->
     <template id="message_thread">
         <div id="discussion" data-anchor="true"
-            class="d-print-none o_portal_chatter o_not_editable p-0"
+            class="d-print-none x_portal_chatter x_not_editable p-0"
             t-att-data-token="token"
             t-att-data-res_model="object._name"
             t-att-data-pid="pid"
@@ -798,7 +798,7 @@
     <template id="portal_sidebar" name="Sidebar">
         <t t-call="portal.portal_layout">
             <body data-bs-spy="scroll" data-target=".navspy" data-offset="50">
-                <div class="container o_portal_sidebar"></div>
+                <div class="container x_portal_sidebar"></div>
                 <div class="oe_structure mb32" id="oe_structure_portal_sidebar_1"/>
             </body>
         </t>
@@ -810,18 +810,18 @@
         </div>
         <div t-attf-class="{{'offcanvas-body' if isOffcanvas else 'mt-3'}}">
             <div class="d-flex justify-content-start align-items-center gap-3 mb-4">
-                <img class="o_portal_contact_img rounded o_object_fit_cover" t-att-src="image_data_uri(user_id.partner_id.avatar_128)" alt="Contact" width="50"/>
+                <img class="x_portal_contact_img rounded x_object_fit_cover" t-att-src="image_data_uri(user_id.partner_id.avatar_128)" alt="Contact" width="50"/>
                 <div class="d-flex flex-column justify-content-center">
                     <h5 class="mb-0" t-out="user_id.name"/>
                     <p class="mb-0 text-muted" t-out="user_id.company_name"/>
                 </div>
             </div>
-            <div class="o_portal_my_details">
+            <div class="x_portal_my_details">
                 <div t-field="user_id.partner_id" t-options='{"widget": "contact", "fields": ["email", "phone", "address"]}'/>
             </div>
             <a role="button" href="/my/account" class="btn btn-link p-0 mt-3"><i class="fa fa-pencil"/> Edit information</a>
             <hr t-if="sales_user"/>
-            <div class="o_my_contact" t-if="sales_user">
+            <div class="x_my_contact" t-if="sales_user">
                 <t t-call="portal.portal_contact"/>
             </div>
         </div>

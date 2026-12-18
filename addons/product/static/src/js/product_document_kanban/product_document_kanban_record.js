@@ -18,7 +18,7 @@ export class ProductDocumentKanbanRecord extends KanbanRecord {
     onGlobalClick(ev) {
         if (ev.target.closest(CANCEL_GLOBAL_CLICK)) {
             return;
-        } else if (ev.target.closest(".o_kanban_previewer")) {
+        } else if (ev.target.closest(".x_kanban_previewer")) {
             const attachment = this.store.Attachment.insert({
                 id: this.props.record.data.ir_attachment_id[0],
                 filename: this.props.record.data.name,

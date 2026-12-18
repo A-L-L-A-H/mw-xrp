@@ -15,12 +15,12 @@
 }
 
 .select2-drop-mask {
-    background-color: $o-view-background-color;
+    background-color: $x-view-background-color;
 }
 
 .select2-drop {
     background-color: $dropdown-bg;
-    color: $o-main-text-color;
+    color: $x-main-text-color;
 }
 
 .select2-container:not(.select2-dropdown-open) .select2-choice .select2-arrow {
@@ -54,14 +54,14 @@ html[dir="rtl"] .select2-search input {
 }
 
 .select2-results .select2-highlighted {
-    background: $o-brand-primary;
+    background: $x-brand-primary;
     color: var(--select2__resultsHighlighted-color, #fff);
 }
 
 .select2-results {
     .select2-no-results, .select2-searching, .select2-ajax-error, .select2-selection-limit {
         background: $dropdown-bg;
-        color: $o-main-text-color;
+        color: $x-main-text-color;
     }
 }
 

@@ -11,7 +11,7 @@ import paymentDemoMixin from '@payment_demo/js/payment_demo_mixin';
 
 paymentExpressCheckoutForm.include({
     events: Object.assign({}, publicWidget.Widget.prototype.events, {
-        'click button[name="o_payment_submit_button"]': '_initiateExpressPayment',
+        'click button[name="x_payment_submit_button"]': '_initiateExpressPayment',
     }),
 
     // #=== WIDGET LIFECYCLE ===#
@@ -21,7 +21,7 @@ paymentExpressCheckoutForm.include({
      */
     start: async function () {
         await this._super(...arguments);
-        document.querySelector('[name="o_payment_submit_button"]')?.removeAttribute('disabled');
+        document.querySelector('[name="x_payment_submit_button"]')?.removeAttribute('disabled');
         this.rpc = this.bindService('rpc');
         this._initiateExpressPayment = debounce(this._initiateExpressPayment, 500, true);
     },
@@ -40,22 +40,22 @@ paymentExpressCheckoutForm.include({
         ev.preventDefault();
 
         const shippingInformationRequired = document.querySelector(
-            '[name="o_payment_express_checkout_form"]'
+            '[name="x_payment_express_checkout_form"]'
         ).dataset.shippingInfoRequired;
         const providerId = ev.target.parentElement.dataset.providerId;
         let expressShippingAddress = {};
         if (shippingInformationRequired){
             const shippingInfo = document.querySelector(
-                `#o_payment_demo_shipping_info_${providerId}`
+                `#x_payment_demo_shipping_info_${providerId}`
             );
             expressShippingAddress =  {
-                'name': shippingInfo.querySelector('#o_payment_demo_shipping_name').value,
-                'email': shippingInfo.querySelector('#o_payment_demo_shipping_email').value,
-                'street': shippingInfo.querySelector('#o_payment_demo_shipping_address').value,
-                'street2': shippingInfo.querySelector('#o_payment_demo_shipping_address2').value,
-                'zip': shippingInfo.querySelector('#o_payment_demo_shipping_zip').value,
-                'city': shippingInfo.querySelector('#o_payment_demo_shipping_city').value,
-                'country': shippingInfo.querySelector('#o_payment_demo_shipping_country').value,
+                'name': shippingInfo.querySelector('#x_payment_demo_shipping_name').value,
+                'email': shippingInfo.querySelector('#x_payment_demo_shipping_email').value,
+                'street': shippingInfo.querySelector('#x_payment_demo_shipping_address').value,
+                'street2': shippingInfo.querySelector('#x_payment_demo_shipping_address2').value,
+                'zip': shippingInfo.querySelector('#x_payment_demo_shipping_zip').value,
+                'city': shippingInfo.querySelector('#x_payment_demo_shipping_city').value,
+                'country': shippingInfo.querySelector('#x_payment_demo_shipping_country').value,
             };
             // Call the shipping address update route to fetch the shipping options.
             const availableCarriers = await this.rpc(
@@ -75,7 +75,7 @@ paymentExpressCheckoutForm.include({
         }
         await jsonrpc(
             document.querySelector(
-                '[name="o_payment_express_checkout_form"]'
+                '[name="x_payment_express_checkout_form"]'
             ).dataset['expressCheckoutRoute'],
             {
                 'shipping_address': expressShippingAddress,

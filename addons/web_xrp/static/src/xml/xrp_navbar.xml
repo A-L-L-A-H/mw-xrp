@@ -12,10 +12,10 @@
 <templates id="template" xml:space="preserve">
 
     <t t-inherit="web.NavBar" t-inherit-mode="extension" owl="1">
-        <xpath expr="//*[hasclass('o_main_navbar')]" position="inside">
+        <xpath expr="//*[hasclass('x_main_navbar')]" position="inside">
             <a t-if="!currentApp"
                href="/web"
-               class="o_xrp_wordmark d-none d-md-flex align-items-center"
+               class="x_xrp_wordmark d-none d-md-flex align-items-center"
                title="XRP">
                 <img class="xrp-wordmark"
                      src="/web/static/img/xrp_logo_dark.svg"

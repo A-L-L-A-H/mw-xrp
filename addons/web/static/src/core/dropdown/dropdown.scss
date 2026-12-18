@@ -1,6 +1,6 @@
 // = New Owl Dropdown specific rules
 // -----------------------------------------------------------------------------
-.o-dropdown {
+.x-dropdown {
   &--menu {
     // Makes sure the dropdown menus are already in a
     // fixed position before the positioning computations begin.
@@ -8,7 +8,7 @@
     margin-top: var(--Dropdown_menu-margin-y, #{map-get($spacers, 1)});
     margin-bottom: var(--Dropdown_menu-margin-y, #{map-get($spacers, 1)});
 
-    &.o-dropdown--menu-submenu {
+    &.x-dropdown--menu-submenu {
       --Dropdown_menu-margin-y: 0;
     }
 
@@ -28,18 +28,18 @@
     }
 
     // Correctly align sub dropdowns items with its parent's
-    .o-dropdown > .o-dropdown--menu {
+    .x-dropdown > .x-dropdown--menu {
       // the value comes from bootstrap's ".dropdown-menu" padding and border style
-      --o-dropdown--submenu-margin: calc(-.5rem - 1px);
-      margin-top: var(--o-dropdown--submenu-margin);
-      margin-bottom: var(--o-dropdown--submenu-margin);
+      --x-dropdown--submenu-margin: calc(-.5rem - 1px);
+      margin-top: var(--x-dropdown--submenu-margin);
+      margin-bottom: var(--x-dropdown--submenu-margin);
     }
   }
   /*!rtl:begin:ignore*/
-  &.dropup > .o-dropdown--menu,
-  &.dropdown > .o-dropdown--menu,
-  &.dropstart > .o-dropdown--menu,
-  &.dropend > .o-dropdown--menu {
+  &.dropup > .x-dropdown--menu,
+  &.dropdown > .x-dropdown--menu,
+  &.dropstart > .x-dropdown--menu,
+  &.dropend > .x-dropdown--menu {
     // Also makes sure that left/right stuffs are not polluted
     // by bootstrap rules processed by rtlcss
     left: auto;
@@ -65,7 +65,7 @@
     &.dropdown-item {
       &::after, &::before {
         // Changes the placement of bootstrap dropdown carets for subdropdowns
-        @include o-position-absolute($right: 0, $top: 0);
+        @include x-position-absolute($right: 0, $top: 0);
         transform: translate(-.6em, .6em) #{"/*rtl:translate(.6em, .6em) scaleX(-1)*/"};
       }
     }

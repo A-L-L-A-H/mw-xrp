@@ -139,7 +139,7 @@ export class PropertyTags extends Component {
                             {
                                 value: { toCreate: true, value: request },
                                 label: _t('Create "%s"', request),
-                                classList: "o_field_property_dropdown_add",
+                                classList: "x_field_property_dropdown_add",
                             },
                         ];
                     }

@@ -19,7 +19,7 @@
                 }
             </field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Create a new lead
                 </p><p>
                     Use leads if you need a qualification step before creating an
@@ -46,7 +46,7 @@
                 }
             </field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_smiling_face">
+                <p class="x_view_nocontent_smiling_face">
                     Create a new lead
                 </p><p>
                     XRP helps you keep track of your sales pipeline to follow
@@ -182,8 +182,8 @@
                     <field name="assignment_auto_enabled" invisible="1"/>
                     <field name="lead_all_assigned_month_exceeded" invisible="1"/>
                     <div colspan="2">
-                        <div class="o_crm_lead_all_assigned_month_exceeded" invisible="not lead_all_assigned_month_exceeded"/>
-                        <div class="o_crm_lead_month_assignment text-muted" invisible="not assignment_enabled">
+                        <div class="x_crm_lead_all_assigned_month_exceeded" invisible="not lead_all_assigned_month_exceeded"/>
+                        <div class="x_crm_lead_month_assignment text-muted" invisible="not assignment_enabled">
                             <i class="fa fa-info-circle me-2" title="Assigned Lead Count"/>
                             <field name="lead_all_assigned_month_count" class="oe_inline"/><span> leads assigned this month
                             on a maximum of </span><field name="assignment_max" class="oe_inline"/>
@@ -252,7 +252,7 @@
                         <field name="use_leads"/>
                     </xpath>
 
-                    <xpath expr="//div[hasclass('o_primary')]" position="after">
+                    <xpath expr="//div[hasclass('x_primary')]" position="after">
                         <div t-if="record.alias_name.value and record.alias_domain.value">
                             <span t-translation="off"><i class="fa fa-envelope-o" aria-label="Leads" title="Leads" role="img"></i>&amp;nbsp; <field name="alias_id"/></span>
                         </div>
@@ -294,7 +294,7 @@
                         </div>
                     </xpath>
 
-                    <xpath expr="//div[hasclass('o_kanban_manage_view')]/h5[hasclass('o_kanban_card_manage_title')]" position="after">
+                    <xpath expr="//div[hasclass('x_kanban_manage_view')]/h5[hasclass('x_kanban_card_manage_title')]" position="after">
                         <div t-if="record.use_leads.raw_value" groups="crm.group_use_lead">
                             <a name="%(crm_case_form_view_salesteams_lead)d" type="action">
                                 Leads
@@ -307,7 +307,7 @@
                         </div>
                     </xpath>
 
-                    <xpath expr="//div[hasclass('o_kanban_manage_new')]/h5[hasclass('o_kanban_card_manage_title')]" position="after">
+                    <xpath expr="//div[hasclass('x_kanban_manage_new')]/h5[hasclass('x_kanban_card_manage_title')]" position="after">
                         <div t-if="record.use_leads.raw_value" groups="crm.group_use_lead">
                             <a name="%(crm_lead_action_open_lead_form)d" type="action">
                                 Leads
@@ -320,7 +320,7 @@
                         </div>
                     </xpath>
 
-                    <xpath expr="//div[hasclass('o_kanban_manage_reports')]/h5[hasclass('o_kanban_card_manage_title')]" position="after">
+                    <xpath expr="//div[hasclass('x_kanban_manage_reports')]/h5[hasclass('x_kanban_card_manage_title')]" position="after">
                         <div t-if="record.use_leads.raw_value" groups="crm.group_use_lead">
                             <a name="%(action_report_crm_lead_salesteam)d" type="action">
                                 Leads
@@ -333,7 +333,7 @@
                         </div>
                     </xpath>
 
-                    <xpath expr="//div[hasclass('o_kanban_manage_reports')]/div[@name='o_team_kanban_report_separator']" position="after">
+                    <xpath expr="//div[hasclass('x_kanban_manage_reports')]/div[@name='x_team_kanban_report_separator']" position="after">
                         <div t-if="record.use_opportunities.raw_value">
                             <a name="%(crm.crm_activity_report_action_team)d" type="action">
                                 Activities

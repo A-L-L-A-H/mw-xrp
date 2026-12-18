@@ -1,27 +1,27 @@
-.popover .o-discuss-GifPicker {
+.popover .x-discuss-GifPicker {
     width: 285px;
     height: 350px;
 }
 
-.o-discuss-GifPicker {
-    --o-gif-picker-active: #{$gray-200};
-    .o-active {
-        background-color: var(--o-gif-picker-active) !important;
+.x-discuss-GifPicker {
+    --x-gif-picker-active: #{$gray-200};
+    .x-active {
+        background-color: var(--x-gif-picker-active) !important;
     }
 }
 
-.o-discuss-GifPickerCategory-img {
+.x-discuss-GifPickerCategory-img {
     object-fit: cover;
 }
 
-.o-discuss-GifPicker-noFavoritesIcon {
+.x-discuss-GifPicker-noFavoritesIcon {
     color: $yellow;
     filter: grayscale(0.25);
 }
 
-.o-discuss-Gif {
-    .o-starred {
-        color: $o-main-favorite-color !important;
+.x-discuss-Gif {
+    .x-starred {
+        color: $x-main-favorite-color !important;
     }
 
     &:hover i {
@@ -29,6 +29,6 @@
     }
 }
 
-.o-discuss-GifPicker-error {
+.x-discuss-GifPicker-error {
     font-size: 5rem;
 }

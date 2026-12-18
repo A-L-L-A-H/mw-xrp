@@ -1,6 +1,6 @@
 /** @xrp-module **/
 
-import { helpers } from "@xrp/o-spreadsheet";
+import { helpers } from "@xrp/x-spreadsheet";
 
 const { createCurrencyFormat } = helpers;
 

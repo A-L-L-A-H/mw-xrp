@@ -7,13 +7,13 @@
             <t t-set="survey_form_readonly" t-value="true"/>
             <t t-if="answer.test_entry" t-call="survey.survey_button_form_view" />
             <div class="wrap">
-                <div class="o_survey_print o_container_small">
+                <div class="x_survey_print x_container_small">
                     <div class='py-5 mt32'>
                         <h1><span t-field='survey.title' class="text-break"/></h1>
                         <t t-if="survey.description"><div t-field='survey.description' class="oe_no_empty text-break"/></t>
                         <t t-if="review" t-call="survey.survey_button_retake"/>
                     </div>
-                    <div t-if="graph_data" class="o_survey_result p-4 col-12 row">
+                    <div t-if="graph_data" class="x_survey_result p-4 col-12 row">
                         <div t-if="survey.page_ids" class="survey_graph col-lg-6 d-none d-md-block"
                                 data-graph-type="by_section"
                                 t-att-data-graph-data="graph_data">
@@ -33,7 +33,7 @@
                                             (any(q in questions_to_display for q in question.question_ids)
                                             or not is_html_empty(question.description))">
                                     <hr t-if="question != survey.page_ids[0]" />
-                                    <div class="o_page_header mb-5">
+                                    <div class="x_page_header mb-5">
                                         <h1 t-field='question.title' class="text-break fs-2" />
                                         <div t-if="question.description" t-field='question.description' class="oe_no_empty"/>
                                     </div>
@@ -53,9 +53,9 @@
                                                 <t t-if="answer_line.skipped">
                                                     <!-- question was skipped, display an orange block with the text "Skipped" in place of the answer -->
                                                     <div class="row g-0">
-                                                        <div class="col-12 col-md-6 col-lg-4 rounded ps-4 o_survey_question_skipped">
+                                                        <div class="col-12 col-md-6 col-lg-4 rounded ps-4 x_survey_question_skipped">
                                                             <input type="text"
-                                                                t-attf-class="form-control fst-italic o_survey_question_{{question.question_type}} bg-transparent rounded-0 p-0" value="Skipped"/>
+                                                                t-attf-class="form-control fst-italic x_survey_question_{{question.question_type}} bg-transparent rounded-0 p-0" value="Skipped"/>
                                                         </div>
                                                     </div>
                                                 </t>
@@ -70,7 +70,7 @@
                                                 </t>
                                                 <t t-else="">
                                                     <t t-if="question.question_type == 'text_box'" t-call="survey.question_text_box"/>
-                                                    <t t-if="question.question_type == 'char_box'" class="o_survey_print o_survey_comment_container p-0">
+                                                    <t t-if="question.question_type == 'char_box'" class="x_survey_print x_survey_comment_container p-0">
                                                         <span t-out="answer_lines[0].value_char_box or None"/>
                                                     </t>
                                                     <t t-if="question.question_type == 'numerical_box'" t-call="survey.question_numerical_box"/>
@@ -107,14 +107,14 @@
                                             <t t-if="answer_lines">
                                                 <t t-if="answer_lines[0].skipped">
                                                     <div class="row g-0">
-                                                        <div class="col-12 o_survey_choice_question_skipped mt-1">
+                                                        <div class="col-12 x_survey_choice_question_skipped mt-1">
                                                             This question was skipped
                                                         </div>
                                                     </div>
                                                 </t>
                                             </t>
                                         </t>
-                                        <div class="o_survey_question_error overflow-hidden border-0 py-0 px-3 alert alert-danger" role="alert"></div>
+                                        <div class="x_survey_question_error overflow-hidden border-0 py-0 px-3 alert alert-danger" role="alert"></div>
                                     </div>
                                 </t>
                             </t>

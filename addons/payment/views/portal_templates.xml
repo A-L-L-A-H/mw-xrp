@@ -4,7 +4,7 @@
     <!-- Integration of a conditional "Manage payment methods" link in /my -->
     <!-- This template is no more used and should be removed once portal is merged. -->
     <template id="payment.pay_meth_link" inherit_id="portal.side_content">
-          <!--<xpath expr="//div[hasclass('o_portal_my_details')]" position="inside">
+          <!--<xpath expr="//div[hasclass('x_portal_my_details')]" position="inside">
             <t t-set="partner" t-value="request.env.user.partner_id"/>
             <t t-set="providers_allowing_tokenization"
                t-value="request.env['payment.provider'].sudo()._get_compatible_providers(request.env.company.id, partner.id, 0., force_tokenization=True, is_validation=True)"/>
@@ -67,7 +67,7 @@
                                     <strong>Warning</strong> Make sure you are logged in as the
                                     correct partner before making this payment.
                                 </div>
-                                <div class="o_cc o_cc2 row row-cols-1 row-cols-md-2 mx-0 py-2 rounded">
+                                <div class="x_cc x_cc2 row row-cols-1 row-cols-md-2 mx-0 py-2 rounded">
                                     <t t-call="payment.summary_item">
                                         <t t-set="name" t-value="'amount'"/>
                                         <t t-set="label">Amount</t>
@@ -145,8 +145,8 @@
                     <!-- Portal breadcrumb -->
                     <t t-call="payment.portal_breadcrumb"/>
                     <!-- Status page -->
-                    <div name="o_payment_status" class="row justify-content-center my-3">
-                        <div name="o_payment_status_content"
+                    <div name="x_payment_status" class="row justify-content-center my-3">
+                        <div name="x_payment_status_content"
                              class="col-12 col-lg-8">
                             <!-- The content is generated in JavaScript -->
                         </div>
@@ -177,7 +177,7 @@
                                 <t t-call="payment.transaction_status"/>
                             </div>
                         </div>
-                        <div t-att-class="'o_cc o_cc2 row row-cols-1 mx-0 mb-3 py-2 rounded'
+                        <div t-att-class="'x_cc x_cc2 row row-cols-1 mx-0 mb-3 py-2 rounded'
                                           + (' row-cols-md-4' if show_pm else ' row-cols-md-3')"
                         >
                             <t t-call="payment.summary_item">
@@ -232,7 +232,7 @@
         <div class="row">
             <div class="col-md-6">
                 <ol class="breadcrumb px-0 mt16">
-                    <li id="o_payment_portal_home" class="breadcrumb-item">
+                    <li id="x_payment_portal_home" class="breadcrumb-item">
                         <a href="/my/home">
                             <i class="fa fa-home"
                                role="img"
@@ -248,7 +248,7 @@
 
     <template id="payment.summary_item">
         <!-- Parameters description:
-            - name: The summary item name that is suffixed to `o_payment_summary_` to create the id.
+            - name: The summary item name that is suffixed to `x_payment_summary_` to create the id.
             - label: The label that is displayed.
             - value: The value of the summary item.
             - options: The widget options to set.
@@ -257,13 +257,13 @@
         <t t-set="options" t-value="options or {'widget': 'string'}"/>
         <hr t-if="include_separator" class="d-md-none m-0 text-300 opacity-100"/>
         <div t-att-class="'col my-3 text-break'
-                          + (' o_payment_summary_separator' if include_separator else '')"
+                          + (' x_payment_summary_separator' if include_separator else '')"
         >
-            <label t-attf-for="o_payment_summary_{{name}}"
+            <label t-attf-for="x_payment_summary_{{name}}"
                    t-out="label"
                    class="d-block small text-muted"
             />
-            <span t-attf-id="o_payment_summary_{{name}}"
+            <span t-attf-id="x_payment_summary_{{name}}"
                   t-out="value"
                   t-options="options"
                   class="fs-5 fw-bold"
@@ -306,20 +306,20 @@
         </t>
 
         <t t-if="is_html_empty(status_message)" t-set="status_message" t-value="''"/>
-        <t t-set="o_payment_status_alert_class"
+        <t t-set="x_payment_status_alert_class"
            t-value="'alert alert-'+ alert_style +' d-flex gap-3'"
         />
 
         <div t-if="status_message or tx.state_message"
-             name="o_payment_status_alert"
-             t-attf-class="{{o_payment_status_alert_class}}"
+             name="x_payment_status_alert"
+             t-attf-class="{{x_payment_status_alert_class}}"
         >
-            <div id="o_payment_status_icon">
+            <div id="x_payment_status_icon">
                 <i t-attf-class="fa fa-{{'check' if alert_style == 'success' else 'info-circle'
                                  if alert_style == 'info' else 'exclamation-triangle'}}"
                 />
             </div>
-            <div id="o_payment_status_message" class="w-100">
+            <div id="x_payment_status_message" class="w-100">
                 <h5 t-if="status_heading" t-out="status_heading" class="alert-heading mb-0"/>
                 <t t-if="status_message" t-out="status_message" class="mb-0"/>
                 <t t-if="tx.state_message" t-out="tx.state_message"  class="mb-0"/>
@@ -329,7 +329,7 @@
 
     <!-- "Manage payment methods" card on /my -->
     <template id="portal_my_home_payment" name="Show Payment Method" customize_show="True" inherit_id="portal.portal_my_home" priority="60">
-        <xpath expr="//div[hasclass('o_portal_docs')]" position="before">
+        <xpath expr="//div[hasclass('x_portal_docs')]" position="before">
             <t t-set="portal_client_category_enable" t-value="True"/>
         </xpath>
         <div id="portal_client_category" position="inside">

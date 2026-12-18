@@ -4,7 +4,7 @@ import publicWidget from '@web/legacy/js/public/public_widget';
 import { Component } from "@xrp/owl";
 
 publicWidget.registry.PaymentButton = publicWidget.Widget.extend({
-    selector: 'button[name="o_payment_submit_button"]',
+    selector: 'button[name="x_payment_submit_button"]',
 
     async start() {
         await this._super(...arguments);
@@ -40,11 +40,11 @@ publicWidget.registry.PaymentButton = publicWidget.Widget.extend({
      * @return {boolean} Whether the form can be submitted.
      */
     _canSubmit() {
-        const paymentForm = document.querySelector('#o_payment_form');
+        const paymentForm = document.querySelector('#x_payment_form');
         if (!paymentForm) {  // Payment form is not present.
             return true; // Ignore the check.
         }
-        return document.querySelectorAll('input[name="o_payment_radio"]:checked').length === 1;
+        return document.querySelectorAll('input[name="x_payment_radio"]:checked').length === 1;
     },
 
     /**

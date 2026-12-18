@@ -6,88 +6,88 @@
 // XRP Editor UI
 //------------------------------------------------------------------------------
 
-$o-we-bg-darkest: #000000 !default;
-$o-we-bg-darker: #141217 !default;
-$o-we-bg-dark: #191922 !default;
-$o-we-bg-light: #2b2b33 !default;
-$o-we-bg-lighter: #3e3e46 !default;
-$o-we-bg-lightest: #595964 !default;
+$x-we-bg-darkest: #000000 !default;
+$x-we-bg-darker: #141217 !default;
+$x-we-bg-dark: #191922 !default;
+$x-we-bg-light: #2b2b33 !default;
+$x-we-bg-lighter: #3e3e46 !default;
+$x-we-bg-lightest: #595964 !default;
 
-$o-we-fg-darker: #9d9d9d !default;
-$o-we-fg-dark: #C6C6C6 !default;
-$o-we-fg-light: #D9D9D9 !default;
-$o-we-fg-lighter: #FFFFFF !default;
+$x-we-fg-darker: #9d9d9d !default;
+$x-we-fg-dark: #C6C6C6 !default;
+$x-we-fg-light: #D9D9D9 !default;
+$x-we-fg-lighter: #FFFFFF !default;
 
-$o-we-color-danger: #e6586c !default;
-$o-we-color-warning: #f0ad4e !default;
-$o-we-color-success: #40ad67 !default;
-$o-we-color-info: #6999a8 !default;
+$x-we-color-danger: #e6586c !default;
+$x-we-color-warning: #f0ad4e !default;
+$x-we-color-success: #40ad67 !default;
+$x-we-color-info: #6999a8 !default;
 
-$o-we-bg: $o-we-bg-light !default;
-$o-we-color: $o-we-fg-light !default;
-$o-we-font-size: 13px !default;
-$o-we-font-family: $o-font-family-sans-serif !default;
-$o-we-accent: #01bad2 !default;
-$o-we-border-width: 1px !default;
-$o-we-border-color: $o-we-bg-light !default;
+$x-we-bg: $x-we-bg-light !default;
+$x-we-color: $x-we-fg-light !default;
+$x-we-font-size: 13px !default;
+$x-we-font-family: $x-font-family-sans-serif !default;
+$x-we-accent: #01bad2 !default;
+$x-we-border-width: 1px !default;
+$x-we-border-color: $x-we-bg-light !default;
 
 // Needed to be changed to be high enough to not overflow when a user
 // has a page with a lot of content (10000px was proven to be too small)
-$o-we-handles-offset-to-hide: 100000px !default;
-$o-we-handles-btn-size: 14px !default;
-$o-we-handles-accent-color: $o-we-accent !default;
-$o-we-handles-accent-color-preview: $o-enterprise-color !default;
-$o-we-handle-edge-size: $o-we-handles-btn-size !default;
-$o-we-handle-border-width: 2px !default;
-$o-we-handle-inside-line-width: 3px !default;
+$x-we-handles-offset-to-hide: 100000px !default;
+$x-we-handles-btn-size: 14px !default;
+$x-we-handles-accent-color: $x-we-accent !default;
+$x-we-handles-accent-color-preview: $x-enterprise-color !default;
+$x-we-handle-edge-size: $x-we-handles-btn-size !default;
+$x-we-handle-border-width: 2px !default;
+$x-we-handle-inside-line-width: 3px !default;
 
-$o-we-dropzone-size: 30px !default; // $grid-gutter-width (todo: allow to use the variable)
-$o-we-dropzone-border-width: 2px !default;
-$o-we-dropzone-border: $o-we-dropzone-border-width dashed $o-brand-xrp !default;
-$o-we-dropzone-accent-color: $o-we-accent !default;
-$o-we-dropzone-bg-color: rgba($o-we-dropzone-accent-color, .5) !default;
+$x-we-dropzone-size: 30px !default; // $grid-gutter-width (todo: allow to use the variable)
+$x-we-dropzone-border-width: 2px !default;
+$x-we-dropzone-border: $x-we-dropzone-border-width dashed $x-brand-xrp !default;
+$x-we-dropzone-accent-color: $x-we-accent !default;
+$x-we-dropzone-bg-color: rgba($x-we-dropzone-accent-color, .5) !default;
 
 // Translations
-$o-we-content-to-translate-color: rgba(255, 255, 90, 0.5) !default;
-$o-we-translated-content-color: rgba(120, 215, 110, 0.5) !default;
+$x-we-content-to-translate-color: rgba(255, 255, 90, 0.5) !default;
+$x-we-translated-content-color: rgba(120, 215, 110, 0.5) !default;
 
-$o-we-toolbar-height: 40px !default;
+$x-we-toolbar-height: 40px !default;
 
-$o-we-item-spacing: 8px !default;
-$o-we-item-border-width: 1px !default;
-$o-we-item-border-color: transparent !default;
-$o-we-item-border-radius: 4px !default;
-$o-we-item-clickable-bg: $o-we-bg-lightest!default;
-$o-we-item-clickable-color: $o-we-fg-light!default;
-$o-we-item-clickable-hover-bg: $o-we-bg-dark!default;
-$o-we-item-pressed-bg: $o-we-bg-light !default;
-$o-we-item-pressed-color: $o-we-fg-lighter !default;
+$x-we-item-spacing: 8px !default;
+$x-we-item-border-width: 1px !default;
+$x-we-item-border-color: transparent !default;
+$x-we-item-border-radius: 4px !default;
+$x-we-item-clickable-bg: $x-we-bg-lightest!default;
+$x-we-item-clickable-color: $x-we-fg-light!default;
+$x-we-item-clickable-hover-bg: $x-we-bg-dark!default;
+$x-we-item-pressed-bg: $x-we-bg-light !default;
+$x-we-item-pressed-color: $x-we-fg-lighter !default;
 
-$o-we-item-standup-color-light: $o-we-fg-lighter;
-$o-we-item-standup-color-dark: $o-we-bg-darkest;
-$o-we-item-standup-top: inset 0 1px 0;
-$o-we-item-standup-bottom: inset 0 -1px 0;
+$x-we-item-standup-color-light: $x-we-fg-lighter;
+$x-we-item-standup-color-dark: $x-we-bg-darkest;
+$x-we-item-standup-top: inset 0 1px 0;
+$x-we-item-standup-bottom: inset 0 -1px 0;
 
-$o-we-dropdown-spacing: $o-we-item-spacing !default;
-$o-we-dropdown-bg: $o-we-bg-darker !default;
-$o-we-dropdown-border-width: 1px !default;
-$o-we-dropdown-border-color: $o-we-bg-darkest !default;
-$o-we-dropdown-shadow: 0 2px 8px 0 rgba(black, 0.5) !default;
-$o-we-dropdown-item-height: 34px !default;
-$o-we-dropdown-item-spacing: 1px !default;
-$o-we-dropdown-item-bg: $o-we-bg-lightest !default;
-$o-we-dropdown-item-bg-hover: $o-we-bg-light !default;
-$o-we-dropdown-item-color: $o-we-fg-dark !default;
-$o-we-dropdown-item-hover-color: $o-we-fg-light !default;
-$o-we-dropdown-item-active-bg: mix($o-we-dropdown-item-bg, $o-we-dropdown-item-bg-hover) !default;
-$o-we-dropdown-item-active-color: $o-we-fg-lighter !default;
-$o-we-dropdown-caret-spacing: 2px !default;
+$x-we-dropdown-spacing: $x-we-item-spacing !default;
+$x-we-dropdown-bg: $x-we-bg-darker !default;
+$x-we-dropdown-border-width: 1px !default;
+$x-we-dropdown-border-color: $x-we-bg-darkest !default;
+$x-we-dropdown-shadow: 0 2px 8px 0 rgba(black, 0.5) !default;
+$x-we-dropdown-item-height: 34px !default;
+$x-we-dropdown-item-spacing: 1px !default;
+$x-we-dropdown-item-bg: $x-we-bg-lightest !default;
+$x-we-dropdown-item-bg-hover: $x-we-bg-light !default;
+$x-we-dropdown-item-color: $x-we-fg-dark !default;
+$x-we-dropdown-item-hover-color: $x-we-fg-light !default;
+$x-we-dropdown-item-active-bg: mix($x-we-dropdown-item-bg, $x-we-dropdown-item-bg-hover) !default;
+$x-we-dropdown-item-active-color: $x-we-fg-lighter !default;
+$x-we-dropdown-caret-spacing: 2px !default;
 
-$o-we-sidebar-bg: $o-we-bg !default;
-$o-we-sidebar-color: $o-we-color !default;
-$o-we-sidebar-font-size: 12px !default;
-$o-we-sidebar-border-width: $o-we-border-width !default;
-$o-we-sidebar-border-color: $o-we-border-color !default;
+$x-we-sidebar-bg: $x-we-bg !default;
+$x-we-sidebar-color: $x-we-color !default;
+$x-we-sidebar-font-size: 12px !default;
+$x-we-sidebar-border-width: $x-we-border-width !default;
+$x-we-sidebar-border-color: $x-we-border-color !default;
 
 // This sidebar width cannot be increased at the moment, it is at the maximum
 // value it can have, given our current specs, which is 1920px / 150% - 992px.
@@ -115,118 +115,118 @@ $o-we-sidebar-border-color: $o-we-border-color !default;
 // website in "desktop" mode no matter what but this did not give great results.
 // On problematic devices, the user still has the possibility to de-zoom its
 // browser by himself.
-$o-we-sidebar-width: 288px !default; // This includes $o-we-sidebar-border-width
+$x-we-sidebar-width: 288px !default; // This includes $x-we-sidebar-border-width
 
-$o-we-sidebar-top-height: 46px !default;
+$x-we-sidebar-top-height: 46px !default;
 
-$o-we-sidebar-tabs-size-ratio: 1 !default;
-$o-we-sidebar-tabs-height: 3rem;
-$o-we-sidebar-tabs-bg: $o-we-bg-darker !default;
-$o-we-sidebar-tabs-color: $o-we-sidebar-color !default;
-$o-we-sidebar-tabs-disabled-color: $o-we-fg-darker !default;
-$o-we-sidebar-tabs-active-border-width: 2px !default;
-$o-we-sidebar-tabs-active-border-color: $o-we-accent !default;
-$o-we-sidebar-tabs-active-color: $o-we-fg-lighter !default;
+$x-we-sidebar-tabs-size-ratio: 1 !default;
+$x-we-sidebar-tabs-height: 3rem;
+$x-we-sidebar-tabs-bg: $x-we-bg-darker !default;
+$x-we-sidebar-tabs-color: $x-we-sidebar-color !default;
+$x-we-sidebar-tabs-disabled-color: $x-we-fg-darker !default;
+$x-we-sidebar-tabs-active-border-width: 2px !default;
+$x-we-sidebar-tabs-active-border-color: $x-we-accent !default;
+$x-we-sidebar-tabs-active-color: $x-we-fg-lighter !default;
 
-$o-we-sidebar-blocks-content-bg: $o-we-bg-dark !default;
-$o-we-sidebar-blocks-content-spacing: 10px !default;
-$o-we-sidebar-blocks-content-snippet-spacing: 2px !default;
-$o-we-sidebar-blocks-content-snippet-bg: $o-we-bg-lighter !default;
+$x-we-sidebar-blocks-content-bg: $x-we-bg-dark !default;
+$x-we-sidebar-blocks-content-spacing: 10px !default;
+$x-we-sidebar-blocks-content-snippet-spacing: 2px !default;
+$x-we-sidebar-blocks-content-snippet-bg: $x-we-bg-lighter !default;
 
-$o-we-sidebar-content-highlight-bar-width: 2px !default;
-$o-we-sidebar-content-highlight-bar-color: $o-we-accent !default;
+$x-we-sidebar-content-highlight-bar-width: 2px !default;
+$x-we-sidebar-content-highlight-bar-color: $x-we-accent !default;
 
-$o-we-sidebar-content-gutter-item-indent: 5px !default;
-$o-we-sidebar-content-padding-base: 10px !default;
-$o-we-sidebar-content-indent: $o-we-sidebar-content-gutter-item-indent + $o-we-sidebar-content-padding-base !default;
-$o-we-sidebar-content-backdrop-bg: rgba(black, 0.2) !default;
-$o-we-sidebar-content-available-room: $o-we-sidebar-width - $o-we-sidebar-content-padding-base - $o-we-sidebar-content-indent !default;
+$x-we-sidebar-content-gutter-item-indent: 5px !default;
+$x-we-sidebar-content-padding-base: 10px !default;
+$x-we-sidebar-content-indent: $x-we-sidebar-content-gutter-item-indent + $x-we-sidebar-content-padding-base !default;
+$x-we-sidebar-content-backdrop-bg: rgba(black, 0.2) !default;
+$x-we-sidebar-content-available-room: $x-we-sidebar-width - $x-we-sidebar-content-padding-base - $x-we-sidebar-content-indent !default;
 
-$o-we-sidebar-content-main-title-height: 32px !default;
-$o-we-sidebar-content-main-title-color: $o-we-fg-lighter !default;
-$o-we-sidebar-content-main-title-font-size: 13px !default;
+$x-we-sidebar-content-main-title-height: 32px !default;
+$x-we-sidebar-content-main-title-color: $x-we-fg-lighter !default;
+$x-we-sidebar-content-main-title-font-size: 13px !default;
 
-$o-we-sidebar-content-block-spacing: 10px !default;
+$x-we-sidebar-content-block-spacing: 10px !default;
 
-$o-we-sidebar-content-fold-block-bg: $o-we-bg-lighter !default;
+$x-we-sidebar-content-fold-block-bg: $x-we-bg-lighter !default;
 
-$o-we-sidebar-content-field-spacing: $o-we-item-spacing !default;
-$o-we-sidebar-content-field-color: $o-we-fg-darker !default;
-$o-we-sidebar-content-field-control-item-color: $o-we-fg-darker !default;
-$o-we-sidebar-content-field-control-item-size: 1em !default;
-$o-we-sidebar-content-field-control-item-spacing: 0.5em !default;
-$o-we-sidebar-content-field-label-spacing: 6px !default;
+$x-we-sidebar-content-field-spacing: $x-we-item-spacing !default;
+$x-we-sidebar-content-field-color: $x-we-fg-darker !default;
+$x-we-sidebar-content-field-control-item-color: $x-we-fg-darker !default;
+$x-we-sidebar-content-field-control-item-size: 1em !default;
+$x-we-sidebar-content-field-control-item-spacing: 0.5em !default;
+$x-we-sidebar-content-field-label-spacing: 6px !default;
 
-$o-we-sidebar-content-field-label-width: $o-we-sidebar-content-available-room * .4 !default;
-$o-we-sidebar-content-field-multi-spacing: $o-we-sidebar-content-field-label-spacing * .5 !default;
-$o-we-sidebar-content-field-height: 22px !default;
+$x-we-sidebar-content-field-label-width: $x-we-sidebar-content-available-room * .4 !default;
+$x-we-sidebar-content-field-multi-spacing: $x-we-sidebar-content-field-label-spacing * .5 !default;
+$x-we-sidebar-content-field-height: 22px !default;
 
-$o-we-sidebar-content-field-border-width: $o-we-item-border-width !default;
-$o-we-sidebar-content-field-border-color:$o-we-item-border-color !default;
-$o-we-sidebar-content-field-border-radius: $o-we-item-border-radius !default;
-$o-we-sidebar-content-field-disabled-color: $o-we-sidebar-content-field-control-item-color !default;
-$o-we-sidebar-content-field-clickable-bg: $o-we-item-clickable-bg !default;
-$o-we-sidebar-content-field-clickable-color: $o-we-item-clickable-color !default;
-$o-we-sidebar-content-field-clickable-spacing: $o-we-sidebar-content-field-label-spacing !default;
-$o-we-sidebar-content-field-pressed-bg: $o-we-item-pressed-bg !default;
-$o-we-sidebar-content-field-pressed-color: $o-we-item-pressed-color !default;
+$x-we-sidebar-content-field-border-width: $x-we-item-border-width !default;
+$x-we-sidebar-content-field-border-color:$x-we-item-border-color !default;
+$x-we-sidebar-content-field-border-radius: $x-we-item-border-radius !default;
+$x-we-sidebar-content-field-disabled-color: $x-we-sidebar-content-field-control-item-color !default;
+$x-we-sidebar-content-field-clickable-bg: $x-we-item-clickable-bg !default;
+$x-we-sidebar-content-field-clickable-color: $x-we-item-clickable-color !default;
+$x-we-sidebar-content-field-clickable-spacing: $x-we-sidebar-content-field-label-spacing !default;
+$x-we-sidebar-content-field-pressed-bg: $x-we-item-pressed-bg !default;
+$x-we-sidebar-content-field-pressed-color: $x-we-item-pressed-color !default;
 
-$o-we-sidebar-content-field-dropdown-spacing: $o-we-dropdown-spacing !default;
-$o-we-sidebar-content-field-dropdown-bg: $o-we-dropdown-bg !default;
-$o-we-sidebar-content-field-dropdown-border-width: $o-we-dropdown-border-width !default;
-$o-we-sidebar-content-field-dropdown-border-color: $o-we-dropdown-border-color !default;
-$o-we-sidebar-content-field-dropdown-shadow: $o-we-dropdown-shadow !default;
-$o-we-sidebar-content-field-dropdown-item-height: $o-we-dropdown-item-height !default;
-$o-we-sidebar-content-field-dropdown-item-spacing: $o-we-dropdown-item-spacing !default;
-$o-we-sidebar-content-field-dropdown-item-bg: $o-we-dropdown-item-bg !default;
-$o-we-sidebar-content-field-dropdown-item-bg-hover: $o-we-dropdown-item-bg-hover !default;
-$o-we-sidebar-content-field-dropdown-item-color: $o-we-dropdown-item-color !default;
-$o-we-sidebar-content-field-dropdown-item-hover-color: $o-we-dropdown-item-hover-color !default;
-$o-we-sidebar-content-field-dropdown-item-active-bg: $o-we-dropdown-item-active-bg !default;
-$o-we-sidebar-content-field-dropdown-item-active-color: $o-we-dropdown-item-active-color !default;
-$o-we-sidebar-content-field-dropdown-grid-item-height: 60px !default;
-$o-we-sidebar-content-field-dropdown-grid-item-width: 80px !default;
+$x-we-sidebar-content-field-dropdown-spacing: $x-we-dropdown-spacing !default;
+$x-we-sidebar-content-field-dropdown-bg: $x-we-dropdown-bg !default;
+$x-we-sidebar-content-field-dropdown-border-width: $x-we-dropdown-border-width !default;
+$x-we-sidebar-content-field-dropdown-border-color: $x-we-dropdown-border-color !default;
+$x-we-sidebar-content-field-dropdown-shadow: $x-we-dropdown-shadow !default;
+$x-we-sidebar-content-field-dropdown-item-height: $x-we-dropdown-item-height !default;
+$x-we-sidebar-content-field-dropdown-item-spacing: $x-we-dropdown-item-spacing !default;
+$x-we-sidebar-content-field-dropdown-item-bg: $x-we-dropdown-item-bg !default;
+$x-we-sidebar-content-field-dropdown-item-bg-hover: $x-we-dropdown-item-bg-hover !default;
+$x-we-sidebar-content-field-dropdown-item-color: $x-we-dropdown-item-color !default;
+$x-we-sidebar-content-field-dropdown-item-hover-color: $x-we-dropdown-item-hover-color !default;
+$x-we-sidebar-content-field-dropdown-item-active-bg: $x-we-dropdown-item-active-bg !default;
+$x-we-sidebar-content-field-dropdown-item-active-color: $x-we-dropdown-item-active-color !default;
+$x-we-sidebar-content-field-dropdown-grid-item-height: 60px !default;
+$x-we-sidebar-content-field-dropdown-grid-item-width: 80px !default;
 
-$o-we-sidebar-content-field-colorpicker-size: 20px !default;
-$o-we-sidebar-content-field-colorpicker-size-large: 26px !default;
-$o-we-sidebar-content-field-colorpicker-shadow: inset 0 0 0 1px rgba(white, 0.5) !default;
-$o-we-sidebar-content-field-colorpicker-dropdown-bg: $o-we-bg-lighter !default;
-$o-we-sidebar-content-field-colorpicker-dropdown-color: $o-we-fg-light !default;
-$o-we-sidebar-content-field-colorpicker-dropdown-active-color: $o-we-fg-lighter !default;
-$o-we-sidebar-content-field-colorpicker-cc-width: 208px !default;
-$o-we-sidebar-content-field-colorpicker-cc-height: 26px !default;
+$x-we-sidebar-content-field-colorpicker-size: 20px !default;
+$x-we-sidebar-content-field-colorpicker-size-large: 26px !default;
+$x-we-sidebar-content-field-colorpicker-shadow: inset 0 0 0 1px rgba(white, 0.5) !default;
+$x-we-sidebar-content-field-colorpicker-dropdown-bg: $x-we-bg-lighter !default;
+$x-we-sidebar-content-field-colorpicker-dropdown-color: $x-we-fg-light !default;
+$x-we-sidebar-content-field-colorpicker-dropdown-active-color: $x-we-fg-lighter !default;
+$x-we-sidebar-content-field-colorpicker-cc-width: 208px !default;
+$x-we-sidebar-content-field-colorpicker-cc-height: 26px !default;
 
-$o-we-sidebar-content-field-input-max-width: 60px !default;
-$o-we-sidebar-content-field-input-bg: $o-we-bg-light !default;
-$o-we-sidebar-content-field-input-font-family: $o-we-font-family !default;
-$o-we-sidebar-content-field-input-unit-font-size: 11px !default;
-$o-we-sidebar-content-field-input-border-color: $o-we-accent !default;
+$x-we-sidebar-content-field-input-max-width: 60px !default;
+$x-we-sidebar-content-field-input-bg: $x-we-bg-light !default;
+$x-we-sidebar-content-field-input-font-family: $x-we-font-family !default;
+$x-we-sidebar-content-field-input-unit-font-size: 11px !default;
+$x-we-sidebar-content-field-input-border-color: $x-we-accent !default;
 
-$o-we-sidebar-content-field-button-group-button-spacing: $o-we-sidebar-content-field-clickable-spacing;
+$x-we-sidebar-content-field-button-group-button-spacing: $x-we-sidebar-content-field-clickable-spacing;
 
-$o-we-sidebar-content-field-progress-height: 4px !default;
-$o-we-sidebar-content-field-progress-control-height: 10px !default;
-$o-we-sidebar-content-field-progress-color: $o-we-fg-darker !default;
-$o-we-sidebar-content-field-progress-active-color: $o-we-accent !default;
+$x-we-sidebar-content-field-progress-height: 4px !default;
+$x-we-sidebar-content-field-progress-control-height: 10px !default;
+$x-we-sidebar-content-field-progress-color: $x-we-fg-darker !default;
+$x-we-sidebar-content-field-progress-active-color: $x-we-accent !default;
 
-$o-we-sidebar-content-field-toggle-width: 20px !default;
-$o-we-sidebar-content-field-toggle-height: 12px !default;
-$o-we-sidebar-content-field-toggle-bg: $o-we-fg-darker !default;
-$o-we-sidebar-content-field-toggle-active-bg: $o-we-accent !default;
-$o-we-sidebar-content-field-toggle-control-width: 11px !default;
-$o-we-sidebar-content-field-toggle-control-height: $o-we-sidebar-content-field-toggle-height - 2px !default;
-$o-we-sidebar-content-field-toggle-control-bg: $o-we-fg-lighter !default;
+$x-we-sidebar-content-field-toggle-width: 20px !default;
+$x-we-sidebar-content-field-toggle-height: 12px !default;
+$x-we-sidebar-content-field-toggle-bg: $x-we-fg-darker !default;
+$x-we-sidebar-content-field-toggle-active-bg: $x-we-accent !default;
+$x-we-sidebar-content-field-toggle-control-width: 11px !default;
+$x-we-sidebar-content-field-toggle-control-height: $x-we-sidebar-content-field-toggle-height - 2px !default;
+$x-we-sidebar-content-field-toggle-control-bg: $x-we-fg-lighter !default;
 
-$o-we-technical-modal-zindex: 2001;
+$x-we-technical-modal-zindex: 2001;
 
 //------------------------------------------------------------------------------
 // Preview component Mixins
 //------------------------------------------------------------------------------
 
-@mixin o-we-preview-box($color-text: white) {
+@mixin x-we-preview-box($color-text: white) {
     border-top: 1px solid black;
     border-bottom: 1px solid white;
-    background-image: linear-gradient(-150deg, $o-we-bg-light, $o-we-bg-dark);
+    background-image: linear-gradient(-150deg, $x-we-bg-light, $x-we-bg-dark);
 
     color:  $color-text;
 }
@@ -235,18 +235,18 @@ $o-we-technical-modal-zindex: 2001;
 // Selection wrapper
 // ------------------------------------------------------------------
 
-@mixin o-we-active-wrapper($icon: '\f00c', $top: auto, $right: auto, $bottom: auto, $left: auto) {
-    box-shadow: 0 0 0 3px $o-brand-primary;
+@mixin x-we-active-wrapper($icon: '\f00c', $top: auto, $right: auto, $bottom: auto, $left: auto) {
+    box-shadow: 0 0 0 3px $x-brand-primary;
 
     &:not(.fa) {
-        border: 3px solid $o-brand-primary;
+        border: 3px solid $x-brand-primary;
         box-shadow: none;
         &:before {
             content: $icon;
-            @include o-position-absolute($top, $right, $bottom, $left);
+            @include x-position-absolute($top, $right, $bottom, $left);
             width: 19px;
             height: 19px;
-            background-color: $o-brand-primary;
+            background-color: $x-brand-primary;
             font-family: 'FontAwesome';
             color: white;
             border-radius: 50%;
@@ -261,11 +261,11 @@ $o-we-technical-modal-zindex: 2001;
 // Edited content
 //------------------------------------------------------------------------------
 
-$o-support-13-0-color-system: false !default;
+$x-support-13-0-color-system: false !default;
 
-$o-checklist-margin-left: 20px;
-$o-checklist-checkmark-width: 2px;
-$o-checklist-before-size: 13px;
+$x-checklist-margin-left: 20px;
+$x-checklist-checkmark-width: 2px;
+$x-checklist-before-size: 13px;
 
 
 // Edition colors
@@ -276,55 +276,55 @@ $o-checklist-before-size: 13px;
 // palette once selected to ensure it works.
 
 // Colors
-$o-base-color-palette: (
-    'o-color-1': transparent,
-    'o-color-2': transparent,
-    'o-color-3': transparent,
-    'o-color-4': transparent,
-    'o-color-5': transparent,
+$x-base-color-palette: (
+    'x-color-1': transparent,
+    'x-color-2': transparent,
+    'x-color-3': transparent,
+    'x-color-4': transparent,
+    'x-color-5': transparent,
 ) !default;
-$o-color-palettes: (
+$x-color-palettes: (
     'base-1': (
-        'o-color-1': $o-enterprise-color,
-        'o-color-2': #8595A2,
-        'o-color-3': #F3F2F2,
-        'o-color-4': #FFFFFF,
-        'o-color-5': #111827,
+        'x-color-1': $x-enterprise-color,
+        'x-color-2': #8595A2,
+        'x-color-3': #F3F2F2,
+        'x-color-4': #FFFFFF,
+        'x-color-5': #111827,
     ),
     'base-2': (
-        'o-color-1': #337ab7,
-        'o-color-2': #e9ecef,
-        'o-color-3': #F8F9FA,
-        'o-color-4': #FFFFFF,
-        'o-color-5': #343a40,
+        'x-color-1': #337ab7,
+        'x-color-2': #e9ecef,
+        'x-color-3': #F8F9FA,
+        'x-color-4': #FFFFFF,
+        'x-color-5': #343a40,
     ),
 ) !default;
-$o-color-palette-name: 'base-1' !default;
+$x-color-palette-name: 'base-1' !default;
 
 // Theme colors
-$o-base-theme-color-palette: () !default;
-$o-theme-color-palettes: (
+$x-base-theme-color-palette: () !default;
+$x-theme-color-palettes: (
     // alpha -> epsilon are old color names kept for compatibility.
     // They should not be used in the code base anymore and ideally they will
     // not generate any classes for >= 13.4 databases.
     'base-1': (
-        'alpha': $o-enterprise-action-color,
-        'beta': $o-enterprise-color,
+        'alpha': $x-enterprise-action-color,
+        'beta': $x-enterprise-color,
         'gamma': #5C5B80,
         'delta': #5B899E,
         'epsilon': #E46F78,
     ),
 ) !default;
-$o-theme-color-palette-name: 'base-1' !default;
+$x-theme-color-palette-name: 'base-1' !default;
 
 // Greyscale transparent colours
 
 // Note: BS values are forced by default in every palette as the values can
-// be used in bootstrap_overridden.scss files through the o-color function.
+// be used in bootstrap_overridden.scss files through the x-color function.
 // Also, all of the gray colors generates bg- classes in XRP so black and white
 // are added for the same reason.
 
-$o-base-gray-color-palette: (
+$x-base-gray-color-palette: (
     'white': #FFFFFF,
     '100': #F8F9FA,
     '200': #E9ECEF,
@@ -337,7 +337,7 @@ $o-base-gray-color-palette: (
     '900': #1b201f,
     'black': #000000,
 ) !default;
-$o-transparent-grays: (
+$x-transparent-grays: (
     'black-15': rgba(black, 0.15),
     'black-25': rgba(black, 0.25),
     'black-50': rgba(black, 0.5),
@@ -347,11 +347,11 @@ $o-transparent-grays: (
     'white-75': rgba(white, 0.75),
     'white-85': rgba(white, 0.85),
 ) !default;
-$o-gray-color-palettes: () !default;
-$o-gray-color-palette-name: '' !default;
+$x-gray-color-palettes: () !default;
+$x-gray-color-palette-name: '' !default;
 
 // Color combinations
-$o-base-color-combination: (
+$x-base-color-combination: (
     'bg': 'white',
     'text': null, // Default to better contrast with the 'bg'
     'headings': null, // Default to 'text'
@@ -366,33 +366,33 @@ $o-base-color-combination: (
     'btn-secondary': null, // Default to BS 'secondary' (= second xrp color)
     'btn-secondary-border': null, // Default to 'btn-secondary'
 );
-$o-color-combinations-presets: (
+$x-color-combinations-presets: (
     (
         (
-            'bg': 'o-color-4',
+            'bg': 'x-color-4',
         ),
         (
-            'bg': 'o-color-3',
-            'headings': 'o-color-5',
+            'bg': 'x-color-3',
+            'headings': 'x-color-5',
         ),
         (
-            'bg': 'o-color-2',
-            'btn-secondary': 'o-color-3',
+            'bg': 'x-color-2',
+            'btn-secondary': 'x-color-3',
         ),
         (
-            'bg': 'o-color-1',
-            'link': 'o-color-5',
-            'btn-primary': 'o-color-5',
-            'btn-secondary': 'o-color-3',
+            'bg': 'x-color-1',
+            'link': 'x-color-5',
+            'btn-primary': 'x-color-5',
+            'btn-secondary': 'x-color-3',
         ),
         (
-            'bg': 'o-color-5',
-            'headings': 'o-color-4',
-            'btn-secondary': 'o-color-3',
+            'bg': 'x-color-5',
+            'headings': 'x-color-4',
+            'btn-secondary': 'x-color-3',
         ),
     ),
 ) !default;
-$o-color-combinations-preset-number: 1;
+$x-color-combinations-preset-number: 1;
 
 // We allow snippets to be colored and elements like card and columns to be
 // colored as well. We need components targeted by those colored classes to
@@ -400,19 +400,19 @@ $o-color-combinations-preset-number: 1;
 // work for one level of nesting. Note: snippets which can contain other
 // snippets will have problem because of this; this is a limitation of the
 // system until a better solution is found.
-$o-color-extras-nesting-selector: '&, .o_colored_level &';
+$x-color-extras-nesting-selector: '&, .x_colored_level &';
 
 // Apply colors according to the given identifier. Can either be a preset
 // number, a color name or a css color.
-@mixin o-apply-colors($identifier, $with-extras: true, $background: $body-bg) {
-    $-related-color: o-related-color($identifier, $max-recursions: 10);
+@mixin x-apply-colors($identifier, $with-extras: true, $background: $body-bg) {
+    $-related-color: x-related-color($identifier, $max-recursions: 10);
     @if type-of($-related-color) == 'number' {
         // This is a preset to be applied, just extend it. This should probably
         // be avoided and use the class in XML if possible.
-        @extend .o_cc;
-        @extend .o_cc#{$-related-color};
+        @extend .x_cc;
+        @extend .x_cc#{$-related-color};
     } @else {
-        @include o-bg-color(o-color($-related-color), $with-extras: $with-extras, $background: $background, $important: false);
+        @include x-bg-color(x-color($-related-color), $with-extras: $with-extras, $background: $background, $important: false);
     }
 }
 
@@ -449,25 +449,25 @@ $o-color-extras-nesting-selector: '&, .o_colored_level &';
 // Given a primary color (and eventually a secondary one), the function returns
 // a basic xrp palette in sass-map format. The palette will be generated using
 // the safest readability values possible.
-@function o-make-palette($-primary, $-secondary: null, $-overrides-map: null) {
-    $-o-color-2: $-secondary or increase-contrast(desaturate(mix(complement($-primary), #FFFFFF, 80%), 20%), $-primary);
+@function x-make-palette($-primary, $-secondary: null, $-overrides-map: null) {
+    $-x-color-2: $-secondary or increase-contrast(desaturate(mix(complement($-primary), #FFFFFF, 80%), 20%), $-primary);
 
     $-palette: (
-        'o-color-1': $-primary,
-        'o-color-2': $-o-color-2,
-        'o-color-3': change-color(#F5F0F0, $hue: hue($-primary), $saturation: min(saturation($-primary), saturation(#F5F0F0))),
-        'o-color-4': #FFFFFF,
-        'o-color-5': change-color(#2e1414, $hue: hue($-primary), $saturation: min(saturation($-primary), saturation(#2e1414))),
+        'x-color-1': $-primary,
+        'x-color-2': $-x-color-2,
+        'x-color-3': change-color(#F5F0F0, $hue: hue($-primary), $saturation: min(saturation($-primary), saturation(#F5F0F0))),
+        'x-color-4': #FFFFFF,
+        'x-color-5': change-color(#2e1414, $hue: hue($-primary), $saturation: min(saturation($-primary), saturation(#2e1414))),
     );
 
     // Check if primary/dark contrast is enough. If not adapt cc4 & cc5 schemes accordingly
-    @if not (has-enough-contrast(map-get($-palette, 'o-color-5'), map-get($-palette, 'o-color-1'), 300)) {
+    @if not (has-enough-contrast(map-get($-palette, 'x-color-5'), map-get($-palette, 'x-color-1'), 300)) {
         @each $-cc in (4, 5) {
             $-palette: map-merge($-palette, (
-                'o-cc#{$-cc}-btn-primary': 'o-color-4',
-                'o-cc#{$-cc}-btn-secondary': 'o-color-2',
-                'o-cc#{$-cc}-text': 'o-color-3',
-                'o-cc#{$-cc}-link': 'o-color-4'
+                'x-cc#{$-cc}-btn-primary': 'x-color-4',
+                'x-cc#{$-cc}-btn-secondary': 'x-color-2',
+                'x-cc#{$-cc}-text': 'x-color-3',
+                'x-cc#{$-cc}-link': 'x-color-4'
             ));
         }
     }
@@ -480,7 +480,7 @@ $o-color-extras-nesting-selector: '&, .o_colored_level &';
 }
 
 // format: (module_name: (shape_filename: ('position': X, 'size': Y, 'colors': (1, [3], ...)), ...))
-$o-bg-shapes: ('web_editor': (
+$x-bg-shapes: ('web_editor': (
     'Airy/01': ('position': bottom, 'size': 100% auto, 'colors': (1)),
     'Airy/02': ('position': top, 'size': 100% auto, 'colors': (1)),
     'Airy/03': ('position': top, 'size': 100% auto, 'colors': (5)),
@@ -637,7 +637,7 @@ $o-bg-shapes: ('web_editor': (
     'Zigs/06': ('position': bottom, 'size': 30px 100%, 'colors': (4, 5), 'repeat-x': true),
 ));
 
-@function change-shape-colors-mapping($module, $shape-name, $mapping, $shapes: $o-bg-shapes) {
+@function change-shape-colors-mapping($module, $shape-name, $mapping, $shapes: $x-bg-shapes) {
     $-module-shapes: map-get($shapes, $module);
     $-modified-module-shapes: map-merge($-module-shapes, (
         $shape-name: map-merge(map-get($-module-shapes, $shape-name), ('color-to-cc-bg-map': $mapping)),
@@ -647,7 +647,7 @@ $o-bg-shapes: ('web_editor': (
     ));
 }
 
-@function add-extra-shape-colors-mapping($module, $shape-name, $mapping-name, $mapping, $shapes: $o-bg-shapes) {
+@function add-extra-shape-colors-mapping($module, $shape-name, $mapping-name, $mapping, $shapes: $x-bg-shapes) {
     $-module-shapes: map-get($shapes, $module);
     $-shape-data: map-get($-module-shapes, $shape-name);
     $-extra-mappings: map-get($-shape-data, 'extra-mappings') or ();
@@ -659,15 +659,15 @@ $o-bg-shapes: ('web_editor': (
     ));
 }
 
-@function add-header-shape-colors-mapping($module, $shape-name, $mapping, $shapes: $o-bg-shapes) {
+@function add-header-shape-colors-mapping($module, $shape-name, $mapping, $shapes: $x-bg-shapes) {
     @return add-extra-shape-colors-mapping($module, $shape-name, 'header', $mapping, $shapes);
 }
 
-@function add-footer-shape-colors-mapping($module, $shape-name, $mapping, $shapes: $o-bg-shapes) {
+@function add-footer-shape-colors-mapping($module, $shape-name, $mapping, $shapes: $x-bg-shapes) {
     @return add-extra-shape-colors-mapping($module, $shape-name, 'footer', $mapping, $shapes);
 }
 
-@mixin o-input-number-no-arrows() {
+@mixin x-input-number-no-arrows() {
     // Remove arrows/spinners from input type number
     // => Chrome, Safari, Edge, Opera
     input::-webkit-outer-spin-button,

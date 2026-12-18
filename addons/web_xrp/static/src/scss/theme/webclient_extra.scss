@@ -1,18 +1,18 @@
-.o_web_client {
-       background-color: $o-brand-background-color !important;
+.x_web_client {
+       background-color: $x-brand-background-color !important;
 }
-html .o_web_client > .o_action_manager > .o_action > .o_content {
-    //background-color: $o-brand-background-color !important;
+html .x_web_client > .x_action_manager > .x_action > .x_content {
+    //background-color: $x-brand-background-color !important;
 }
 .btn, .btn-group .btn {
     border-radius: 0;
 }
 
-.o_input, .o_input .o_input {
+.x_input, .x_input .x_input {
     background-color: transparent;
    // border: none;
     border-radius: 0;
-    //border-bottom: 1px solid $o-main-text-color;
+    //border-bottom: 1px solid $x-main-text-color;
     background-position: center bottom, center calc(100% - 1px);
     background-repeat: no-repeat;
     background-size: 0 2px, 100% 1px;
@@ -36,7 +36,7 @@ html .o_web_client > .o_action_manager > .o_action > .o_content {
     }
 }
 
-.o_loading {
+.x_loading {
     top: unset;
     bottom: 0;
     z-index: 1052 !important;

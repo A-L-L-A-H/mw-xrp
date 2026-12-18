@@ -7,7 +7,7 @@
         </t>
         <t t-else="">
             <select
-                class="o_input pe-3"
+                class="x_input pe-3"
                 t-on-change="onChange"
                 t-on-click.stop="() =&gt; {}"
                 t-att-id="props.id">

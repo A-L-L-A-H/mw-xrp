@@ -16,7 +16,7 @@
         <field name="domain">[]</field>
         <field name="search_view_id" ref="sale.sale_order_view_search_inherit_quotation"/>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             Create a new quotation, the first step of a new sale!
             </p><p>
             Once the quotation is confirmed by the customer, it becomes a sales order.<br/> You will be able to create an invoice and collect the payment.
@@ -49,7 +49,7 @@
             }
         </field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             Create a new quotation, the first step of a new sale!
             </p><p>
             Once the quotation is confirmed by the customer, it becomes a sales order.<br/> You will be able to create an invoice and collect the payment.
@@ -80,7 +80,7 @@
         <field name="arch" type="xml">
             <field name="company_id" position="after">
                 <label for="invoiced_target"/>
-                <div class="o_row">
+                <div class="x_row">
                     <field name="invoiced_target" widget="monetary" options="{'currency_field': 'currency_id'}" class="oe_inline"/>
                     <span class="flex-grow-1">/ Month</span>
                 </div>
@@ -121,15 +121,15 @@
                 </div>
             </xpath>
 
-            <xpath expr="//div[hasclass('o_kanban_primary_bottom')]" position="after">
+            <xpath expr="//div[hasclass('x_kanban_primary_bottom')]" position="after">
                 <t groups="sales_team.group_sale_manager">
-                    <div class="col-12 o_kanban_primary_bottom bottom_block">
+                    <div class="col-12 x_kanban_primary_bottom bottom_block">
                         <field name="invoiced" widget="sales_team_progressbar" title="Invoicing" options="{'current_value': 'invoiced', 'max_value': 'invoiced_target', 'editable': true, 'edit_max_value': true, 'on_change': 'update_invoiced_target'}"/>
                     </div>
                 </t>
             </xpath>
 
-            <xpath expr="//div[hasclass('o_kanban_manage_view')]" position="inside">
+            <xpath expr="//div[hasclass('x_kanban_manage_view')]" position="inside">
                 <div>
                     <a name="%(action_orders_salesteams)d" type="action">Sales Orders</a>
                 </div>
@@ -138,7 +138,7 @@
                 </div>
             </xpath>
 
-            <div name="o_team_kanban_report_separator" position="before">
+            <div name="x_team_kanban_report_separator" position="before">
                 <div name="sales_report">
                     <a name="%(action_order_report_so_salesteam)d" type="action">
                         Sales

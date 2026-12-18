@@ -79,7 +79,7 @@ var Dialog = Widget.extend({
             $content: false,
             buttons: [{text: _t("Ok"), close: true}],
             technical: true,
-            $parentNode: false || $(document.body.querySelector(".o_dialog_container")),
+            $parentNode: false || $(document.body.querySelector(".x_dialog_container")),
             backdrop: 'static',
             renderHeader: true,
             renderFooter: true,
@@ -167,7 +167,7 @@ var Dialog = Widget.extend({
         }
 
         var $title = this.$modal.find('.modal-title').first();
-        var $subtitle = $title.find('.o_subtitle').detach();
+        var $subtitle = $title.find('.x_subtitle').detach();
         $title.html(this.title);
         $subtitle.html(this.subtitle).appendTo($title);
 

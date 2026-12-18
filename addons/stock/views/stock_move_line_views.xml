@@ -85,7 +85,7 @@
                         </group>
                         <group>
                             <label for="quantity" string="Quantity"/>
-                            <div class="o_row">
+                            <div class="x_row">
                                 <field name="quantity"/>
                                 <field name="product_uom_id" options="{'no_create': True}" string="Unit of Measure" groups="uom.group_uom"/>
                             </div>
@@ -162,7 +162,7 @@
         <field name="name">stock.move.line.kanban</field>
         <field name="model">stock.move.line</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_mobile">
+            <kanban class="x_kanban_mobile">
                 <templates>
                     <t t-name="kanban-box">
                         <div t-attf-class="oe_kanban_card oe_kanban_global_click">
@@ -233,7 +233,7 @@
             <field name="view_id" ref="view_move_line_tree"/>
             <field name="context">{'search_default_done': 1, 'create': 0, 'pivot_measures': ['quantity_product_uom', '__count__']}</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_empty_folder">
+                <p class="x_view_nocontent_empty_folder">
                     There's no product move yet
                 </p><p>
                     This menu gives you the full traceability of inventory operations on a specific product.

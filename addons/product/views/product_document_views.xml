@@ -59,7 +59,7 @@
                         <a t-attf-href="/web/content/#{record.ir_attachment_id.raw_value}?download=true" download="" class="dropdown-item">Download</a>
                     </t>
                     <t t-name="kanban-box">
-                        <div class="oe_kanban_global_area o_kanban_attachment">
+                        <div class="oe_kanban_global_area x_kanban_attachment">
                             <field name="res_model" invisible="True"/>
                             <div class="ribbon ribbon-top-right" invisible="active">
                                 <span class="text-bg-danger">Archived</span>
@@ -67,27 +67,27 @@
                             <div class="ribbon ribbon-top-right" invisible="not active or res_model != 'product.product'">
                                 <span class="text-bg-secondary">Variant</span>
                             </div>
-                            <div class="o_kanban_image">
+                            <div class="x_kanban_image">
                                 <t t-set="webimage" t-value="new RegExp('image.*(gif|jpeg|jpg|png|webp)').test(record.mimetype.value)"/>
                                 <t t-set="binaryPreviewable"
                                    t-value="new RegExp('(image|video|application/pdf|text)').test(record.mimetype.value) &amp;&amp; record.type.raw_value === 'binary'"/>
-                                <div t-attf-class="o_kanban_image_wrapper #{(webimage or binaryPreviewable) ? 'o_kanban_previewer' : ''}">
-                                    <div t-if="record.type.raw_value == 'url'" class="o_url_image fa fa-link fa-3x text-muted" aria-label="Image is a link"/>
-                                    <img t-elif="webimage" t-attf-src="/web/image/#{record.ir_attachment_id.raw_value}" width="100" height="100" alt="Document" class="o_attachment_image"/>
-                                    <div t-else="" class="o_image o_image_thumbnail" t-att-data-mimetype="record.mimetype.value"/>
+                                <div t-attf-class="x_kanban_image_wrapper #{(webimage or binaryPreviewable) ? 'x_kanban_previewer' : ''}">
+                                    <div t-if="record.type.raw_value == 'url'" class="x_url_image fa fa-link fa-3x text-muted" aria-label="Image is a link"/>
+                                    <img t-elif="webimage" t-attf-src="/web/image/#{record.ir_attachment_id.raw_value}" width="100" height="100" alt="Document" class="x_attachment_image"/>
+                                    <div t-else="" class="x_image x_image_thumbnail" t-att-data-mimetype="record.mimetype.value"/>
                                 </div>
                             </div>
-                            <div class="o_kanban_details h-100">
-                                <div class="o_kanban_details_wrapper h-100 justify-content-between">
-                                    <div class="o_kanban_record_title">
-                                        <field name="name" class="o_text_overflow"/>
+                            <div class="x_kanban_details h-100">
+                                <div class="x_kanban_details_wrapper h-100 justify-content-between">
+                                    <div class="x_kanban_record_title">
+                                        <field name="name" class="x_text_overflow"/>
                                     </div>
-                                    <div class="o_kanban_record_body"
+                                    <div class="x_kanban_record_body"
                                          name="body"
                                          t-if="record.type.raw_value == 'url'">
                                         <field name="url" widget="url" invisible="type == 'binary'"/>
                                     </div>
-                                    <div class="o_kanban_record_bottom flex-column" name="bottom">
+                                    <div class="x_kanban_record_bottom flex-column" name="bottom">
                                         <div class="mt-2" invisible="res_model != 'product.product'">
                                             <span>Variant </span>
                                             <field name="res_name" style="font-style: italic; text-decoration-line: underline;"/>

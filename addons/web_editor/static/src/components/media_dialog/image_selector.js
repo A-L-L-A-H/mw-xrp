@@ -231,12 +231,12 @@ export class ImageSelector extends FileSelector {
         // Color-substitution for dynamic SVG attachment
         const primaryColors = {};
         for (let color = 1; color <= 5; color++) {
-            primaryColors[color] = weUtils.getCSSVariableValue('o-color-' + color);
+            primaryColors[color] = weUtils.getCSSVariableValue('x-color-' + color);
         }
         return attachments.map(attachment => {
             if (attachment.image_src.startsWith('/')) {
                 const newURL = new URL(attachment.image_src, window.location.origin);
-                // Set the main colors of dynamic SVGs to o-color-1~5
+                // Set the main colors of dynamic SVGs to x-color-1~5
                 if (attachment.image_src.startsWith('/web_editor/shape/')) {
                     newURL.searchParams.forEach((value, key) => {
                         const match = key.match(/^c([1-5])$/);
@@ -363,7 +363,7 @@ export class ImageSelector extends FileSelector {
                 colorCustomizedURL.searchParams.forEach((value, key) => {
                     const match = key.match(/^c([1-5])$/);
                     if (match) {
-                        colorCustomizedURL.searchParams.set(key, weUtils.getCSSVariableValue(`o-color-${match[1]}`));
+                        colorCustomizedURL.searchParams.set(key, weUtils.getCSSVariableValue(`x-color-${match[1]}`));
                     }
                 });
                 attachment.image_src = colorCustomizedURL.pathname + colorCustomizedURL.search;
@@ -422,7 +422,7 @@ export class ImageSelector extends FileSelector {
                 svg = svg.replace(combinedColorsRegex, match => {
                     const colorId = Object.keys(weUtils.DEFAULT_PALETTE).find(key => weUtils.DEFAULT_PALETTE[key] === match.toUpperCase());
                     const colorKey = 'c' + colorId
-                    dynamicColors[colorKey] = weUtils.getCSSVariableValue('o-color-' + colorId);
+                    dynamicColors[colorKey] = weUtils.getCSSVariableValue('x-color-' + colorId);
                     return dynamicColors[colorKey];
                 });
                 const fileName = mediaUrl.split('/').pop();
@@ -441,7 +441,7 @@ export class ImageSelector extends FileSelector {
     }
 }
 
-ImageSelector.mediaSpecificClasses = ['img', 'img-fluid', 'o_we_custom_image'];
+ImageSelector.mediaSpecificClasses = ['img', 'img-fluid', 'x_we_custom_image'];
 ImageSelector.mediaSpecificStyles = [];
 ImageSelector.mediaExtraClasses = [
     'rounded-circle', 'rounded', 'img-thumbnail', 'shadow',

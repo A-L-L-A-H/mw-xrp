@@ -308,7 +308,7 @@ export const editorCommands = {
             if (isUnbreakable(closestBlock(currentNode.nextSibling))) {
                 currentNode.nextSibling.oShiftEnter(0);
             } else {
-                // If we arrive here, the o_enter index should always be 0.
+                // If we arrive here, the x_enter index should always be 0.
                 const parent = currentNode.nextSibling.parentElement;
                 const index = [...parent.childNodes].indexOf(currentNode.nextSibling);
                 parent.oEnter(index);
@@ -742,7 +742,7 @@ export const editorCommands = {
      * @param {Element} [element]
      */
     applyColor: (editor, color, mode, element) => {
-        const selectedTds = [...editor.editable.querySelectorAll('td.o_selected_td')].filter(
+        const selectedTds = [...editor.editable.querySelectorAll('td.x_selected_td')].filter(
             node => closestElement(node).isContentEditable
         );
         let coloredTds = [];
@@ -770,7 +770,7 @@ export const editorCommands = {
             selectionNodes.push(range.endContainer, ...descendants(range.endContainer));
         }
         let selectedNodes = mode === "backgroundColor"
-            ? selectionNodes.filter(node => !closestElement(node, 'table.o_selected_table'))
+            ? selectionNodes.filter(node => !closestElement(node, 'table.x_selected_table'))
             : selectionNodes;
         const findTopMostDecoration = (current) => {
             const decoration = closestElement(current.parentNode, "s, u");
@@ -912,7 +912,7 @@ export const editorCommands = {
     insertTable: (editor, { rowNumber = 2, colNumber = 2 } = {}) => {
         const tdsHtml = new Array(colNumber).fill('<td><p><br></p></td>').join('');
         const trsHtml = new Array(rowNumber).fill(`<tr>${tdsHtml}</tr>`).join('');
-        const tableHtml = `<table class="table table-bordered o_table"><tbody>${trsHtml}</tbody></table>`;
+        const tableHtml = `<table class="table table-bordered x_table"><tbody>${trsHtml}</tbody></table>`;
         const sel = editor.document.getSelection();
         if (!sel.isCollapsed) {
             editor.deleteRange(sel);
@@ -1058,11 +1058,11 @@ export const editorCommands = {
     columnize: (editor, numberOfColumns, addParagraphAfter=true) => {
         const sel = editor.document.getSelection();
         const anchor = sel.anchorNode;
-        const hasColumns = !!closestElement(anchor, '.o_text_columns');
+        const hasColumns = !!closestElement(anchor, '.x_text_columns');
         if (!numberOfColumns && hasColumns) {
             // Remove columns.
             const restore = preserveCursor(editor.document);
-            const container = closestElement(anchor, '.o_text_columns');
+            const container = closestElement(anchor, '.x_text_columns');
             const rows = unwrapContents(container);
             for (const row of rows) {
                 const columns = unwrapContents(row);
@@ -1081,7 +1081,7 @@ export const editorCommands = {
             if (!closestElement(anchor, '.container')) {
                 container.classList.add('container');
             }
-            container.classList.add('o_text_columns');
+            container.classList.add('x_text_columns');
             const row = document.createElement('div');
             row.classList.add('row');
             container.append(row);

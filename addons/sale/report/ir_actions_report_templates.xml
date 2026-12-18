@@ -70,7 +70,7 @@
             <t t-set="display_discount" t-value="any(l.discount > 0 for l in lines_to_report)"/>
 
             <div class="oe_structure"></div>
-            <table class="table table-sm o_main_table table-borderless mt-4">
+            <table class="table table-sm x_main_table table-borderless mt-4">
                 <!-- In case we want to repeat the header, remove "display: table-row-group" -->
                 <thead style="display: table-row-group">
                     <tr>
@@ -94,7 +94,7 @@
 
                         <t t-set="current_subtotal" t-value="current_subtotal + line.price_subtotal"/>
 
-                        <tr t-att-class="'bg-200 fw-bold o_line_section' if line.display_type == 'line_section' else 'fst-italic o_line_note' if line.display_type == 'line_note' else ''">
+                        <tr t-att-class="'bg-200 fw-bold x_line_section' if line.display_type == 'line_section' else 'fst-italic x_line_note' if line.display_type == 'line_note' else ''">
                             <t t-if="not line.display_type">
                                 <td name="td_name"><span t-field="line.name">Bacon Burger</span></td>
                                 <td name="td_quantity" class="text-end">
@@ -121,7 +121,7 @@
                                 <td name="td_taxes" t-attf-class="text-end {{ 'text-nowrap' if len(taxes) &lt; 10 else '' }}">
                                     <span t-out="taxes">Tax 15%</span>
                                 </td>
-                                <td t-if="not line.is_downpayment" name="td_subtotal" class="text-end o_price_total">
+                                <td t-if="not line.is_downpayment" name="td_subtotal" class="text-end x_price_total">
                                     <span t-field="line.price_subtotal">27.00</span>
                                 </td>
                             </t>

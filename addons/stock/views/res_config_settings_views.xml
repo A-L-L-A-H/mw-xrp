@@ -42,8 +42,8 @@
                             </setting>
                             <setting id="annual_inventory_date" groups='stock.group_stock_manager' string="Annual Inventory Day and Month" help="Day and month that annual inventory counts should occur.">
                                 <div class="content-group">
-                                    <field name="annual_inventory_day" class="o_light_label" style="width: 30px;"/>
-                                    <field name="annual_inventory_month" class="o_light_label"/>
+                                    <field name="annual_inventory_day" class="x_light_label" style="width: 30px;"/>
+                                    <field name="annual_inventory_month" class="x_light_label"/>
                                 </div>
                             </setting>
                             <setting id="reception_report" help="View and allocate received quantities.">
@@ -71,32 +71,32 @@
                         </block>
                         <block title="Shipping Connectors" name="shipping_connectors_setting_container">
                             <setting id="compute_shipping_costs_ups" help="Compute shipping costs and ship with UPS">
-                                <div class="o_form_label">UPS Connector</div>
-                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="o_doc_link" target="_blank"></a>
+                                <div class="x_form_label">UPS Connector</div>
+                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="x_doc_link" target="_blank"></a>
                                 <div class="text-muted">
                                     Compute shipping costs and ship with UPS<br/>
                                     <strong>(please go to Home>Apps to install)</strong>
                                 </div>
                             </setting>
                             <setting id="compute_shipping_costs_dhl" help=" Compute shipping costs and ship with DHL">
-                                <div class="o_form_label">DHL Connector</div>
-                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="o_doc_link" target="_blank"></a>
+                                <div class="x_form_label">DHL Connector</div>
+                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="x_doc_link" target="_blank"></a>
                                 <div class="text-muted">
                                     Compute shipping costs and ship with DHL<br/>
                                     <strong>(please go to Home>Apps to install)</strong>
                                 </div>
                             </setting>
                             <setting id="compute_shipping_costs_fedex" help="Compute shipping costs and ship with FedEx">
-                                <div class="o_form_label">FedEx Connector</div>
-                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="o_doc_link" target="_blank"></a>
+                                <div class="x_form_label">FedEx Connector</div>
+                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="x_doc_link" target="_blank"></a>
                                 <div class="text-muted">
                                     Compute shipping costs and ship with FedEx<br/>
                                     <strong>(please go to Home>Apps to install)</strong>
                                 </div>
                             </setting>
                             <setting id="compute_shipping_costs_usps" help="Compute shipping costs and ship with USPS">
-                                <div class="o_form_label">USPS Connector</div>
-                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="o_doc_link" target="_blank"></a>
+                                <div class="x_form_label">USPS Connector</div>
+                                <a href="https://www.flectrahq.com/documentation/17.0/applications/inventory_and_mrp/inventory/shipping/setup/third_party_shipper.html" title="Documentation" class="x_doc_link" target="_blank"></a>
                                 <div class="text-muted">
                                     Compute shipping costs and ship with USPS<br/>
                                     <strong>(please go to Home>Apps to install)</strong>

@@ -5,10 +5,10 @@
         <div role="radiogroup" class="d-flex flex-wrap" t-att-aria-label="string">
             <t t-foreach="items" t-as="item" t-key="item[0]">
                 <t t-if="['office', 'home', 'other'].includes(item[0])">
-                    <div class="form-check o_radio_item me-1" aria-atomic="true">
+                    <div class="form-check x_radio_item me-1" aria-atomic="true">
                         <input
                             type="radio"
-                            class="form-check-input o_radio_input"
+                            class="form-check-input x_radio_input"
                             t-att-checked="item[0] === value"
                             t-att-disabled="props.readonly"
                             t-att-name="id"

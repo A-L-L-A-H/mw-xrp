@@ -103,7 +103,7 @@
                                         </strong>
                                         <ul>
                                             <li t-if="record.partner_id.value">
-                                                <span class="o_text_overflow">
+                                                <span class="x_text_overflow">
                                                     by
                                                     <span t-att-title="record.partner_id.value">
                                                         <field name="partner_id" />
@@ -111,7 +111,7 @@
                                                 </span>
                                             </li>
                                             <li>
-                                                <span class="o_text_overflow">
+                                                <span class="x_text_overflow">
                                                     for
                                                     <a type="object" name="action_open_rated_object" t-att-title="record.res_name.raw_value">
                                                         <field name="res_name" />
@@ -121,7 +121,7 @@
                                             <li>
                                                 on <field name="create_date" />
                                             </li>
-                                            <li t-if="record.feedback.raw_value" class="o_text_overflow" t-att-title="record.feedback.raw_value">
+                                            <li t-if="record.feedback.raw_value" class="x_text_overflow" t-att-title="record.feedback.raw_value">
                                                 <field name="feedback"/>
                                             </li>
                                         </ul>
@@ -139,7 +139,7 @@
             <field name="model">rating.rating</field>
             <field name="priority">20</field>
             <field name="arch" type="xml">
-                <kanban create="false" class="o_rating_rating_kanban">
+                <kanban create="false" class="x_rating_rating_kanban">
                     <field name="rating"/>
                     <field name="res_name"/>
                     <field name="feedback"/>
@@ -152,8 +152,8 @@
                             <t t-set="empty_star" t-value="5 - (val_integer + Math.ceil(val_decimal))"/>
                             <div class="oe_kanban_card oe_kanban_global_click">
                                 <div class="d-flex flex-row">
-                                    <div class="o_rating_kanban_left me-3">
-                                        <h1 class="o_rating_value text-center text-primary" t-esc="val_stars"/>
+                                    <div class="x_rating_kanban_left me-3">
+                                        <h1 class="x_rating_value text-center text-primary" t-esc="val_stars"/>
                                         <i t-foreach="[...Array(val_integer).keys()]" t-as="num"  t-key="num"
                                            class="fa fa-star"
                                            aria-label="A star"
@@ -168,12 +168,12 @@
                                            role="img"/>
                                     </div>
                                     <div>
-                                        <div class="o_kanban_card_header">
-                                            <div class="o_kanban_card_header_title">
+                                        <div class="x_kanban_card_header">
+                                            <div class="x_kanban_card_header_title">
                                                 <span class="fw-bold"><field name="partner_id"/></span>
                                             </div>
                                         </div>
-                                        <div class="o_kanban_card_content mt0 d-flex flex-column">
+                                        <div class="x_kanban_card_content mt0 d-flex flex-column">
                                             <span>
                                                 <i class="fa fa-folder me-2" aria-label="Open folder"></i>
                                                 <a type="object" name="action_open_rated_object" t-att-title="record.res_name.raw_value">
@@ -259,7 +259,7 @@
             <field name="res_model">rating.rating</field>
             <field name="view_mode">kanban,tree,graph,pivot,form</field>
             <field name="help" type="html">
-                <p class="o_view_nocontent_empty_folder">
+                <p class="x_view_nocontent_empty_folder">
                     No rating yet
                 </p><p>
                     There is no rating for this object at the moment.

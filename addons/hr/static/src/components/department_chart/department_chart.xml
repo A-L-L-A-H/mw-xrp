@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates id="template" xml:space="preserve">
     <t t-name="hr.DepartmentChart">
-        <div class="o_hr_department_chart">
-            <div class="o_horizontal_separator mb-3 text-uppercase fw-bolder small">Department Organization</div>
+        <div class="x_hr_department_chart">
+            <div class="x_horizontal_separator mb-3 text-uppercase fw-bolder small">Department Organization</div>
             <t t-if="state.hierarchy.self">
-                <div class="o_hr_department_chart_parent">
+                <div class="x_hr_department_chart_parent">
                     <t t-set="dept" t-value="state.hierarchy.parent"/>
                     <t t-set="hideTree" t-value="true"/>
                     <t t-call="hr.DepartmentChart.Department"/>
                 </div>
 
                 <div t-att-class="state.hierarchy.parent?'ms-4':''">
-                    <div class="o_hr_department_chart_self">
+                    <div class="x_hr_department_chart_self">
                         <t t-set="dept" t-value="state.hierarchy.self"/>
                         <t t-set="hideTree" t-value="!state.hierarchy.parent"/>
                         <t t-call="hr.DepartmentChart.Department"/>
                     </div>
 
                     <t t-set="hideTree" t-value="false"/>
-                    <div class="o_hr_department_chart_children ms-4">
+                    <div class="x_hr_department_chart_children ms-4">
                         <t t-foreach="state.hierarchy.children" t-as="dept" t-key="dept.name">
                             <t t-call="hr.DepartmentChart.Department"/>
                         </t>
@@ -30,7 +30,7 @@
 
     <t t-name="hr.DepartmentChart.Department">
         <t t-if="dept">
-            <div t-attf-class="#{hideTree?'':'o_treeEntry'} mb-0 ps-4">
+            <div t-attf-class="#{hideTree?'':'x_treeEntry'} mb-0 ps-4">
                 <div class="d-flex justify-content-between">
                     <span class="department_name ms-2">
                         <t t-esc="dept.name"/>

@@ -40,12 +40,12 @@ export class AttendeeCalendarCommonRenderer extends CalendarCommonRenderer {
                 this.openPopover(info.el, record);
             }
             if (record.rawRecord.is_highlighted) {
-                el.classList.add("o_event_highlight");
+                el.classList.add("x_event_highlight");
             }
             if (record.isAlone) {
-                el.classList.add("o_attendee_status_alone");
+                el.classList.add("x_attendee_status_alone");
             } else {
-                el.classList.add(`o_attendee_status_${record.attendeeStatus}`);
+                el.classList.add(`x_attendee_status_${record.attendeeStatus}`);
             }
         }
     }

@@ -186,7 +186,7 @@ export class EmojiPicker extends Component {
                 this.shouldScrollElem = false;
                 const getElement = () =>
                     this.gridRef.el.querySelector(
-                        `.o-EmojiPicker-category[data-category="${this.state.categoryId}"`
+                        `.x-EmojiPicker-category[data-category="${this.state.categoryId}"`
                     );
                 const elem = getElement();
                 if (elem) {
@@ -284,7 +284,7 @@ export class EmojiPicker extends Component {
                 ev.preventDefault();
                 this.gridRef.el
                     .querySelector(
-                        `.o-EmojiPicker-content .o-Emoji[data-index="${this.state.activeEmojiIndex}"]`
+                        `.x-EmojiPicker-content .x-Emoji[data-index="${this.state.activeEmojiIndex}"]`
                     )
                     ?.click();
                 break;

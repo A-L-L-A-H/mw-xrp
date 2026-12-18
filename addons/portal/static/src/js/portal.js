@@ -3,7 +3,7 @@
 import publicWidget from "@web/legacy/js/public/public_widget";
 
 publicWidget.registry.portalDetails = publicWidget.Widget.extend({
-    selector: '.o_portal_details',
+    selector: '.x_portal_details',
     events: {
         'change select[name="country_id"]': '_onCountryChange',
     },
@@ -50,7 +50,7 @@ publicWidget.registry.portalDetails = publicWidget.Widget.extend({
 });
 
 export const PortalHomeCounters = publicWidget.Widget.extend({
-    selector: '.o_portal_my_home',
+    selector: '.x_portal_my_home',
 
     init() {
         this._super(...arguments);
@@ -99,13 +99,13 @@ export const PortalHomeCounters = publicWidget.Widget.extend({
                 documentsCounterEl.textContent = documentsCountersData[counterName];
                 // The element is hidden by default, only show it if its counter is > 0 or if it's in the list of counters always shown
                 if (documentsCountersData[counterName] !== 0 || countersAlwaysDisplayed.includes(counterName)) {
-                    documentsCounterEl.closest('.o_portal_index_card').classList.remove('d-none');
+                    documentsCounterEl.closest('.x_portal_index_card').classList.remove('d-none');
                 }
             });
             return documentsCountersData;
         });
         return Promise.all(proms).then((results) => {
-            this.el.querySelector('.o_portal_doc_spinner').remove();
+            this.el.querySelector('.x_portal_doc_spinner').remove();
         });
     },
 });
@@ -113,7 +113,7 @@ export const PortalHomeCounters = publicWidget.Widget.extend({
 publicWidget.registry.PortalHomeCounters = PortalHomeCounters;
 
 publicWidget.registry.portalSearchPanel = publicWidget.Widget.extend({
-    selector: '.o_portal_search_panel',
+    selector: '.x_portal_search_panel',
     events: {
         'click .dropdown-item': '_onDropdownItemClick',
         'submit': '_onSubmit',

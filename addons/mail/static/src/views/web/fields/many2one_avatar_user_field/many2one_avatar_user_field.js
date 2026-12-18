@@ -52,7 +52,7 @@ export class Many2OneAvatarUserField extends WithUserChatter(Many2OneAvatarField
 export const many2OneAvatarUserField = {
     ...many2OneAvatarField,
     component: Many2OneAvatarUserField,
-    additionalClasses: ["o_field_many2one_avatar"],
+    additionalClasses: ["x_field_many2one_avatar"],
     extractProps(fieldInfo, dynamicInfo) {
         const props = many2OneAvatarField.extractProps(...arguments);
         props.context = fieldInfo.context;
@@ -84,7 +84,7 @@ export class KanbanMany2OneAvatarUserField extends WithUserChatter(KanbanMany2On
 export const kanbanMany2OneAvatarUserField = {
     ...kanbanMany2OneAvatarField,
     component: KanbanMany2OneAvatarUserField,
-    additionalClasses: [...kanbanMany2OneAvatarField.additionalClasses, "o_field_many2one_avatar"],
+    additionalClasses: [...kanbanMany2OneAvatarField.additionalClasses, "x_field_many2one_avatar"],
     supportedOptions: [
         ...(kanbanMany2OneAvatarField.supportedOptions || []),
         {

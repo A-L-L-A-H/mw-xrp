@@ -1,20 +1,20 @@
-.o-mail-DiscussSidebar {
-    .o-mail-DiscussSidebarCategory-icon {
+.x-mail-DiscussSidebar {
+    .x-mail-DiscussSidebarCategory-icon {
         width: 15px;
         height: 15px;
     }
 
-    .o-mail-DiscussSidebarCategory-im-status {
+    .x-mail-DiscussSidebarCategory-im-status {
         transform: scale(0.75);
     }
 }
 
-.o-mail-DiscussSidebar-item {
-    &:hover .o-mail-DiscussSidebarChannel-commands {
+.x-mail-DiscussSidebar-item {
+    &:hover .x-mail-DiscussSidebarChannel-commands {
         display: flex !important;
     }
 }
-.o-mail-DiscussSidebarChannel-threadIcon {
+.x-mail-DiscussSidebarChannel-threadIcon {
     font-size: xx-small;
     width: 13px;
     height: 13px;

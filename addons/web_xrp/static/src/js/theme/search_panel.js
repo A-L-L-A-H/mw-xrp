@@ -13,14 +13,14 @@ patch(SearchPanel.prototype, {
         super.setup(...args);
         this.state.isMobile = isMobileOS()
         setTimeout(() =>{
-            $('.o_mobile_searchPanel_category').on('click', function (){
-                $('.o_mobile_searchPanel_toggle').removeClass('d-none')
+            $('.x_mobile_searchPanel_category').on('click', function (){
+                $('.x_mobile_searchPanel_toggle').removeClass('d-none')
             })
-            $('.o_mobile_searchPanel_toggle_close').on('click', function (){
-                $('.o_mobile_searchPanel_toggle').addClass('d-none')
+            $('.x_mobile_searchPanel_toggle_close').on('click', function (){
+                $('.x_mobile_searchPanel_toggle').addClass('d-none')
             })
-            $('.o_mobile_searchPanel_toggle_show_result').on('click', function (){
-                $('.o_mobile_searchPanel_toggle').addClass('d-none')
+            $('.x_mobile_searchPanel_toggle_show_result').on('click', function (){
+                $('.x_mobile_searchPanel_toggle').addClass('d-none')
             })
 
         },300);

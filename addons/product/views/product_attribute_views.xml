@@ -24,9 +24,9 @@
                     <button class="oe_stat_button" name="action_open_related_products"
                             type="object" icon="fa-bars"
                             invisible="not number_related_products">
-                        <div class="o_stat_info">
-                            <span class="o_stat_value"><field name="number_related_products"/></span>
-                            <span class="o_stat_text">Related Products</span>
+                        <div class="x_stat_info">
+                            <span class="x_stat_value"><field name="number_related_products"/></span>
+                            <span class="x_stat_text">Related Products</span>
                         </div>
                     </button>
                 </div>

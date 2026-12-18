@@ -69,7 +69,7 @@ export const PROTECTED_BLOCK_TAG = ['TR','TD','TABLE','TBODY','UL','OL','LI'];
  * override of the font-size.
  */
 export const FONT_SIZE_CLASSES = ["display-1-fs", "display-2-fs", "display-3-fs", "display-4-fs", "h1-fs",
-    "h2-fs", "h3-fs", "h4-fs", "h5-fs", "h6-fs", "base-fs", "o_small-fs", "small", "o_small_twelve-fs", "o_small_ten-fs", "o_small_eight-fs"];
+    "h2-fs", "h3-fs", "h4-fs", "h5-fs", "h6-fs", "base-fs", "x_small-fs", "small", "x_small_twelve-fs", "x_small_ten-fs", "x_small_eight-fs"];
 
 /**
  * Array of all the classes used by the editor to change the text style.
@@ -78,7 +78,7 @@ export const FONT_SIZE_CLASSES = ["display-1-fs", "display-2-fs", "display-3-fs"
  * configuration in the past... but also of the "font size" configuration (see
  * FONT_SIZE_CLASSES). It should be mentioned here too.
  */
-export const TEXT_STYLE_CLASSES = ["display-1", "display-2", "display-3", "display-4", "lead", "o_small", "small"];
+export const TEXT_STYLE_CLASSES = ["display-1", "display-2", "display-3", "display-4", "lead", "x_small", "small"];
 
 const ZWNBSP_CHAR = '\ufeff';
 export const ZERO_WIDTH_CHARS = ['\u200b', ZWNBSP_CHAR];
@@ -481,7 +481,7 @@ export function getAdjacents(node, predicate = n => !!n) {
  * @returns {boolean}
  */
 export function hasTableSelection(editable) {
-    return !!editable.querySelector('.o_selected_table');
+    return !!editable.querySelector('.x_selected_table');
 }
 /**
  * Returns true if the given editable area contains a "valid" selection, by
@@ -777,7 +777,7 @@ export function getCursorDirection(anchorNode, anchorOffset, focusNode, focusOff
  * @returns {Node[]}
  */
 export function getTraversedNodes(editable, range = getDeepRange(editable)) {
-    const selectedTableCells = editable.querySelectorAll('.o_selected_td');
+    const selectedTableCells = editable.querySelectorAll('.x_selected_td');
     const document = editable.ownerDocument;
     if (!range) return [];
     const iterator = document.createNodeIterator(range.commonAncestorContainer);
@@ -818,9 +818,9 @@ export function getTraversedNodes(editable, range = getDeepRange(editable)) {
     while (node && node !== range.endContainer) {
         node = iterator.nextNode();
         if (node) {
-            const selectedTable = closestElement(node, '.o_selected_table');
+            const selectedTable = closestElement(node, '.x_selected_table');
             if (selectedTable) {
-                for (const selectedTd of selectedTable.querySelectorAll('.o_selected_td')) {
+                for (const selectedTd of selectedTable.querySelectorAll('.x_selected_td')) {
                     traversedNodes.add(selectedTd);
                     descendants(selectedTd).forEach(descendant => traversedNodes.add(descendant));
                 }
@@ -861,7 +861,7 @@ export function getTraversedNodes(editable, range = getDeepRange(editable)) {
  * @returns {Node[]}
  */
 export function getSelectedNodes(editable) {
-    const selectedTableCells = editable.querySelectorAll('.o_selected_td');
+    const selectedTableCells = editable.querySelectorAll('.x_selected_td');
     const document = editable.ownerDocument;
     const sel = document.getSelection();
     if (!sel.rangeCount && !selectedTableCells.length) {
@@ -870,7 +870,7 @@ export function getSelectedNodes(editable) {
     const range = sel.getRangeAt(0);
     return [...new Set(getTraversedNodes(editable).flatMap(
         node => {
-            const td = closestElement(node, '.o_selected_td');
+            const td = closestElement(node, '.x_selected_td');
             if (td) {
                 return descendants(td);
             } else if (range.isPointInRange(node, 0) && range.isPointInRange(node, nodeSize(node))) {
@@ -947,7 +947,7 @@ export function getDeepRange(editable, { range, sel, splitText, select, correctT
     // at the last position of the previous node instead.
     const endLeaf = firstLeaf(end);
     const beforeEnd = endLeaf.previousSibling;
-    const isInsideColumn = closestElement(end, '.o_text_columns')
+    const isInsideColumn = closestElement(end, '.x_text_columns')
     if (
         correctTripleClick &&
         !endOffset &&
@@ -1255,7 +1255,7 @@ export const formatSelection = (editor, formatName, {applyStyle, formatProps} = 
     const selection = editor.document.getSelection();
     let direction
     let wasCollapsed;
-    if (editor.editable.querySelector('.o_selected_td')) {
+    if (editor.editable.querySelector('.x_selected_td')) {
         direction = DIRECTIONS.RIGHT;
     } else {
         if (!selection.rangeCount) return;
@@ -1708,7 +1708,7 @@ export function isUnremovable(node) {
         (node.nodeType !== Node.COMMENT_NODE && node.nodeType !== Node.ELEMENT_NODE && node.nodeType !== Node.TEXT_NODE) ||
         node.oid === 'root' ||
         (node.nodeType === Node.ELEMENT_NODE &&
-            (node.classList.contains('o_editable') || node.getAttribute('t-set') || node.getAttribute('t-call'))) ||
+            (node.classList.contains('x_editable') || node.getAttribute('t-set') || node.getAttribute('t-call'))) ||
         (node.classList && node.classList.contains('oe_unremovable')) ||
         (node.nodeName === 'SPAN' && node.parentElement && node.parentElement.getAttribute('data-oe-type') === 'monetary') ||
         (node.ownerDocument && node.ownerDocument.defaultWindow && !ancestors(node).find(ancestor => ancestor.oid === 'root')) || // Node is in DOM but not in editable.
@@ -1765,7 +1765,7 @@ export function isMediaElement(node) {
     return (
         isFontAwesome(node) ||
         (node.classList &&
-            (node.classList.contains('o_image') || node.classList.contains('media_iframe_video')))
+            (node.classList.contains('x_image') || node.classList.contains('media_iframe_video')))
     );
 }
 /**
@@ -2088,13 +2088,13 @@ export function commonParentGet(node1, node2, root = undefined) {
 export function getListMode(pnode) {
     if (!["UL", "OL"].includes(pnode.tagName)) return;
     if (pnode.tagName == 'OL') return 'OL';
-    return pnode.classList.contains('o_checklist') ? 'CL' : 'UL';
+    return pnode.classList.contains('x_checklist') ? 'CL' : 'UL';
 }
 
 export function createList(mode) {
     const node = document.createElement(mode == 'OL' ? 'OL' : 'UL');
     if (mode == 'CL') {
-        node.classList.add('o_checklist');
+        node.classList.add('x_checklist');
     }
     return node;
 }
@@ -2117,7 +2117,7 @@ export function toggleList(node, mode, offset = 0) {
     if (!pnode) return;
     const listMode = getListMode(pnode) + mode;
     if (['OLCL', 'ULCL'].includes(listMode)) {
-        pnode.classList.add('o_checklist');
+        pnode.classList.add('x_checklist');
         for (let li = pnode.firstElementChild; li !== null; li = li.nextElementSibling) {
             if (li.style.listStyle !== 'none') {
                 li.style.listStyle = null;
@@ -2126,7 +2126,7 @@ export function toggleList(node, mode, offset = 0) {
         }
         pnode = setTagName(pnode, 'UL');
     } else if (['CLOL', 'CLUL'].includes(listMode)) {
-        toggleClass(pnode, 'o_checklist');
+        toggleClass(pnode, 'x_checklist');
         pnode = setTagName(pnode, mode);
     } else if (['OLUL', 'ULOL'].includes(listMode)) {
         pnode = setTagName(pnode, mode);
@@ -2348,7 +2348,7 @@ export function splitElement(element, offset) {
         index < offset ? before.appendChild(child) : after.appendChild(child);
         index++;
     }
-    // e.g.: <p>Test/banner</p> + ENTER <=> <p>Test</p><div class="o_editor_banner>...</div><p><br></p>
+    // e.g.: <p>Test/banner</p> + ENTER <=> <p>Test</p><div class="x_editor_banner>...</div><p><br></p>
     const blockEl = closestBlock(after);
     if (blockEl) {
         fillEmpty(blockEl);

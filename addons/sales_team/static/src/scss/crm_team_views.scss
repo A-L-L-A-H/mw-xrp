@@ -1,15 +1,15 @@
-.o_crm_team_kanban .o_kanban_renderer {
+.x_crm_team_kanban .x_kanban_renderer {
     --KanbanRecord-width: 400px;
 }
 
-.o_crm_team_member_kanban .o_kanban_renderer {
+.x_crm_team_member_kanban .x_kanban_renderer {
     --KanbanRecord-width: 350px;
 
-    .o_kanban_group:not(.o_column_folded) {
+    .x_kanban_group:not(.x_column_folded) {
         min-height: 100px;
     }
-    .o_kanban_record {
-        &:not(.o_kanban_ghost){
+    .x_kanban_record {
+        &:not(.x_kanban_ghost){
             min-height: 100px;
         }
     }

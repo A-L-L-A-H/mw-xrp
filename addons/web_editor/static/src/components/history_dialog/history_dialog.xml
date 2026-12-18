@@ -19,7 +19,7 @@
                         </a>
                     </t>
                 </div>
-                <div class="history-container o_notebook">
+                <div class="history-container x_notebook">
                     <ul class="nav nav-tabs" role="tablist">
                         <li class="nav-item" role="presentation">
                             <button class="nav-link active" id="history-content" data-bs-toggle="tab"

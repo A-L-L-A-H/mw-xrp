@@ -35,7 +35,7 @@ export class ProjectSharingFormController extends FormController {
     }
 
     onGlobalPaste(ev) {
-        if (ev.target.closest('.o_field_widget[name="description"]')) {
+        if (ev.target.closest('.x_field_widget[name="description"]')) {
             ev.preventDefault();
             const items = ev.clipboardData.items;
             for (let i = 0; i < items.length; i++) {
@@ -52,7 +52,7 @@ export class ProjectSharingFormController extends FormController {
     }
 
     onGlobalDrop(ev) {
-        if (ev.target.closest('.o_field_widget[name="description"]')) {
+        if (ev.target.closest('.x_field_widget[name="description"]')) {
             ev.preventDefault();
             if(ev.dataTransfer.files.length > 0 && !this.model.root.resId){
                 this.notification.add(

@@ -42,12 +42,12 @@ const formatters = registry.category("formatters");
 const DEFAULT_GROUP_PAGER_COLSPAN = 1;
 
 const FIELD_CLASSES = {
-    char: "o_list_char",
-    float: "o_list_number",
-    integer: "o_list_number",
-    monetary: "o_list_number",
-    text: "o_list_text",
-    many2one: "o_list_many2one",
+    char: "x_list_char",
+    float: "x_list_number",
+    integer: "x_list_number",
+    monetary: "x_list_number",
+    text: "x_list_text",
+    many2one: "x_list_many2one",
 };
 
 const FIXED_FIELD_COLUMN_WIDTHS = {
@@ -89,7 +89,7 @@ class OptionalFieldsDropdown extends Dropdown {
     };
 
     onWindowClicked(ev) {
-        if (ev.target.closest(".o_optional_columns_dropdown.o-dropdown--menu")) {
+        if (ev.target.closest(".x_optional_columns_dropdown.x-dropdown--menu")) {
             return;
         }
         super.onWindowClicked(...arguments);
@@ -140,7 +140,7 @@ export class ListRenderer extends Component {
             this.activeElement = this.uiService.activeElement;
         });
         onWillPatch(() => {
-            const activeRow = document.activeElement.closest(".o_data_row.o_selected_row");
+            const activeRow = document.activeElement.closest(".x_data_row.x_selected_row");
             this.activeRowId = activeRow ? activeRow.dataset.id : null;
         });
         onWillUpdateProps((nextProps) => {
@@ -158,8 +158,8 @@ export class ListRenderer extends Component {
             enable: () => this.canResequenceRows,
             // Params
             ref: this.rootRef,
-            elements: ".o_row_draggable",
-            handle: ".o_handle_cell",
+            elements: ".x_row_draggable",
+            handle: ".x_handle_cell",
             cursor: "grabbing",
             // Hooks
             onDragStart: (params) => {
@@ -180,7 +180,7 @@ export class ListRenderer extends Component {
                 const nextTh = this.tableRef.el.querySelector("thead th");
                 const toFocus = getElementToFocus(nextTh);
                 this.focus(toFocus);
-                this.tableRef.el.querySelector("tbody").classList.add("o_keyboard_navigation");
+                this.tableRef.el.querySelector("tbody").classList.add("x_keyboard_navigation");
             });
         }
 
@@ -246,7 +246,7 @@ export class ListRenderer extends Component {
             this.lastEditedCell = null;
         });
         this.isRTL = localization.direction === "rtl";
-        this.uniqueRendererClass = uniqueId("o_list_renderer_");
+        this.uniqueRendererClass = uniqueId("x_list_renderer_");
     }
 
     displaySaveNotification() {
@@ -344,7 +344,7 @@ export class ListRenderer extends Component {
         }
 
         const table = this.tableRef.el;
-        const headers = [...table.querySelectorAll("thead th:not(.o_list_actions_header)")];
+        const headers = [...table.querySelectorAll("thead th:not(.x_list_actions_header)")];
 
         if (!this.columnWidths || !this.columnWidths.length) {
             // no column widths to restore
@@ -403,7 +403,7 @@ export class ListRenderer extends Component {
         // Toggle a className used to remove style that could interfere with the ideal width
         // computation algorithm (e.g. prevent text fields from being wrapped during the
         // computation, to prevent them from being completely crushed)
-        table.classList.add("o_list_computing_widths");
+        table.classList.add("x_list_computing_widths");
 
         const headers = [...table.querySelectorAll("thead th")];
         const columnWidths = headers.map((th) => th.getBoundingClientRect().width);
@@ -425,7 +425,7 @@ export class ListRenderer extends Component {
             return canKeepShrinking;
         };
         // Sort columns, largest first
-        const sortedThs = [...table.querySelectorAll("thead th:not(.o_list_button)")].sort(
+        const sortedThs = [...table.querySelectorAll("thead th:not(.x_list_button)")].sort(
             (a, b) => getWidth(b) - getWidth(a)
         );
         const allowedWidth = table.parentNode.getBoundingClientRect().width;
@@ -454,7 +454,7 @@ export class ListRenderer extends Component {
         }
 
         // We are no longer computing widths, so restore the normal style
-        table.classList.remove("o_list_computing_widths");
+        table.classList.remove("x_list_computing_widths");
         return columnWidths;
     }
 
@@ -545,7 +545,7 @@ export class ListRenderer extends Component {
             // refactor
             if (!this.isCellReadonly(column, this.editedRecord)) {
                 const cell = this.tableRef.el.querySelector(
-                    `.o_selected_row td[name='${column.name}']`
+                    `.x_selected_row td[name='${column.name}']`
                 );
                 if (cell) {
                     const toFocus = getElementToFocus(cell);
@@ -796,7 +796,7 @@ export class ListRenderer extends Component {
     getColumnClass(column) {
         const classNames = ["align-middle"];
         if (this.isSortable(column)) {
-            classNames.push("o_column_sortable", "position-relative", "cursor-pointer");
+            classNames.push("x_column_sortable", "position-relative", "cursor-pointer");
         } else {
             classNames.push("cursor-default");
         }
@@ -810,10 +810,10 @@ export class ListRenderer extends Component {
             classNames.push("table-active");
         }
         if (this.isNumericColumn(column)) {
-            classNames.push("o_list_number_th");
+            classNames.push("x_list_number_th");
         }
         if (column.type === "button_group") {
-            classNames.push("o_list_button");
+            classNames.push("x_list_button");
         }
         if (column.widget) {
             classNames.push(`o_${column.widget}_cell`);
@@ -868,15 +868,15 @@ export class ListRenderer extends Component {
         if (record.selected) {
             classNames.push("table-info");
         }
-        // "o_selected_row" classname for the potential row in edition
+        // "x_selected_row" classname for the potential row in edition
         if (record.isInEdition) {
-            classNames.push("o_selected_row");
+            classNames.push("x_selected_row");
         }
         if (record.selected) {
-            classNames.push("o_data_row_selected");
+            classNames.push("x_data_row_selected");
         }
         if (this.canResequenceRows) {
-            classNames.push("o_row_draggable");
+            classNames.push("x_row_draggable");
         }
         return classNames.join(" ");
     }
@@ -887,11 +887,11 @@ export class ListRenderer extends Component {
         }
 
         if (!this.cellClassByColumn[column.id]) {
-            const classNames = ["o_data_cell"];
+            const classNames = ["x_data_cell"];
             if (column.type === "button_group") {
-                classNames.push("o_list_button");
+                classNames.push("x_list_button");
             } else if (column.type === "field") {
-                classNames.push("o_field_cell");
+                classNames.push("x_field_cell");
                 if (column.attrs && column.attrs.class && this.canUseFormatter(column, record)) {
                     classNames.push(column.attrs.class);
                 }
@@ -908,13 +908,13 @@ export class ListRenderer extends Component {
         const classNames = [...this.cellClassByColumn[column.id]];
         if (column.type === "field") {
             if (evaluateBooleanExpr(column.required, record.evalContextWithVirtualIds)) {
-                classNames.push("o_required_modifier");
+                classNames.push("x_required_modifier");
             }
             if (record.isFieldInvalid(column.name)) {
-                classNames.push("o_invalid_cell");
+                classNames.push("x_invalid_cell");
             }
             if (this.isCellReadonly(column, record)) {
-                classNames.push("o_readonly_modifier");
+                classNames.push("x_readonly_modifier");
             }
             if (this.canUseFormatter(column, record)) {
                 // generate field decorations classNames (only if field-specific decorations
@@ -1151,7 +1151,7 @@ export class ListRenderer extends Component {
         if ((this.props.list.model.multiEdit && record.selected) || this.isInlineEditable(record)) {
             if (record.isInEdition && this.editedRecord === record) {
                 const cell = this.tableRef.el.querySelector(
-                    `.o_selected_row td[name='${column.name}']`
+                    `.x_selected_row td[name='${column.name}']`
                 );
                 if (cell && containsActiveElement(cell)) {
                     this.lastEditedCell = { column, record };
@@ -1194,7 +1194,7 @@ export class ListRenderer extends Component {
         }
         if (this.activeActions.onDelete) {
             if (ev) {
-                const element = ev.target.closest(".o_list_record_remove");
+                const element = ev.target.closest(".x_list_record_remove");
                 if (element.dataset.clicked) {
                     return;
                 }
@@ -1222,9 +1222,9 @@ export class ListRenderer extends Component {
 
                 if (futureRow) {
                     const addCell = [...futureRow.children].find((c) =>
-                        c.classList.contains("o_group_field_row_add")
+                        c.classList.contains("x_group_field_row_add")
                     );
-                    const nextIsGroup = futureRow.classList.contains("o_group_header");
+                    const nextIsGroup = futureRow.classList.contains("x_group_header");
                     const rowTypeSwitched = cellIsInGroupRow !== nextIsGroup;
                     let defaultIndex = 0;
                     if (cellIsInGroupRow) {
@@ -1241,9 +1241,9 @@ export class ListRenderer extends Component {
                 futureRow = futureRow || row.parentElement.nextElementSibling?.firstElementChild;
                 if (futureRow) {
                     const addCell = [...futureRow.children].find((c) =>
-                        c.classList.contains("o_group_field_row_add")
+                        c.classList.contains("x_group_field_row_add")
                     );
-                    const nextIsGroup = futureRow.classList.contains("o_group_header");
+                    const nextIsGroup = futureRow.classList.contains("x_group_header");
                     const rowTypeSwitched = cellIsInGroupRow !== nextIsGroup;
                     let defaultIndex = 0;
                     if (cellIsInGroupRow) {
@@ -1301,7 +1301,7 @@ export class ListRenderer extends Component {
 
         if (handled) {
             this.lastCreatingAction = false;
-            this.tableRef.el.querySelector("tbody").classList.add("o_keyboard_navigation");
+            this.tableRef.el.querySelector("tbody").classList.add("x_keyboard_navigation");
             ev.preventDefault();
             ev.stopPropagation();
         }
@@ -1312,12 +1312,12 @@ export class ListRenderer extends Component {
         const index = children.indexOf(cell);
         const nextCells = children.slice(index + 1);
         for (const c of nextCells) {
-            if (!c.classList.contains("o_data_cell")) {
+            if (!c.classList.contains("x_data_cell")) {
                 continue;
             }
             if (
                 c.firstElementChild &&
-                c.firstElementChild.classList.contains("o_readonly_modifier")
+                c.firstElementChild.classList.contains("x_readonly_modifier")
             ) {
                 continue;
             }
@@ -1335,12 +1335,12 @@ export class ListRenderer extends Component {
         const index = children.indexOf(cell);
         const previousCells = children.slice(0, index);
         for (const c of previousCells.reverse()) {
-            if (!c.classList.contains("o_data_cell")) {
+            if (!c.classList.contains("x_data_cell")) {
                 continue;
             }
             if (
                 c.firstElementChild &&
-                c.firstElementChild.classList.contains("o_readonly_modifier")
+                c.firstElementChild.classList.contains("x_readonly_modifier")
             ) {
                 continue;
             }
@@ -1608,7 +1608,7 @@ export class ListRenderer extends Component {
                 // TODO this seems bad: refactor this
                 list.leaveEditMode({ discard: true });
                 const firstAddButton = this.tableRef.el.querySelector(
-                    ".o_field_x2many_list_row_add a"
+                    ".x_field_x2many_list_row_add a"
                 );
 
                 if (firstAddButton) {
@@ -1618,11 +1618,11 @@ export class ListRenderer extends Component {
                     const index = children.indexOf(row);
                     for (let i = index + 1; i < children.length; i++) {
                         const row = children[i];
-                        if (row.classList.contains("o_group_header")) {
+                        if (row.classList.contains("x_group_header")) {
                             break;
                         }
                         const addCell = [...row.children].find((c) =>
-                            c.classList.contains("o_group_field_row_add")
+                            c.classList.contains("x_group_field_row_add")
                         );
                         if (addCell) {
                             const toFocus = addCell.querySelector("a");
@@ -1672,7 +1672,7 @@ export class ListRenderer extends Component {
                     return true;
                 }
 
-                if (cell.classList.contains("o_field_x2many_list_row_add")) {
+                if (cell.classList.contains("x_field_x2many_list_row_add")) {
                     // to refactor
                     const a = document.activeElement;
                     toFocus = a.previousElementSibling;
@@ -1686,7 +1686,7 @@ export class ListRenderer extends Component {
                     return true;
                 }
 
-                if (cell.classList.contains("o_field_x2many_list_row_add")) {
+                if (cell.classList.contains("x_field_x2many_list_row_add")) {
                     // This cell contains only <a/> elements, see template.
                     const a = document.activeElement;
                     toFocus = a.nextElementSibling;
@@ -1696,7 +1696,7 @@ export class ListRenderer extends Component {
                 break;
             case "tab":
                 if (cellIsInGroupRow) {
-                    const buttons = Array.from(cell.querySelectorAll(".o_group_buttons button"));
+                    const buttons = Array.from(cell.querySelectorAll(".x_group_buttons button"));
                     const currentButton = document.activeElement.closest("button");
                     const index = buttons.indexOf(currentButton);
                     toFocus = buttons[index + 1] || currentButton;
@@ -1704,7 +1704,7 @@ export class ListRenderer extends Component {
                 break;
             case "shift+tab":
                 if (cellIsInGroupRow) {
-                    const buttons = Array.from(cell.querySelectorAll(".o_group_buttons button"));
+                    const buttons = Array.from(cell.querySelectorAll(".x_group_buttons button"));
                     const currentButton = document.activeElement.closest("button");
                     const index = buttons.indexOf(currentButton);
                     toFocus = buttons[index - 1] || currentButton;
@@ -1734,7 +1734,7 @@ export class ListRenderer extends Component {
                     return false;
                 }
 
-                if (cell.classList.contains("o_list_record_remove")) {
+                if (cell.classList.contains("x_list_record_remove")) {
                     this.onDeleteRecord(record);
                     return true;
                 }
@@ -1805,7 +1805,7 @@ export class ListRenderer extends Component {
 
         const isX2MRowAdder =
             target.tagName === "A" &&
-            target.parentElement.classList.contains("o_field_x2many_list_row_add");
+            target.parentElement.classList.contains("x_field_x2many_list_row_add");
         const withinSameUIActiveElement =
             this.uiService.getActiveElementOf(relatedTarget) === this.activeElement;
         if (withinSameUIActiveElement && isX2MRowAdder) {
@@ -1939,10 +1939,10 @@ export class ListRenderer extends Component {
             return; // there's no row in edition
         }
 
-        this.tableRef.el.querySelector("tbody").classList.remove("o_keyboard_navigation");
+        this.tableRef.el.querySelector("tbody").classList.remove("x_keyboard_navigation");
 
         const target = ev.target;
-        if (this.tableRef.el.contains(target) && target.closest(".o_data_row")) {
+        if (this.tableRef.el.contains(target) && target.closest(".x_data_row")) {
             // ignore clicks inside the table that are originating from a record row
             // as they are handled directly by the renderer.
             return;
@@ -1951,7 +1951,7 @@ export class ListRenderer extends Component {
             return;
         }
         // DateTime picker
-        if (target.closest(".o_datetime_picker")) {
+        if (target.closest(".x_datetime_picker")) {
             return;
         }
         // Legacy autocomplete
@@ -2007,7 +2007,7 @@ export class ListRenderer extends Component {
         this.resizing = true;
         const table = this.tableRef.el;
         const th = ev.target.closest("th");
-        const handler = th.querySelector(".o_resize");
+        const handler = th.querySelector(".x_resize");
         table.style.width = `${Math.floor(table.getBoundingClientRect().width)}px`;
         const thPosition = [...th.parentNode.children].indexOf(th);
         const resizingColumnElements = [...table.getElementsByTagName("tr")]
@@ -2027,9 +2027,9 @@ export class ListRenderer extends Component {
         }
 
         // Apply classes to table and selected column
-        table.classList.add("o_resizing");
+        table.classList.add("x_resizing");
         for (const el of resizingColumnElements) {
-            el.classList.add("o_column_resizing");
+            el.classList.add("x_column_resizing");
             handler.classList.add("bg-primary", "opacity-100");
             handler.classList.remove("bg-black-25", "opacity-50-hover");
         }
@@ -2059,9 +2059,9 @@ export class ListRenderer extends Component {
             ev.preventDefault();
             ev.stopPropagation();
 
-            table.classList.remove("o_resizing");
+            table.classList.remove("x_resizing");
             for (const el of resizingColumnElements) {
-                el.classList.remove("o_column_resizing");
+                el.classList.remove("x_column_resizing");
                 handler.classList.remove("bg-primary", "opacity-100");
                 handler.classList.add("bg-black-25", "opacity-50-hover");
             }
@@ -2128,7 +2128,7 @@ export class ListRenderer extends Component {
      */
     async sortDrop(dataRowId, { element, previous }) {
         await this.props.list.leaveEditMode();
-        element.classList.remove("o_row_draggable");
+        element.classList.remove("x_row_draggable");
         const refId = previous ? previous.dataset.id : null;
         try {
             this.resequencePromise = this.props.list.resequence(dataRowId, refId, {
@@ -2136,7 +2136,7 @@ export class ListRenderer extends Component {
             });
             await this.resequencePromise;
         } finally {
-            element.classList.add("o_row_draggable");
+            element.classList.add("x_row_draggable");
         }
     }
 

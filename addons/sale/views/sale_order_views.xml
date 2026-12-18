@@ -12,12 +12,12 @@
                 <templates>
                     <div t-name="activity-box" class="d-block">
                         <div class="d-flex justify-content-between">
-                            <field name="name" display="full" class="o_text_block o_text_bold"/>
+                            <field name="name" display="full" class="x_text_block x_text_bold"/>
                             <div class="m-1"/>
                             <field name="amount_total" widget="monetary"/>
                         </div>
                         <div class="d-flex justify-content-between">
-                            <field name="partner_id" muted="1" display="full" class="o_text_block"/>
+                            <field name="partner_id" muted="1" display="full" class="x_text_block"/>
                             <div class="m-1"/>
                             <field name="state" widget="badge"
                                decoration-info="state == 'draft'" decoration-success="state == 'sale'"/>
@@ -69,7 +69,7 @@
         <field name="name">sale.order.kanban</field>
         <field name="model">sale.order</field>
         <field name="arch" type="xml">
-            <kanban class="o_kanban_mobile" sample="1" quick_create="false">
+            <kanban class="x_kanban_mobile" sample="1" quick_create="false">
                 <field name="name"/>
                 <field name="partner_id"/>
                 <field name="amount_total"/>
@@ -82,9 +82,9 @@
                 <templates>
                     <t t-name="kanban-box">
                         <div t-attf-class="oe_kanban_card oe_kanban_global_click">
-                            <div class="o_kanban_record_top mb16">
-                                <div class="o_kanban_record_headings mt4">
-                                    <strong class="o_kanban_record_title">
+                            <div class="x_kanban_record_top mb16">
+                                <div class="x_kanban_record_headings mt4">
+                                    <strong class="x_kanban_record_title">
                                         <span t-out="record.partner_id.value"/>
                                     </strong>
                                 </div>
@@ -92,7 +92,7 @@
                                     <field name="amount_total" widget="monetary"/>
                                 </strong>
                             </div>
-                            <div class="o_kanban_record_bottom">
+                            <div class="x_kanban_record_bottom">
                                 <div class="oe_kanban_bottom_left text-muted">
                                     <span>
                                         <t t-out="record.name.value"/> <t t-out="record.date_order.value"/>
@@ -117,7 +117,7 @@
         <field name="model">sale.order</field>
         <field name="priority">1000</field>
         <field name="arch" type="xml">
-            <tree class="o_sale_order"
+            <tree class="x_sale_order"
                   string="Sales Orders"
                   sample="1"
                   decoration-muted="state == 'cancel'">
@@ -235,7 +235,7 @@
         <field name="name">sale.order.form</field>
         <field name="model">sale.order</field>
         <field name="arch" type="xml">
-            <form string="Sales Order" class="o_sale_order">
+            <form string="Sales Order" class="x_sale_order">
             <header>
                 <field name="locked" invisible="1"/>
                 <field name="authorized_transaction_ids" invisible="1"/>
@@ -323,11 +323,11 @@
                     </group>
                     <group name="order_details">
                         <field name="validity_date" invisible="state == 'sale'" readonly="state in ['cancel', 'sale']"/>
-                        <div class="o_td_label" groups="base.group_no_one" invisible="state in ['sale', 'cancel']">
+                        <div class="x_td_label" groups="base.group_no_one" invisible="state in ['sale', 'cancel']">
                             <label for="date_order" string="Quotation Date"/>
                         </div>
                         <field name="date_order" nolabel="1" groups="base.group_no_one" invisible="state in ['sale', 'cancel']" readonly="state in ['cancel', 'sale']"/>
-                        <div class="o_td_label" invisible="state in ['draft', 'sent']">
+                        <div class="x_td_label" invisible="state in ['draft', 'sent']">
                             <label for="date_order" string="Order Date"/>
                         </div>
                         <field name="date_order" invisible="state in ['draft', 'sent']" readonly="state in ['cancel', 'sale']" nolabel="1"/>
@@ -337,7 +337,7 @@
                                groups="product.group_product_pricelist"
                                invisible="not has_active_pricelist"/>
                         <div groups="product.group_product_pricelist"
-                             class="o_row"
+                             class="x_row"
                              invisible="not has_active_pricelist">
                             <field name="pricelist_id" options="{'no_open':True,'no_create': True}" readonly="state in ['cancel', 'sale']"/>
                             <button name="action_update_prices" type="object"
@@ -390,7 +390,7 @@
                                         <field name="price_subtotal" invisible="1"/>
                                         <field name="product_uom_readonly" invisible="1"/>
                                         <label for="product_uom_qty"/>
-                                        <div class="o_row" name="ordered_qty">
+                                        <div class="x_row" name="ordered_qty">
                                             <field
                                                 context="{'partner_id':parent.partner_id, 'quantity':product_uom_qty, 'pricelist':parent.pricelist_id, 'uom':product_uom, 'uom_qty_change':True, 'company_id': parent.company_id}"
                                                 name="product_uom_qty"/>
@@ -585,7 +585,7 @@
                                 <field name="price_tax" column_invisible="True"/>
                                 <field name="company_id" column_invisible="True"/>
                             </tree>
-                            <kanban class="o_kanban_mobile">
+                            <kanban class="x_kanban_mobile">
                                 <field name="name"/>
                                 <field name="product_id"/>
                                 <field name="product_uom_qty"/>
@@ -611,7 +611,7 @@
                                 </control>
                                 <templates>
                                     <t t-name="kanban-box">
-                                        <div t-attf-class="oe_kanban_card oe_kanban_global_click ps-0 pe-0 {{ record.display_type.raw_value ? 'o_is_' + record.display_type.raw_value : '' }}">
+                                        <div t-attf-class="oe_kanban_card oe_kanban_global_click ps-0 pe-0 {{ record.display_type.raw_value ? 'x_is_' + record.display_type.raw_value : '' }}">
                                             <t t-if="!record.display_type.raw_value">
                                                 <div class="row g-0">
                                                     <div class="col-2 pe-3">
@@ -712,7 +712,7 @@
                             <group name="sale_info" string="Invoicing">
                                 <field name="show_update_fpos" invisible="1"/>
                                 <label for="fiscal_position_id"/>
-                                <div class="o_row">
+                                <div class="x_row">
                                     <field name="fiscal_position_id" options="{'no_create': True}"/>
                                     <button name="action_update_taxes" type="object"
                                         string=" Update Taxes"
@@ -730,7 +730,7 @@
                             </group>
                             <group name="sale_shipping" string="Shipping">
                                 <label for="commitment_date" string="Delivery Date"/>
-                                <div name="commitment_date_div" class="o_row">
+                                <div name="commitment_date_div" class="x_row">
                                     <field name="commitment_date" readonly="state == 'cancel' or locked"/>
                                     <span name="expected_date_span" class="text-muted">Expected: <field name="expected_date" class="oe_inline" widget="date"/></span>
                                 </div>
@@ -840,7 +840,7 @@
         <field name="context">{}</field>
         <field name="domain">[('state', 'not in', ('draft', 'sent', 'cancel'))]</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
                 Create a new quotation, the first step of a new sale!
             </p><p>
                 Once the quotation is confirmed, it becomes a sales order.<br/> You will be able to create an invoice and collect the payment.
@@ -898,7 +898,7 @@
         <field name="search_view_id" ref="sale_order_view_search_inherit_quotation"/>
         <field name="context">{'search_default_my_quotation': 1}</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             Create a new quotation, the first step of a new sale!
             </p><p>
             Once the quotation is confirmed by the customer, it becomes a sales order.<br/> You will be able to create an invoice and collect the payment.
@@ -913,7 +913,7 @@
         <field name="search_view_id" ref="sale_order_view_search_inherit_quotation"/>
         <field name="context">{'search_default_my_quotation': 1}</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             Create a new quotation, the first step of a new sale!
             </p><p>
             Once the quotation is confirmed by the customer, it becomes a sales order.<br/> You will be able to create an invoice and collect the payment.
@@ -971,7 +971,7 @@
         <field name="domain">[('invoice_status','=','to invoice')]</field>
         <field name="search_view_id" ref="view_sales_order_filter"/>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             No orders to invoice found
             </p><p>
             You can select all orders and invoice them in batch,<br/>
@@ -988,7 +988,7 @@
         <field name="context">{'create': False}</field>
         <field name="search_view_id" ref="view_sales_order_filter"/>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">
+            <p class="x_view_nocontent_smiling_face">
             No orders to upsell found.
             </p><p>
             An order is to upsell when delivered quantities are above initially

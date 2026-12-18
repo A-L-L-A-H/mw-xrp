@@ -138,7 +138,7 @@
             <field name="view_mode">tree,form</field>
             <field name="view_id" ref="mrp_routing_workcenter_tree_view"/>
             <field name="help" type="html">
-              <p class="o_view_nocontent_smiling_face">
+              <p class="x_view_nocontent_smiling_face">
                 Create a new operation
               </p><p>
                 Operation define that need to be done to realize a Work Order.

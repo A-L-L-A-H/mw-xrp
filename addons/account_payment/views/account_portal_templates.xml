@@ -71,7 +71,7 @@
                 </div>
             </div>
         </xpath>
-        <xpath expr="//t[@t-call='portal.portal_record_sidebar']//div[hasclass('o_download_pdf')]" position="before">
+        <xpath expr="//t[@t-call='portal.portal_record_sidebar']//div[hasclass('x_download_pdf')]" position="before">
             <a t-if="invoice._has_to_be_paid()"
                 href="#"
                 class="btn btn-primary d-block mb-2"
@@ -80,10 +80,10 @@
                 <i class="fa fa-fw fa-arrow-circle-right"/> Pay Now
             </a>
         </xpath>
-        <xpath expr="//div[@id='invoice_content']//div[hasclass('o_portal_html_view')]" position="before">
+        <xpath expr="//div[@id='invoice_content']//div[hasclass('x_portal_html_view')]" position="before">
             <t t-set="tx" t-value="invoice.get_portal_last_transaction()"/>
             <div t-if="invoice.get_portal_last_transaction() and invoice.amount_total and not success and not error and (invoice.payment_state != 'not_paid' or tx.state in ('pending', 'authorized'))"
-                 class="o_account_payment_tx_status"
+                 class="x_account_payment_tx_status"
                  t-att-data-invoice-id="invoice.id">
                 <t t-call="payment.transaction_status"/>
             </div>

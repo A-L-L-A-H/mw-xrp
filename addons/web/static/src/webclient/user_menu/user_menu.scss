@@ -1,7 +1,7 @@
-.o_user_menu .dropdown-toggle {
-    --NavBar-entry-padding-right: #{$o-horizontal-padding};
+.x_user_menu .dropdown-toggle {
+    --NavBar-entry-padding-right: #{$x-horizontal-padding};
 
-    .o_user_avatar {
-        height: calc(var(--o-navbar-height) - 20px);
+    .x_user_avatar {
+        height: calc(var(--x-navbar-height) - 20px);
     }
 }

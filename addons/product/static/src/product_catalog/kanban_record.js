@@ -46,7 +46,7 @@ export class ProductCatalogKanbanRecord extends KanbanRecord {
 
     onGlobalClick(ev) {
         // avoid a concurrent update when clicking on the buttons (that are inside the record)
-        if (ev.target.closest(".o_product_catalog_cancel_global_click")) {
+        if (ev.target.closest(".x_product_catalog_cancel_global_click")) {
             return;
         }
         if (this.productCatalogData.quantity === 0) {

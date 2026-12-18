@@ -126,7 +126,7 @@ export class PivotRenderer extends Component {
         var index = [...ev.currentTarget.parentNode.children].indexOf(ev.currentTarget);
         if (ev.currentTarget.tagName === "TH") {
             if (
-                !ev.currentTarget.classList.contains("o_pivot_origin_row") &&
+                !ev.currentTarget.classList.contains("x_pivot_origin_row") &&
                 this.model.metaData.origins.length === 2
             ) {
                 index = 3 * index; // two origins + comparison column
@@ -135,15 +135,15 @@ export class PivotRenderer extends Component {
         }
         this.tableRef.el
             .querySelectorAll("td:nth-child(" + (index + 1) + ")")
-            .forEach((elt) => elt.classList.add("o_cell_hover"));
+            .forEach((elt) => elt.classList.add("x_cell_hover"));
     }
     /**
      * Remove the hover on the columns.
      */
     onMouseLeave() {
         this.tableRef.el
-            .querySelectorAll(".o_cell_hover")
-            .forEach((elt) => elt.classList.remove("o_cell_hover"));
+            .querySelectorAll(".x_cell_hover")
+            .forEach((elt) => elt.classList.remove("x_cell_hover"));
     }
 
     //--------------------------------------------------------------------------

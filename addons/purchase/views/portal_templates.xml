@@ -2,7 +2,7 @@
 <xrp>
 
   <template id="portal_my_home_menu_purchase" name="Portal layout : purchase menu entries" inherit_id="portal.portal_breadcrumbs" priority="25">
-    <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+    <xpath expr="//ol[hasclass('x_portal_submenu')]" position="inside">
       <li t-if="page_name == 'rfq' or order and order.state == 'sent'" t-attf-class="breadcrumb-item #{'active ' if not order else ''}">
         <a t-if="order" t-attf-href="/my/rfq?{{ keep_query() }}">Requests for Quotation</a>
         <t t-else="">Requests for Quotation</t>
@@ -18,7 +18,7 @@
   </template>
 
   <template id="portal_my_home_purchase" name="Show Requests for Quotation / Purchase Orders" customize_show="True" inherit_id="portal.portal_my_home" priority="25">
-    <xpath expr="//div[hasclass('o_portal_docs')]" position="before">
+    <xpath expr="//div[hasclass('x_portal_docs')]" position="before">
           <t t-set="portal_vendor_category_enable" t-value="True"/>
       </xpath>
       <div id="portal_vendor_category" position="inside">
@@ -127,14 +127,14 @@
   </template>
 
   <template id="portal_my_purchase_order" name="Purchase Order" inherit_id="portal.portal_sidebar" primary="True">
-      <xpath expr="//div[hasclass('o_portal_sidebar')]" position="inside">
-          <t t-set="o_portal_fullwidth_alert" groups="purchase.group_purchase_manager">
+      <xpath expr="//div[hasclass('x_portal_sidebar')]" position="inside">
+          <t t-set="x_portal_fullwidth_alert" groups="purchase.group_purchase_manager">
               <t t-call="portal.portal_back_in_edit_mode">
                   <t t-set="backend_url" t-value="'/web#model=%s&amp;id=%s&amp;action=%s&amp;view_type=form' % (order._name, order.id, order.env.ref('purchase.purchase_rfq').id)"/>
               </t>
           </t>
 
-          <div class="row o_portal_purchase_sidebar">
+          <div class="row x_portal_purchase_sidebar">
               <!-- Sidebar -->
               <t t-call="portal.portal_record_sidebar">
                   <t t-set="classes" t-value="'col-lg-3 col-xl-4 d-print-none'"/>
@@ -145,9 +145,9 @@
                   <t t-set="entries">
                       <div class="d-flex flex-column gap-4">
                           <div class="flex-grow-1 order-md-last order-lg-first">
-                              <div class="o_download_pdf btn-toolbar flex-sm-nowrap">
+                              <div class="x_download_pdf btn-toolbar flex-sm-nowrap">
                                   <div class="btn-group flex-grow-1 mb-1">
-                                      <a class="btn btn-secondary btn-block o_print_btn o_portal_invoice_print" t-att-href="order.get_portal_url(report_type='pdf')" id="print_invoice_report" title="View Details" target="_blank"><i class="fa fa-print"/> View Details</a>
+                                      <a class="btn btn-secondary btn-block x_print_btn x_portal_invoice_print" t-att-href="order.get_portal_url(report_type='pdf')" id="print_invoice_report" title="View Details" target="_blank"><i class="fa fa-print"/> View Details</a>
                                   </div>
                               </div>
                           </div>
@@ -158,9 +158,9 @@
 
                           <div t-if="order.user_id">
                               <h6><small class="text-muted">Purchase Representative</small></h6>
-                              <div class="o_portal_contact_details d-flex flex-column gap-2">
+                              <div class="x_portal_contact_details d-flex flex-column gap-2">
                                 <div class="d-flex justify-content-start align-items-center gap-2">
-                                    <img class="o_avatar o_portal_contact_img rounded" t-att-src="image_data_uri(order.user_id.avatar_128)" alt="Contact"/>
+                                    <img class="x_avatar x_portal_contact_img rounded" t-att-src="image_data_uri(order.user_id.avatar_128)" alt="Contact"/>
                                     <div>
                                         <h6 class="mb-0" t-out="order.user_id.name"/>
                                         <a href="#discussion" class="small fw-bold">Send message</a>
@@ -174,7 +174,7 @@
               </t>
 
               <!-- Page content -->
-              <div id="quote_content" class="o_portal_content col-12 col-lg-9 col-xl-8">
+              <div id="quote_content" class="x_portal_content col-12 col-lg-9 col-xl-8">
 
                   <!-- status messages -->
                   <div t-if="order.state == 'cancel'" class="alert alert-danger alert-dismissable d-print-none" role="alert">
@@ -286,7 +286,7 @@
 
                               <t t-set="current_subtotal" t-value="current_subtotal + line.price_subtotal"/>
 
-                            <tr t-att-class="'bg-200 fw-bold o_line_section' if line.display_type == 'line_section' else 'fst-italic text-break' if line.display_type == 'line_note' else ''">
+                            <tr t-att-class="'bg-200 fw-bold x_line_section' if line.display_type == 'line_section' else 'fst-italic text-break' if line.display_type == 'line_note' else ''">
                                 <t t-if="not line.display_type">
                                     <td id="product_name">
                                         <img t-att-src="image_data_uri(resize_to_48(line.product_id.image_1024))" alt="Product" class="d-none d-lg-inline"/>
@@ -303,7 +303,7 @@
                                           <div class="mb-3">
                                             <div class="input-group date">
                                                 <input type="text"
-                                                    class="form-control datetimepicker-input o-purchase-datetimepicker text-end"
+                                                    class="form-control datetimepicker-input x-purchase-datetimepicker text-end"
                                                     t-att-data-access-token="order.access_token"
                                                     t-att-data-order-id="order.id"
                                                     t-att-data-line-id="line.id"

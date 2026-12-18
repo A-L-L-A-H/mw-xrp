@@ -5,7 +5,7 @@
         <thead>
             <tr class="bg-light">
                 <th>
-                    <i t-if="props.source[0].priority == '1'" class="o_priority o_priority_star fa fa-star"/>
+                    <i t-if="props.source[0].priority == '1'" class="x_priority x_priority_star fa fa-star"/>
                     <a href="#" t-on-click.prevent="() => this.onClickLink(props.source[0].model, props.source[0].id, 'form')" t-out="props.source[0].name"/>
                     <span t-if="props.source.length > 1">
                         (<a href="#" t-on-click.prevent="() => this.onClickLink(props.source[1].model, props.source[1].id, 'form')" t-out="props.source[1].name"/>)

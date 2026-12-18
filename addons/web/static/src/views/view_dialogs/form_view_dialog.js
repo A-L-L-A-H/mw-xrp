@@ -59,7 +59,7 @@ export class FormViewDialog extends Component {
         onMounted(() => {
             if (this.modalRef.el.querySelector(".modal-footer").childElementCount > 1) {
                 const defaultButton = this.modalRef.el.querySelector(
-                    ".modal-footer button.o-default-button"
+                    ".modal-footer button.x-default-button"
                 );
                 if (defaultButton) {
                     defaultButton.classList.add("d-none");

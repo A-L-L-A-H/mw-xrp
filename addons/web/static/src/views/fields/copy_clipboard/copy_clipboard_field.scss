@@ -1,16 +1,16 @@
-.o_field_CopyClipboardText, .o_field_CopyClipboardURL, .o_field_CopyClipboardChar {
+.x_field_CopyClipboardText, .x_field_CopyClipboardURL, .x_field_CopyClipboardChar {
     > div {
         grid-template-columns: auto min-content;
         border: 1px solid $primary;
         font-size: $font-size-sm;
-        color: o-text-color('primary');
+        color: x-text-color('primary');
         font-weight: $badge-font-weight;
 
-        .o_input {
+        .x_input {
             border: none;
             padding-left: 4px;
         }
-        .o_clipboard_button {
+        .x_clipboard_button {
             border-top-left-radius: 0;
             border-bottom-left-radius: 0;
         }
@@ -21,7 +21,7 @@
             align-self: center;
             text-align: center;
 
-            &:not(.o_field_CopyClipboardText) {
+            &:not(.x_field_CopyClipboardText) {
                 overflow: hidden;
                 text-overflow: ellipsis;
                 white-space: nowrap;

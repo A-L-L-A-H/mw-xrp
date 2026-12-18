@@ -58,7 +58,7 @@ publicWidget.registry.SurveySessionTextAnswers = publicWidget.Widget.extend({
                 $textAnswer.css('width', calculatedWidth);
                 setTimeout(function () {
                     // setTimeout to force jQuery rendering
-                    $textAnswer.find('.o_survey_session_text_answer_container')
+                    $textAnswer.find('.x_survey_session_text_answer_container')
                         .css('width', calculatedWidth)
                         .css('opacity', '1');
                 }, 1);

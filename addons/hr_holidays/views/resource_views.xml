@@ -66,11 +66,11 @@
             <xpath expr="//button[@name='%(resource.resource_calendar_leaves_action_from_calendar)d']" position="before">
                 <button name="%(resource_calendar_global_leaves_action_from_calendar)d" type="action"
                                 icon="fa-sun-o" class="oe_stat_button">
-                    <div class="o_field_widget o_stat_info">
-                        <span class="o_stat_text">
+                    <div class="x_field_widget x_stat_info">
+                        <span class="x_stat_text">
                             <field name="associated_leaves_count"/> Public
                         </span>
-                        <span class="o_stat_text">
+                        <span class="x_stat_text">
                             Time Off
                         </span>
                     </div>

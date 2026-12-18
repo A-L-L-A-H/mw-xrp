@@ -23,18 +23,18 @@ const COLOR_PALETTE_COMPATIBILITY_COLOR_NAMES = ['primary', 'secondary', 'alpha'
  * @type {string[]}
  */
 const EDITOR_COLOR_CSS_VARIABLES = [...COLOR_PALETTE_COMPATIBILITY_COLOR_NAMES];
-// o-cc and o-colors
+// x-cc and x-colors
 for (let i = 1; i <= 5; i++) {
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-color-${i}`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-bg`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-headings`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-text`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-btn-primary`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-btn-primary-text`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-btn-secondary`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-btn-secondary-text`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-btn-primary-border`);
-    EDITOR_COLOR_CSS_VARIABLES.push(`o-cc${i}-btn-secondary-border`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-color-${i}`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-bg`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-headings`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-text`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-btn-primary`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-btn-primary-text`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-btn-secondary`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-btn-secondary-text`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-btn-primary-border`);
+    EDITOR_COLOR_CSS_VARIABLES.push(`x-cc${i}-btn-secondary-border`);
 }
 // Grays
 for (let i = 100; i <= 900; i += 100) {
@@ -83,7 +83,7 @@ const CSS_UNITS_CONVERSION = {
 };
 /**
  * Colors of the default palette, used for substitution in shapes/illustrations.
- * key: number of the color in the palette (ie, o-color-<1-5>)
+ * key: number of the color in the palette (ie, x-color-<1-5>)
  * value: color hex code
  */
 const DEFAULT_PALETTE = {
@@ -304,12 +304,12 @@ function _computeColorClasses(colorNames, prefix = 'bg-') {
     const classes = colorNames.map(c => {
         if (isBgPrefix && _isColorCombinationName(c)) {
             hasCCClasses = true;
-            return `o_cc${c}`;
+            return `x_cc${c}`;
         }
         return (prefix + c);
     });
     if (hasCCClasses) {
-        classes.push('o_cc');
+        classes.push('x_cc');
     }
     return classes;
 }
@@ -449,20 +449,20 @@ function _isBackgroundImageAttribute(attribute) {
     return BACKGROUND_IMAGE_ATTRIBUTES.has(attribute);
 }
 /**
- * Checks if an element supposedly marked with the o_editable_media class should
+ * Checks if an element supposedly marked with the x_editable_media class should
  * in fact be editable (checks if its environment looks like a non editable
  * environment whose media should be editable).
  *
  * TODO: the name of this function is voluntarily bad to reflect the fact that
- * this system should be improved. The combination of o_not_editable,
- * o_editable, getContentEditableAreas, getReadOnlyAreas and other concepts
+ * this system should be improved. The combination of x_not_editable,
+ * x_editable, getContentEditableAreas, getReadOnlyAreas and other concepts
  * related to what should be editable or not should be reviewed.
  *
  * @returns {boolean}
  */
 function _shouldEditableMediaBeEditable(mediaEl) {
     // Some sections of the DOM are contenteditable="false" (for
-    // example with the help of the o_not_editable class) but have
+    // example with the help of the x_not_editable class) but have
     // inner media that should be editable (the fact the container
     // is not is to prevent adding text in between those medias).
     // This case is complex and the solution to support it is not

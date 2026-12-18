@@ -401,7 +401,7 @@
         <field name="constr_mandatory" eval="True"/>
         <field name="description" type="html">
             <p>
-                <img class="img-fluid o_we_custom_image d-block mx-auto"
+                <img class="img-fluid x_we_custom_image d-block mx-auto"
                     src="/survey/static/img/coniferous.jpg"/><br/>
             </p>
         </field>
@@ -427,7 +427,7 @@
         <field name="constr_mandatory" eval="True"/>
         <field name="description" type="html">
             <p>
-                <img class="img-fluid o_we_custom_image d-block mx-auto"
+                <img class="img-fluid x_we_custom_image d-block mx-auto"
                     src="/survey/static/img/pinus_sylvestris.jpg" style="width: 100%;"/><br/>
             </p>
         </field>

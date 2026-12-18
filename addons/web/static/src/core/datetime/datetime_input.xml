@@ -5,7 +5,7 @@
             type="text"
             t-ref="start-date"
             t-att-id="props.id"
-            class="o_datetime_input o_input cursor-pointer"
+            class="x_datetime_input x_input cursor-pointer"
             autocomplete="off"
             t-att-placeholder="props.placeholder"
         />

@@ -33,15 +33,15 @@
     </template>
 
     <template id="express_checkout_form">
-        <div name="o_express_checkout_container"
-             t-attf-id="o_demo_express_checkout_container_{{provider_sudo.id}}"
+        <div name="x_express_checkout_container"
+             t-attf-id="x_demo_express_checkout_container_{{provider_sudo.id}}"
              t-att-data-provider-id="provider_sudo.id"
              t-att-data-provider-code="provider_sudo.code"
         >
             <button type="button"
                     class="btn btn-primary mt-2 w-100"
                     data-bs-toggle="modal"
-                    t-attf-data-bs-target="#o_payment_demo_modal_{{provider_sudo.id}}"
+                    t-attf-data-bs-target="#x_payment_demo_modal_{{provider_sudo.id}}"
             >
                     Pay with Demo
                     <span t-if="not provider_sudo.is_published"
@@ -50,16 +50,16 @@
                           Unpublished
                     </span>
             </button>
-            <div t-attf-id="o_payment_demo_modal_{{provider_sudo.id}}"
+            <div t-attf-id="x_payment_demo_modal_{{provider_sudo.id}}"
                  class="modal fade mt-5"
                  tabindex="-1"
-                 aria-labelledby="o_payment_demo_modal_label"
+                 aria-labelledby="x_payment_demo_modal_label"
                  aria-hidden="true"
             >
                 <div class="modal-dialog modal-dialog-centered">
                     <div class="modal-content">
                         <div class="modal-header">
-                            <h5 class="modal-title" id="o_payment_demo_modal_label">
+                            <h5 class="modal-title" id="x_payment_demo_modal_label">
                                 Demo Express Checkout
                             </h5>
                             <span t-if="provider_sudo.state == 'test'"
@@ -93,16 +93,16 @@
         <div>
             <t t-call="payment_demo.payment_details"/>
             <div t-if="shipping_info_required"
-                 t-attf-id="o_payment_demo_shipping_info_{{provider_id}}"
+                 t-attf-id="x_payment_demo_shipping_info_{{provider_id}}"
             >
                 <t t-set="customer" t-value="request.env.user.partner_id"/>
                 <div class="row mt-0">
                     <div class="col mb-0">
-                        <label for="o_payment_demo_shipping_name" class=" mt-0">
+                        <label for="x_payment_demo_shipping_name" class=" mt-0">
                             <small><b>Name</b></small>
                         </label>
                         <input type="text"
-                               id="o_payment_demo_shipping_name"
+                               id="x_payment_demo_shipping_name"
                                class="form-control"
                                t-att-value="customer.name"
                                readonly="1"
@@ -110,11 +110,11 @@
                         />
                     </div>
                     <div class="col mb-0">
-                        <label for="o_payment_demo_shipping_email" class=" mt-0">
+                        <label for="x_payment_demo_shipping_email" class=" mt-0">
                             <small>Email</small>
                         </label>
                         <input type="text"
-                               id="o_payment_demo_shipping_email"
+                               id="x_payment_demo_shipping_email"
                                class="form-control"
                                t-att-value="customer.email or 'example@example.com'"
                                readonly="1"
@@ -123,11 +123,11 @@
                 </div>
                 <div class="row">
                     <div class="col mb-0">
-                        <label for="o_payment_demo_shipping_address" class="mt-1">
+                        <label for="x_payment_demo_shipping_address" class="mt-1">
                             <small><b>Street and Number</b></small>
                         </label>
                         <input type="text"
-                               id="o_payment_demo_shipping_address"
+                               id="x_payment_demo_shipping_address"
                                class="form-control"
                                required=""
                                t-att-value="customer.street or 'Rue des Bourlottes 9'"
@@ -135,11 +135,11 @@
                         />
                     </div>
                     <div class="col mb-0">
-                        <label for="o_payment_demo_shipping_address2" class="mt-1">
+                        <label for="x_payment_demo_shipping_address2" class="mt-1">
                             <small>Street 2</small>
                         </label>
                         <input type="text"
-                               id="o_payment_demo_shipping_address2"
+                               id="x_payment_demo_shipping_address2"
                                class="form-control"
                                t-att-value="customer.street2"
                                readonly="1"
@@ -148,11 +148,11 @@
                 </div>
                 <div class="row">
                     <div class="col mb-0">
-                        <label for="o_payment_demo_shipping_zip" class="mt-1">
+                        <label for="x_payment_demo_shipping_zip" class="mt-1">
                             <small><b>Zip Code</b></small>
                         </label>
                         <input type="text"
-                               id="o_payment_demo_shipping_zip"
+                               id="x_payment_demo_shipping_zip"
                                class="form-control"
                                required=""
                                t-att-value="customer.zip or '1367'"
@@ -160,11 +160,11 @@
                         />
                     </div>
                     <div class="col mb-0">
-                        <label for="o_payment_demo_shipping_city" class="mt-1">
+                        <label for="x_payment_demo_shipping_city" class="mt-1">
                             <small><b>City</b></small>
                         </label>
                         <input type="text"
-                               id="o_payment_demo_shipping_city"
+                               id="x_payment_demo_shipping_city"
                                class="form-control"
                                t-att-value="customer.city or 'Ramillies'"
                                readonly="1"
@@ -172,10 +172,10 @@
                         />
                     </div>
                     <div class="col mb-0">
-                        <label for="o_payment_demo_shipping_country" class="mt-1">
+                        <label for="x_payment_demo_shipping_country" class="mt-1">
                             <small><b>Country</b></small>
                         </label>
-                        <select id="o_payment_demo_shipping_country"
+                        <select id="x_payment_demo_shipping_country"
                                 class="form-select"
                                 disabled="true"
                         >

@@ -1,15 +1,15 @@
-.o_report_stock_rule{
-    .o_report_stock_rule_rule {
+.x_report_stock_rule{
+    .x_report_stock_rule_rule {
         display: flex;
         flex-flow: row nowrap;
     }
-    .o_report_stock_rule_legend {
+    .x_report_stock_rule_legend {
         display: flex;
         flex-flow: row wrap;
         max-width: 1000px;
     }
 
-    .o_report_stock_rule_legend_line {
+    .x_report_stock_rule_legend_line {
         flex: 0 1 auto;
         display: flex;
         flex-flow: row nowrap;
@@ -18,19 +18,19 @@
         margin-left: 20px;
         margin-top: 15px;
         min-width: 200px;
-        >.o_report_stock_rule_legend_label {
+        >.x_report_stock_rule_legend_label {
             flex: 1 1 auto;
             width: 30%;
             min-width: 100px;
         }
-        >.o_report_stock_rule_legend_symbol {
+        >.x_report_stock_rule_legend_symbol {
             flex: 1 1 auto;
             width: 70%;
         }
     }
 
 
-    .o_report_stock_rule_putaway {
+    .x_report_stock_rule_putaway {
         >p {
             text-align: center;
             color: black;
@@ -39,7 +39,7 @@
         }
     }
 
-    .o_report_stock_rule_line {
+    .x_report_stock_rule_line {
         flex: 1 1 auto;
         height: 20px;
         >line {
@@ -48,7 +48,7 @@
         }
     }
 
-    .o_report_stock_rule_arrow {
+    .x_report_stock_rule_arrow {
         flex: 0 0 auto;
         height: 20px;
         width: 20px;
@@ -66,7 +66,7 @@
         }
     }
 
-    .o_report_stock_rule_vertical_bar {
+    .x_report_stock_rule_vertical_bar {
         flex: 0 0 auto;
         height: 20px;
         width: 2px;
@@ -78,11 +78,11 @@
         }
     }
 
-    .o_report_stock_rule_rule_name {
+    .x_report_stock_rule_rule_name {
         text-align: center;
     }
 
-    .o_report_stock_rule_symbol_cell {
+    .x_report_stock_rule_symbol_cell {
         border: none !important;
         >div {
             max-width: 200px;
@@ -90,11 +90,11 @@
         }
     }
 
-    .o_report_stock_rule_rule_main {
+    .x_report_stock_rule_rule_main {
         height: 100%;
         padding-top: 2px;
     }
-    .o_report_stock_rule_location_header {
+    .x_report_stock_rule_location_header {
         text-align: center;
         >a {
             display: block;
@@ -108,7 +108,7 @@
             }
         }
     }
-    .o_report_stock_rule_rule_cell {
+    .x_report_stock_rule_rule_cell {
         padding:0 !important;
         >a {
             display: block;
@@ -120,7 +120,7 @@
         }
     }
 
-    .o_report_stock_rule_rtl {
+    .x_report_stock_rule_rtl {
         transform: scaleX(-1);
     }
 }

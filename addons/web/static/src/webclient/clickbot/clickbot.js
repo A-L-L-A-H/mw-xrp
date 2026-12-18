@@ -19,7 +19,7 @@ const BLACKLISTED_MENUS = [
     "pos_preparation_display.menu_point_kitchen_display_root", // conditional menu that may leads to frontend
 ];
 // If you change this selector, adapt Studio test "Studio icon matches the clickbot selector"
-const STUDIO_SYSTRAY_ICON_SELECTOR = ".o_web_studio_navbar_item:not(.o_disabled) i";
+const STUDIO_SYSTRAY_ICON_SELECTOR = ".x_web_studio_navbar_item:not(.x_disabled) i";
 
 let isEnterprise;
 let appsMenusOnly = false;
@@ -135,7 +135,7 @@ async function waitForCondition(stopCondition) {
         return size > 0;
     }
     function errorDialog() {
-        if (document.querySelector(".o_error_dialog")) {
+        if (document.querySelector(".x_error_dialog")) {
             if (errorRPC) {
                 browser.console.error(
                     "A RPC in error was detected, maybe it's related to the error dialog : " +
@@ -143,7 +143,7 @@ async function waitForCondition(stopCondition) {
                 );
             }
             throw new Error(
-                "Error dialog detected" + document.querySelector(".o_error_dialog").innerHTML
+                "Error dialog detected" + document.querySelector(".x_error_dialog").innerHTML
             );
         }
         return false;
@@ -181,17 +181,17 @@ async function waitForCondition(stopCondition) {
  * Make sure the home menu is open (enterprise only)
  */
 async function ensureHomeMenu() {
-    const homeMenu = document.querySelector("div.o_home_menu");
+    const homeMenu = document.querySelector("div.x_home_menu");
     if (!homeMenu) {
-        let menuToggle = document.querySelector("nav.o_main_navbar > a.o_menu_toggle");
+        let menuToggle = document.querySelector("nav.x_main_navbar > a.x_menu_toggle");
         if (!menuToggle) {
             // In the Barcode application, there is no navbar. So you have to click
-            // on the o_stock_barcode_menu button which is the equivalent of
-            // the o_menu_toggle button in the navbar.
-            menuToggle = document.querySelector(".o_stock_barcode_menu");
+            // on the x_stock_barcode_menu button which is the equivalent of
+            // the x_menu_toggle button in the navbar.
+            menuToggle = document.querySelector(".x_stock_barcode_menu");
         }
         await triggerClick(menuToggle, "home menu toggle button");
-        await waitForCondition(() => document.querySelector("div.o_home_menu"));
+        await waitForCondition(() => document.querySelector("div.x_home_menu"));
     }
 }
 
@@ -199,11 +199,11 @@ async function ensureHomeMenu() {
  * Make sure the apps menu is open (community only)
  */
 async function ensureAppsMenu() {
-    const appsMenu = document.querySelector(".o_navbar_apps_menu .dropdown-menu");
+    const appsMenu = document.querySelector(".x_navbar_apps_menu .dropdown-menu");
     if (!appsMenu) {
-        const toggler = document.querySelector(".o_navbar_apps_menu .dropdown-toggle");
+        const toggler = document.querySelector(".x_navbar_apps_menu .dropdown-toggle");
         await triggerClick(toggler, "apps menu toggle button");
-        await waitForCondition(() => document.querySelector(".o_navbar_apps_menu .dropdown-menu"));
+        await waitForCondition(() => document.querySelector(".x_navbar_apps_menu .dropdown-menu"));
     }
 }
 
@@ -214,7 +214,7 @@ async function ensureAppsMenu() {
  */
 async function getNextMenu() {
     const menus = document.querySelectorAll(
-        ".o_menu_sections > .dropdown > .dropdown-toggle, .o_menu_sections > .dropdown-item"
+        ".x_menu_sections > .dropdown > .dropdown-toggle, .x_menu_sections > .dropdown-item"
     );
     if (menuIndex === menus.length) {
         menuIndex = 0;
@@ -258,10 +258,10 @@ async function getNextApp() {
     let apps;
     if (isEnterprise) {
         await ensureHomeMenu();
-        apps = document.querySelectorAll(".o_apps .o_app");
+        apps = document.querySelectorAll(".x_apps .x_app");
     } else {
         await ensureAppsMenu();
-        apps = document.querySelectorAll(".o_navbar_apps_menu .dropdown-item");
+        apps = document.querySelectorAll(".x_navbar_apps_menu .dropdown-item");
     }
     const app = apps[appIndex];
     appIndex++;
@@ -279,10 +279,10 @@ async function testStudio() {
     }
     // Open the filter menu dropdown
     await triggerClick(studioIcon, "entering studio");
-    await waitForCondition(() => document.querySelector(".o_in_studio"));
-    await triggerClick(document.querySelector(".o_web_studio_leave"), "leaving studio");
+    await waitForCondition(() => document.querySelector(".x_in_studio"));
+    await triggerClick(document.querySelector(".x_web_studio_leave"), "leaving studio");
     await waitForCondition(() =>
-        document.querySelector(".o_main_navbar:not(.o_studio_navbar) .o_menu_toggle")
+        document.querySelector(".x_main_navbar:not(.x_studio_navbar) .x_menu_toggle")
     );
     studioCount++;
 }
@@ -296,7 +296,7 @@ async function testFilters() {
         return;
     }
     const searchBarMenu = document.querySelector(
-        ".o_control_panel .dropdown-toggle.o_searchview_dropdown_toggler"
+        ".x_control_panel .dropdown-toggle.x_searchview_dropdown_toggler"
     );
     if (!searchBarMenu) {
         return;
@@ -304,33 +304,33 @@ async function testFilters() {
     // Open the search bar menu dropdown
     await triggerClick(searchBarMenu);
     const filterMenuButton = document.querySelector(
-        ".o_control_panel .o_dropdown_container.o_filter_menu"
+        ".x_control_panel .x_dropdown_container.x_filter_menu"
     );
     // Is there a filter menu in the search bar
     if (!filterMenuButton) {
         return;
     }
 
-    // Avoid the "Custom Filter" menu item (it don't have the class .o_menu_item)
+    // Avoid the "Custom Filter" menu item (it don't have the class .x_menu_item)
     const simpleFilterSel =
-        ".o_control_panel .o_filter_menu > .dropdown-item.o_menu_item:not(.o_add_custom_filter)";
-    const dateFilterSel = ".o_control_panel .o_filter_menu > .o_accordion";
+        ".x_control_panel .x_filter_menu > .dropdown-item.x_menu_item:not(.x_add_custom_filter)";
+    const dateFilterSel = ".x_control_panel .x_filter_menu > .x_accordion";
     const filterMenuItems = document.querySelectorAll(`${simpleFilterSel},${dateFilterSel}`);
     browser.console.log(`Testing ${filterMenuItems.length} filters`);
     testedFilters += filterMenuItems.length;
     for (const filter of filterMenuItems) {
         // Date filters
-        if (filter.classList.contains("o_accordion")) {
+        if (filter.classList.contains("x_accordion")) {
             // If a fitler has options, it will simply unfold and show all options.
             await triggerClick(
-                filter.querySelector(".o_accordion_toggle"),
+                filter.querySelector(".x_accordion_toggle"),
                 `filter "${filter.innerText.trim()}"`
             );
 
             // If a fitler has options, it will simply unfold and show all options.
             // We then click on the first one.
             const firstOption = filter.querySelector(
-                ".o_accordion > .o_accordion_values > .dropdown-item"
+                ".x_accordion > .x_accordion_values > .dropdown-item"
             );
             if (firstOption) {
                 await triggerClick(firstOption, `filter option "${firstOption.innerText.trim()}"`);
@@ -354,25 +354,25 @@ async function testViews() {
         return;
     }
     const switchButtons = document.querySelectorAll(
-        "nav.o_cp_switch_buttons > button.o_switch_view:not(.active):not(.o_map)"
+        "nav.x_cp_switch_buttons > button.x_switch_view:not(.active):not(.x_map)"
     );
     for (const switchButton of switchButtons) {
         // Only way to get the viewType from the switchButton
         const viewType = [...switchButton.classList]
-            .find((cls) => cls !== "o_switch_view" && cls.startsWith("o_"))
+            .find((cls) => cls !== "x_switch_view" && cls.startsWith("o_"))
             .slice(2);
         browser.console.log(`Testing view switch: ${viewType}`);
         // timeout to avoid click debounce
         browser.setTimeout(function () {
             const target = document.querySelector(
-                `nav.o_cp_switch_buttons > button.o_switch_view.o_${viewType}`
+                `nav.x_cp_switch_buttons > button.x_switch_view.o_${viewType}`
             );
             if (target) {
                 triggerClick(target, `${viewType} view switcher`);
             }
         }, 250);
         await waitForCondition(() => {
-            return document.querySelector(`.o_switch_view.o_${viewType}.active`) !== null;
+            return document.querySelector(`.x_switch_view.o_${viewType}.active`) !== null;
         });
         await testStudio();
         await testFilters();
@@ -401,7 +401,7 @@ async function testMenuItem(element) {
     try {
         let isModal = false;
         await waitForCondition(() => {
-            if (document.querySelector(".o_dialog:not(.o_error_dialog)")) {
+            if (document.querySelector(".x_dialog:not(.x_error_dialog)")) {
                 isModal = true;
                 browser.console.log(`Modal detected: ${menuDescription}`);
                 testedModals++;
@@ -412,7 +412,7 @@ async function testMenuItem(element) {
         });
         if (isModal) {
             await triggerClick(
-                document.querySelector(".o_dialog header > .btn-close"),
+                document.querySelector(".x_dialog header > .btn-close"),
                 "modal close button"
             );
         } else {
@@ -463,11 +463,11 @@ async function _clickEverywhere(xmlId) {
         let app;
         if (xmlId) {
             if (isEnterprise) {
-                app = document.querySelector(`a.o_app.o_menuitem[data-menu-xmlid="${xmlId}"]`);
+                app = document.querySelector(`a.x_app.x_menuitem[data-menu-xmlid="${xmlId}"]`);
             } else {
-                await triggerClick(document.querySelector(".o_navbar_apps_menu .dropdown-toggle"));
+                await triggerClick(document.querySelector(".x_navbar_apps_menu .dropdown-toggle"));
                 app = document.querySelector(
-                    `.o_navbar_apps_menu .dropdown-item[data-menu-xmlid="${xmlId}"]`
+                    `.x_navbar_apps_menu .dropdown-item[data-menu-xmlid="${xmlId}"]`
                 );
             }
             if (!app) {

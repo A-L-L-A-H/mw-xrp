@@ -5,7 +5,7 @@
         <t t-call="survey.layout">
             <t t-call="survey.survey_button_form_view" />
             <t t-set="page_record_limit" t-value="10"/><!-- Change this record_limit to change number of record  per page-->
-            <div class="o_container_small o_survey_result">
+            <div class="x_container_small x_survey_result">
                 <t t-call="survey.survey_page_statistics_header" />
                 <t t-call="survey.survey_page_statistics_inner" />
             </div>
@@ -13,7 +13,7 @@
     </template>
 
     <template id="survey_page_statistics_header" name="Survey: result statistics header">
-        <div class="o_survey_statistics_header mt32">
+        <div class="x_survey_statistics_header mt32">
             <div>
                 <div class="d-block">
                     <h1>
@@ -21,13 +21,13 @@
                     </h1>
                     <div t-field="survey.description" class="oe_no_empty d-none"/>
                 </div>
-                <div t-if="question_and_page_data" t-call="survey.survey_results_filters" class="o_survey_results_topbar d-print-none"/>
+                <div t-if="question_and_page_data" t-call="survey.survey_results_filters" class="x_survey_results_topbar d-print-none"/>
                 <h2 t-else="" class="fs-3">
                     Sorry, no one answered this survey yet.
                 </h2>
             </div>
             <button 
-                class="btn btn-primary d-print-none o_survey_results_print" 
+                class="btn btn-primary d-print-none x_survey_results_print" 
                 aria-label="Print" 
                 title="Print"
             >
@@ -38,7 +38,7 @@
 
     <template id="survey_page_statistics_inner" name="Survey: result statistics content">
         <t t-set="already_filtered_questions" t-value="{filter['question_id'] for filter in search_filters}"/>
-        <div t-if="survey.session_show_leaderboard and leaderboard" class="o_survey_session_leaderboard mb-5 mt-1">
+        <div t-if="survey.session_show_leaderboard and leaderboard" class="x_survey_session_leaderboard mb-5 mt-1">
             <h2 class="mt16 text-uppercase text-muted">Leaderboard</h2>
             <t t-call="survey.user_input_session_leaderboard"/>
         </div>
@@ -79,12 +79,12 @@
 
         <div t-foreach="question_and_page_data" t-as='question_data'>
             <t t-set="question" t-value="question_data['question']"/>
-            <div t-if="question_data['is_page']" class="o_survey_question_page">
+            <div t-if="question_data['is_page']" class="x_survey_question_page">
                 <h2 class="mt16 text-uppercase fs-3" t-field="question.title"/>
                 <div t-field="question.description" class="oe_no_empty d-none" />
                 <hr class="mt-2 mb-3"/>
             </div>
-            <div t-else="" class="mt-2 o_survey_results_question_wrapper" t-call="survey.survey_page_statistics_question" />
+            <div t-else="" class="mt-2 x_survey_results_question_wrapper" t-call="survey.survey_page_statistics_question" />
         </div>
     </template>
 
@@ -98,9 +98,9 @@
         <t t-set="default_line_height" t-value="35"/> <!-- 1 line/answer -->
         <t t-set="text_box_line_height" t-value="83"/> <!-- 3 lines/answer -->
 
-        <div class="o_survey_results_question pb-3">
-            <div class="o_survey_results_question_header">
-                <div class="d-inline-flex flex-nowrap" data-bs-toggle="collapse" t-attf-data-bs-target=".o_survey_results_question_#{question.id}" aria-expanded="true">
+        <div class="x_survey_results_question pb-3">
+            <div class="x_survey_results_question_header">
+                <div class="d-inline-flex flex-nowrap" data-bs-toggle="collapse" t-attf-data-bs-target=".x_survey_results_question_#{question.id}" aria-expanded="true">
                     <button class="btn ps-0 pt-2 d-print-none shadow-none pe-none" type="button">
                         <i class="fa fa-caret-right" role="img"/>
                         <i class="fa fa-caret-down" role="img"/>
@@ -108,7 +108,7 @@
                     <h5 t-field="question.title" class="pt-2 mb-0 me-1 pe-none"/>
                 </div>
                 <!-- Question info -->
-                <div t-attf-class="align-self-center mt-1 mb-2 d-flex align-items-center collapse show o_survey_results_question_#{question.id}">
+                <div t-attf-class="align-self-center mt-1 mb-2 d-flex align-items-center collapse show x_survey_results_question_#{question.id}">
                     <!-- Scoring info -->
                     <t t-if="survey.scoring_type != 'no_scoring' and (question.answer_numerical_box or question.answer_date or question.answer_datetime or any([a.is_correct for a in question.suggested_answer_ids]))">
                         <span t-if="question.question_type in ['numerical_box', 'date', 'datetime', 'simple_choice', 'multiple_choice']" class="badge d-flex gap-1 ms-0 me-1 text-info text-start border rounded">
@@ -133,13 +133,13 @@
                     </span>
                 </div>
             </div>
-            <div t-attf-class="collapse show o_survey_results_question_#{question.id}">
+            <div t-attf-class="collapse show x_survey_results_question_#{question.id}">
                 <!-- Question Description -->
-                <div class="o_survey_question_description ms-3 text-muted d-none" t-field="question.description"/>
+                <div class="x_survey_question_description ms-3 text-muted d-none" t-field="question.description"/>
     
                 <!-- Answers -->
                 <t t-set="question_answered" t-value="question_data['answer_input_done_ids']"/>
-                <div t-if="not question_answered" class="o_survey_no_answers text-center fw-bold">
+                <div t-if="not question_answered" class="x_survey_no_answers text-center fw-bold">
                     <p>No answers yet!</p>
                 </div>
                 <t t-elif="question.question_type in ['text_box', 'char_box']"
@@ -156,10 +156,10 @@
 
     <template id="survey_results_filters" name="Survey: Filter results">
         <t t-set="search_passed_or_failed" t-value="search_failed or search_passed"/>
-        <div class="question_and_page_data o_survey_result p-0">
+        <div class="question_and_page_data x_survey_result p-0">
             <nav class="navbar navbar-light rounded p-0">
                 <div t-if="question_and_page_data" class="justify-content-between w-100">
-                    <ul class="nav o_survey_results_topbar_dropdown_filters">
+                    <ul class="nav x_survey_results_topbar_dropdown_filters">
                         <t t-set="dropdown_item_classes" t-translation="off">dropdown-item d-flex align-items-center justify-content-between</t>
                         <li class="nav-item dropdown me-2 my-1">
                             <a href="#" role="button" data-bs-toggle="dropdown"
@@ -201,12 +201,12 @@
                             </div>
                         </li>
                         <li t-if="search_filters or search_finished or search_passed_or_failed" class="mt-3">
-                            <span class="o_survey_results_topbar_clear_filters text-primary">
+                            <span class="x_survey_results_topbar_clear_filters text-primary">
                                 <i class="fa fa-trash me-1"/>Remove all filters
                             </span>
                         </li>
                     </ul>
-                    <ul class="nav o_survey_results_topbar_answer_filters mt-2">
+                    <ul class="nav x_survey_results_topbar_answer_filters mt-2">
                         <t t-if="search_filters">
                             <li t-foreach="search_filters" t-as="filter_data" class="nav-item me-2 my-1">
                                 <span t-attf-class="btn btn-light filter-remove-answer cursor-default">
@@ -228,8 +228,8 @@
         <t t-set="non_skipped_records" t-value="list(filter(lambda record: not record.skipped, table_data))"/>
         <t t-set="first_page_records_count" t-value="len(non_skipped_records) if len(non_skipped_records) &lt; page_record_limit else page_record_limit"/>
         <t t-set="cell_height" t-value="text_box_line_height if question.question_type == 'text_box' else default_line_height"/>
-        <div t-attf-style="height: calc((#{cell_height}px * #{first_page_records_count}) + #{default_line_height}px + 16px);" class="overflow_auto o_survey_user_responses_table_wrapper">
-            <table class="table table-hover table-sm o_survey_results_table_indexed" t-att-id="'survey_table_question_%d' % question.id">
+        <div t-attf-style="height: calc((#{cell_height}px * #{first_page_records_count}) + #{default_line_height}px + 16px);" class="overflow_auto x_survey_user_responses_table_wrapper">
+            <table class="table table-hover table-sm x_survey_results_table_indexed" t-att-id="'survey_table_question_%d' % question.id">
                 <thead>
                     <tr>
                         <th>#</th>
@@ -274,15 +274,15 @@
     <template id="question_result_number_or_date_or_datetime" name="Question: number or date (and time) result (numerical_box or date or datetime)">
         <t t-if="question.question_type == 'numerical_box'">
             <span class="float-end mt8">
-                <div class="btn-group o_survey_results_question_pill" role="group" aria-label="Maximum">
+                <div class="btn-group x_survey_results_question_pill" role="group" aria-label="Maximum">
                     <span class="badge text-bg-secondary only_left_radius px-2 pt-1">Max </span>
                     <span class="badge text-bg-success only_right_radius px-2 pt-1" t-esc="question_data['numerical_max']"></span>
                 </div>
-                <div class="btn-group o_survey_results_question_pill" role="group" aria-label="Minimum">
+                <div class="btn-group x_survey_results_question_pill" role="group" aria-label="Minimum">
                     <span class="badge text-bg-secondary only_left_radius px-2 pt-1">Min </span>
                     <span class="badge text-bg-danger only_right_radius px-2 pt-1" t-esc="question_data['numerical_min']"></span>
                 </div>
-                <div class="btn-group o_survey_results_question_pill" role="group" aria-label="Average">
+                <div class="btn-group x_survey_results_question_pill" role="group" aria-label="Average">
                     <span class="badge text-bg-secondary only_left_radius px-2 pt-1">Avg </span>
                     <span class="badge text-bg-warning only_right_radius px-2 pt-1" t-esc="question_data['numerical_average']"></span>
                 </div>
@@ -348,8 +348,8 @@
             <div role="tabpanel" class="tab-pane" t-att-id="'survey_data_question_%d' % question.id">
                 <t t-set="non_skipped_records" t-value="list(filter(lambda record: not record.skipped, table_data))"/>
                 <t t-set="first_page_records_count" t-value="len(non_skipped_records) if len(non_skipped_records) &lt; page_record_limit else page_record_limit"/>
-                <div t-attf-style="height: calc((#{default_line_height}px * #{first_page_records_count + 1}) + 16px);" class="overflow_auto o_survey_user_responses_table_wrapper">
-                    <table class="table table-hover table-sm o_survey_results_table_indexed" t-att-id="'survey_table_question_%d' % question.id">
+                <div t-attf-style="height: calc((#{default_line_height}px * #{first_page_records_count + 1}) + 16px);" class="overflow_auto x_survey_user_responses_table_wrapper">
+                    <table class="table table-hover table-sm x_survey_results_table_indexed" t-att-id="'survey_table_question_%d' % question.id">
                         <thead>
                             <tr>
                                 <th>#</th>
@@ -448,9 +448,9 @@
                             <td t-if="question_has_image_answers">
                                <div t-if="choice_data['suggested_answer'].value_image"
                                     t-field="choice_data['suggested_answer'].value_image"
-                                    t-options='{"widget": "image", "qweb_img_responsive": False, "class": "o_image_64_max o_survey_answer_image", "alt-field": "name", "itemprop": "image"}'/>
+                                    t-options='{"widget": "image", "qweb_img_responsive": False, "class": "x_image_64_max x_survey_answer_image", "alt-field": "name", "itemprop": "image"}'/>
                             </td>
-                            <td class="o_survey_answer d-flex align-items-center gap-1">
+                            <td class="x_survey_answer d-flex align-items-center gap-1">
                                 <span t-esc="round(choice_data['count'] * 100.0/ (len(question_data['answer_line_done_ids']) or 1), 2)"></span> %
                                 <span t-out="choice_data['count_text']" class="badge text-bg-primary"/>
                                 <i t-if="choice_data['suggested_answer'].id and choice_data['count']"
@@ -512,7 +512,7 @@
                             <td>
                                 <span t-esc="choice_data['row'].value"></span>
                             </td>
-                            <td class="o_survey_answer text-nowrap" t-foreach="choice_data['columns']" t-as="column_data">
+                            <td class="x_survey_answer text-nowrap" t-foreach="choice_data['columns']" t-as="column_data">
                                 <span t-esc="round(column_data['count'] * 100.0/ (len(question_data['answer_input_done_ids']) or 1), 2)"></span> %
                                 <span class="badge text-bg-primary" t-esc="column_data['count']"></span>
                                 <i t-if="column_data['count']" class="fa fa-filter text-primary filter-add-answer d-print-none"
@@ -520,7 +520,7 @@
                                    t-att-data-row-id="choice_data['row'].id"
                                    t-att-data-record-id="column_data['suggested_answer'].id" role="img" aria-label="Filter surveys"
                                    title="Only show survey results having selected this answer"></i>
-                                <i t-else="" class="o_survey_answer_matrix_whitespace d-print-none"/>
+                                <i t-else="" class="x_survey_answer_matrix_whitespace d-print-none"/>
                             </td>
                         </tr>
                     </tbody>
@@ -531,7 +531,7 @@
     </template>
 
     <template id="question_result_comments" name="Question: comments">
-        <table class="table table-hover table-sm o_survey_results_table_indexed" t-att-id="'survey_table_question_%d' % question.id">
+        <table class="table table-hover table-sm x_survey_results_table_indexed" t-att-id="'survey_table_question_%d' % question.id">
             <thead>
                 <tr>
                     <th>#</th>
@@ -565,11 +565,11 @@
                 <ul class="pagination mt-2">
                     <t t-set="total" t-value="ceil(non_skipped_answers_count / page_record_limit) + 1"/>
                     <li t-foreach="range(1, total)" t-as="num"
-                        t-att-class="'page-item o_survey_js_results_pagination %s' % ('active' if num == 1 else '')">
+                        t-att-class="'page-item x_survey_js_results_pagination %s' % ('active' if num == 1 else '')">
                         <a href="#" class="page-link" t-esc="num"></a>
                     </li>
                 </ul>
-                <button class="btn btn-sm btn-primary mx-0 my-3 o_survey_question_answers_show_btn">Show All</button>
+                <button class="btn btn-sm btn-primary mx-0 my-3 x_survey_question_answers_show_btn">Show All</button>
             </div>
         </t>
     </template>

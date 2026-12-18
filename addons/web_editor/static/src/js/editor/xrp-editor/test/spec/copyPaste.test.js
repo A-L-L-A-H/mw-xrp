@@ -79,12 +79,12 @@ describe('Copy', () => {
                   window.chai
                     .expect(clipboardData.getData("text/html"))
                     .to.be.equal(
-                      `<p>abcd</p><table class="o_selected_table"><tbody><tr><td class="o_selected_td"><br></td><td class="o_selected_td"><br></td></tr></tbody></table>`
+                      `<p>abcd</p><table class="x_selected_table"><tbody><tr><td class="x_selected_td"><br></td><td class="x_selected_td"><br></td></tr></tbody></table>`
                     );
                   window.chai
                     .expect(clipboardData.getData("text/xrp-editor"))
                     .to.be.equal(
-                      `<p>abcd</p><table class="o_selected_table"><tbody><tr><td class="o_selected_td"><br></td><td class="o_selected_td"><br></td></tr></tbody></table>`
+                      `<p>abcd</p><table class="x_selected_table"><tbody><tr><td class="x_selected_td"><br></td><td class="x_selected_td"><br></td></tr></tbody></table>`
                     );
                 },
             });
@@ -101,13 +101,13 @@ describe('Copy', () => {
                 },
             });
             await testEditor(BasicEditor, {
-                contentBefore: '<p><strong><em><u><font class="text-o-color-1">hello [there]</font></u></em></strong></p>',
+                contentBefore: '<p><strong><em><u><font class="text-x-color-1">hello [there]</font></u></em></strong></p>',
                 stepFunction: async editor => {
                     const clipboardData = new DataTransfer();
                     triggerEvent(editor.editable, 'copy', { clipboardData });
                     window.chai.expect(clipboardData.getData('text/plain')).to.be.equal('there');
-                    window.chai.expect(clipboardData.getData('text/html')).to.be.equal('<p><strong><em><u><font class="text-o-color-1">there</font></u></em></strong></p>');
-                    window.chai.expect(clipboardData.getData('text/xrp-editor')).to.be.equal('<p><strong><em><u><font class="text-o-color-1">there</font></u></em></strong></p>');
+                    window.chai.expect(clipboardData.getData('text/html')).to.be.equal('<p><strong><em><u><font class="text-x-color-1">there</font></u></em></strong></p>');
+                    window.chai.expect(clipboardData.getData('text/xrp-editor')).to.be.equal('<p><strong><em><u><font class="text-x-color-1">there</font></u></em></strong></p>');
                 },
             });
         });
@@ -389,7 +389,7 @@ describe('Paste', () => {
                             </b>
                         `));
                     },
-                    contentAfter: `<ul class="o_checklist"><li>Abc</li><li class="o_checked">def[]</li></ul>`,
+                    contentAfter: `<ul class="x_checklist"><li>Abc</li><li class="x_checked">def[]</li></ul>`,
                 });
             });
         });
@@ -2105,7 +2105,7 @@ describe('Paste', () => {
             it('should convert multiple paragraphs into a checklist', async () => {
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul class="o_checklist"><li>[]<br></li></ul>`,
+                    contentBefore: `<ul class="x_checklist"><li>[]<br></li></ul>`,
                     stepFunction:  async editor => {
                         await pasteHtml(editor, unformat(`
                             <p>abc</p>
@@ -2116,7 +2116,7 @@ describe('Paste', () => {
                         `));
                     },
                     contentAfter: unformat(`
-                        <ul class="o_checklist">
+                        <ul class="x_checklist">
                             <li>abc</li>
                             <li>def</li>
                             <li>ghi</li>
@@ -2147,7 +2147,7 @@ describe('Paste', () => {
             it('should convert a mixed list containing a paragraph into a checklist', async () => {
                 await testEditor(BasicEditor, {
                     removeCheckIds: true,
-                    contentBefore: `<ul class="o_checklist"><li>[]<br></li></ul>`,
+                    contentBefore: `<ul class="x_checklist"><li>[]<br></li></ul>`,
                     stepFunction:  async editor => {
                         await pasteHtml(editor, unformat(`
                             <ul>
@@ -2164,7 +2164,7 @@ describe('Paste', () => {
                         `));
                     },
                     contentAfter: unformat(`
-                        <ul class="o_checklist">
+                        <ul class="x_checklist">
                             <li>abc</li>
                             <li>def</li>
                             <li>ghi</li>
@@ -2228,7 +2228,7 @@ describe('Paste', () => {
                                         <li class="oe-nested">
                                             <ol>
                                                 <li class="oe-nested">
-                                                    <ul class="o_checklist">
+                                                    <ul class="x_checklist">
                                                         <li>abc</li>
                                                     </ul>
                                                 </li>
@@ -2279,7 +2279,7 @@ describe('Paste', () => {
                                         <li>ef</li>
                                         <li>gh</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>ij</li>
                                                 <li>kl</li>
                                             </ul>
@@ -2323,7 +2323,7 @@ describe('Paste', () => {
                                         <li>ef</li>
                                         <li>gh</li>
                                         <li class="oe-nested">
-                                            <ul class="o_checklist">
+                                            <ul class="x_checklist">
                                                 <li>ij</li>
                                                 <li>kl</li>
                                             </ul>
@@ -2548,7 +2548,7 @@ describe('Paste', () => {
                 const imageUrl = 'https://download.flectracdn.com/icons/website/static/description/icon.png';
                 await testEditor(BasicEditor, {
                     contentBefore: '<p>xy<a href="#">[]</a>z</p>',
-                    contentBeforeEdit: '<p>xy\ufeff<a href="#" class="o_link_in_selection">[]\ufeff</a>\ufeffz</p>',
+                    contentBeforeEdit: '<p>xy\ufeff<a href="#" class="x_link_in_selection">[]\ufeff</a>\ufeffz</p>',
                     stepFunction: async editor => {
                         await pasteText(editor, imageUrl);
                         // Ensure the powerbox is active

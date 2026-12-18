@@ -134,8 +134,8 @@ export class HtmlField extends Component {
                         if (!hasReadonlyModifiers) {
                             const $el = $(this.readonlyElementRef.el);
                             $el.off('.checklistBinding');
-                            $el.on('click.checklistBinding', 'ul.o_checklist > li', this._onReadonlyClickChecklist.bind(this));
-                            $el.on('click.checklistBinding', '.o_stars .fa-star, .o_stars .fa-star-o', this._onReadonlyClickStar.bind(this));
+                            $el.on('click.checklistBinding', 'ul.x_checklist > li', this._onReadonlyClickChecklist.bind(this));
+                            $el.on('click.checklistBinding', '.x_stars .fa-star, .x_stars .fa-star-o', this._onReadonlyClickStar.bind(this));
                         }
                     }
                 } else {
@@ -311,7 +311,7 @@ export class HtmlField extends Component {
         if (this.props.codeview) {
             const $codeviewButtonToolbar = $(`
                 <div id="codeview-btn-group" class="btn-group">
-                    <button class="o_codeview_btn btn btn-primary">
+                    <button class="x_codeview_btn btn btn-primary">
                         <i class="fa fa-code"></i>
                     </button>
                 </div>
@@ -518,7 +518,7 @@ export class HtmlField extends Component {
                                 '<meta http-equiv="X-UA-Compatible" content="IE=edge"/>\n' +
                                 '<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>\n' +
                             '</head>\n' +
-                            '<body class="o_in_iframe o_readonly" style="overflow: hidden;">\n' +
+                            '<body class="x_in_iframe x_readonly" style="overflow: hidden;">\n' +
                                 '<div id="iframe_target"></div>\n' +
                             '</body>' +
                             '</html>');
@@ -625,7 +625,7 @@ export class HtmlField extends Component {
         }
         ev.stopPropagation();
         ev.preventDefault();
-        const checked = $(ev.target).hasClass('o_checked');
+        const checked = $(ev.target).hasClass('x_checked');
         let checklistId = $(ev.target).attr('id');
         checklistId = checklistId && checklistId.replace('checkId-', '');
         checklistId = parseInt(checklistId || '0');

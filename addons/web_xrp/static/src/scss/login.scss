@@ -4,11 +4,11 @@
 .navbar {
     //background: #fff !important;
 }
-.card.o_database_list {
+.card.x_database_list {
     align-items: center;
     max-width: 450px !important
 }
-.card.o_database_list .card-body {
+.card.x_database_list .card-body {
     background-color: #fff !important;
     border-radius: 5px !important;
     -webkit-box-shadow: 0 0.75rem 1.5rem rgba(18,38,63,.03) !important;
@@ -142,7 +142,7 @@ form label {
 }
 }
 
-.o_frontend_to_backend_nav .o_frontend_to_backend_apps_btn {
+.x_frontend_to_backend_nav .x_frontend_to_backend_apps_btn {
     background-color: $primary;
 
     &:hover{
@@ -150,7 +150,7 @@ form label {
     }
 }
 
-.o_frontend_to_backend_nav::before{
+.x_frontend_to_backend_nav::before{
     border-top: 20px solid $primary;
     border-left: 20px solid $primary;
 }

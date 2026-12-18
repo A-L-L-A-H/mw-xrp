@@ -17,7 +17,7 @@ export class Meter extends Component {
     }
 }
 Meter.template = xml`
-<meter class="o_password_meter"
+<meter class="x_password_meter"
        min="0" low="0.5" high="0.99" max="1" optimum="1"
        t-att-title="title" t-att-value="value"/>
 `;

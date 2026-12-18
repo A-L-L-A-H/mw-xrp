@@ -1,13 +1,13 @@
-.o-mail-DiscussSidebar {
+.x-mail-DiscussSidebar {
     width: 300px;
 }
 
-.o-mail-DiscussSidebar-badge {
+.x-mail-DiscussSidebar-badge {
     padding: 3px 6px;
 }
 
-.o-mail-DiscussSidebar-item {
-    &:hover, &.o-active {
-        background-color: $o-gray-200;
+.x-mail-DiscussSidebar-item {
+    &:hover, &.x-active {
+        background-color: $x-gray-200;
     }
 }

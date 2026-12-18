@@ -31,8 +31,8 @@
                         <div class="oe_module_vignette oe_kanban_global_click">
                             <img t-att-src="kanban_image('mail.group', 'image_128', record.id.raw_value)" class="oe_module_icon" alt="Group"/>
                             <div class="oe_module_desc">
-                                <h4 class="o_kanban_record_title">#<field name="name"/></h4>
-                                <p class="o_mg_description text-truncate text-nowrap" t-esc="record.description.raw_value or ''"/>
+                                <h4 class="x_kanban_record_title">#<field name="name"/></h4>
+                                <p class="x_mg_description text-truncate text-nowrap" t-esc="record.description.raw_value or ''"/>
                                 <span>
                                     <t t-esc="record.member_count.raw_value"/>
                                     <t t-if="record.member_count.raw_value > 1">Members</t>
@@ -123,7 +123,7 @@
                             </div>
                             <field name="description"/>
                             <field name="moderation"/>
-                            <td class="o_td_label">
+                            <td class="x_td_label">
                                 <label for="moderator_ids" string="Moderators" invisible="not moderation"/>
                                 <label for="moderator_ids" string="Responsible Users" invisible="moderation"/>
                             </td>
@@ -179,7 +179,7 @@
         <field name="res_model">mail.group</field>
         <field name="view_mode">kanban,tree,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">Create a Mail Group</p>
+            <p class="x_view_nocontent_smiling_face">Create a Mail Group</p>
             <p>Mailing groups are communities that like to discuss a specific topic together.</p>
         </field>
     </record>
