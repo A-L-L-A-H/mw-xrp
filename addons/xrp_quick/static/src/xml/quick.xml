@@ -13,7 +13,7 @@
     <t t-name="xrp_quick.GlobalSearch">
         <div class="xrp-quick-root">
             <t t-if="state.open">
-                <div class="xrp-quick-backdrop" t-on-click="() => close()"/>
+                <div class="xrp-quick-backdrop" t-on-click="() => this.close()"/>
                 <div class="xrp-quick-panel" role="dialog" aria-modal="true" aria-label="Pencarian global">
                     <div class="xrp-quick-input">
                         <i class="fa fa-search xrp-quick-icon"/>
@@ -42,15 +42,15 @@
                             <t t-foreach="state.results" t-as="result" t-key="result.model + '_' + result.id">
                                 <div class="xrp-quick-item"
                                      t-att-class="{'xrp-quick-item-active': state.selected === result.index}"
-                                     t-on-click="() => openResult(result)"
-                                     t-on-mouseenter="() => select(result.index)">
+                                     t-on-click="() => this.openResult(result)"
+                                     t-on-mouseenter="() => this.select(result.index)">
                                     <div class="xrp-quick-item-main">
                                         <span class="xrp-quick-item-name" t-esc="result.name"/>
                                         <span class="xrp-quick-item-hint" t-esc="result.label"/>
                                     </div>
                                 </div>
                             </t>
-                            <div class="xrp-quick-item xrp-quick-item-create" t-if="canCreate" t-on-click="() => create()">
+                            <div class="xrp-quick-item xrp-quick-item-create" t-if="canCreate" t-on-click="() => this.create()">
                                 <div class="xrp-quick-item-main">
                                     <span class="xrp-quick-item-name">
                                         Buat "<t t-esc="state.query"/>"

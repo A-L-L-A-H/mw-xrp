@@ -35,9 +35,12 @@ export const BULK_EVENT = "XRP_BULK_CHANGED";
  * place that knows what is selected, and the sheet and the floating bar
  * both read it from here rather than from the list.
  *
- * The state is reactive so that a component reading it is redrawn when it
- * changes: the floating bar has to appear and disappear as the selection
- * changes, and the sheet has to know when it is busy.
+ * The state is reactive. The state is not read by a component directly,
+ * though: a component that reads a reactive object is redrawn when it
+ * changes, but only if the reactive object was made with a callback. The
+ * callback here is the announcement on the bus, and the components listen
+ * for that and copy the state into their own. That is the same pattern
+ * the toasts use, and it is the one that works.
  */
 class BulkService {
     constructor() {
@@ -79,6 +82,11 @@ class BulkService {
          * The environment, once the service is started.
          */
         this.env = null;
+
+        /**
+         * The bus the announcements go out on.
+         */
+        this.bus = null;
     }
 
     /**
@@ -93,6 +101,7 @@ class BulkService {
      */
     start(env, deps) {
         this.env = env;
+        this.bus = env ? env.bus : null;
         return this;
     }
 
@@ -203,6 +212,14 @@ class BulkService {
      * model at all. The actions come from the registry, so an addon that
      * contributes one needs nothing else than the contribution.
      */
+    refreshActions() {
+        const model = this.state.model;
+        const contributed = registry.category("xrp_bulk.actions").getAll();
+        this.state.actions = contributed.filter(
+            (action) => action && (action.model === "*" || action.model === model)
+        );
+    }
+
     /**
      * Say that something changed.
      *
@@ -215,14 +232,6 @@ class BulkService {
         if (this.bus) {
             this.bus.trigger(BULK_EVENT);
         }
-    }
-
-    refreshActions() {
-        const model = this.state.model;
-        const contributed = registry.category("xrp_bulk.actions").getAll();
-        this.state.actions = contributed.filter(
-            (action) => action && (action.model === "*" || action.model === model)
-        );
     }
 
     /**
@@ -246,6 +255,7 @@ class BulkService {
         }
         const ids = [...this.state.ids];
         this.state.busy = true;
+        this.announce();
         try {
             return await action.onRecord(ids);
         } finally {
@@ -253,6 +263,7 @@ class BulkService {
             // sheet that stays locked after a failure is a sheet that
             // cannot be used again.
             this.state.busy = false;
+            this.announce();
         }
     }
 }

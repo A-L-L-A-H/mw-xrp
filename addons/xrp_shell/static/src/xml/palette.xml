@@ -46,7 +46,7 @@
                                     <t t-foreach="group.commands" t-as="command" t-key="command.id">
                                         <div class="xrp-palette-item"
                                              t-att-class="{'xrp-palette-item-active': flatCommands[state.selected] === command}"
-                                             t-on-click="() => run(command)"
+                                             t-on-click="() => this.run(command)"
                                              >
                                             <div class="xrp-palette-item-main">
                                                 <span class="xrp-palette-item-name" t-esc="command.name"/>

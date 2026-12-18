@@ -2,25 +2,26 @@
 <!--
     XRP — the bulk action sheet.
 
-    A sheet that slides up from the bottom of the screen, with the
-    actions that apply to what is selected. The root is always rendered
-    and the condition sits inside it: a template whose root is
-    conditional produces no node at all when the condition is false, and
-    a component whose first render produces nothing never runs its
-    effects.
+    A sheet that slides up from the bottom, with the actions that apply
+    to what is selected.
+
+    Every root here is unconditional and the condition sits inside it. A
+    template whose root is conditional produces no node at all when the
+    condition is false, and a component whose first render produces
+    nothing never runs its effects: the bar would then never come back.
 -->
 <templates id="template" xml:space="preserve">
 
     <t t-name="xrp_bulk.BulkSheet">
         <div class="xrp-bulk-root">
             <t t-if="state.open">
-                <div class="xrp-bulk-scrim" t-on-click="() => close()"/>
+                <div class="xrp-bulk-scrim" t-on-click="() => this.close()"/>
                 <div class="xrp-bulk-sheet" role="dialog" aria-modal="true" aria-label="Aksi massal">
                     <div class="xrp-bulk-head">
                         <span class="xrp-bulk-count">
                             <t t-esc="state.ids.length"/> dipilih
                         </span>
-                        <button class="xrp-bulk-close" aria-label="Tutup" t-on-click="() => close()">
+                        <button class="xrp-bulk-close" aria-label="Tutup" t-on-click="() => this.close()">
                             <i class="fa fa-times"/>
                         </button>
                     </div>
@@ -29,7 +30,7 @@
                             <button class="xrp-bulk-action"
                                     t-att-class="{'xrp-bulk-action-primary': action.primary}"
                                     t-att-disabled="state.busy"
-                                    t-on-click="() => run(action)">
+                                    t-on-click="() => this.run(action)">
                                 <span class="xrp-bulk-action-name" t-esc="action.name"/>
                             </button>
                         </t>
@@ -46,20 +47,16 @@
     </t>
 
     <t t-name="xrp_bulk.SelectionBar">
-        <div class="xrp-bulk-bar" t-if="state.count">
-            <span class="xrp-bulk-bar-count">
-                <t t-esc="state.count"/> dipilih
-            </span>
-            <button class="xrp-bulk-bar-open" t-on-click="() => open()">
-                Aksi
-            </button>
+        <div class="xrp-bulk-bar-root">
+            <div class="xrp-bulk-bar" t-if="state.count">
+                <span class="xrp-bulk-bar-count">
+                    <t t-esc="state.count"/> dipilih
+                </span>
+                <button class="xrp-bulk-bar-open" t-on-click="() => this.open()">
+                    Aksi
+                </button>
+            </div>
         </div>
-    </t>
-
-    <t t-name="xrp_bulk.ListRenderer" t-inherit="web.ListRenderer" t-inherit-mode="primary">
-        <xpath expr="//div[@t-ref='root']" position="before">
-            <BulkSelectionBar/>
-        </xpath>
     </t>
 
 </templates>

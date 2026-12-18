@@ -19,11 +19,11 @@
                         <button t-if="item.undo"
                                 class="xrp-toast-undo"
                                 t-att-disabled="item.undoing"
-                                t-on-click="() => onUndo(item.id)">
+                                t-on-click="() => this.onUndo(item.id)">
                             <t t-if="item.undoing">Working…</t>
                             <t t-else="">Undo</t>
                         </button>
-                        <button class="xrp-toast-close" aria-label="Close" t-on-click="() => onDismiss(item.id)">
+                        <button class="xrp-toast-close" aria-label="Close" t-on-click="() => this.onDismiss(item.id)">
                             <i class="fa fa-times"/>
                         </button>
                     </div>

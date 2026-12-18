@@ -3,8 +3,6 @@
 import { Component, mount, onWillUnmount, useState } from "@xrp/owl";
 import { useService } from "@web/core/utils/hooks";
 import { templates } from "@web/core/assets";
-import { useBusOnce } from "@xrp_shell/js/shell/bus";
-import { bulkService } from "./bulk_service";
 
 /**
  * The sheet.
@@ -91,6 +89,11 @@ export class BulkSelectionBar extends Component {
         if (this.env.bus) {
             this.env.bus.addEventListener("XRP_BULK_CHANGED", this.bound);
         }
+        onWillUnmount(() => {
+            if (this.env.bus) {
+                this.env.bus.removeEventListener("XRP_BULK_CHANGED", this.bound);
+            }
+        });
         this.refresh();
     }
 
@@ -104,6 +107,7 @@ export class BulkSelectionBar extends Component {
     open() {
         if (this.bulk) {
             this.bulk.open();
+            this.refresh();
         }
     }
 }
@@ -119,6 +123,7 @@ BulkSelectionBar.props = [];
  * rows.
  */
 let sheetHost = null;
+let barHost = null;
 
 /**
  * Mount the sheet into the document.
@@ -129,6 +134,24 @@ export function mountBulkSheet(env) {
     if (sheetHost) {
         return;
     }
+    // The bar is mounted beside the sheet. It is not drawn inside the
+    // list: every list renderer has its own map of components, and a
+    // subclass overrides it, so a child added to the standard template
+    // does not reach the lists that render another template.
+    barHost = document.createElement("div");
+    barHost.id = "xrp_bulk_bar_root";
+    barHost.className = "xrp-bulk-bar-root";
+    document.body.appendChild(barHost);
+    Promise.resolve(
+        mount(BulkSelectionBar, barHost, {
+            env,
+            props: {},
+            templates,
+            name: "XRP Bulk Bar",
+        })
+    ).catch((error) => {
+        console.error("the XRP bulk bar failed to mount", error);
+    });
     sheetHost = document.createElement("div");
     sheetHost.id = "xrp_bulk_root";
     sheetHost.className = "xrp-bulk-root";
