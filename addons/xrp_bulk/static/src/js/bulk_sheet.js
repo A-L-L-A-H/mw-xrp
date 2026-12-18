@@ -1,7 +1,8 @@
 /** @xrp-module **/
 
-import { Component, onWillUnmount, useState } from "@xrp/owl";
+import { Component, mount, onWillUnmount, useState } from "@xrp/owl";
 import { useService } from "@web/core/utils/hooks";
+import { templates } from "@web/core/assets";
 import { useBusOnce } from "@xrp_shell/js/shell/bus";
 import { bulkService } from "./bulk_service";
 
@@ -72,3 +73,80 @@ export class BulkSheet extends Component {
 
 BulkSheet.template = "xrp_bulk.BulkSheet";
 BulkSheet.props = [];
+
+/**
+ * The bar that says how many rows are selected.
+ *
+ * It is mounted into the document rather than drawn inside the list,
+ * so that it sits over the bottom of the screen the way the sheet does.
+ * A list that scrolls would otherwise carry the bar away with it.
+ */
+export class BulkSelectionBar extends Component {
+    setup() {
+        this.bulk = this.env.services.xrp_bulk || null;
+        this.state = useState({
+            count: 0,
+        });
+        this.bound = () => this.refresh();
+        if (this.env.bus) {
+            this.env.bus.addEventListener("XRP_BULK_CHANGED", this.bound);
+        }
+        this.refresh();
+    }
+
+    refresh() {
+        if (!this.bulk) {
+            return;
+        }
+        this.state.count = this.bulk.state.ids.length;
+    }
+
+    open() {
+        if (this.bulk) {
+            this.bulk.open();
+        }
+    }
+}
+
+BulkSelectionBar.template = "xrp_bulk.SelectionBar";
+BulkSelectionBar.props = [];
+
+/**
+ * The host of the sheet.
+ *
+ * The sheet is mounted into the document rather than drawn inside the
+ * list, so that it slides up over the application instead of over the
+ * rows.
+ */
+let sheetHost = null;
+
+/**
+ * Mount the sheet into the document.
+ *
+ * @param {object} env the owl environment
+ */
+export function mountBulkSheet(env) {
+    if (sheetHost) {
+        return;
+    }
+    sheetHost = document.createElement("div");
+    sheetHost.id = "xrp_bulk_root";
+    sheetHost.className = "xrp-bulk-root";
+    document.body.appendChild(sheetHost);
+    try {
+        // The mount is a promise: it resolves when the sheet is on the
+        // screen. A rejection is the sheet failing to render.
+        Promise.resolve(
+            mount(BulkSheet, sheetHost, {
+                env,
+                props: {},
+                templates,
+                name: "XRP Bulk Sheet",
+            })
+        ).catch((error) => {
+            console.error("the XRP bulk sheet failed to mount", error);
+        });
+    } catch (error) {
+        console.error("the XRP bulk sheet failed to mount", error);
+    }
+}

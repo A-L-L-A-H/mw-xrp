@@ -56,4 +56,10 @@
         </div>
     </t>
 
+    <t t-name="xrp_bulk.ListRenderer" t-inherit="web.ListRenderer" t-inherit-mode="primary">
+        <xpath expr="//div[@t-ref='root']" position="before">
+            <BulkSelectionBar/>
+        </xpath>
+    </t>
+
 </templates>
