@@ -45,12 +45,17 @@ export class PresenceStrip extends Component {
      * the one that is drawn: the strip has to say what the server
      * thinks, not what the client guesses.
      */
-    refresh() {
+    async refresh() {
         const { model, id } = this.props;
         if (!model || !id) {
             this.state.count = 0;
             return;
         }
+        // The count is asked of the server, because the server is the
+        // one that knows about the other people. The service keeps the
+        // answer, and the strip reads it, so the question is asked once
+        // and not once per person who is looking.
+        await this.presence.refresh(model, id);
         this.state.count = this.presence.count(model, id);
     }
 }
@@ -85,14 +90,19 @@ patch(FormController.prototype, {
         // The record is remembered when it is opened. Reading it again
         // at the end would read whatever the form shows at the end,
         // which is not always the record that was opened.
-        this.presenceState.model = this.model && this.model.root ? this.model.root.resModel : null;
-        this.presenceState.id = this.model && this.model.root ? this.model.root.resId : null;
-
+        //
+        // The form's model is not read here: the form has not loaded
+        // its record yet when it is built, so there is nothing to
+        // read. The record is picked up when the model says it is
+        // ready.
         this.onRecordOpen = () => {
-            const { model, id } = this.presenceState;
-            if (model && id) {
-                this.presence.open(model, id);
+            const record = this.model && this.model.root;
+            if (!record || !record.resId) {
+                return;
             }
+            this.presenceState.model = record.resModel;
+            this.presenceState.id = record.resId;
+            this.presence.open(record.resModel, record.resId);
         };
         this.onRecordClose = () => {
             const { model, id } = this.presenceState;
@@ -106,7 +116,29 @@ patch(FormController.prototype, {
         }
         // The record is told that it is open once the form has settled,
         // because until then the record it is about is not known.
-        this.openTimer = setTimeout(() => this.onRecordOpen(), 0);
+        //
+        // The model is listened to rather than waited for with a
+        // timer: the form may take as long as it likes to load, and a
+        // timer that fires early finds no record at all.
+        this.presenceModelBound = () => this.onRecordOpen();
+        if (this.model && this.model.bus) {
+            this.model.bus.addEventListener("update", this.presenceModelBound);
+        }
+        // The record may not be there yet: the form loads it after it
+        // is built, and how long that takes is the server's business.
+        // A few tries, a moment apart, is enough for any form; and the
+        // model is listened to as well, so the record is found even when
+        // it takes longer than that.
+        this.openAttempts = 0;
+        this.openTimer = setTimeout(() => this.tryOpen(), 300);
+        // The count is read again every now and then.
+        //
+        // Somebody else opening the same record is not something this
+        // form hears about: the server is told when they arrive, and
+        // this form has to ask. Asking every half minute is cheap and
+        // is soon enough: the person who wants to know is looking at
+        // the record, and half a minute is a moment.
+        this.pollTimer = setInterval(() => this.poll(), 30000);
         // The hook is a function rather than a method of the same name:
         // the engine calls the ones that were registered, not the ones
         // that happen to share the name.
@@ -118,11 +150,57 @@ patch(FormController.prototype, {
                 clearTimeout(this.openTimer);
                 this.openTimer = null;
             }
+            if (this.pollTimer) {
+                clearInterval(this.pollTimer);
+                this.pollTimer = null;
+            }
+            if (this.model && this.model.bus && this.presenceModelBound) {
+                this.model.bus.removeEventListener("update", this.presenceModelBound);
+            }
             this.onRecordClose();
             if (this.env.bus) {
                 this.env.bus.removeEventListener("XRP_PRESENCE_CHANGED", this.bound);
             }
         });
+    },
+
+    /**
+     * Try to tell the server that this record is open.
+     *
+     * The record is not there the moment the form is built, so the
+     * trying goes on for a moment. When the record turns up, the
+     * trying stops.
+     */
+    tryOpen() {
+        const record = this.model && this.model.root;
+        if (record && record.resId) {
+            this.onRecordOpen();
+            return;
+        }
+        this.openAttempts += 1;
+        if (this.openAttempts > 20) {
+            // Twenty tries is two seconds and more. A form that takes
+            // longer than that to load is a form with something wrong
+            // with it, and the model listener will still find the
+            // record when it arrives.
+            return;
+        }
+        this.openTimer = setTimeout(() => this.tryOpen(), 300);
+    },
+
+    /**
+     * Ask the server how many people are looking at this record.
+     *
+     * The answer is put into the state, and the state is what the strip
+     * draws.
+     */
+    async poll() {
+        const { model, id } = this.presenceState;
+        if (!model || !id) {
+            return;
+        }
+        await this.presence.refresh(model, id);
+        this.presenceState.count = this.presence.count(model, id);
     },
 
     /**
@@ -134,6 +212,18 @@ patch(FormController.prototype, {
             this.presenceState.count = this.presence.count(model, id);
         }
     },
+
+    /**
+     * The strip's own state.
+     *
+     * The strip is drawn by a component of its own, and it reads the
+     * count from the service. The form's state is only a note of which
+     * record is being looked at, so that the form can tell the service
+     * when it is closed.
+     */
+    get presenceCount() {
+        return this.presenceState.count;
+    }
 });
 
 FormController.components = {
