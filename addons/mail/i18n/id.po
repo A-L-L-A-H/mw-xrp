@@ -3450,7 +3450,7 @@ msgstr "Edit: %s"
 #: model:mail.activity.type,name:mail.mail_activity_data_email
 #: model_terms:ir.ui.view,arch_db:mail.view_mail_search
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: mail
 #: model:ir.model.fields,field_description:mail.field_mail_mail__email_add_signature
@@ -3465,7 +3465,7 @@ msgstr "Email Tambahkan Tanda Tangan"
 #: model:ir.model.fields,field_description:mail.field_mail_resend_partner__email
 #: model_terms:ir.ui.view,arch_db:mail.mail_blacklist_remove_view_form
 msgid "Email Address"
-msgstr "Alamat Email"
+msgstr "Alamat Surel"
 
 #. module: mail
 #: model:ir.model.fields,field_description:mail.field_mail_alias_mixin__alias_email
@@ -3671,7 +3671,7 @@ msgstr "Templat-templat email"
 #: model_terms:ir.ui.view,arch_db:mail.mail_message_schedule_view_tree
 #: model_terms:ir.ui.view,arch_db:mail.view_mail_tree
 msgid "Emails"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: mail
 #. xrp-javascript

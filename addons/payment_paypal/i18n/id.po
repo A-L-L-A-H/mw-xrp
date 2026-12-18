@@ -27,7 +27,7 @@ msgstr "Kode"
 #. module: payment_paypal
 #: model:ir.model.fields,field_description:payment_paypal.field_payment_provider__paypal_email_account
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: payment_paypal
 #. openerp-web

@@ -2022,7 +2022,7 @@ msgstr "DVD"
 #. openerp-web
 #: model_terms:ir.ui.view,arch_db:web.login
 msgid "Database"
-msgstr "Database"
+msgstr "Basis Data"
 
 #. module: web
 #. openerp-web
@@ -2565,7 +2565,7 @@ msgstr "Edit: %s"
 #: model_terms:ir.ui.view,arch_db:web.login
 #, python-format
 msgid "Email"
-msgstr "Email"
+msgstr "Surel"
 
 #. module: web
 #. xrp-javascript
