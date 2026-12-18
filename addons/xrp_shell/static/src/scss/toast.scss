@@ -161,3 +161,44 @@ $xrp-toast-info: #60a5fa;
         max-width: none;
     }
 }
+
+// ── The dark theme ─────────────────────────────────────────────────────
+//
+// A toast floats over the application, so it cannot take the ground it
+// is drawn on from the page. The body's own class says what the page
+// is like, and the toast follows it.
+
+body.f_dark_mode {
+    .xrp-toast {
+        background: var(--xrp-raised, #1c2522);
+        color: var(--xrp-text, #e8edec);
+        border-color: var(--xrp-border, #28312f);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, .5);
+    }
+
+    .xrp-toast-title,
+    .xrp-toast-message {
+        color: var(--xrp-text, #e8edec);
+    }
+
+    .xrp-toast-message {
+        color: var(--xrp-text-secondary, #9aa6a5);
+    }
+
+    .xrp-toast-close {
+        color: var(--xrp-text-tertiary, #6f7d7c);
+
+        &:hover {
+            color: var(--xrp-text, #e8edec);
+        }
+    }
+
+    .xrp-toast-undo {
+        color: var(--xrp-accent, #5cbba5);
+        border-color: var(--xrp-border, #28312f);
+
+        &:hover {
+            background: var(--xrp-accent-soft, #122a25);
+        }
+    }
+}

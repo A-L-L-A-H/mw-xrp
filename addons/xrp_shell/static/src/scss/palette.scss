@@ -183,3 +183,61 @@ $xrp-shell-mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
     text-align: center;
     color: $xrp-palette-muted;
 }
+
+// ── The dark theme ─────────────────────────────────────────────────────
+//
+// The palette is on a ground of its own — it floats over the
+// application — so it cannot take the ground it is drawn on from the
+// page. It has to be told what the page is like, and it is told by the
+// body's own class.
+//
+// The colours are the product's own dark tokens, so the palette reads
+// as part of the product rather than as a window laid over it.
+
+body.f_dark_mode {
+    .xrp-palette-backdrop {
+        background: rgba(4, 8, 7, .55);
+    }
+
+    .xrp-palette {
+        background: var(--xrp-raised, #1c2522);
+        color: var(--xrp-text, #e8edec);
+        border-color: var(--xrp-border, #28312f);
+        box-shadow: 0 24px 64px rgba(0, 0, 0, .55);
+    }
+
+    .xrp-palette-field {
+        color: var(--xrp-text, #e8edec);
+        border-bottom-color: var(--xrp-border, #28312f);
+
+        &::placeholder {
+            color: var(--xrp-text-muted, #626e6d);
+        }
+    }
+
+    .xrp-palette-hint,
+    .xrp-palette-item-hint,
+    .xrp-palette-empty,
+    .xrp-palette-group-name {
+        color: var(--xrp-text-tertiary, #6f7d7c);
+    }
+
+    // The little key hint sits on a ground of its own, so that ground
+    // has to be told about the mode too.
+    .xrp-palette-hint {
+        background: var(--xrp-sunken, #202a27);
+        color: var(--xrp-text-secondary, #9aa6a5);
+    }
+
+    .xrp-palette-item-name {
+        color: var(--xrp-text, #e8edec);
+    }
+
+    .xrp-palette-item-active {
+        background: var(--xrp-accent-soft, #122a25);
+    }
+
+    .xrp-palette-item-enter {
+        color: var(--xrp-accent, #5cbba5);
+    }
+}

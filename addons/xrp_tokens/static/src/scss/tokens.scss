@@ -82,8 +82,15 @@
     // status colours shouting.
     --xrp-success: #1f7a4d;
     --xrp-warning: #9a6b01;
+    --xrp-warning-soft: #fdf3dd;
+    --xrp-danger-soft: #fdeceb;
+    --xrp-info-soft: #e8f1f8;
     --xrp-danger: #b3261e;
     --xrp-info: #1d5f8a;
+    // The text that reads on the accent. The accent is a dark green in
+    // the light mode and a light green in the dark one, so the text on
+    // it has to change with it.
+    --xrp-on-accent: #ffffff;
 
     // ── Semantics: radius ──────────────────────────────────────────────
     // Sharp. This is the single most visible change from the stock
@@ -171,8 +178,12 @@ body.f_dark_mode {
     // near-black.
     --xrp-success: #52b788;
     --xrp-warning: #d9a441;
+    --xrp-warning-soft: #2e2413;
+    --xrp-danger-soft: #2e1a18;
+    --xrp-info-soft: #14252f;
     --xrp-danger: #e8776d;
     --xrp-info: #62a9d6;
+    --xrp-on-accent: #0b100f;
 
     // The surfaces the client draws, following their planes.
     --xrp-table-bg: #161e1b;

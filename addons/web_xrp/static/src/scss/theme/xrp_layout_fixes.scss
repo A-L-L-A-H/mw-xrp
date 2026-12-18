@@ -364,17 +364,60 @@
 // with a soft ground and a strong text, which is the way a badge is
 // read at any size: the shape says what it is, the colour says what
 // kind of thing it is.
-.x_mail_MessagingMenu_counter,
-.x_mail_MessagingMenu_counter {
-    background-color: var(--xrp-accent-soft) !important;
-    color: var(--xrp-accent-strong) !important;
+//
+// The one in the navbar is a different thing: the navbar is dark in
+// every mode, so the counter is painted with the accent outright and
+// with a dark text on it. A soft ground on a dark bar is a pale spot
+// in the corner of the screen.
+// The name of the class is written with a hyphen in the upstream's own
+// markup: `x-mail-MessagingMenu-counter`.
+//
+// The text on the counter is the dark one, not the light one. The
+// accent is a light colour in the dark mode, and white text on a light
+// colour is very hard to read.
+// The dark theme's own rule — `body.f_dark_mode .badge` — sets the
+// colour of every badge to white, and it is more specific than a rule
+// that names the counter alone. So the counter's rule is qualified by
+// the body as well, and it wins.
+body.f_dark_mode .x_main_navbar .x-mail-MessagingMenu-counter,
+.x_main_navbar .x-mail-MessagingMenu-counter {
+    background-color: var(--xrp-accent) !important;
+    color: var(--xrp-on-accent) !important;
 }
 
 // A badge that carries a state — a draft, a paid invoice — keeps the
 // bootstrap shape but is painted from the token of its own state.
-.text-bg-info {
-    background-color: var(--xrp-info-soft, var(--xrp-accent-soft)) !important;
-    color: var(--xrp-info) !important;
+//
+// The badge is drawn with a soft ground and a strong text. A badge
+// painted with a saturated colour and white text is fine on a white
+// page and very nearly invisible on a dark one, and the badge is the
+// one thing on a row that says what state the row is in.
+body.f_dark_mode .text-bg-info,
+body.f_dark_mode .text-bg-success,
+body.f_dark_mode .text-bg-warning,
+body.f_dark_mode .text-bg-danger,
+body.f_dark_mode .text-bg-primary,
+body.f_dark_mode .text-bg-secondary,
+.text-bg-info,
+.text-bg-success,
+.text-bg-warning,
+.text-bg-danger,
+.text-bg-primary,
+.text-bg-secondary {
+    background-color: var(--xrp-accent-soft) !important;
+    color: var(--xrp-accent-strong) !important;
+}
+
+// The state that is a warning is the one that says something is late.
+.text-bg-warning {
+    background-color: var(--xrp-warning-soft, var(--xrp-accent-soft)) !important;
+    color: var(--xrp-warning) !important;
+}
+
+// The state that is a danger is the one that says something is wrong.
+.text-bg-danger {
+    background-color: var(--xrp-danger-soft, var(--xrp-accent-soft)) !important;
+    color: var(--xrp-danger) !important;
 }
 
 // The warning in the list is the one that says a date is today. It has
@@ -385,11 +428,34 @@
     color: var(--xrp-warning) !important;
 }
 
+// The colours that name a state — an amount that is a figure, a line
+// that is a success — are the upstream's own bootstrap palette, and
+// they were picked against a white page. On the dark ground of this
+// product they are very nearly the same colour as the ground itself.
+//
+// The tokens of the product say the same thing in a way that reads in
+// both modes.
+.text-info {
+    color: var(--xrp-info) !important;
+}
+
+.text-success {
+    color: var(--xrp-success) !important;
+}
+
+.text-danger {
+    color: var(--xrp-danger) !important;
+}
+
+.text-warning {
+    color: var(--xrp-warning) !important;
+}
+
 // The button that makes a new record is on the coloured ground of the
 // kanban, and the upstream's blue on blue is very nearly invisible.
-.x_kanban_button_new,
+body.f_dark_mode .x_kanban_button_new,
 .x_kanban_button_new {
     background-color: var(--xrp-accent) !important;
     border-color: var(--xrp-accent) !important;
-    color: var(--xrp-text-inverse) !important;
+    color: var(--xrp-on-accent) !important;
 }

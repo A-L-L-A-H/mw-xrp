@@ -108,6 +108,13 @@ class ThemeService {
         } catch (error) {
             stored = null;
         }
+        // The person may have chosen a mode while the preference was
+        // being read. Their choice is the newer one, and it is not
+        // thrown away for the sake of a value that was written before
+        // they chose.
+        if (this.state.mode !== "system") {
+            return;
+        }
         if (stored === "1") {
             this.setMode("dark");
         } else if (stored === "0") {
@@ -169,7 +176,19 @@ class ThemeService {
      */
     async persist(mode) {
         try {
-            await this.orm.call("ir.config_parameter", "set_param", [THEME_PARAM, mode === "dark" ? "1" : "0"]);
+            // The parameter says whether the mode was chosen, not what
+            // the mode is: "1" is dark, "0" is light, and nothing at all
+            // means "follow the machine". The last one is written by
+            // taking the parameter away, which is what an empty value
+            // means to the server.
+            if (mode === "system") {
+                await this.orm.call("ir.config_parameter", "set_param", [THEME_PARAM, false]);
+            } else {
+                await this.orm.call("ir.config_parameter", "set_param", [
+                    THEME_PARAM,
+                    mode === "dark" ? "1" : "0",
+                ]);
+            }
         } catch (error) {
             // The theme is already on screen; only the memory of it is
             // missing.
@@ -246,11 +265,12 @@ class ThemeService {
 export const themeService = new ThemeService();
 
 /**
- * The launcher the client calls to build the service.
+ * The services this one needs.
  *
- * The service is a singleton: the mode it holds is the mode on screen,
- * so there is one of them and it is shared.
+ * The mode is remembered on the server, so the database connection is
+ * needed to read it and to write it back. Without this the launcher is
+ * called without the services, and the preference is never read.
  */
-themeService.start = () => themeService;
+themeService.dependencies = ["orm"];
 
 registry.category("services").add("xrp_theme", themeService);

@@ -100,6 +100,9 @@ body.f_dark_mode {
 // document element.
 :root:has(body.f_dark_mode) {
     --xrp-accent: #{$xrp-dark-accent};
+    // The text that reads on the accent. The dark accent is a light
+    // green, so the text on it is the dark one.
+    --xrp-on-accent: #0b100f;
     --xrp-accent-strong: #{$xrp-dark-accent-strong};
     --xrp-accent-soft: #{$xrp-dark-accent-soft};
 
@@ -456,5 +459,64 @@ body.f_dark_mode {
 
         background-color: $xrp-dark-canvas !important;
         color: $xrp-dark-text !important;
+    }
+}
+
+// ── The upstream's dark rules ───────────────────────────────────────────
+//
+// The upstream's dark theme paints every badge with white text. That is
+// right for the badge it had in mind — a saturated colour with white on
+// it — and wrong for this product's badges, which are a soft ground with
+// a strong text on it.
+//
+// The rule here is more specific than the upstream's, because it names
+// the state the badge is carrying: the upstream's says "every badge",
+// and this says "the badge that says this state".
+body.f_dark_mode {
+    .badge.text-bg-info,
+    .badge.text-bg-success,
+    .badge.text-bg-warning,
+    .badge.text-bg-danger,
+    .badge.text-bg-primary,
+    .badge.text-bg-secondary {
+        background-color: var(--xrp-accent-soft) !important;
+        color: var(--xrp-accent-strong) !important;
+    }
+
+    // The warning is the one that says something is late.
+    .badge.text-bg-warning {
+        background-color: var(--xrp-warning-soft) !important;
+        color: var(--xrp-warning) !important;
+    }
+
+    // The danger is the one that says something is wrong.
+    .badge.text-bg-danger {
+        background-color: var(--xrp-danger-soft) !important;
+        color: var(--xrp-danger) !important;
+    }
+
+    // The upstream's dark theme takes the paint off every primary
+    // button, so that the button is a shape on the ground rather than a
+    // block of colour. The button that makes a new record is the one
+    // that is meant to be seen, so it keeps the accent.
+    .x-kanban-button-new,
+    .x_control_panel .x-kanban-button-new {
+        background-color: var(--xrp-accent) !important;
+        border-color: var(--xrp-accent) !important;
+        color: var(--xrp-on-accent) !important;
+    }
+
+    // The upstream paints the badge of a draft with a hard grey, and
+    // the rule that does it names the draft by its tooltip — so it is
+    // more specific than a rule that names the badge by its state.
+    //
+    // The grey is the same on the light and the dark ground, and on the
+    // dark ground it is very nearly the same colour as the ground. The
+    // badge is drawn with the soft ground of the state and the strong
+    // text of it.
+    .x_list_table [data-tooltip="Draft"] .x_field_badge span,
+    .x_list_table [data-tooltip="Nothing to Bill"] .x_field_badge span {
+        background-color: var(--xrp-accent-soft) !important;
+        color: var(--xrp-accent-strong) !important;
     }
 }
