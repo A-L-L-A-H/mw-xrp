@@ -301,6 +301,65 @@ addons/           the 53 kept addons
 setup/            packaging: the launcher, rpm/deb/win32 recipes
 ```
 
+## The modern shell
+
+Eleven local addons sit on top of the upstream client. They are in
+`addons/xrp_*` in this repository and in the built tree, and they are
+installed by default. Each one is small and each one does one thing.
+
+| Addon | What it does |
+|---|---|
+| `xrp_shell` | The layer over the client: the command palette (Ctrl+K), the toasts with their undo, the keyboard chords, the help overlay (?) |
+| `xrp_tokens` | The design tokens: the primitives, the semantics and the component values, in one file |
+| `xrp_dark` | The dark mode: a second set of tokens, the button in the system tray, and the choice remembered on the server |
+| `xrp_quick` | The global search (Ctrl+/), and the quick-create it offers |
+| `xrp_bulk` | The bulk sheet: a bar that says how many rows are selected, and a sheet that slides up from the bottom |
+| `xrp_bulk_actions` | The actions the sheet offers: arsipkan, hapus, salin, tandai selesai |
+| `xrp_sheet` | The spreadsheet paste: Ctrl+V into a list, with a panel that says what would happen before anything is written |
+| `xrp_live` | The presence: a strip that says when somebody else has the same record open |
+| `xrp_store` | The client-side record store, with the writes that are in flight |
+| `xrp_pwa` | The installable application: the manifest, the service worker, the install button |
+| `xrp_help` | The shortcut overlay |
+
+Every one of them is in Indonesian, because the product is in Indonesian and
+a button that says "Archive" in a product that says everything else in
+Indonesian is a button that was not written for this product.
+
+### The three that needed the most care
+
+**The bulk sheet.** The list's `selection` is a getter that counts the
+ticked records, and nothing tells anybody when that count changes: the list
+redraws itself, but a bar that lives outside the list is not redrawn with it.
+The count is read as a dependency, the way the list controller reads it.
+
+**The dark mode.** The palette for the dark tokens was published on the
+body, and not on the body when it is in dark mode. The light mode therefore
+had the dark colours. It also kept its choice: the service that holds it
+asked the server for the stored preference, but the launcher took the
+service's own `start` method away, so the preference was never read and
+never written.
+
+**The spreadsheet paste.** The panel was never mounted: it was put into the
+list's markup with an inheritance that created a second template, and
+nothing bound to that template.
+
+### How they are checked
+
+Three scripts, all in this repository:
+
+```
+python3 verify.py       the tree: the rename, the manifests, the assets,
+                        the language, and the engine's mistakes
+python3 audit_owl.py    the engine's ways of quietly doing nothing
+python3 acceptance.py   the product: every feature, against the running
+                        server, the way a person would use it
+```
+
+`acceptance.py` presses the keys, ticks the rows, pastes the text and
+switches the mode. It also measures the contrast of every word on every
+screen it opens: twenty-four words were below the floor before it was
+written, and there are none now.
+
 ## One addition to upstream
 
 `xrp/addons/base/data/ir_module_category_enterprise_data.xml` declares the

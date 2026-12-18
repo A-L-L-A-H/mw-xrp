@@ -73,6 +73,20 @@ addCommandSource("menu", {
     },
 });
 
+/**
+ * The client's own actions, and the name each one is given.
+ *
+ * The registry holds the client's plumbing — the action that reloads
+ * the page, the one that opens a new window, the one that is not there
+ * — and a person is never looking for most of them. The ones that are
+ * worth a command are named here, in the language the product speaks.
+ */
+const CLIENT_ACTIONS = {
+    reload: "Muat ulang halaman",
+    soft_reload: "Muat ulang data",
+    home: "Kembali ke dasbor",
+};
+
 addCommandSource("actions", {
     name: "Aksi",
     fetch: async (env) => {
@@ -81,20 +95,15 @@ addCommandSource("actions", {
         const actionRegistry = registry.category("actions");
         const actionService = service(env, "action");
         const commands = [];
-        for (const [id, action] of Object.entries(actionRegistry.getAll())) {
-            // The registry also holds the client's own plumbing — the
-            // action that reloads the page, the one that opens a new
-            // window. A person is never looking for those, and a list of
-            // them is noise. An action that carries a display name is
-            // meant to be seen; one without is not.
-            if (!action.display_name) {
+        for (const [id, name] of Object.entries(CLIENT_ACTIONS)) {
+            if (!actionRegistry.contains(id)) {
                 continue;
             }
             commands.push({
                 id: `action.${id}`,
-                name: action.display_name,
+                name: name,
                 group: "Aksi",
-                keywords: `${id} ${action.display_name}`,
+                keywords: `${id} ${name}`,
                 run: () => actionService.doAction(id),
             });
         }

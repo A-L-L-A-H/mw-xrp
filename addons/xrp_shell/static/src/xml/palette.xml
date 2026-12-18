@@ -35,8 +35,8 @@
                         </t>
                         <t t-elif="!flatCommands.length">
                             <div class="xrp-palette-empty">
-                                <span t-if="state.query">Nothing matches “<t t-esc="state.query"/>”</span>
-                                <span t-else="">No commands available</span>
+                                <span t-if="state.query">Tidak ada yang cocok dengan “<t t-esc="state.query"/>”</span>
+                                <span t-else="">Tidak ada perintah</span>
                             </div>
                         </t>
                         <t t-else="">

@@ -114,9 +114,17 @@ class KeyboardService {
             return;
         }
 
+
         // A chord's first key.
         const opener = this.find(key, true);
         if (opener && opener.chord) {
+            // A chord that is opened while the person is typing is not a
+            // chord: the letter is a letter. The key would be taken back
+            // by preventDefault, and the person would be typing "g" and
+            // nothing would appear.
+            if (this.isTyping(ev) && !opener.allowInInput) {
+                return;
+            }
             ev.preventDefault();
             ev.stopPropagation();
             this.pendingChord = key;

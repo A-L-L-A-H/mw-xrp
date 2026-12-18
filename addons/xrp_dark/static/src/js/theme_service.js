@@ -88,6 +88,9 @@ class ThemeService {
     start(env, { orm }) {
         this.orm = orm;
         this.env = env;
+        // The bus is how the mode is announced, so it is taken before
+        // the mode is applied for the first time.
+        this.bus = env ? env.bus : null;
         // The stored preference is read without blocking the client: the
         // page paints in the mode the operating system asks for, and
         // corrects itself if the person has chosen otherwise.
@@ -214,6 +217,16 @@ class ThemeService {
         // and a person who did not.
         body.dataset.xrpTheme = this.state.mode;
         body.dataset.xrpThemeResolved = this.state.resolved;
+        // The mode is announced on the bus, so that the things which
+        // draw the mode — the button in the system tray — redraw when it
+        // changes. The service's own state is reactive without a
+        // callback, so nothing is told on its own.
+        if (this.bus) {
+            this.bus.trigger("XRP_THEME_CHANGED", {
+                mode: this.state.mode,
+                resolved: this.state.resolved,
+            });
+        }
     }
 
     /**

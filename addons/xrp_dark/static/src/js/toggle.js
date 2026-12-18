@@ -1,6 +1,6 @@
 /** @xrp-module **/
 
-import { Component, xml } from "@xrp/owl";
+import { Component, onWillUnmount, useState, xml } from "@xrp/owl";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 
@@ -15,6 +15,26 @@ import { useService } from "@web/core/utils/hooks";
 export class ThemeToggle extends Component {
     setup() {
         this.theme = useService("xrp_theme");
+        // The mode is kept here as well as in the service.
+        //
+        // The service's state is reactive, but it was made without a
+        // callback, so nothing is told when it changes: a component
+        // that reads it is not redrawn. The button's own state is what
+        // the render reads, and it is put right when the mode changes.
+        this.state = useState({
+            dark: this.theme.isDark,
+        });
+        this.bound = () => {
+            this.state.dark = this.theme.isDark;
+        };
+        if (this.env.bus) {
+            this.env.bus.addEventListener("XRP_THEME_CHANGED", this.bound);
+        }
+        onWillUnmount(() => {
+            if (this.env.bus) {
+                this.env.bus.removeEventListener("XRP_THEME_CHANGED", this.bound);
+            }
+        });
     }
 
     /**
@@ -23,7 +43,7 @@ export class ThemeToggle extends Component {
      * @returns {boolean}
      */
     get isDark() {
-        return this.theme.isDark;
+        return this.state.dark;
     }
 
     /**

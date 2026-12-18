@@ -78,8 +78,19 @@ function registerShortcuts(client) {
     // have not been translated.
     const destinations = [
         { key: "d", label: "Buka dasbor", run: () => goHome(client) },
-        { key: "i", label: "Buka faktur", keywords: "faktur invoice" },
+        // The chord that opens the dashboard finds it by the name the
+        // menu gives it. The menu is "Dashboard" in English on this
+        // build and "Dasbor" in Indonesian, so both are asked for.
+        // The keywords are the words the person would say. They are
+        // matched in order, and the first command that carries one of
+        // them is taken: so the ones that also belong to another command
+        // come first.
+        //
+        // "Invoice" is the English for a faktur, but an invoice is also
+        // what a sales order becomes, so the sales order is asked for
+        // before the invoice is.
         { key: "o", label: "Buka pesanan penjualan", keywords: "penjualan order sale" },
+        { key: "i", label: "Buka faktur", keywords: "faktur invoice" },
         { key: "c", label: "Buka kontak", keywords: "kontak contact partner" },
         { key: "p", label: "Buka produk", keywords: "produk product" },
         { key: "t", label: "Buka tugas", keywords: "tugas task project" },
@@ -96,9 +107,41 @@ function registerShortcuts(client) {
 
 /**
  * Go to the home screen.
+ *
+ * The home screen is the first item of the menu — the one the person
+ * lands on when they sign in. The menu service knows which one it is,
+ * and asking it is more honest than guessing an action id.
  */
 function goHome(client) {
-    return client.env.bus.trigger("XRP_PALETTE_TOGGLE");
+    const menuService = client.env.services && client.env.services.menu;
+    if (!menuService) {
+        return;
+    }
+    // The dashboard is a menu of its own, and the person knows it by the
+    // name the menu gives it. The name is in English on this build and
+    // in Indonesian on a translated one, so both are asked for.
+    const root = menuService.getMenu("root");
+    const children = (root && root.children) || [];
+    for (const id of children) {
+        const menu = menuService.getMenu(id);
+        if (!menu || !menu.actionID) {
+            continue;
+        }
+        const name = (menu.name || "").toLowerCase();
+        if (name === "dashboard" || name === "dasbor") {
+            menuService.selectMenu(menu);
+            return;
+        }
+    }
+    // The first item of the menu is the screen the person lands on when
+    // they sign in.
+    const first = children[0];
+    if (first) {
+        menuService.selectMenu(first);
+        return;
+    }
+    // Nothing to go to: the palette is the next best thing.
+    client.env.bus.trigger("XRP_PALETTE_TOGGLE");
 }
 
 /**
@@ -124,13 +167,38 @@ async function openByKeyword(client, keywords) {
     // The product speaks Indonesian, so a chord stands for a thing by the
     // name the person sees. The English name is kept as a second chance,
     // for the records whose name has not been translated.
-    const needle = keywords.toLowerCase().split(/\s+/);
+    //
+    // The commands are scored rather than taken in the order they came.
+    // "Invoice" is the English for a faktur, but a faktur is also what a
+    // sales order becomes, so both commands carry the word and the
+    // first one is not necessarily the right one. The one whose own
+    // name carries the word wins over the one that only mentions it in
+    // its keywords.
+    const needle = keywords.toLowerCase().split(/\s+/).filter(Boolean);
     const all = results.flat();
-    const match = all.find((command) => {
-        const haystack = `${command.name || ""} ${command.keywords || ""}`.toLowerCase();
-        return needle.some((word) => haystack.includes(word));
-    });
-    if (match) {
-        await match.run();
+    let best = null;
+    let bestScore = 0;
+    for (const command of all) {
+        const name = (command.name || "").toLowerCase();
+        const words = (command.keywords || "").toLowerCase();
+        let score = 0;
+        for (const word of needle) {
+            if (name === word) {
+                score += 100;
+            } else if (name.split(/\s+/).includes(word)) {
+                score += 50;
+            } else if (name.includes(word)) {
+                score += 10;
+            } else if (words.includes(word)) {
+                score += 1;
+            }
+        }
+        if (score > bestScore) {
+            best = command;
+            bestScore = score;
+        }
+    }
+    if (best) {
+        await best.run();
     }
 }

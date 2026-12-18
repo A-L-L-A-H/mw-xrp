@@ -172,6 +172,35 @@ function doneFieldName(fields) {
 }
 
 /**
+ * Read the list again.
+ *
+ * The list is the one that had the records selected. It is found
+ * through the bulk service, which is where the selection is kept.
+ *
+ * @returns {Promise<void>}
+ */
+async function refreshList() {
+    const bulk = currentBulk();
+    if (!bulk) {
+        return;
+    }
+    await bulk.reload(bulk.state.model);
+}
+
+/**
+ * The bulk service, if there is one.
+ *
+ * The actions are not components, so they have no `useService` to read
+ * it with. The service is reached through the client's environment.
+ *
+ * @returns {object|null}
+ */
+function currentBulk() {
+    const env = clientEnv;
+    return env && env.services ? env.services.xrp_bulk || null : null;
+}
+
+/**
  * Say that something worked.
  *
  * @param {string} message
@@ -231,25 +260,23 @@ function confirm(title, body, confirm) {
         return Promise.resolve(false);
     }
     return new Promise((resolve) => {
-        const buttons = [
-            {
-                label: "Batal",
-                primary: false,
-                close: true,
-                onClick: () => resolve(false),
-            },
-            {
-                label: confirm,
-                primary: true,
-                danger: true,
-                close: true,
-                onClick: () => resolve(true),
-            },
-        ];
+        // The dialog takes the two callbacks and the two labels, not a
+        // list of buttons: the list is the newer way of saying it, and
+        // this engine is the older one.
         service.add("xrp_bulk_confirm", ConfirmationDialog, {
             title: title,
             body: body,
-            buttons: buttons,
+            confirmLabel: confirm,
+            cancelLabel: "Batal",
+            confirmClass: "btn-danger",
+            confirm: () => {
+                resolve(true);
+                return true;
+            },
+            cancel: () => {
+                resolve(false);
+                return true;
+            },
         });
     });
 }
@@ -292,6 +319,10 @@ async function archiveRecords(ids, model) {
             return;
         }
         await back.call(model, "action_unarchive", [ids], { context: {} });
+        // The record is put back, but it is not on the screen: the list
+        // was read before the archiving and does not know. So the list
+        // is read again, and the record comes back into it.
+        await refreshList();
     };
     notifySuccess(`${count} data berhasil diarsipkan.`, { undo });
     return true;
@@ -408,6 +439,10 @@ async function markDoneRecords(ids, model) {
             if (trueIds.length) {
                 await back.call(model, "write", [trueIds, { [name]: true }], { context: {} });
             }
+            // The list is read again, so that the records come back into
+            // it: they left it when they were marked, and nothing else
+            // would bring them back.
+            await refreshList();
         };
     }
     notifySuccess(`${count} data ditandai selesai.`, options);
