@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the presence strip.
+
+    The strip says who else has the record open. It is only there when
+    there is somebody else: a strip that is always there is a strip that
+    nobody reads.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_live.PresenceStrip">
+        <div class="xrp-presence" t-if="state.count > 1">
+            <span class="xrp-presence-dots">
+                <i class="fa fa-user"/>
+            </span>
+            <span class="xrp-presence-text">
+                <t t-esc="state.count - 1"/> orang lain sedang membuka
+            </span>
+        </div>
+    </t>
+
+</templates>

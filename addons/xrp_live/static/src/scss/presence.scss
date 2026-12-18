@@ -1,0 +1,44 @@
+//
+// XRP — the presence strip.
+//
+// The strip says that somebody else has the record open. It is small on
+// purpose: it is information the person did not ask for, so it has to
+// be there when it matters and out of the way when it does not.
+//
+
+$xrp-presence-bg: #eaf5f2;
+$xrp-presence-fg: #094c40;
+$xrp-presence-border: #97d4c4;
+
+$xrp-presence-dark-bg: #122a25;
+$xrp-presence-dark-fg: #5cbba5;
+$xrp-presence-dark-border: #28312f;
+
+.xrp-presence {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 8px;
+    margin-left: 10px;
+    border: 1px solid $xrp-presence-border;
+    border-radius: 999px;
+    background-color: $xrp-presence-bg;
+    color: $xrp-presence-fg;
+    font-size: 11px;
+    line-height: 1.6;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.xrp-presence-dots {
+    display: inline-flex;
+    font-size: 11px;
+}
+
+body.f_dark_mode {
+    .xrp-presence {
+        background-color: $xrp-presence-dark-bg;
+        border-color: $xrp-presence-dark-border;
+        color: $xrp-presence-dark-fg;
+    }
+}

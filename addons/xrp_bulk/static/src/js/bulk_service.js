@@ -2,6 +2,14 @@
 
 import { registry } from "@web/core/registry";
 import { reactive } from "@xrp/owl";
+// The patch is imported for its side effect: a module that patches
+// something is only reached when something imports it.
+import "./patch_list_view";
+
+/**
+ * The event the changes are announced on.
+ */
+export const BULK_EVENT = "XRP_BULK_CHANGED";
 
 /**
  * The registry the bulk actions are contributed to.
@@ -145,6 +153,7 @@ class BulkService {
         }
         this.refreshActions();
         this.state.open = true;
+        this.announce();
     }
 
     /**
@@ -152,6 +161,7 @@ class BulkService {
      */
     close() {
         this.state.open = false;
+        this.announce();
     }
 
     /**
@@ -183,6 +193,7 @@ class BulkService {
         if (!next.length && this.state.open) {
             this.state.open = false;
         }
+        this.announce();
     }
 
     /**
@@ -192,6 +203,20 @@ class BulkService {
      * model at all. The actions come from the registry, so an addon that
      * contributes one needs nothing else than the contribution.
      */
+    /**
+     * Say that something changed.
+     *
+     * The components that draw the sheet and the bar listen for this.
+     * The engine's own bus hook is built on an effect, and an effect is
+     * run on every render, so a listener registered through it would be
+     * registered again and again.
+     */
+    announce() {
+        if (this.bus) {
+            this.bus.trigger(BULK_EVENT);
+        }
+    }
+
     refreshActions() {
         const model = this.state.model;
         const contributed = registry.category("xrp_bulk.actions").getAll();
@@ -242,6 +267,7 @@ export const bulkService = new BulkService();
  */
 bulkService.start = (env) => {
     bulkService.env = env;
+    bulkService.bus = env ? env.bus : null;
     return bulkService;
 };
 

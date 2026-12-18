@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the global search.
+
+    The panel that opens with the slash key and searches across the
+    records a person looks for. The root is always rendered and the
+    condition sits inside it: a template whose root is conditional
+    produces no node at all when the condition is false, and a component
+    whose first render produces nothing never runs its effects.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_quick.GlobalSearch">
+        <div class="xrp-quick-root">
+            <t t-if="state.open">
+                <div class="xrp-quick-backdrop" t-on-click="() => close()"/>
+                <div class="xrp-quick-panel" role="dialog" aria-modal="true" aria-label="Pencarian global">
+                    <div class="xrp-quick-input">
+                        <i class="fa fa-search xrp-quick-icon"/>
+                        <input t-ref="input"
+                               type="text"
+                               class="xrp-quick-field"
+                               placeholder="Cari kontak, faktur, produk…"
+                               t-att-value="state.query"
+                               t-on-input="onInput"
+                               t-on-keydown="onKeydown"/>
+                        <span class="xrp-quick-hint">esc</span>
+                    </div>
+                    <div class="xrp-quick-body">
+                        <t t-if="state.searching">
+                            <div class="xrp-quick-empty">Mencari…</div>
+                        </t>
+                        <t t-elif="state.searched and !state.results.length">
+                            <div class="xrp-quick-empty">Tidak ada yang cocok</div>
+                        </t>
+                        <t t-elif="!state.query">
+                            <div class="xrp-quick-empty">
+                                Ketik untuk mencari di seluruh data
+                            </div>
+                        </t>
+                        <t t-else="">
+                            <t t-foreach="state.results" t-as="result" t-key="result.model + '_' + result.id">
+                                <div class="xrp-quick-item"
+                                     t-att-class="{'xrp-quick-item-active': state.selected === result.index}"
+                                     t-on-click="() => openResult(result)"
+                                     t-on-mouseenter="() => select(result.index)">
+                                    <div class="xrp-quick-item-main">
+                                        <span class="xrp-quick-item-name" t-esc="result.name"/>
+                                        <span class="xrp-quick-item-hint" t-esc="result.label"/>
+                                    </div>
+                                </div>
+                            </t>
+                            <div class="xrp-quick-item xrp-quick-item-create" t-if="canCreate" t-on-click="() => create()">
+                                <div class="xrp-quick-item-main">
+                                    <span class="xrp-quick-item-name">
+                                        Buat "<t t-esc="state.query"/>"
+                                    </span>
+                                    <span class="xrp-quick-item-hint" t-esc="createLabel"/>
+                                </div>
+                            </div>
+                        </t>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+
+</templates>

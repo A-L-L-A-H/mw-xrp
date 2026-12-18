@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    XRP — the bulk action sheet.
+
+    A sheet that slides up from the bottom of the screen, with the
+    actions that apply to what is selected. The root is always rendered
+    and the condition sits inside it: a template whose root is
+    conditional produces no node at all when the condition is false, and
+    a component whose first render produces nothing never runs its
+    effects.
+-->
+<templates id="template" xml:space="preserve">
+
+    <t t-name="xrp_bulk.BulkSheet">
+        <div class="xrp-bulk-root">
+            <t t-if="state.open">
+                <div class="xrp-bulk-scrim" t-on-click="() => close()"/>
+                <div class="xrp-bulk-sheet" role="dialog" aria-modal="true" aria-label="Aksi massal">
+                    <div class="xrp-bulk-head">
+                        <span class="xrp-bulk-count">
+                            <t t-esc="state.ids.length"/> dipilih
+                        </span>
+                        <button class="xrp-bulk-close" aria-label="Tutup" t-on-click="() => close()">
+                            <i class="fa fa-times"/>
+                        </button>
+                    </div>
+                    <div class="xrp-bulk-actions">
+                        <t t-foreach="state.actions" t-as="action" t-key="action.id">
+                            <button class="xrp-bulk-action"
+                                    t-att-class="{'xrp-bulk-action-primary': action.primary}"
+                                    t-att-disabled="state.busy"
+                                    t-on-click="() => run(action)">
+                                <span class="xrp-bulk-action-name" t-esc="action.name"/>
+                            </button>
+                        </t>
+                        <div class="xrp-bulk-empty" t-if="!state.actions.length">
+                            Tidak ada aksi untuk data ini
+                        </div>
+                    </div>
+                    <div class="xrp-bulk-busy" t-if="state.busy">
+                        <i class="fa fa-circle-x-notch fa-spin"/> Sedang dikerjakan…
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+
+    <t t-name="xrp_bulk.SelectionBar">
+        <div class="xrp-bulk-bar" t-if="state.count">
+            <span class="xrp-bulk-bar-count">
+                <t t-esc="state.count"/> dipilih
+            </span>
+            <button class="xrp-bulk-bar-open" t-on-click="() => open()">
+                Aksi
+            </button>
+        </div>
+    </t>
+
+</templates>

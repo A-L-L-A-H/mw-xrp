@@ -200,7 +200,7 @@ msgstr "Nama Tampilan"
 #. openerp-web
 #: model_terms:ir.ui.view,arch_db:digest.digest_digest_view_form
 msgid "Email Address"
-msgstr "Alamat Surel"
+msgstr "Alamat Email"
 
 #. module: digest
 #. openerp-web

@@ -22100,7 +22100,7 @@ msgstr "Data untuk uji konversi xml"
 #. openerp-web
 #: model_terms:ir.ui.view,arch_db:base.ir_logging_search_view
 msgid "Database"
-msgstr "Basis Data"
+msgstr "Database"
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_ir_attachment__db_datas
@@ -23429,14 +23429,14 @@ msgstr "Element '%s' tidak dapat ditemukan di tampilan induk"
 #: model_terms:ir.ui.view,arch_db:base.contact
 #, python-format
 msgid "Email"
-msgstr "Surel"
+msgstr "Email"
 
 #. module: base
 #. openerp-web
 #: model_terms:ir.ui.view,arch_db:base.view_users_form
 #: model_terms:ir.ui.view,arch_db:base.view_users_simple_form
 msgid "Email Address"
-msgstr "Alamat Surel"
+msgstr "Alamat Email"
 
 #. module: base
 #: model:ir.module.category,name:base.module_category_marketing_email_marketing
@@ -27665,7 +27665,7 @@ msgstr "Catatan Internal"
 #. module: base
 #: model:res.groups,name:base.group_user
 msgid "Internal User"
-msgstr "Pengguna Internal"
+msgstr "User Internal"
 
 #. module: base
 #. openerp-web

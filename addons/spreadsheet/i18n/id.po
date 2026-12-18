@@ -2245,7 +2245,7 @@ msgstr "Validasi data"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, python-format
 msgid "Database"
-msgstr "Basis Data"
+msgstr "Database"
 
 #. module: spreadsheet
 #. xrp-javascript

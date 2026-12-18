@@ -1,0 +1,259 @@
+//
+// XRP — the bulk action sheet.
+//
+// A sheet that slides up from the bottom, and a floating bar that says
+// how many rows are selected.
+//
+// The sheet is not a menu that drops down from a button: a menu is
+// somewhere to look, and a sheet is somewhere to put the hands.
+//
+
+$xrp-bulk-z: 2050;
+
+$xrp-bulk-bg: #ffffff;
+$xrp-bulk-fg: #161d1c;
+$xrp-bulk-muted: #6f7d7c;
+$xrp-bulk-line: #e2e8e7;
+$xrp-bulk-accent: #0e7c66;
+$xrp-bulk-accent-soft: #eaf5f2;
+$xrp-bulk-scrim: rgba(22, 29, 28, .32);
+$xrp-bulk-shadow: 0 -8px 32px rgba(16, 24, 22, .16);
+
+$xrp-bulk-dark-bg: #1c2522;
+$xrp-bulk-dark-fg: #e8edec;
+$xrp-bulk-dark-muted: #9aa6a5;
+$xrp-bulk-dark-line: #28312f;
+$xrp-bulk-dark-accent: #5cbba5;
+$xrp-bulk-dark-accent-soft: #122a25;
+$xrp-bulk-dark-scrim: rgba(0, 0, 0, .55);
+$xrp-bulk-dark-shadow: 0 -8px 32px rgba(0, 0, 0, .4);
+
+$xrp-bulk-radius: 12px;
+$xrp-bulk-font: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+// ── The sheet ──────────────────────────────────────────────────────────
+
+.xrp-bulk-root {
+    position: relative;
+    z-index: $xrp-bulk-z;
+}
+
+.xrp-bulk-scrim {
+    position: fixed;
+    inset: 0;
+    background: $xrp-bulk-scrim;
+}
+
+.xrp-bulk-sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    max-height: 70vh;
+    background: $xrp-bulk-bg;
+    color: $xrp-bulk-fg;
+    border-top: 1px solid $xrp-bulk-line;
+    border-radius: $xrp-bulk-radius $xrp-bulk-radius 0 0;
+    box-shadow: $xrp-bulk-shadow;
+    font-family: $xrp-bulk-font;
+    font-size: 14px;
+    transform: translateY(100%);
+    animation: xrp-bulk-up 200ms cubic-bezier(.16, 1, .3, 1) forwards;
+}
+
+@keyframes xrp-bulk-up {
+    to {
+        transform: translateY(0);
+    }
+}
+
+.xrp-bulk-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    border-bottom: 1px solid $xrp-bulk-line;
+}
+
+.xrp-bulk-count {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.xrp-bulk-close {
+    border: 0;
+    background: transparent;
+    color: $xrp-bulk-muted;
+    cursor: pointer;
+    padding: 2px 6px;
+    font-size: 13px;
+
+    &:hover {
+        color: $xrp-bulk-fg;
+    }
+}
+
+.xrp-bulk-actions {
+    overflow-y: auto;
+    padding: 8px;
+    overscroll-behavior: contain;
+}
+
+.xrp-bulk-action {
+    display: block;
+    width: 100%;
+    text-align: left;
+    border: 0;
+    background: transparent;
+    color: $xrp-bulk-fg;
+    padding: 10px 12px;
+    border-radius: 3px;
+    font-family: $xrp-bulk-font;
+    font-size: 14px;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+        background: $xrp-bulk-accent-soft;
+    }
+
+    &:disabled {
+        opacity: .5;
+        cursor: default;
+    }
+}
+
+.xrp-bulk-action-primary {
+    color: $xrp-bulk-accent;
+    font-weight: 600;
+}
+
+.xrp-bulk-empty {
+    padding: 18px 12px;
+    color: $xrp-bulk-muted;
+    text-align: center;
+}
+
+.xrp-bulk-busy {
+    padding: 10px 18px;
+    border-top: 1px solid $xrp-bulk-line;
+    color: $xrp-bulk-muted;
+    font-size: 12px;
+}
+
+// ── The floating bar ───────────────────────────────────────────────────
+//
+// It sits at the bottom of the screen: bottom-centre on a desktop, and
+// along the bottom on a phone.
+
+.xrp-bulk-bar {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 8px 8px 16px;
+    background: $xrp-bulk-fg;
+    color: $xrp-bulk-bg;
+    border-radius: 999px;
+    box-shadow: 0 8px 24px rgba(16, 24, 22, .24);
+    font-family: $xrp-bulk-font;
+    font-size: 13px;
+    z-index: $xrp-bulk-z;
+}
+
+.xrp-bulk-bar-count {
+    font-weight: 500;
+}
+
+.xrp-bulk-bar-open {
+    border: 0;
+    background: $xrp-bulk-bg;
+    color: $xrp-bulk-fg;
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-family: $xrp-bulk-font;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover {
+        background: $xrp-bulk-accent-soft;
+    }
+}
+
+@media (max-width: 767px) {
+    .xrp-bulk-bar {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        transform: none;
+        justify-content: space-between;
+        border-radius: 8px;
+    }
+}
+
+// ── The dark theme ─────────────────────────────────────────────────────
+
+body.f_dark_mode {
+    .xrp-bulk-scrim {
+        background: $xrp-bulk-dark-scrim;
+    }
+
+    .xrp-bulk-sheet {
+        background: $xrp-bulk-dark-bg;
+        color: $xrp-bulk-dark-fg;
+        border-top-color: $xrp-bulk-dark-line;
+        box-shadow: $xrp-bulk-dark-shadow;
+    }
+
+    .xrp-bulk-head {
+        border-bottom-color: $xrp-bulk-dark-line;
+    }
+
+    .xrp-bulk-close {
+        color: $xrp-bulk-dark-muted;
+
+        &:hover {
+            color: $xrp-bulk-dark-fg;
+        }
+    }
+
+    .xrp-bulk-action {
+        color: $xrp-bulk-dark-fg;
+
+        &:hover:not(:disabled) {
+            background: $xrp-bulk-dark-accent-soft;
+        }
+    }
+
+    .xrp-bulk-action-primary {
+        color: $xrp-bulk-dark-accent;
+    }
+
+    .xrp-bulk-empty,
+    .xrp-bulk-busy {
+        color: $xrp-bulk-dark-muted;
+    }
+
+    .xrp-bulk-busy {
+        border-top-color: $xrp-bulk-dark-line;
+    }
+
+    .xrp-bulk-bar {
+        background: $xrp-bulk-dark-accent;
+        color: $xrp-bulk-dark-bg;
+    }
+
+    .xrp-bulk-bar-open {
+        background: $xrp-bulk-dark-bg;
+        color: $xrp-bulk-dark-fg;
+
+        &:hover {
+            background: $xrp-bulk-dark-accent-soft;
+        }
+    }
+}

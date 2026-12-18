@@ -6622,7 +6622,7 @@ msgstr "Electronic Data Interchange (EDI)"
 #. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_send__checkbox_send_mail
 msgid "Email"
-msgstr "Surel"
+msgstr "Email"
 
 #. module: account
 #. openerp-web

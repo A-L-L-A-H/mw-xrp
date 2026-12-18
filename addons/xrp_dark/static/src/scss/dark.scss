@@ -277,10 +277,13 @@ body.f_dark_mode {
 
     // ── The apps menu ──────────────────────────────────────────────────
     #apps_menu,
-    .x_apps_menu {
+    .x_apps_menu,
+    .x_web_client .x_apps_menu {
         background-color: $xrp-dark-canvas !important;
         color: $xrp-dark-text;
 
+        // The launcher is `#apps_menu`; the brand theme's own rule
+        // paints the card, and it has to be beaten by the same weight.
         .x_app {
             background-color: $xrp-dark-raised !important;
             border-color: $xrp-dark-border !important;
@@ -295,6 +298,19 @@ body.f_dark_mode {
         .x_apps_menu_header,
         .x_apps_menu_search {
             color: $xrp-dark-text-secondary;
+        }
+    }
+
+    // The launcher, by its id. The brand theme paints the card with
+    // `!important`, so the dark value has to carry the same weight.
+    #apps_menu .x_app {
+        background-color: $xrp-dark-raised !important;
+        border-color: $xrp-dark-border !important;
+        color: $xrp-dark-text !important;
+
+        &:hover {
+            background-color: $xrp-dark-accent-soft !important;
+            border-color: $xrp-dark-accent !important;
         }
     }
 
@@ -353,6 +369,22 @@ body.f_dark_mode {
     .x_tag {
         background-color: $xrp-dark-accent-soft;
         color: $xrp-dark-accent-strong;
+    }
+
+    // The "New" button in the control panel. The brand theme paints it
+    // as a solid block of the brand colour, and on a dark ground that
+    // block is the brightest thing on the screen. It is a tinted one
+    // here, so it reads as a control rather than as a call to action.
+    .x_control_panel .x_list_button_add,
+    .x_control_panel .x_list_button_add + .dropdown-toggle {
+        background-color: transparent !important;
+        border: 1px solid $xrp-dark-accent !important;
+        color: $xrp-dark-accent !important;
+
+        &:hover {
+            background-color: $xrp-dark-accent-soft !important;
+            color: $xrp-dark-accent-strong !important;
+        }
     }
 
     // ── The buttons ────────────────────────────────────────────────────

@@ -1,0 +1,218 @@
+//
+// XRP — the global search.
+//
+// The panel that opens with the slash key. It is drawn over the
+// application, in the shell's own layer, and it is the same shape as the
+// command palette: a field at the top and a list below.
+//
+
+$xrp-quick-z: 1990;
+
+$xrp-quick-bg: #ffffff;
+$xrp-quick-fg: #161d1c;
+$xrp-quick-muted: #6f7d7c;
+$xrp-quick-line: #e2e8e7;
+$xrp-quick-active: #eaf5f2;
+$xrp-quick-accent: #0e7c66;
+$xrp-quick-scrim: rgba(22, 29, 28, .28);
+
+$xrp-quick-dark-bg: #1c2522;
+$xrp-quick-dark-fg: #e8edec;
+$xrp-quick-dark-muted: #9aa6a5;
+$xrp-quick-dark-line: #28312f;
+$xrp-quick-dark-active: #122a25;
+$xrp-quick-dark-accent: #5cbba5;
+$xrp-quick-dark-scrim: rgba(0, 0, 0, .55);
+
+$xrp-quick-radius: 12px;
+$xrp-quick-font: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$xrp-quick-mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+.xrp-quick-root {
+    position: relative;
+    z-index: $xrp-quick-z;
+}
+
+.xrp-quick-backdrop {
+    position: fixed;
+    inset: 0;
+    background: $xrp-quick-scrim;
+    backdrop-filter: blur(2px);
+}
+
+.xrp-quick-panel {
+    position: fixed;
+    top: 12vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 560px;
+    max-width: calc(100vw - 32px);
+    max-height: 64vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: $xrp-quick-bg;
+    color: $xrp-quick-fg;
+    border: 1px solid $xrp-quick-line;
+    border-radius: $xrp-quick-radius;
+    box-shadow: 0 24px 64px rgba(16, 24, 22, .18), 0 2px 8px rgba(16, 24, 22, .08);
+    font-family: $xrp-quick-font;
+    font-size: 14px;
+    animation: xrp-quick-in 140ms cubic-bezier(.16, 1, .3, 1);
+}
+
+@keyframes xrp-quick-in {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-8px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0) scale(1);
+    }
+}
+
+.xrp-quick-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid $xrp-quick-line;
+}
+
+.xrp-quick-icon {
+    color: $xrp-quick-muted;
+    font-size: 15px;
+}
+
+.xrp-quick-field {
+    flex: 1;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: $xrp-quick-fg;
+    font-family: $xrp-quick-font;
+    font-size: 15px;
+    line-height: 1.4;
+
+    &::placeholder {
+        color: $xrp-quick-muted;
+    }
+}
+
+.xrp-quick-hint {
+    font-size: 11px;
+    color: $xrp-quick-muted;
+    background: $xrp-quick-line;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-family: $xrp-quick-mono;
+}
+
+.xrp-quick-body {
+    overflow-y: auto;
+    padding: 6px 0;
+    overscroll-behavior: contain;
+}
+
+.xrp-quick-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 9px 16px;
+    cursor: pointer;
+    border-left: 2px solid transparent;
+
+    &:hover {
+        background: rgba(14, 124, 102, .04);
+    }
+}
+
+.xrp-quick-item-active {
+    background: $xrp-quick-active;
+    border-left-color: $xrp-quick-accent;
+}
+
+.xrp-quick-item-create {
+    border-top: 1px solid $xrp-quick-line;
+    margin-top: 4px;
+    color: $xrp-quick-accent;
+
+    .xrp-quick-item-name {
+        color: $xrp-quick-accent;
+        font-weight: 500;
+    }
+}
+
+.xrp-quick-item-main {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    min-width: 0;
+}
+
+.xrp-quick-item-name {
+    color: $xrp-quick-fg;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.xrp-quick-item-hint {
+    font-size: 12px;
+    color: $xrp-quick-muted;
+    white-space: nowrap;
+}
+
+.xrp-quick-empty {
+    padding: 26px 16px;
+    text-align: center;
+    color: $xrp-quick-muted;
+}
+
+body.f_dark_mode {
+    .xrp-quick-backdrop {
+        background: $xrp-quick-dark-scrim;
+    }
+
+    .xrp-quick-panel {
+        background: $xrp-quick-dark-bg;
+        color: $xrp-quick-dark-fg;
+        border-color: $xrp-quick-dark-line;
+    }
+
+    .xrp-quick-field {
+        color: $xrp-quick-dark-fg;
+    }
+
+    .xrp-quick-hint {
+        background: $xrp-quick-dark-line;
+        color: $xrp-quick-dark-muted;
+    }
+
+    .xrp-quick-item:hover {
+        background: rgba(92, 187, 165, .08);
+    }
+
+    .xrp-quick-item-active {
+        background: $xrp-quick-dark-active;
+        border-left-color: $xrp-quick-dark-accent;
+    }
+
+    .xrp-quick-item-name {
+        color: $xrp-quick-dark-fg;
+    }
+
+    .xrp-quick-item-hint {
+        color: $xrp-quick-dark-muted;
+    }
+
+    .xrp-quick-item-create {
+        border-top-color: $xrp-quick-dark-line;
+
+        .xrp-quick-item-name {
+            color: $xrp-quick-dark-accent;
+        }
+    }
+}

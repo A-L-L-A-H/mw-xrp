@@ -1,6 +1,6 @@
 /** @xrp-module **/
 
-import { Component, useState } from "@xrp/owl";
+import { Component, onWillUnmount, useState } from "@xrp/owl";
 import { useService } from "@web/core/utils/hooks";
 import { TOAST_EVENT } from "./toast_service";
 
@@ -28,13 +28,14 @@ export class ToastContainer extends Component {
         // a listener registered through it would be registered again
         // and again.
         const listener = () => this.refresh();
-        this.boundRemove = () => this.env.bus.removeEventListener(TOAST_EVENT, listener);
         this.env.bus.addEventListener(TOAST_EVENT, listener);
+        // The hook is a function rather than a method of the same name:
+        // the engine calls the ones that were registered, not the ones
+        // that happen to share the name.
+        onWillUnmount(() => {
+            this.env.bus.removeEventListener(TOAST_EVENT, listener);
+        });
         this.refresh();
-    }
-
-    onWillUnmount() {
-        this.boundRemove();
     }
 
     /**
