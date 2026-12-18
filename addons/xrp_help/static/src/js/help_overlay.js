@@ -1,6 +1,6 @@
 /** @xrp-module **/
 
-import { Component, mount, onPatched, reactive, useRef, useState } from "@xrp/owl";
+import { Component, mount, onPatched, onWillUnmount, reactive, useRef, useState } from "@xrp/owl";
 import { templates } from "@web/core/assets";
 import { registry } from "@web/core/registry";
 import { useBus, useService } from "@web/core/utils/hooks";
@@ -261,20 +261,32 @@ export class ShortcutHelp extends Component {
         this.focused = false;
 
         this.boundKeydown = (ev) => this.onKeydown(ev);
-    }
 
-    onMounted() {
         // The overlay is a layer of its own, so it watches the document
         // rather than a field: the escape key has to work wherever the
         // person's attention happens to be.
+        //
+        // The listener is registered here, by hand, and taken off when
+        // the component goes away. The engine's hooks are functions, and
+        // a method of the same name is never called by them.
         document.addEventListener("keydown", this.boundKeydown, true);
+        onWillUnmount(() => {
+            document.removeEventListener("keydown", this.boundKeydown, true);
+        });
+
+        // The panel takes the focus when it opens, and the engine says
+        // when it has been drawn.
+        onPatched(() => this.focusPanel());
     }
 
-    onWillUnmount() {
-        document.removeEventListener("keydown", this.boundKeydown, true);
-    }
-
-    onPatched() {
+    /**
+     * Take the focus when the panel opens.
+     *
+     * The panel is drawn by the engine and the engine says when it has
+     * been drawn, so this is a hook rather than a method: a method of
+     * the same name is never called.
+     */
+    focusPanel() {
         if (!this.state.open) {
             this.focused = false;
             return;
