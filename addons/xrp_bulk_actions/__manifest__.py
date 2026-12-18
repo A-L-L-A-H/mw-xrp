@@ -9,17 +9,17 @@
     "description": """
 Aksi massal yang sebenarnya.
 
-Lembar aksi massal sudah ada; ini yang mengisinya. Arsipkan,
-hapus, salin dan tandai — semuanya bekerja pada seluruh baris yang
-dipilih sekaligus, dan hanya Offered pada model yang memang mendukung
-mereka. Model tanpa kolom `active` tidak Offered arsip; model tanpa
-kolom boolean tidak Offered tandai.
+Lembar aksi massal sudah ada; ini yang mengisinya. Arsipkan, hapus,
+salin dan tandai — semuanya bekerja pada seluruh baris yang dipilih
+sekaligus, dan hanya ditawarkan pada model yang memang mendukung
+mereka. Model tanpa kolom `active` tidak offered arsip; model tanpa
+kolom boolean tidak offered tandai.
 
 Setiap aksi yang berhasil memberitahukan lewat toast. Arsipkan dan
 tandai dapat diambil kembali: toast-nya membawa tombol undo yang
 mengembalikan baris-baris itu seperti semula. Hapus tidak dapat
 diambil kembali, dan toast-nya mengatakannya terus terang — tidak ada
-tombol yang flicked.
+tombol yang tidak melakukan apa pun.
 """,
     "assets": {
         "web.assets_backend": [

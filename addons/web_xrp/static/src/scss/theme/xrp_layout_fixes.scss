@@ -271,33 +271,38 @@
 // 7. The breadcrumb
 // ═══════════════════════════════════════════════════════════════════════
 //
-// The control panel sits on the dark ground the brand theme paints, and
-// the breadcrumb — the name of the screen the person is on — was still
-// in the upstream's dark grey. On a dark ground that is a word nobody
-// can read, and it is the one word that tells a person where they are.
+// The breadcrumb — the name of the screen the person is on — is the one
+// word that tells a person where they are, and it has to be readable in
+// both modes.
+//
+// The colour is a token rather than a fixed one. The control panel is
+// white in the light mode and dark in the dark one, and a colour picked
+// for one of them is unreadable on the other: the light grey that reads
+// on the dark ground is very nearly the same as the white ground it
+// came from.
 //
 // The links are the accent, which is the one colour that reads on both
-// grounds, and the plain text is the light one.
+// grounds.
 .x_control_panel {
     .x_control_panel_breadcrumbs,
     .x_breadcrumb,
     .x_last_breadcrumb_item {
-        color: $xrp-gray-300;
+        color: var(--xrp-text-secondary);
     }
 
     .x_last_breadcrumb_item.active {
-        color: $xrp-gray-300;
+        color: var(--xrp-text);
     }
 
     .x_breadcrumb a,
     .x_control_panel_breadcrumbs a {
-        color: $xrp-accent-500 !important;
+        color: var(--xrp-accent) !important;
     }
 
     // The gear beside the breadcrumb opens the actions on the screen.
     .x_cp_breadcrumb .x_cp_button,
     .x_breadcrumb .fa-cog {
-        color: $xrp-gray-400;
+        color: var(--xrp-text-muted);
     }
 }
 
@@ -343,4 +348,48 @@
         background-color: $xrp-surface-raised;
         border-color: $xrp-border-subtle;
     }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
+// 7. The small coloured things
+// ═══════════════════════════════════════════════════════════════════════
+//
+// The badges and the warnings are small, and small text on a coloured
+// ground is the hardest thing to read on a screen. The upstream paints
+// them with the bootstrap palette, which was picked against a white
+// page: on the dark ground of this product they are very nearly the
+// same colour as the ground itself.
+//
+// The colours are tokens, so they follow the mode. The badge is drawn
+// with a soft ground and a strong text, which is the way a badge is
+// read at any size: the shape says what it is, the colour says what
+// kind of thing it is.
+.x_mail_MessagingMenu_counter,
+.x_mail_MessagingMenu_counter {
+    background-color: var(--xrp-accent-soft) !important;
+    color: var(--xrp-accent-strong) !important;
+}
+
+// A badge that carries a state — a draft, a paid invoice — keeps the
+// bootstrap shape but is painted from the token of its own state.
+.text-bg-info {
+    background-color: var(--xrp-info-soft, var(--xrp-accent-soft)) !important;
+    color: var(--xrp-info) !important;
+}
+
+// The warning in the list is the one that says a date is today. It has
+// to be read at a glance, so it is the strong text of the warning
+// colour rather than the warning colour itself.
+.fw-bold.text-warning,
+.text-warning.fw-bold {
+    color: var(--xrp-warning) !important;
+}
+
+// The button that makes a new record is on the coloured ground of the
+// kanban, and the upstream's blue on blue is very nearly invisible.
+.x_kanban_button_new,
+.x_kanban_button_new {
+    background-color: var(--xrp-accent) !important;
+    border-color: var(--xrp-accent) !important;
+    color: var(--xrp-text-inverse) !important;
 }

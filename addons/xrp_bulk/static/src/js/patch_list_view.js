@@ -57,6 +57,9 @@ patch(ListRenderer.prototype, {
         }
         const selection = this.props.list.selection || [];
         const ids = selection.map((record) => record.resId);
+        // The list is remembered so that it can be re-read once an
+        // action has been run on it.
+        this.bulk.currentList = this.props.list;
         // The selection is only handed over when it has changed. The
         // service announces every change on the bus, and the bar is
         // listening — so handing it over every time would be a loop

@@ -104,9 +104,9 @@ export class BulkSelectionBar extends Component {
         this.state.count = this.bulk.state.ids.length;
     }
 
-    open() {
+    async open() {
         if (this.bulk) {
-            this.bulk.open();
+            await this.bulk.open();
             this.refresh();
         }
     }

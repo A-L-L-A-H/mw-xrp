@@ -87,6 +87,24 @@ class BulkService {
          * The bus the announcements go out on.
          */
         this.bus = null;
+
+        /**
+         * The fields of the models that have been looked at.
+         *
+         * They do not change while the page is open, and a list that is
+         * opened and closed ten times in a morning asks the server the
+         * same question ten times otherwise.
+         */
+        this.fieldCache = new Map();
+
+        /**
+         * The list the selection was made in.
+         *
+         * It is kept so that the list can be re-read once an action has
+         * been run: a record that was archived has to leave the list,
+         * and a record that was copied has to come into it.
+         */
+        this.currentList = null;
     }
 
     /**
@@ -156,11 +174,14 @@ class BulkService {
      * There is nothing to open when nothing is selected: a sheet with no
      * records in it is a sheet with no actions to offer.
      */
-    open() {
+    async open() {
         if (!this.state.ids.length) {
             return;
         }
-        this.refreshActions();
+        // The actions are read from the server, so the reading is a
+        // promise. The sheet opens after it, so that the actions it
+        // offers are the ones that apply to this model.
+        await this.refreshActions();
         this.state.open = true;
         this.announce();
     }
@@ -211,13 +232,98 @@ class BulkService {
      * An action applies when it is for this model or when it is for any
      * model at all. The actions come from the registry, so an addon that
      * contributes one needs nothing else than the contribution.
+     *
+     * An action may also say what it needs from the model: a field of a
+     * given type, without which it cannot do its work. A model without
+     * an `active` field cannot be archived, and an action that is
+     * offered and then refuses is worse than one that is not offered.
+     *
+     * The fields of a model are asked for once and kept: they do not
+     * change while the page is open.
      */
-    refreshActions() {
+    async refreshActions() {
         const model = this.state.model;
         const contributed = registry.category("xrp_bulk.actions").getAll();
-        this.state.actions = contributed.filter(
+        const forModel = contributed.filter(
             (action) => action && (action.model === "*" || action.model === model)
         );
+        // The actions that need a field the model does not have are
+        // taken out. The check is a question to the server, so it is
+        // made once and the answer is kept.
+        const fields = await this.fieldsOf(model);
+        if (!fields) {
+            return;
+        }
+        this.state.actions = forModel.filter((action) => {
+            const needs = action.needs || [];
+            return needs.every((need) => {
+                // A need may name more than one field: any one of them
+                // will do. A model that says a thing is finished with
+                // `done`, `is_done` or `completed` has the field, and
+                // which of the three it is does not matter.
+                const names = need.anyOf || [need.name];
+                return names.some(
+                    (name) =>
+                        Boolean(fields[name]) &&
+                        (!need.type || fields[name].type === need.type)
+                );
+            });
+        });
+        // The list of the actions has changed, and the sheet draws it.
+        this.announce();
+    }
+
+    /**
+     * Re-read the list the actions were run on.
+     *
+     * The list is the one that had the records selected. It is the
+     * list's own model that does the reading, and it is asked to read
+     * the same page it is showing, so that the page the person is on
+     * does not change under them.
+     *
+     * @param {string} model
+     * @returns {Promise<void>}
+     */
+    async reload(model) {
+        const list = this.currentList;
+        if (!list || !list.model || typeof list.model.load !== "function") {
+            return;
+        }
+        try {
+            await list.model.load({ limit: list.limit, offset: list.offset });
+        } catch (error) {
+            console.error("the list could not be re-read", error);
+        }
+    }
+
+    /**
+     * The fields of a model.
+     *
+     * @param {string} model
+     * @returns {Promise<object|null>} the fields, or null if they are not
+     *   known yet
+     */
+    async fieldsOf(model) {
+        if (!model) {
+            return {};
+        }
+        const known = this.fieldCache.get(model);
+        if (known !== undefined) {
+            return known;
+        }
+        const orm = this.env && this.env.services ? this.env.services.orm : null;
+        if (!orm) {
+            return {};
+        }
+        try {
+            const fields = await orm.call(model, "fields_get", [], { context: {} });
+            this.fieldCache.set(model, fields);
+            return fields;
+        } catch (error) {
+            console.error(`the fields of ${model} could not be read`, error);
+            this.fieldCache.delete(model);
+            return {};
+        }
     }
 
     /**
@@ -265,7 +371,12 @@ class BulkService {
             // not say. An action that only cares about the ids ignores
             // the second argument, so nothing that was written before
             // this breaks.
-            return await action.onRecord(ids, model);
+            const result = await action.onRecord(ids, model);
+            // The list is re-read: a record that was archived or deleted
+            // has to leave the list, and a record that was copied has to
+            // come into it.
+            await this.reload(model);
+            return result;
         } finally {
             // The busy flag is cleared even when the action failed: a
             // sheet that stays locked after a failure is a sheet that
