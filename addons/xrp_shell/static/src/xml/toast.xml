@@ -23,7 +23,7 @@
                             <t t-if="item.undoing">Working…</t>
                             <t t-else="">Undo</t>
                         </button>
-                        <button class="xrp-toast-close" aria-label="Close" t-on-click="() => this.onDismiss(item.id)">
+                        <button class="xrp-toast-close" aria-label="Tutup" t-on-click="() => this.onDismiss(item.id)">
                             <i class="fa fa-times"/>
                         </button>
                     </div>

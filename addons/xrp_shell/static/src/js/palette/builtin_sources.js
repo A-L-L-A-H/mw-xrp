@@ -40,7 +40,7 @@ function menuCommands(menuService) {
                 id: `menu.${node.id}`,
                 name: node.name,
                 hint: path.length > 1 ? path.slice(0, -1).join(" ▸ ") : undefined,
-                group: "Go to",
+                group: "Pindah ke",
                 keywords: node.name,
                 run: () => menuService.selectMenu(node.id),
             });
@@ -74,7 +74,7 @@ addCommandSource("menu", {
 });
 
 addCommandSource("actions", {
-    name: "Actions",
+    name: "Aksi",
     fetch: async (env) => {
         // The action registry holds the client-side actions — the ones
         // that are not a view but a command.
@@ -93,7 +93,7 @@ addCommandSource("actions", {
             commands.push({
                 id: `action.${id}`,
                 name: action.display_name,
-                group: "Actions",
+                group: "Aksi",
                 keywords: `${id} ${action.display_name}`,
                 run: () => actionService.doAction(id),
             });
@@ -103,7 +103,7 @@ addCommandSource("actions", {
 });
 
 addCommandSource("records", {
-    name: "Records",
+    name: "Rekaman",
     fetch: async (env) => {
         const ormService = service(env, "orm");
         const actionService = service(env, "action");
@@ -114,12 +114,12 @@ addCommandSource("records", {
         // search is on the display name and it is limited, so it stays
         // quick even against a large table.
         const models = [
-            { model: "res.partner", name: "Contacts" },
+            { model: "res.partner", name: "Kontak" },
             { model: "sale.order", name: "Pesanan penjualan" },
-            { model: "account.move", name: "Invoices" },
-            { model: "product.product", name: "Products" },
-            { model: "project.task", name: "Tasks" },
-            { model: "crm.lead", name: "Opportunities" },
+            { model: "account.move", name: "Faktur" },
+            { model: "product.product", name: "Produk" },
+            { model: "project.task", name: "Tugas" },
+            { model: "crm.lead", name: "Peluang" },
         ];
         const results = await Promise.all(
             models.map(async ({ model, name }) => {
@@ -134,7 +134,7 @@ addCommandSource("records", {
                         id: `record.${model}.${record.id}`,
                         name: record.display_name || `#${record.id}`,
                         hint: name,
-                        group: "Records",
+                        group: "Rekaman",
                         keywords: `${model} ${name}`,
                         run: () =>
                             actionService.doAction({

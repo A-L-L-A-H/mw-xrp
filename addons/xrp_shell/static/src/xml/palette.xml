@@ -17,13 +17,13 @@
         <div class="xrp-palette-host">
             <t t-if="state.open">
                 <div class="xrp-palette-backdrop" t-on-click="close"/>
-                <div class="xrp-palette" role="dialog" aria-modal="true" aria-label="Command palette">
+                <div class="xrp-palette" role="dialog" aria-modal="true" aria-label="Palet perintah">
                     <div class="xrp-palette-input">
                         <i class="fa fa-search xrp-palette-icon"/>
                         <input t-ref="input"
                                type="text"
                                class="xrp-palette-field"
-                               placeholder="Type a command or search…"
+                               placeholder="Ketik perintah atau cari…"
                                t-att-value="state.query"
                                t-on-input="onInput"
                                t-on-keydown="onKeydown"/>

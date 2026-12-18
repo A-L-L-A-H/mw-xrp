@@ -1,7 +1,7 @@
 {
     "name": "XRP",
     "short_name": "XRP",
-    "description": "The XRP ERP server, installable as an application.",
+    "description": "Server ERP XRP, yang bisa dipasang sebagai aplikasi.",
     "start_url": "/web",
     "scope": "/",
     "id": "/web",

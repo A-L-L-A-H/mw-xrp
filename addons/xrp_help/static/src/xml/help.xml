@@ -30,7 +30,7 @@
                     <h2 class="xrp-help-title">Pintasan keyboard</h2>
                     <button type="button"
                             class="xrp-help-close"
-                            aria-label="Close"
+                            aria-label="Tutup"
                             t-on-click="close">
                         <i class="fa fa-times"/>
                     </button>
